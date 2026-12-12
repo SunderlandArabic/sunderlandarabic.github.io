@@ -35,9 +35,9 @@
     "shareUrl": "https://sunderlandarabic.github.io/news/e301c1af2f30.html",
     "qualityReprocess": true,
     "firstSeenAt": "2026-12-09T07:38:42.000Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-12T19:37:39.190Z",
-    "pendingAttemptedAt": "2026-12-12T18:37:39.190Z",
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-12T22:57:50.504Z",
+    "pendingAttemptedAt": "2026-12-12T20:57:50.504Z",
     "lastExtractionError": "تعذر استخراج نص المقال كاملًا"
   },
   {
@@ -68,10 +68,10 @@
     "shareUrl": "https://sunderlandarabic.github.io/news/cc53e1b14ede.html",
     "qualityReprocess": true,
     "firstSeenAt": "2026-12-09T07:00:39.000Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-12T19:38:10.214Z",
-    "pendingAttemptedAt": "2026-12-12T18:38:10.214Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1423/2370"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-12T22:58:06.947Z",
+    "pendingAttemptedAt": "2026-12-12T20:58:06.947Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2041/2384"
   },
   {
     "source": "Roker Report",
@@ -199,10 +199,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/06f87540-f549-11f1-a20f-cf28625775cb.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-11T14:31:48.036Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-12T20:46:24.168Z",
-    "pendingAttemptedAt": "2026-12-12T16:46:24.168Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 604/10920"
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-13T00:57:22.095Z",
+    "pendingAttemptedAt": "2026-12-12T20:57:22.095Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3566/10920"
   },
   {
     "source": "SAFC Official",
@@ -213,10 +213,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/882cc750-f554-11f1-b1e5-89a4cb20dc32.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-11T14:31:48.036Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-12T20:46:36.846Z",
-    "pendingAttemptedAt": "2026-12-12T16:46:36.846Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1125/10920"
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-13T00:57:34.161Z",
+    "pendingAttemptedAt": "2026-12-12T20:57:34.161Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 730/10920"
   },
   {
     "source": "SAFC Official",
@@ -259,18 +259,6 @@
     "nextAttemptAt": "2026-12-13T00:01:23.794Z",
     "pendingAttemptedAt": "2026-12-12T20:01:23.794Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3580/10920"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "UEFA fines Jagiellonia Białystok €15,000 and imposes suspended ticket restrictions following Sunderland game",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-game-stadium-of-light-uefa-9501940",
-    "publishedAt": "2026-12-12T10:48:52.000Z",
-    "summary": "UEFA has announced disciplinary sanctions following a the recent game between Sunderland and Jagiellonia Białystok at the Stadium of Light",
-    "firstSeenAt": "2026-12-12T10:58:46.553Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-12T20:46:12.107Z",
-    "pendingAttemptedAt": "2026-12-12T16:46:12.107Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2038/2614"
   },
   {
     "source": "SAFC Official",
