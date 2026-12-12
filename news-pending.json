@@ -35,10 +35,10 @@
     "shareUrl": "https://sunderlandarabic.github.io/news/e301c1af2f30.html",
     "qualityReprocess": true,
     "firstSeenAt": "2026-12-09T07:38:42.000Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-12T22:57:50.504Z",
-    "pendingAttemptedAt": "2026-12-12T20:57:50.504Z",
-    "lastExtractionError": "تعذر استخراج نص المقال كاملًا"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-13T03:01:10.699Z",
+    "pendingAttemptedAt": "2026-12-12T23:01:10.699Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://rokerreport.sbnation.com/"
   },
   {
     "source": "Sunderland Echo",
@@ -68,10 +68,10 @@
     "shareUrl": "https://sunderlandarabic.github.io/news/cc53e1b14ede.html",
     "qualityReprocess": true,
     "firstSeenAt": "2026-12-09T07:00:39.000Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-12T22:58:06.947Z",
-    "pendingAttemptedAt": "2026-12-12T20:58:06.947Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2041/2384"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-13T03:01:11.660Z",
+    "pendingAttemptedAt": "2026-12-12T23:01:11.660Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-regis-le-bris-jules-ahoka-9492725"
   },
   {
     "source": "Roker Report",
@@ -129,10 +129,10 @@
     "shareUrl": "https://sunderlandarabic.github.io/news/a4dccaa0b482.html",
     "qualityReprocess": true,
     "firstSeenAt": "2026-12-09T06:00:00.000Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-12T19:38:10.838Z",
-    "pendingAttemptedAt": "2026-12-12T18:38:10.838Z",
-    "lastExtractionError": "تعذر استخراج نص المقال كاملًا"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-13T01:01:12.101Z",
+    "pendingAttemptedAt": "2026-12-12T23:01:12.101Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://rokerreport.sbnation.com/"
   },
   {
     "source": "SAFC Official",
@@ -185,10 +185,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/28144a80-f560-11f1-b2f2-a5393b2a1188.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-11T12:39:42.850Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-12T22:37:23.104Z",
-    "pendingAttemptedAt": "2026-12-12T18:37:23.104Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-13T03:01:10.222Z",
+    "pendingAttemptedAt": "2026-12-12T23:01:10.222Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/11/where-to-go-for-live-coverage-and-highlights-of-sunderland-vs-nottingham-forest"
   },
   {
     "source": "SAFC Official",
