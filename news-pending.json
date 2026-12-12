@@ -227,10 +227,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/78e26780-f484-11f1-9d8e-23f94f9a849e.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-11T16:00:25.436Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-12T12:44:34.282Z",
-    "pendingAttemptedAt": "2026-12-12T08:44:34.282Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 565/10920"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-12T18:38:27.158Z",
+    "pendingAttemptedAt": "2026-12-12T14:38:27.158Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 641/10920"
   },
   {
     "source": "SAFC Official",
@@ -267,10 +267,10 @@
     "publishedAt": "2026-12-12T10:48:52.000Z",
     "summary": "UEFA has announced disciplinary sanctions following a the recent game between Sunderland and Jagiellonia Białystok at the Stadium of Light",
     "firstSeenAt": "2026-12-12T10:58:46.553Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-12T14:08:37.159Z",
-    "pendingAttemptedAt": "2026-12-12T13:08:37.159Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2330/2603"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-12T16:38:15.993Z",
+    "pendingAttemptedAt": "2026-12-12T14:38:15.993Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2206/2608"
   },
   {
     "source": "SAFC Official",
@@ -281,10 +281,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d2558fc0-f544-11f1-9c73-41ad21e637aa.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-12T12:00:43.800Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-12T13:38:18.765Z",
-    "pendingAttemptedAt": "2026-12-12T13:08:18.765Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 608/10892"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-12T15:37:57.299Z",
+    "pendingAttemptedAt": "2026-12-12T14:37:57.299Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 541/10892"
   },
   {
     "source": "SAFC Official",
@@ -295,9 +295,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/4eb05fc0-f570-11f1-ac0b-41a8be7fc331.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-12T13:07:18.114Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-12T13:22:57.754Z",
-    "pendingAttemptedAt": "2026-12-12T13:07:57.754Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 743/10920"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-12T15:07:46.606Z",
+    "pendingAttemptedAt": "2026-12-12T14:37:46.606Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 9072/10920"
   }
 ]
