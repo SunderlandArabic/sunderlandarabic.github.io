@@ -241,10 +241,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/e7993590-f55c-11f1-8048-e74ddebfa1ee.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-11T20:07:53.011Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-12T14:59:41.263Z",
-    "pendingAttemptedAt": "2026-12-12T10:59:41.263Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1189/10920"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-12T19:44:27.685Z",
+    "pendingAttemptedAt": "2026-12-12T15:44:27.685Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 873/10920"
   },
   {
     "source": "SAFC Official",
@@ -255,10 +255,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f3f47570-f610-11f1-ad19-1330a032cae9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-12T10:00:38.748Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-12T15:08:49.487Z",
-    "pendingAttemptedAt": "2026-12-12T13:08:49.487Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-12T19:44:06.903Z",
+    "pendingAttemptedAt": "2026-12-12T15:44:06.903Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 558/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -281,10 +281,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d2558fc0-f544-11f1-9c73-41ad21e637aa.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-12T12:00:43.800Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-12T15:37:57.299Z",
-    "pendingAttemptedAt": "2026-12-12T14:37:57.299Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 541/10892"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-12T17:43:46.078Z",
+    "pendingAttemptedAt": "2026-12-12T15:43:46.078Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 526/10892"
   },
   {
     "source": "SAFC Official",
@@ -295,9 +295,23 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/4eb05fc0-f570-11f1-ac0b-41a8be7fc331.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-12T13:07:18.114Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-12T15:07:46.606Z",
-    "pendingAttemptedAt": "2026-12-12T14:37:46.606Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 9072/10920"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-12T16:43:35.485Z",
+    "pendingAttemptedAt": "2026-12-12T15:43:35.485Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 784/10920"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Report | SAFC Women exit Adobe FA Cup with Forest defeat",
+    "url": "https://safc.com/news/2026/december/12/report---safc-women-exit-adobe-fa-cup-with-forest-defeat",
+    "publishedAt": "2026-12-12T15:09:19.000Z",
+    "summary": "",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/9941f2b0-f63d-11f1-9702-b77d1e3b42aa.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-12T15:43:10.975Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-12T15:58:23.447Z",
+    "pendingAttemptedAt": "2026-12-12T15:43:23.447Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 749/10920"
   }
 ]
