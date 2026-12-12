@@ -35,9 +35,9 @@
     "shareUrl": "https://sunderlandarabic.github.io/news/e301c1af2f30.html",
     "qualityReprocess": true,
     "firstSeenAt": "2026-12-09T07:38:42.000Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-11T08:18:24.060Z",
-    "pendingAttemptedAt": "2026-12-11T07:48:24.060Z",
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-12T19:37:39.190Z",
+    "pendingAttemptedAt": "2026-12-12T18:37:39.190Z",
     "lastExtractionError": "تعذر استخراج نص المقال كاملًا"
   },
   {
@@ -68,10 +68,10 @@
     "shareUrl": "https://sunderlandarabic.github.io/news/cc53e1b14ede.html",
     "qualityReprocess": true,
     "firstSeenAt": "2026-12-09T07:00:39.000Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-11T08:18:34.031Z",
-    "pendingAttemptedAt": "2026-12-11T07:48:34.031Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1910/2386"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-12T19:38:10.214Z",
+    "pendingAttemptedAt": "2026-12-12T18:38:10.214Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1423/2370"
   },
   {
     "source": "Roker Report",
@@ -129,9 +129,9 @@
     "shareUrl": "https://sunderlandarabic.github.io/news/a4dccaa0b482.html",
     "qualityReprocess": true,
     "firstSeenAt": "2026-12-09T06:00:00.000Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-11T08:18:34.685Z",
-    "pendingAttemptedAt": "2026-12-11T07:48:34.685Z",
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-12T19:38:10.838Z",
+    "pendingAttemptedAt": "2026-12-12T18:38:10.838Z",
     "lastExtractionError": "تعذر استخراج نص المقال كاملًا"
   },
   {
@@ -185,10 +185,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/28144a80-f560-11f1-b2f2-a5393b2a1188.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-11T12:39:42.850Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-12T08:53:51.589Z",
-    "pendingAttemptedAt": "2026-12-12T06:53:51.589Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 974/10920"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-12T22:37:23.104Z",
+    "pendingAttemptedAt": "2026-12-12T18:37:23.104Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
