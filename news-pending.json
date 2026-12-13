@@ -315,5 +315,57 @@
     "nextAttemptAt": "2026-12-13T16:43:37.977Z",
     "pendingAttemptedAt": "2026-12-13T15:43:37.977Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 982/10920"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "RLB update on Sadiki, Talbi and Isidor",
+    "url": "https://safc.com/news/2026/december/13/rlb-update-on-sadiki--talbi-and-isidor",
+    "publishedAt": "2026-12-13T16:34:45.000Z",
+    "summary": "Sunderland boss Régis Le Bris has provided an injury update straight after the 2-2 draw with Nottingham Forest at the Stadium of Light.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/10685120-f712-11f1-8f17-2534701408db.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-13T16:44:47.279Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-13T17:00:04.460Z",
+    "pendingAttemptedAt": "2026-12-13T16:45:04.460Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1376/10920"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Phil Smith’s Sunderland AFC player ratings v Nottingham Forest with 8/10 standout in draw",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-player-ratings-nottingham-forest-9502969",
+    "publishedAt": "2026-12-13T16:19:25.000Z",
+    "summary": "Sunderland were back in Premier League action against Nottingham Forest at the Stadium of Light on Sunday afternoon",
+    "firstSeenAt": "2026-12-13T16:44:47.279Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-13T17:00:13.727Z",
+    "pendingAttemptedAt": "2026-12-13T16:45:13.727Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1965/2118"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Vote for your Player of the Match vs Forest",
+    "url": "https://safc.com/news/2026/december/13/vote-for-your-player-of-the-match-vs-forest",
+    "publishedAt": "2026-12-13T16:02:18.000Z",
+    "summary": "",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/8d1ff280-f70e-11f1-a6a2-83e43372503b.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-13T16:44:47.279Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-13T17:00:30.974Z",
+    "pendingAttemptedAt": "2026-12-13T16:45:30.974Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 593/10845"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Sunderland fight back for point against Forest",
+    "url": "https://safc.com/news/2026/december/13/sunderland-fight-back-for-point-against-forest",
+    "publishedAt": "2026-12-13T15:29:13.000Z",
+    "summary": "Sunderland fought back in the second half to secure a 2-2 draw at the Stadium of Light against Nottingham Forest in the Premier League.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/cb711c30-f709-11f1-a083-ddf9538c3de0.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-13T16:44:47.279Z",
+    "pendingAttempts": 0,
+    "nextAttemptAt": ""
   }
 ]
