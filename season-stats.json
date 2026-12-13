@@ -184,6 +184,14 @@
       "away": "Sunderland",
       "homeScore": 3,
       "awayScore": 0
+    },
+    {
+      "date": "2026-12-13T14:00:00Z",
+      "competition": "الدوري الإنجليزي الممتاز",
+      "home": "Sunderland",
+      "away": "Nottingham Forest",
+      "homeScore": 2,
+      "awayScore": 2
     }
   ],
   "playerLeaders": {
@@ -256,5 +264,5 @@
       ]
     ]
   },
-  "updatedAt": "2026-12-13T15:18:03.094Z"
+  "updatedAt": "2026-12-13T16:32:11.656Z"
 }

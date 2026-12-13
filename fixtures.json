@@ -1,23 +1,39 @@
 {
-  "updatedAt": "2026-12-13T15:18:03.093Z",
+  "updatedAt": "2026-12-13T16:32:11.656Z",
   "team": "Sunderland",
   "nextMatch": {
-    "id": "epl-20261213-nfo-sun",
-    "date": "2026-12-13T14:00:00Z",
-    "status": "IN_PLAY",
-    "matchday": null,
-    "competition": "الدوري الإنجليزي الممتاز",
-    "home": "Sunderland",
-    "away": "Nottingham Forest",
-    "homeCrest": "https://crests.football-data.org/71.png",
-    "awayCrest": "https://crests.football-data.org/351.png",
-    "homeScore": 1,
-    "awayScore": 2,
-    "clock": "59'",
-    "statusDetail": "59'",
-    "updatedAt": "2026-12-13T15:18:03.091Z"
+    "id": "safc-eflcup-20261216-pal-sun",
+    "date": "2026-12-16T19:30:00Z",
+    "status": "SCHEDULED",
+    "matchday": "ربع النهائي",
+    "competition": "كأس الرابطة الإنجليزية",
+    "home": "Crystal Palace",
+    "away": "Sunderland",
+    "homeCrest": "https://crests.football-data.org/354.png",
+    "awayCrest": "https://crests.football-data.org/71.png",
+    "homeScore": null,
+    "awayScore": null,
+    "clock": null,
+    "statusDetail": null,
+    "updatedAt": "2026-12-13T16:32:11.655Z"
   },
   "recentResults": [
+    {
+      "id": "epl-20261213-nfo-sun",
+      "date": "2026-12-13T14:00:00Z",
+      "status": "FINISHED",
+      "matchday": null,
+      "competition": "الدوري الإنجليزي الممتاز",
+      "home": "Sunderland",
+      "away": "Nottingham Forest",
+      "homeCrest": "https://crests.football-data.org/71.png",
+      "awayCrest": "https://crests.football-data.org/351.png",
+      "homeScore": 2,
+      "awayScore": 2,
+      "clock": "90'+6'",
+      "statusDetail": "FT",
+      "updatedAt": "2026-12-13T16:32:11.655Z"
+    },
     {
       "id": "espn-401915493",
       "date": "2026-12-10T20:00Z",
@@ -48,7 +64,7 @@
       "awayScore": 1,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2026-12-13T15:18:03.091Z"
+      "updatedAt": "2026-12-13T16:32:11.655Z"
     },
     {
       "id": "epl-20261202-sun-liv",
@@ -64,7 +80,7 @@
       "awayScore": 1,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2026-12-13T15:18:03.091Z"
+      "updatedAt": "2026-12-13T16:32:11.655Z"
     },
     {
       "id": "epl-20261129-tot-sun",
@@ -80,42 +96,10 @@
       "awayScore": 2,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2026-12-13T15:18:03.091Z"
-    },
-    {
-      "id": "epl-20261121-sun-avl",
-      "date": "2026-11-21T15:00:00Z",
-      "status": "FINISHED",
-      "matchday": null,
-      "competition": "الدوري الإنجليزي الممتاز",
-      "home": "Aston Villa",
-      "away": "Sunderland",
-      "homeCrest": "https://crests.football-data.org/58.png",
-      "awayCrest": "https://crests.football-data.org/71.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "clock": null,
-      "statusDetail": null,
-      "updatedAt": "2026-12-13T15:18:03.091Z"
+      "updatedAt": "2026-12-13T16:32:11.655Z"
     }
   ],
   "upcomingFixtures": [
-    {
-      "id": "epl-20261213-nfo-sun",
-      "date": "2026-12-13T14:00:00Z",
-      "status": "IN_PLAY",
-      "matchday": null,
-      "competition": "الدوري الإنجليزي الممتاز",
-      "home": "Sunderland",
-      "away": "Nottingham Forest",
-      "homeCrest": "https://crests.football-data.org/71.png",
-      "awayCrest": "https://crests.football-data.org/351.png",
-      "homeScore": 1,
-      "awayScore": 2,
-      "clock": "59'",
-      "statusDetail": "59'",
-      "updatedAt": "2026-12-13T15:18:03.091Z"
-    },
     {
       "id": "safc-eflcup-20261216-pal-sun",
       "date": "2026-12-16T19:30:00Z",
@@ -130,7 +114,7 @@
       "awayScore": null,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2026-12-13T15:18:03.092Z"
+      "updatedAt": "2026-12-13T16:32:11.655Z"
     },
     {
       "id": "epl-20261220-cry-sun",
@@ -146,7 +130,7 @@
       "awayScore": null,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2026-12-13T15:18:03.091Z"
+      "updatedAt": "2026-12-13T16:32:11.655Z"
     },
     {
       "id": "epl-20261226-sun-eve",
@@ -162,7 +146,7 @@
       "awayScore": null,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2026-12-13T15:18:03.091Z"
+      "updatedAt": "2026-12-13T16:32:11.655Z"
     },
     {
       "id": "epl-20261230-sun-man",
@@ -178,7 +162,7 @@
       "awayScore": null,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2026-12-13T15:18:03.091Z"
+      "updatedAt": "2026-12-13T16:32:11.655Z"
     },
     {
       "id": "epl-20270102-hul-sun",
@@ -194,7 +178,7 @@
       "awayScore": null,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2026-12-13T15:18:03.091Z"
+      "updatedAt": "2026-12-13T16:32:11.655Z"
     },
     {
       "id": "epl-20270105-liv-sun",
@@ -210,7 +194,7 @@
       "awayScore": null,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2026-12-13T15:18:03.091Z"
+      "updatedAt": "2026-12-13T16:32:11.655Z"
     },
     {
       "id": "epl-20270116-sun-che",
@@ -226,7 +210,7 @@
       "awayScore": null,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2026-12-13T15:18:03.091Z"
+      "updatedAt": "2026-12-13T16:32:11.655Z"
     },
     {
       "id": "epl-20270123-cov-sun",
@@ -242,7 +226,7 @@
       "awayScore": null,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2026-12-13T15:18:03.091Z"
+      "updatedAt": "2026-12-13T16:32:11.655Z"
     },
     {
       "id": "epl-20270130-sun-tot",
@@ -258,7 +242,7 @@
       "awayScore": null,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2026-12-13T15:18:03.091Z"
+      "updatedAt": "2026-12-13T16:32:11.655Z"
     },
     {
       "id": "epl-20270206-avl-sun",
@@ -274,7 +258,7 @@
       "awayScore": null,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2026-12-13T15:18:03.091Z"
+      "updatedAt": "2026-12-13T16:32:11.655Z"
     },
     {
       "id": "epl-20270210-sun-hul",
@@ -290,7 +274,7 @@
       "awayScore": null,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2026-12-13T15:18:03.091Z"
+      "updatedAt": "2026-12-13T16:32:11.655Z"
     },
     {
       "id": "epl-20270220-eve-sun",
@@ -306,7 +290,7 @@
       "awayScore": null,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2026-12-13T15:18:03.091Z"
+      "updatedAt": "2026-12-13T16:32:11.655Z"
     },
     {
       "id": "epl-20270227-sun-cry",
@@ -322,7 +306,7 @@
       "awayScore": null,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2026-12-13T15:18:03.091Z"
+      "updatedAt": "2026-12-13T16:32:11.655Z"
     },
     {
       "id": "epl-20270303-man-sun",
@@ -338,7 +322,7 @@
       "awayScore": null,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2026-12-13T15:18:03.091Z"
+      "updatedAt": "2026-12-13T16:32:11.655Z"
     },
     {
       "id": "epl-20270313-bre-sun",
@@ -354,7 +338,7 @@
       "awayScore": null,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2026-12-13T15:18:03.091Z"
+      "updatedAt": "2026-12-13T16:32:11.655Z"
     },
     {
       "id": "epl-20270320-sun-ars",
@@ -370,7 +354,7 @@
       "awayScore": null,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2026-12-13T15:18:03.091Z"
+      "updatedAt": "2026-12-13T16:32:11.655Z"
     },
     {
       "id": "epl-20270410-ips-sun",
@@ -386,7 +370,7 @@
       "awayScore": null,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2026-12-13T15:18:03.091Z"
+      "updatedAt": "2026-12-13T16:32:11.655Z"
     },
     {
       "id": "epl-20270417-sun-ful",
@@ -402,7 +386,7 @@
       "awayScore": null,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2026-12-13T15:18:03.091Z"
+      "updatedAt": "2026-12-13T16:32:11.655Z"
     },
     {
       "id": "epl-20270424-sun-nfo",
@@ -418,7 +402,7 @@
       "awayScore": null,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2026-12-13T15:18:03.091Z"
+      "updatedAt": "2026-12-13T16:32:11.655Z"
     },
     {
       "id": "epl-20270501-new-sun",
@@ -434,7 +418,7 @@
       "awayScore": null,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2026-12-13T15:18:03.091Z"
+      "updatedAt": "2026-12-13T16:32:11.655Z"
     },
     {
       "id": "epl-20270508-sun-bha",
@@ -450,7 +434,7 @@
       "awayScore": null,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2026-12-13T15:18:03.091Z"
+      "updatedAt": "2026-12-13T16:32:11.655Z"
     },
     {
       "id": "epl-20270515-bou-sun",
@@ -466,7 +450,7 @@
       "awayScore": null,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2026-12-13T15:18:03.091Z"
+      "updatedAt": "2026-12-13T16:32:11.655Z"
     },
     {
       "id": "epl-20270523-sun-lee",
@@ -482,7 +466,7 @@
       "awayScore": null,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2026-12-13T15:18:03.091Z"
+      "updatedAt": "2026-12-13T16:32:11.655Z"
     },
     {
       "id": "epl-20270530-mnc-sun",
@@ -498,7 +482,7 @@
       "awayScore": null,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2026-12-13T15:18:03.091Z"
+      "updatedAt": "2026-12-13T16:32:11.655Z"
     }
   ]
 }
