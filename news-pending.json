@@ -377,22 +377,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/e9d4e1e0-f716-11f1-8a3c-2140b92d3df4.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-13T17:42:48.658Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-13T19:09:32.812Z",
-    "pendingAttemptedAt": "2026-12-13T18:39:32.812Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 818/10920"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Régis Le Bris issues Noah Sadiki, Chemsdine Talbi and Wilson Isidor injury updates after Sunderland draw",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-news-noah-sadiki-regis-le-bris-9503100",
-    "publishedAt": "2026-12-13T16:52:17.000Z",
-    "summary": "Sunderland are back in action against Crystal Palace in the Carabao Cup on Wednesday night",
-    "firstSeenAt": "2026-12-13T17:42:48.658Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-13T19:09:50.429Z",
-    "pendingAttemptedAt": "2026-12-13T18:39:50.429Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2192/2650"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-13T21:00:01.566Z",
+    "pendingAttemptedAt": "2026-12-13T20:00:01.566Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 705/10920"
   },
   {
     "source": "SAFC Official",
@@ -403,9 +391,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/3f21a720-f715-11f1-8fe5-472c62353b90.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-13T17:42:48.658Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-13T19:09:58.357Z",
-    "pendingAttemptedAt": "2026-12-13T18:39:58.357Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1088/10920"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-13T21:00:56.832Z",
+    "pendingAttemptedAt": "2026-12-13T20:00:56.832Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 799/10920"
   }
 ]
