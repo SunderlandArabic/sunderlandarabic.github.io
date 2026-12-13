@@ -199,10 +199,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/06f87540-f549-11f1-a20f-cf28625775cb.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-11T14:31:48.036Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-13T05:31:52.065Z",
-    "pendingAttemptedAt": "2026-12-13T01:31:52.065Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 613/10920"
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-13T17:08:40.873Z",
+    "pendingAttemptedAt": "2026-12-13T13:08:40.873Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 864/10920"
   },
   {
     "source": "SAFC Official",
@@ -227,10 +227,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/78e26780-f484-11f1-9d8e-23f94f9a849e.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-11T16:00:25.436Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-13T05:31:37.377Z",
-    "pendingAttemptedAt": "2026-12-13T01:31:37.377Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 647/10920"
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-13T17:08:26.708Z",
+    "pendingAttemptedAt": "2026-12-13T13:08:26.708Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 672/10920"
   },
   {
     "source": "SAFC Official",
@@ -241,10 +241,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/e7993590-f55c-11f1-8048-e74ddebfa1ee.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-11T20:07:53.011Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-13T05:31:21.374Z",
-    "pendingAttemptedAt": "2026-12-13T01:31:21.374Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 830/10920"
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-13T17:08:12.468Z",
+    "pendingAttemptedAt": "2026-12-13T13:08:12.468Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4062/10920"
   },
   {
     "source": "SAFC Official",
@@ -301,5 +301,19 @@
     "nextAttemptAt": "2026-12-13T15:54:22.255Z",
     "pendingAttemptedAt": "2026-12-13T11:54:22.255Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 787/10920"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Sunderland team confirmed for Forest contest",
+    "url": "https://safc.com/news/2026/december/13/sunderland-team-confirmed-for-forest-contest",
+    "publishedAt": "2026-12-13T11:52:10.000Z",
+    "summary": "Régis Le Bris has made one change from the Sunderland side that defeated Newcastle United last weekend for today’s Premier League clash with Nottingham Forest, kick-off 2pm GMT.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/a6371930-aed2-11f1-a60e-73a4395ed709.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-13T13:07:28.592Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-13T13:22:52.115Z",
+    "pendingAttemptedAt": "2026-12-13T13:07:52.115Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 830/10920"
   }
 ]
