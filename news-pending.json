@@ -143,10 +143,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9024bf10-f542-11f1-98e6-c74f56e09b2a.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-11T09:31:34.669Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-13T09:22:17.964Z",
-    "pendingAttemptedAt": "2026-12-13T05:22:17.964Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 648/10920"
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2026-12-13T18:34:38.840Z",
+    "pendingAttemptedAt": "2026-12-13T14:34:38.840Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/11/o-nien--we-have-to-learn-and-bridge-the-gap"
   },
   {
     "source": "SAFC Official",
@@ -157,10 +157,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d6e4c5c0-f54d-11f1-bad4-7f2b70bd49df.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-11T11:09:30.184Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-13T07:20:19.313Z",
-    "pendingAttemptedAt": "2026-12-13T03:20:19.313Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 863/10920"
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2026-12-13T18:34:37.169Z",
+    "pendingAttemptedAt": "2026-12-13T14:34:37.169Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/11/tickets-and-premium-experiences-still-available-for-forest-at-home"
   },
   {
     "source": "SAFC Official",
@@ -171,10 +171,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b3822940-f540-11f1-9f94-fb18f4af4b8b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-11T11:09:30.184Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-13T07:20:32.584Z",
-    "pendingAttemptedAt": "2026-12-13T03:20:32.584Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 826/10920"
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2026-12-13T18:34:38.009Z",
+    "pendingAttemptedAt": "2026-12-13T14:34:38.009Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/11/club-statement--san-siro-entry-delays"
   },
   {
     "source": "SAFC Official",
@@ -213,10 +213,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/882cc750-f554-11f1-b1e5-89a4cb20dc32.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-11T14:31:48.036Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-13T07:20:05.750Z",
-    "pendingAttemptedAt": "2026-12-13T03:20:05.750Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1088/10920"
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-13T18:34:36.462Z",
+    "pendingAttemptedAt": "2026-12-13T14:34:36.462Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/11/le-bris--update-on-brobbey-ahead-of-forest-clash"
   },
   {
     "source": "SAFC Official",
@@ -311,9 +311,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a6371930-aed2-11f1-a60e-73a4395ed709.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-13T13:07:28.592Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-13T13:22:52.115Z",
-    "pendingAttemptedAt": "2026-12-13T13:07:52.115Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 830/10920"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-13T15:04:35.495Z",
+    "pendingAttemptedAt": "2026-12-13T14:34:35.495Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/13/sunderland-team-confirmed-for-forest-contest"
   }
 ]
