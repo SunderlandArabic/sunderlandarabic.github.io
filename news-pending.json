@@ -325,10 +325,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/10685120-f712-11f1-8f17-2534701408db.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-13T16:44:47.279Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-13T18:13:38.317Z",
-    "pendingAttemptedAt": "2026-12-13T17:43:38.317Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 986/10920"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-13T21:51:45.278Z",
+    "pendingAttemptedAt": "2026-12-13T20:51:45.278Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 823/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -337,10 +337,10 @@
     "publishedAt": "2026-12-13T16:19:25.000Z",
     "summary": "Sunderland were back in Premier League action against Nottingham Forest at the Stadium of Light on Sunday afternoon",
     "firstSeenAt": "2026-12-13T16:44:47.279Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-13T17:00:13.727Z",
-    "pendingAttemptedAt": "2026-12-13T16:45:13.727Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1965/2118"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-13T21:22:10.164Z",
+    "pendingAttemptedAt": "2026-12-13T20:52:10.164Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1869/2124"
   },
   {
     "source": "SAFC Official",
@@ -351,10 +351,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8d1ff280-f70e-11f1-a6a2-83e43372503b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-13T16:44:47.279Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-13T17:00:30.974Z",
-    "pendingAttemptedAt": "2026-12-13T16:45:30.974Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 593/10845"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-13T21:22:46.814Z",
+    "pendingAttemptedAt": "2026-12-13T20:52:46.814Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -365,8 +365,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/cb711c30-f709-11f1-a083-ddf9538c3de0.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-13T16:44:47.279Z",
-    "pendingAttempts": 0,
-    "nextAttemptAt": ""
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-13T21:08:18.733Z",
+    "pendingAttemptedAt": "2026-12-13T20:53:18.733Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1077/10920"
   },
   {
     "source": "SAFC Official",
@@ -395,5 +397,17 @@
     "nextAttemptAt": "2026-12-13T21:00:56.832Z",
     "pendingAttemptedAt": "2026-12-13T20:00:56.832Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 799/10920"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Welcome injury news can boost Sunderland in key area ahead of Crystal Palace double header",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/welcome-injury-return-boosts-sunderland-crystal-palace-9503120",
+    "publishedAt": "2026-12-13T20:00:24.000Z",
+    "summary": "Sunderland striker Brian Brobbey made his return from injury in Sunday’s draw with Premier League rivals Nottingham Forest.",
+    "firstSeenAt": "2026-12-13T20:50:59.152Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-13T21:06:10.976Z",
+    "pendingAttemptedAt": "2026-12-13T20:51:10.976Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2117/2770"
   }
 ]
