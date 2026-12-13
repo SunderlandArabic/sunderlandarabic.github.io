@@ -269,10 +269,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d2558fc0-f544-11f1-9c73-41ad21e637aa.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-12T12:00:43.800Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-13T07:19:50.136Z",
-    "pendingAttemptedAt": "2026-12-13T03:19:50.136Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 627/10892"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-13T11:26:16.613Z",
+    "pendingAttemptedAt": "2026-12-13T07:26:16.613Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 549/10892"
   },
   {
     "source": "SAFC Official",
@@ -283,10 +283,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/4eb05fc0-f570-11f1-ac0b-41a8be7fc331.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-12T13:07:18.114Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-13T05:30:56.954Z",
-    "pendingAttemptedAt": "2026-12-13T01:30:56.954Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 676/10920"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-13T11:26:03.777Z",
+    "pendingAttemptedAt": "2026-12-13T07:26:03.777Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5859/10920"
   },
   {
     "source": "SAFC Official",
@@ -297,9 +297,21 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9941f2b0-f63d-11f1-9702-b77d1e3b42aa.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-12T15:43:10.975Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-13T07:19:22.688Z",
-    "pendingAttemptedAt": "2026-12-13T03:19:22.688Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 779/10920"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-13T11:25:46.869Z",
+    "pendingAttemptedAt": "2026-12-13T07:25:46.869Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 906/10920"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Five changes: Régis Le Bris’s Sunderland XI and bench to face Nottingham Forest predicted",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-nottingham-forest-predicted-xi-9502202",
+    "publishedAt": "2026-12-13T07:00:36.000Z",
+    "summary": "Sunderland are back in Premier League action against Nottingham Forest on Sunday",
+    "firstSeenAt": "2026-12-13T07:25:24.849Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-13T07:40:31.798Z",
+    "pendingAttemptedAt": "2026-12-13T07:25:31.798Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1192/1974"
   }
 ]
