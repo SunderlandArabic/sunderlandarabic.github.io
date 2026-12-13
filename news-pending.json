@@ -255,10 +255,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f3f47570-f610-11f1-ad19-1330a032cae9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-12T10:00:38.748Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-13T05:31:08.455Z",
-    "pendingAttemptedAt": "2026-12-13T01:31:08.455Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 557/10920"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-13T15:55:02.392Z",
+    "pendingAttemptedAt": "2026-12-13T11:55:02.392Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 564/10920"
   },
   {
     "source": "SAFC Official",
@@ -269,10 +269,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d2558fc0-f544-11f1-9c73-41ad21e637aa.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-12T12:00:43.800Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-13T11:26:16.613Z",
-    "pendingAttemptedAt": "2026-12-13T07:26:16.613Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 549/10892"
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-13T15:54:51.176Z",
+    "pendingAttemptedAt": "2026-12-13T11:54:51.176Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 534/10892"
   },
   {
     "source": "SAFC Official",
@@ -280,13 +280,13 @@
     "url": "https://safc.com/news/2026/december/12/what-s-in-this-week-s-match-day-programme-",
     "publishedAt": "2026-12-12T13:00:00.000Z",
     "summary": "The official 'Red & White' matchday programme is available around the ground at the Stadium of Light ahead of Sunderland's Premier League clash with Nottingham Forest, which kicks off at 2:00pm GMT.",
-    "image": "https://images.gc.safcservices.com/fit-in/1200x675/4eb05fc0-f570-11f1-ac0b-41a8be7fc331.jpg",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/70bc2c40-f6e5-11f1-84b3-e984ae0abd40.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-12T13:07:18.114Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-13T11:26:03.777Z",
-    "pendingAttemptedAt": "2026-12-13T07:26:03.777Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5859/10920"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-13T15:54:39.857Z",
+    "pendingAttemptedAt": "2026-12-13T11:54:39.857Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3943/10920"
   },
   {
     "source": "SAFC Official",
@@ -297,9 +297,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9941f2b0-f63d-11f1-9702-b77d1e3b42aa.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-12T15:43:10.975Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-13T11:25:46.869Z",
-    "pendingAttemptedAt": "2026-12-13T07:25:46.869Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 906/10920"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-13T15:54:22.255Z",
+    "pendingAttemptedAt": "2026-12-13T11:54:22.255Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 787/10920"
   }
 ]
