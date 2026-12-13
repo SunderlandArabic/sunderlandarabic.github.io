@@ -35,9 +35,9 @@
     "shareUrl": "https://sunderlandarabic.github.io/news/e301c1af2f30.html",
     "qualityReprocess": true,
     "firstSeenAt": "2026-12-09T07:38:42.000Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-13T09:22:43.238Z",
-    "pendingAttemptedAt": "2026-12-13T05:22:43.238Z",
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-13T19:44:12.668Z",
+    "pendingAttemptedAt": "2026-12-13T15:44:12.668Z",
     "lastExtractionError": "تعذر استخراج نص المقال كاملًا"
   },
   {
@@ -68,10 +68,10 @@
     "shareUrl": "https://sunderlandarabic.github.io/news/cc53e1b14ede.html",
     "qualityReprocess": true,
     "firstSeenAt": "2026-12-09T07:00:39.000Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-13T09:23:08.264Z",
-    "pendingAttemptedAt": "2026-12-13T05:23:08.264Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1407/2351"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-13T19:44:29.228Z",
+    "pendingAttemptedAt": "2026-12-13T15:44:29.228Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1790/2390"
   },
   {
     "source": "Roker Report",
@@ -129,9 +129,9 @@
     "shareUrl": "https://sunderlandarabic.github.io/news/a4dccaa0b482.html",
     "qualityReprocess": true,
     "firstSeenAt": "2026-12-09T06:00:00.000Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-13T09:23:08.836Z",
-    "pendingAttemptedAt": "2026-12-13T05:23:08.835Z",
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-13T19:44:29.774Z",
+    "pendingAttemptedAt": "2026-12-13T15:44:29.774Z",
     "lastExtractionError": "تعذر استخراج نص المقال كاملًا"
   },
   {
@@ -185,10 +185,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/28144a80-f560-11f1-b2f2-a5393b2a1188.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-11T12:39:42.850Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-13T09:22:34.350Z",
-    "pendingAttemptedAt": "2026-12-13T05:22:34.350Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 842/10920"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-13T19:43:56.611Z",
+    "pendingAttemptedAt": "2026-12-13T15:43:56.611Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3748/10920"
   },
   {
     "source": "SAFC Official",
@@ -311,9 +311,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a6371930-aed2-11f1-a60e-73a4395ed709.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-13T13:07:28.592Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-13T15:04:35.495Z",
-    "pendingAttemptedAt": "2026-12-13T14:34:35.495Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/13/sunderland-team-confirmed-for-forest-contest"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-13T16:43:37.977Z",
+    "pendingAttemptedAt": "2026-12-13T15:43:37.977Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 982/10920"
   }
 ]
