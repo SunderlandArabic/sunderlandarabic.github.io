@@ -1646,3 +1646,26 @@ html.dark-theme .main-nav { box-shadow: 0 5px 18px rgba(0,0,0,.22); }
   }
   #standings td.team-cell span { font-size: 10px !important; max-width: calc(100% - 21px) !important; }
 }
+
+
+/* أزرار تصدير صور المباريات والترتيب */
+.share-graphic-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 12px 0 0;
+  padding: 10px 15px;
+  border: 0;
+  border-radius: 7px;
+  background: #c8102e;
+  color: #fff;
+  font: 700 13px Arial, sans-serif;
+  cursor: pointer;
+}
+.share-graphic-btn:hover { background: #a90d27; }
+.standings-download { margin: 0; white-space: nowrap; }
+.fixture-item .share-graphic-btn { display: flex; width: 100%; }
+.standings-panel-heading .standings-download { margin-inline-start: auto; }
+@media (max-width: 520px) {
+  .standings-panel-heading .standings-download { margin: 5px 0 0; }
+}
