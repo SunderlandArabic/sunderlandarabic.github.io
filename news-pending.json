@@ -227,10 +227,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/78e26780-f484-11f1-9d8e-23f94f9a849e.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-11T16:00:25.436Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2026-12-13T17:08:26.708Z",
-    "pendingAttemptedAt": "2026-12-13T13:08:26.708Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 672/10920"
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2026-12-14T04:11:52.428Z",
+    "pendingAttemptedAt": "2026-12-14T00:11:52.428Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/11/roefs-on-track-for-superb-fpl-season"
   },
   {
     "source": "SAFC Official",
@@ -325,10 +325,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/10685120-f712-11f1-8f17-2534701408db.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-13T16:44:47.279Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-13T23:59:13.186Z",
-    "pendingAttemptedAt": "2026-12-13T21:59:13.186Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 753/10920"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-14T04:11:50.766Z",
+    "pendingAttemptedAt": "2026-12-14T00:11:50.766Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/13/rlb-update-on-sadiki--talbi-and-isidor"
   },
   {
     "source": "Sunderland Echo",
@@ -351,10 +351,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8d1ff280-f70e-11f1-a6a2-83e43372503b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-13T16:44:47.279Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-13T23:59:53.510Z",
-    "pendingAttemptedAt": "2026-12-13T22:59:53.510Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 563/10845"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-14T02:11:51.572Z",
+    "pendingAttemptedAt": "2026-12-14T00:11:51.572Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/13/vote-for-your-player-of-the-match-vs-forest"
   },
   {
     "source": "SAFC Official",
@@ -379,10 +379,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/e9d4e1e0-f716-11f1-8a3c-2140b92d3df4.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-13T17:42:48.658Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-13T23:58:36.272Z",
-    "pendingAttemptedAt": "2026-12-13T21:58:36.272Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 766/10920"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-14T04:11:49.170Z",
+    "pendingAttemptedAt": "2026-12-14T00:11:49.170Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/13/le-bris-on-sunderland-s-fight-and-o-nien-s-landmark"
   },
   {
     "source": "SAFC Official",
@@ -393,9 +393,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/3f21a720-f715-11f1-8fe5-472c62353b90.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-13T17:42:48.658Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-13T23:58:56.452Z",
-    "pendingAttemptedAt": "2026-12-13T21:58:56.452Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 745/10920"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-14T04:11:50.023Z",
+    "pendingAttemptedAt": "2026-12-14T00:11:50.023Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/13/o-nien--it-s-a-pinch-me-moment"
   }
 ]
