@@ -793,7 +793,7 @@ function renderStandingsTable(rows, bodyId) {
   if (!body) return;
 
   if (!Array.isArray(rows) || !rows.length) {
-    body.innerHTML = '<tr><td colspan="10">لا توجد بيانات للترتيب حاليًا</td></tr>';
+    body.innerHTML = '<tr><td colspan="8">لا توجد بيانات للترتيب حاليًا</td></tr>';
     return;
   }
 
@@ -808,8 +808,6 @@ function renderStandingsTable(rows, bodyId) {
       <td>${escapeHTML(team.won)}</td>
       <td>${escapeHTML(team.draw)}</td>
       <td>${escapeHTML(team.lost)}</td>
-      <td>${escapeHTML(team.goalsFor)}</td>
-      <td>${escapeHTML(team.goalsAgainst)}</td>
       <td>${escapeHTML(team.gd)}</td>
       <td>${escapeHTML(team.pts)}</td>
     </tr>
@@ -865,7 +863,7 @@ async function loadEuropaTable() {
     if (updated) updated.textContent = formatStandingsUpdate(europaData.updatedAt);
   } catch (error) {
     console.error('Europa League standings:', error);
-    if (body) body.innerHTML = '<tr><td colspan="10">تعذر تحميل الترتيب حاليًا، حاول لاحقًا.</td></tr>';
+    if (body) body.innerHTML = '<tr><td colspan="8">تعذر تحميل الترتيب حاليًا، حاول لاحقًا.</td></tr>';
     if (updated) updated.textContent = 'مصدر البيانات: UEFA';
   }
 }
