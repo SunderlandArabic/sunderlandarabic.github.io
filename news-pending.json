@@ -311,10 +311,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a6371930-aed2-11f1-a60e-73a4395ed709.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-13T13:07:28.592Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-14T05:08:17.545Z",
-    "pendingAttemptedAt": "2026-12-14T01:08:17.545Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1000/10920"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-14T14:09:47.797Z",
+    "pendingAttemptedAt": "2026-12-14T10:09:47.797Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 738/10920"
   },
   {
     "source": "SAFC Official",
@@ -325,24 +325,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/10685120-f712-11f1-8f17-2534701408db.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-13T16:44:47.279Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-14T09:01:19.470Z",
-    "pendingAttemptedAt": "2026-12-14T05:01:19.470Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 945/10920"
-  },
-  {
-    "source": "SAFC Official",
-    "title": "Vote for your Player of the Match vs Forest",
-    "url": "https://safc.com/news/2026/december/13/vote-for-your-player-of-the-match-vs-forest",
-    "publishedAt": "2026-12-13T16:02:18.000Z",
-    "summary": "",
-    "image": "https://images.gc.safcservices.com/fit-in/1200x675/8d1ff280-f70e-11f1-a6a2-83e43372503b.jpg",
-    "officialGamechanger": true,
-    "firstSeenAt": "2026-12-13T16:44:47.279Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-14T07:14:00.754Z",
-    "pendingAttemptedAt": "2026-12-14T03:14:00.754Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 563/10845"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-14T14:09:02.955Z",
+    "pendingAttemptedAt": "2026-12-14T10:09:02.955Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -353,10 +339,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/cb711c30-f709-11f1-a083-ddf9538c3de0.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-13T16:44:47.279Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-14T07:14:16.404Z",
-    "pendingAttemptedAt": "2026-12-14T03:14:16.404Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1090/10920"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-14T14:09:36.864Z",
+    "pendingAttemptedAt": "2026-12-14T10:09:36.864Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 968/10920"
   },
   {
     "source": "SAFC Official",
@@ -411,5 +397,17 @@
     "nextAttemptAt": "2026-12-14T10:19:21.378Z",
     "pendingAttemptedAt": "2026-12-14T10:04:21.378Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 708/10920"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Sunderland moments missed: Régis Le Bris’ tactical switch, double injury blow and Brian Brobbey flashpoint",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderkand-moments-missed-nottingham-forest-9502946",
+    "publishedAt": "2026-12-14T10:00:09.000Z",
+    "summary": "The moments you might have missed as Sunderland drew with Nottingham Forest amid VAR controversy, a tactical switch and fresh injury concerns",
+    "firstSeenAt": "2026-12-14T10:08:26.168Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-14T10:23:41.936Z",
+    "pendingAttemptedAt": "2026-12-14T10:08:41.936Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
