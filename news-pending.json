@@ -387,18 +387,6 @@
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 841/10920"
   },
   {
-    "source": "Sunderland Echo",
-    "title": "Sunderland moments missed: Régis Le Bris’ tactical switch, double injury blow and Brian Brobbey flashpoint",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderkand-moments-missed-nottingham-forest-9502946",
-    "publishedAt": "2026-12-14T10:00:09.000Z",
-    "summary": "The moments you might have missed as Sunderland drew with Nottingham Forest amid VAR controversy, a tactical switch and fresh injury concerns",
-    "firstSeenAt": "2026-12-14T10:08:26.168Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-14T13:49:49.645Z",
-    "pendingAttemptedAt": "2026-12-14T12:49:49.645Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
-  },
-  {
     "source": "SAFC Official",
     "title": "Rigg on Sunderland's game plan and O'Nien milestone",
     "url": "https://safc.com/news/2026/december/14/rigg-on-sunderland-s-game",
@@ -407,10 +395,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/caaa3bc0-f7a3-11f1-94ce-45c0fae01174.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T11:39:08.746Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-14T17:29:43.172Z",
-    "pendingAttemptedAt": "2026-12-14T15:29:43.172Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/14/rigg-on-sunderland-s-game"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-15T01:12:52.618Z",
+    "pendingAttemptedAt": "2026-12-14T21:12:52.618Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 791/10920"
   },
   {
     "source": "SAFC Official",
@@ -421,10 +409,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f0b594a0-f7b1-11f1-8e24-cb066bb8a85b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T12:48:42.022Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-14T16:29:42.305Z",
-    "pendingAttemptedAt": "2026-12-14T15:29:42.305Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/14/what-kit-will-sunderland-be-wearing-against-crystal-palace-"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-14T23:12:23.309Z",
+    "pendingAttemptedAt": "2026-12-14T21:12:23.309Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -449,9 +437,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/67cb5820-7acd-11f1-b81e-65931be5c594.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T17:07:39.481Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-14T21:00:31.581Z",
-    "pendingAttemptedAt": "2026-12-14T20:00:31.581Z",
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-14T23:11:21.828Z",
+    "pendingAttemptedAt": "2026-12-14T21:11:21.828Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -463,9 +451,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9f332560-f7d5-11f1-a872-5de293d67f81.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T17:07:39.481Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-14T21:00:54.844Z",
-    "pendingAttemptedAt": "2026-12-14T20:00:54.844Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 758/10920"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-14T23:11:44.030Z",
+    "pendingAttemptedAt": "2026-12-14T21:11:44.030Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
