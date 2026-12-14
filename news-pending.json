@@ -227,9 +227,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/78e26780-f484-11f1-9d8e-23f94f9a849e.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-11T16:00:25.436Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-14T04:11:52.428Z",
-    "pendingAttemptedAt": "2026-12-14T00:11:52.428Z",
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2026-12-14T17:24:59.736Z",
+    "pendingAttemptedAt": "2026-12-14T13:24:59.736Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/11/roefs-on-track-for-superb-fpl-season"
   },
   {
@@ -407,10 +407,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/caaa3bc0-f7a3-11f1-94ce-45c0fae01174.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T11:39:08.746Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-14T13:19:31.381Z",
-    "pendingAttemptedAt": "2026-12-14T12:49:31.381Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 705/10920"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-14T14:24:59.046Z",
+    "pendingAttemptedAt": "2026-12-14T13:24:59.046Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/14/rigg-on-sunderland-s-game"
   },
   {
     "source": "SAFC Official",
@@ -421,9 +421,23 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f0b594a0-f7b1-11f1-8e24-cb066bb8a85b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T12:48:42.022Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-14T13:54:57.435Z",
+    "pendingAttemptedAt": "2026-12-14T13:24:57.435Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/14/what-kit-will-sunderland-be-wearing-against-crystal-palace-"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Alex Lienard signs first professional Sunderland contract",
+    "url": "https://safc.com/news/2026/december/14/alex-lienard-signs-first-professional-sunderland-contract",
+    "publishedAt": "2026-12-14T13:00:00.000Z",
+    "summary": "Sunderland AFC is delighted to announce that Alex Lienard has signed his first professional contract with the Club.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/09ba25f0-f7bd-11f1-8c44-03540868868e.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-14T13:24:36.196Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-14T13:04:14.733Z",
-    "pendingAttemptedAt": "2026-12-14T12:49:14.733Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 546/10920"
+    "nextAttemptAt": "2026-12-14T13:39:56.632Z",
+    "pendingAttemptedAt": "2026-12-14T13:24:56.632Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/14/alex-lienard-signs-first-professional-sunderland-contract"
   }
 ]
