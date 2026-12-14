@@ -297,10 +297,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9941f2b0-f63d-11f1-9702-b77d1e3b42aa.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-12T15:43:10.975Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-14T07:14:32.054Z",
-    "pendingAttemptedAt": "2026-12-14T03:14:32.054Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 804/10920"
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-14T15:40:28.897Z",
+    "pendingAttemptedAt": "2026-12-14T11:40:28.897Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 782/10920"
   },
   {
     "source": "SAFC Official",
@@ -373,18 +373,6 @@
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 663/10920"
   },
   {
-    "source": "Sunderland Echo",
-    "title": "Ex-Sunderland favourite lifts first major trophy but suffers cruel injury blow in cup final on his birthday",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/ex-sunderland-favourite-lifts-first-major-trophy-but-suffers-cruel-injury-blow-in-cup-final-on-his-birthday-9503440",
-    "publishedAt": "2026-12-14T09:00:02.000Z",
-    "summary": "Former Sunderland midfielder Dan Neil won the Scottish League Cup with Rangers but suffered a suspected broken collarbone during the final",
-    "firstSeenAt": "2026-12-14T09:37:50.853Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-14T10:34:53.421Z",
-    "pendingAttemptedAt": "2026-12-14T10:04:53.421Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2211/2834"
-  },
-  {
     "source": "SAFC Official",
     "title": "How to watch Sunderland Under-21s vs Bournemouth",
     "url": "https://safc.com/news/2026/december/14/how-to-watch-sunderland-under-21s-vs-bournemouth",
@@ -393,10 +381,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/c69fc950-f79e-11f1-9279-2f91c59801ff.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T10:03:56.036Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-14T10:19:21.378Z",
-    "pendingAttemptedAt": "2026-12-14T10:04:21.378Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 708/10920"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-14T12:10:01.666Z",
+    "pendingAttemptedAt": "2026-12-14T11:40:01.666Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 763/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -405,9 +393,23 @@
     "publishedAt": "2026-12-14T10:00:09.000Z",
     "summary": "The moments you might have missed as Sunderland drew with Nottingham Forest amid VAR controversy, a tactical switch and fresh injury concerns",
     "firstSeenAt": "2026-12-14T10:08:26.168Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-14T12:09:43.966Z",
+    "pendingAttemptedAt": "2026-12-14T11:39:43.966Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 807/1660"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Rigg on Sunderland's game plan and O'Nien milestone",
+    "url": "https://safc.com/news/2026/december/14/rigg-on-sunderland-s-game",
+    "publishedAt": "2026-12-14T11:00:00.000Z",
+    "summary": "Sunderland's Chris Rigg believes Sunderland's game plan helped them get a lot of joy in the 2-2 draw with Nottingham Forest at the Stadium of Light.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/caaa3bc0-f7a3-11f1-94ce-45c0fae01174.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-14T11:39:08.746Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-14T10:23:41.936Z",
-    "pendingAttemptedAt": "2026-12-14T10:08:41.936Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "nextAttemptAt": "2026-12-14T11:54:29.728Z",
+    "pendingAttemptedAt": "2026-12-14T11:39:29.728Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 868/10920"
   }
 ]
