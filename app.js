@@ -49,6 +49,65 @@ function matchStatus(status) {
   return statuses[status] || status || '';
 }
 
+// تصدير الصور للمشاركة
+window.__fixtureGraphics = window.__fixtureGraphics || {};
+function saveGraphic(canvas, name) {
+  const a = document.createElement('a');
+  a.download = name;
+  a.href = canvas.toDataURL('image/png');
+  a.click();
+}
+function downloadStandingsGraphic(bodyId, competition) {
+  const body = document.getElementById(bodyId);
+  const rows = body ? Array.from(body.querySelectorAll('tr')).filter(r => r.querySelectorAll('td').length >= 8) : [];
+  if (!rows.length) { alert('الترتيب غير متاح حاليًا'); return; }
+  const canvas = document.createElement('canvas');
+  canvas.width = 1200; canvas.height = Math.max(1350, 330 + rows.length * 48);
+  const ctx = canvas.getContext('2d');
+  ctx.fillStyle = '#101116'; ctx.fillRect(0,0,1200,canvas.height);
+  ctx.fillStyle = '#c8102e'; ctx.fillRect(0,0,1200,20);
+  ctx.fillStyle = '#20232a'; ctx.fillRect(50,50,1100,canvas.height-100);
+  ctx.direction = 'rtl'; ctx.textAlign = 'right';
+  ctx.fillStyle = '#fff'; ctx.font = 'bold 48px Arial'; ctx.fillText('ترتيب ' + competition,1080,130);
+  ctx.fillStyle = '#e65b72'; ctx.font = 'bold 26px Arial'; ctx.fillText('سندرلاند بالعربي',1080,180);
+  const headers=['المركز','الفريق','لعب','فاز','تعادل','خسر','الفارق','النقاط'];
+  const x=[1080,890,510,400,290,180,95,35];
+  ctx.font='bold 22px Arial'; ctx.fillStyle='#ffb8c4';
+  headers.forEach((v,i)=>ctx.fillText(v,x[i],245));
+  rows.forEach((row,n)=>{
+    const y=280+n*48, cells=Array.from(row.querySelectorAll('td')).map(td=>td.innerText.trim());
+    ctx.fillStyle=row.classList.contains('sunderland-row')?'#57212d':(n%2?'#20232a':'#292d35');
+    ctx.fillRect(75,y-32,1050,42);
+    ctx.fillStyle='#fff'; ctx.font='bold 20px Arial';
+    cells.slice(0,8).forEach((v,i)=>ctx.fillText(String(v||'—').slice(0,22),x[i],y));
+  });
+  saveGraphic(canvas,'sunderland-'+bodyId+'.png');
+}
+function downloadMatchGraphic(match, kind) {
+  if (!match) { alert('بيانات المباراة غير متاحة'); return; }
+  const canvas=document.createElement('canvas'); canvas.width=1200; canvas.height=1350;
+  const ctx=canvas.getContext('2d');
+  ctx.fillStyle='#101116';ctx.fillRect(0,0,1200,1350);
+  ctx.fillStyle='#c8102e';ctx.fillRect(0,0,1200,20);
+  ctx.fillStyle='#20232a';ctx.fillRect(50,60,1100,1220);
+  ctx.direction='rtl';ctx.textAlign='center';ctx.fillStyle='#fff';
+  ctx.font='bold 48px Arial';ctx.fillText(kind==='result'?'نتيجة المباراة':'موعد المباراة القادمة',600,160);
+  ctx.fillStyle='#e65b72';ctx.font='bold 26px Arial';ctx.fillText(match.competition||'سندرلاند بالعربي',600,220);
+  ctx.fillStyle='#fff';ctx.font='bold 48px Arial';
+  ctx.fillText(String(match.home||'الفريق المضيف'),850,520,420);
+  ctx.fillText(String(match.away||'الفريق الضيف'),350,520,420);
+  ctx.direction='ltr';ctx.fillStyle='#c8102e';ctx.font='bold 92px Arial';
+  const score=kind==='result'&&Number.isFinite(match.homeScore)&&Number.isFinite(match.awayScore)?match.homeScore+' - '+match.awayScore:'VS';
+  ctx.fillText(score,600,700);
+  ctx.direction='rtl';ctx.fillStyle='#ddd';ctx.font='bold 30px Arial';
+  ctx.fillText(formatMatchDate(match.date),600,830,1000);
+  ctx.fillStyle='#fff';ctx.font='bold 26px Arial';ctx.fillText('SUNDERLAND ARABIC',600,1190);
+  saveGraphic(canvas,'sunderland-'+(kind==='result'?'result':'matchday')+'.png');
+}
+function downloadFixtureGraphic(listId,index,kind) {
+  downloadMatchGraphic(window.__fixtureGraphics[listId+'-'+index],kind);
+}
+
 // شعار النادي
 function teamLogo(url, name) {
   if (!url) return '';
