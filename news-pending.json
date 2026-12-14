@@ -442,14 +442,42 @@
   },
   {
     "source": "Sunderland Echo",
-    "title": "Régis Le Bris issues early Sunderland team news update and selection hint for Carabao Cup quarter final",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-crystal-palace-carabao-cup-9504557",
-    "publishedAt": "2026-12-14T13:30:07.000Z",
-    "summary": "Sunderland are back in action in the Carabao Cup when they face Crystal Palace on Wednesday",
-    "firstSeenAt": "2026-12-14T15:29:29.799Z",
+    "title": "Luke O’Nien breaks silence on Fabian Schär altercation after Sunderland’s derby win over Newcastle United",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/luke-onien-fabian-schar-newcastke-united-sunderland-9503175",
+    "publishedAt": "2026-12-14T16:30:35.000Z",
+    "summary": "Luke O’Nien has explained what happened during his exchange with Newcastle United defender Fabian Schär following Sunderland’s derby victory",
+    "firstSeenAt": "2026-12-14T17:07:39.481Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-14T15:44:40.081Z",
-    "pendingAttemptedAt": "2026-12-14T15:29:40.081Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-crystal-palace-carabao-cup-9504557"
+    "nextAttemptAt": "2026-12-14T17:23:29.722Z",
+    "pendingAttemptedAt": "2026-12-14T17:08:29.722Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2014/2828"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "What's in this week's Membership Monday?",
+    "url": "https://safc.com/news/2026/december/14/what-s-in-this-week-s-membership-monday-",
+    "publishedAt": "2026-12-14T16:00:00.000Z",
+    "summary": "",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/67cb5820-7acd-11f1-b81e-65931be5c594.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-14T17:07:39.481Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-14T17:23:58.479Z",
+    "pendingAttemptedAt": "2026-12-14T17:08:58.479Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5395/10920"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Coventry City: Premium experiences with over 40% off for Black Cats Members",
+    "url": "https://safc.com/news/2026/december/14/coventry-city-from-175-black-cats-members",
+    "publishedAt": "2026-12-14T15:47:00.000Z",
+    "summary": "Enjoy Coventry City at the Stadium of Light on 24 January in 76 Yards. Exclusive Black Cats Member prices: adults £175, children £87.50, with food and an all-inclusive bar.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/9f332560-f7d5-11f1-a872-5de293d67f81.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-14T17:07:39.481Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-14T17:24:17.504Z",
+    "pendingAttemptedAt": "2026-12-14T17:09:17.504Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 726/10920"
   }
 ]
