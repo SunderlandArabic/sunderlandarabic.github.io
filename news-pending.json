@@ -325,10 +325,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/10685120-f712-11f1-8f17-2534701408db.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-13T16:44:47.279Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-14T14:09:02.955Z",
-    "pendingAttemptedAt": "2026-12-14T10:09:02.955Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-15T03:44:55.533Z",
+    "pendingAttemptedAt": "2026-12-14T23:44:55.533Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/13/rlb-update-on-sadiki--talbi-and-isidor"
   },
   {
     "source": "SAFC Official",
@@ -339,10 +339,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/cb711c30-f709-11f1-a083-ddf9538c3de0.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-13T16:44:47.279Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-14T14:09:36.864Z",
-    "pendingAttemptedAt": "2026-12-14T10:09:36.864Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 968/10920"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-15T03:44:56.119Z",
+    "pendingAttemptedAt": "2026-12-14T23:44:56.119Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/13/sunderland-fight-back-for-point-against-forest"
   },
   {
     "source": "SAFC Official",
@@ -409,10 +409,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f0b594a0-f7b1-11f1-8e24-cb066bb8a85b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T12:48:42.022Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-14T23:12:23.309Z",
-    "pendingAttemptedAt": "2026-12-14T21:12:23.309Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-15T03:44:54.959Z",
+    "pendingAttemptedAt": "2026-12-14T23:44:54.959Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/14/what-kit-will-sunderland-be-wearing-against-crystal-palace-"
   },
   {
     "source": "SAFC Official",
@@ -437,10 +437,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/67cb5820-7acd-11f1-b81e-65931be5c594.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T17:07:39.481Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-14T23:11:21.828Z",
-    "pendingAttemptedAt": "2026-12-14T21:11:21.828Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-15T03:44:53.735Z",
+    "pendingAttemptedAt": "2026-12-14T23:44:53.735Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/14/what-s-in-this-week-s-membership-monday-"
   },
   {
     "source": "SAFC Official",
@@ -451,9 +451,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9f332560-f7d5-11f1-a872-5de293d67f81.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T17:07:39.481Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-14T23:11:44.030Z",
-    "pendingAttemptedAt": "2026-12-14T21:11:44.030Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-15T03:44:54.338Z",
+    "pendingAttemptedAt": "2026-12-14T23:44:54.338Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/14/coventry-city-from-175-black-cats-members"
   }
 ]
