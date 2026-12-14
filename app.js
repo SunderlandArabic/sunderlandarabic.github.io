@@ -49,82 +49,16 @@ function matchStatus(status) {
   return statuses[status] || status || '';
 }
 
-// تصاميم المشاركة بهوية سندرلاند بالعربي
-window.__fixtureGraphics = window.__fixtureGraphics || {};
-function saveGraphic(canvas,name){
- if(!canvas||typeof canvas.toBlob!=='function'){alert('تعذر تجهيز الصورة على هذا المتصفح.');return;}
- canvas.toBlob(function(blob){
-  if(!blob){alert('تعذر إنشاء ملف الصورة. حاول مرة أخرى.');return;}
-  const url=URL.createObjectURL(blob),link=document.createElement('a');
-  link.href=url;link.download=name;link.style.display='none';document.body.appendChild(link);link.click();link.remove();
-  window.setTimeout(function(){URL.revokeObjectURL(url);},60000);
- },'image/png');
-}
-function graphicCanvas(height){
- const canvas=document.createElement('canvas');canvas.width=1200;canvas.height=height;
- const ctx=canvas.getContext('2d'),bg=ctx.createLinearGradient(0,0,1200,height);
- bg.addColorStop(0,'#08090d');bg.addColorStop(.55,'#191b22');bg.addColorStop(1,'#08090d');
- ctx.fillStyle=bg;ctx.fillRect(0,0,1200,height);ctx.fillStyle='#c8102e';ctx.fillRect(0,0,1200,16);
- ctx.beginPath();ctx.moveTo(0,16);ctx.lineTo(260,16);ctx.lineTo(0,210);ctx.fill();
- ctx.save();ctx.globalAlpha=.10;ctx.strokeStyle='#fff';ctx.lineWidth=2;
- for(let i=-height;i<1500;i+=70){ctx.beginPath();ctx.moveTo(i,0);ctx.lineTo(i+height,height);ctx.stroke();}
- ctx.restore();ctx.fillStyle='#c8102e';ctx.fillRect(64,height-104,1072,3);
- return {canvas,ctx};
-}
-function graphicText(ctx,text,x,y,size,color,weight,maxWidth){
- ctx.save();ctx.direction='rtl';ctx.textAlign='center';ctx.fillStyle=color||'#fff';
- ctx.font=(weight||700)+' '+size+'px Arial,sans-serif';ctx.shadowColor='rgba(0,0,0,.35)';ctx.shadowBlur=7;
- ctx.fillText(String(text||''),x,y,maxWidth||1050);ctx.restore();
-}
-function graphicBrand(ctx,height){
- graphicText(ctx,'سندرلاند بالعربي',600,height-55,32,'#fff',800);
- graphicText(ctx,'SUNDERLAND  •  BLACK CATS',600,height-24,15,'#e65b72',700);
-}
-function graphicTeam(ctx,name,x,y,width){
- ctx.save();ctx.fillStyle='#242730';ctx.strokeStyle='#c8102e';ctx.lineWidth=3;
- ctx.beginPath();ctx.roundRect(x-width/2,y-100,width,230,18);ctx.fill();ctx.stroke();
- ctx.fillStyle='#c8102e';ctx.beginPath();ctx.arc(x,y-35,43,0,Math.PI*2);ctx.fill();
- graphicText(ctx,String(name||'?').trim().charAt(0),x,y-19,42,'#fff',800,70);
- graphicText(ctx,name||'—',x,y+70,30,'#fff',800,width-28);ctx.restore();
-}
-function downloadStandingsGraphic(bodyId,competition){
- const body=document.getElementById(bodyId),rows=body?Array.from(body.querySelectorAll('tr')).filter(r=>r.querySelectorAll('td').length>=8):[];
- if(!rows.length){alert('الترتيب غير متاح حاليًا');return;}
- const height=Math.max(1350,350+rows.length*49),{canvas,ctx}=graphicCanvas(height);
- graphicText(ctx,'جدول الترتيب',600,115,58,'#fff',800);
- graphicText(ctx,competition,600,165,28,'#f06b82',700);
- graphicText(ctx,'الموسم الحالي  •  بيانات الموقع',600,215,19,'#c9cbd1',500);
- const headers=['المركز','الفريق','لعب','فاز','تعادل','خسر','الفارق','النقاط'],x=[1090,875,650,520,390,260,145,65];
- ctx.fillStyle='#c8102e';ctx.beginPath();ctx.roundRect(65,255,1070,48,8);ctx.fill();
- headers.forEach((v,i)=>graphicText(ctx,v,x[i],287,19,'#fff',800,190));
- rows.forEach((row,n)=>{
-  const y=315+n*49,cells=Array.from(row.querySelectorAll('td')).map(td=>td.innerText.trim().replace(/\s+/g,' '));
-  ctx.fillStyle=row.classList.contains('sunderland-row')?'#702033':(n%2?'#20232a':'#292d35');
-  ctx.beginPath();ctx.roundRect(65,y,1070,43,6);ctx.fill();
-  cells.slice(0,8).forEach((v,i)=>graphicText(ctx,v||'—',x[i],y+29,i===1?17:19,'#fff',row.classList.contains('sunderland-row')?800:600,i===1?205:110));
- });
- graphicBrand(ctx,height);saveGraphic(canvas,'sunderland-'+bodyId+'.png');
-}
-function downloadMatchGraphic(match,kind){
- if(!match){alert('بيانات المباراة غير متاحة');return;}
- const result=kind==='result',matchday=kind==='matchday',{canvas,ctx}=graphicCanvas(1350);
- graphicText(ctx,result?'نهاية المباراة':(matchday?'MATCHDAY':'المباراة القادمة'),600,150,matchday?76:58,'#fff',900);
- graphicText(ctx,match.competition||'سندرلاند بالعربي',600,210,27,'#f06b82',700);
- ctx.fillStyle='#c8102e';ctx.beginPath();ctx.roundRect(420,245,360,7,4);ctx.fill();
- graphicTeam(ctx,match.home,875,555,390);graphicTeam(ctx,match.away,325,555,390);
- ctx.fillStyle='#c8102e';ctx.beginPath();ctx.arc(600,455,76,0,Math.PI*2);ctx.fill();
- const hasScore=Number.isFinite(match.homeScore)&&Number.isFinite(match.awayScore);
- ctx.save();ctx.direction='ltr';ctx.textAlign='center';ctx.fillStyle='#fff';ctx.font='900 66px Arial';
- ctx.fillText(result&&hasScore?match.homeScore+' - '+match.awayScore:'VS',600,478);ctx.restore();
- graphicText(ctx,formatMatchDate(match.date)||'موعد المباراة',600,790,31,'#fff',700);
- graphicText(ctx,result?'انتهت المباراة':(['IN_PLAY','LIVE'].includes(match.status)?'المباراة مباشرة':'موعدنا مع المباراة'),600,850,24,'#f06b82',700);
- if(result&&hasScore)graphicText(ctx,'النتيجة النهائية',600,930,23,'#c9cbd1',600);
- else if(match.venue)graphicText(ctx,match.venue,600,930,22,'#c9cbd1',600);
- graphicBrand(ctx,1350);saveGraphic(canvas,'sunderland-'+(result?'full-time':matchday?'matchday':'upcoming')+'.png');
-}
-function downloadFixtureGraphic(listId,index,kind){downloadMatchGraphic(window.__fixtureGraphics[listId+'-'+index],kind);}
-
-// شعار النادي
+// تصاميم مشاركة مطورة
+window.__fixtureGraphics=window.__fixtureGraphics||{};
+function saveGraphic(canvas,name){if(!canvas||!canvas.toBlob){alert('تعذر تجهيز الصورة');return;}canvas.toBlob(function(blob){if(!blob){alert('تعذر إنشاء الصورة');return;}const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);},'image/png');}
+function graphicCanvas(h=1350){const c=document.createElement('canvas');c.width=1200;c.height=h;const x=c.getContext('2d'),g=x.createLinearGradient(0,0,1200,h);g.addColorStop(0,'#08090d');g.addColorStop(.5,'#20212a');g.addColorStop(1,'#090a0d');x.fillStyle=g;x.fillRect(0,0,1200,h);x.save();x.globalAlpha=.12;for(let i=0;i<1200;i+=28){x.fillStyle=i%56?'#fff':'#c8102e';x.fillRect(i,0,13,h);}x.restore();x.fillStyle='#c8102e';x.fillRect(0,0,1200,14);x.beginPath();x.moveTo(0,14);x.lineTo(370,14);x.lineTo(0,270);x.fill();const r=x.createRadialGradient(600,h*.5,20,600,h*.5,550);r.addColorStop(0,'rgba(200,16,46,.28)');r.addColorStop(1,'rgba(200,16,46,0)');x.fillStyle=r;x.fillRect(0,0,1200,h);x.fillStyle='#c8102e';x.fillRect(65,h-115,1070,3);return {canvas:c,ctx:x};}
+function gText(x,t,px,py,size,color,weight){x.save();x.direction='rtl';x.textAlign='center';x.fillStyle=color||'#fff';x.font=(weight||700)+' '+size+'px Arial,sans-serif';x.shadowColor='rgba(0,0,0,.55)';x.shadowBlur=10;x.fillText(String(t||''),px,py);x.restore();}
+function gBrand(x,h){gText(x,'سندرلاند بالعربي',600,h-65,34,'#fff',800);gText(x,'THE BLACK CATS  |  SAFC',600,h-30,16,'#e85c73',700);}
+function gImg(url){return new Promise(resolve=>{if(!url){resolve(null);return;}const im=new Image();im.crossOrigin='anonymous';im.onload=()=>resolve(im);im.onerror=()=>resolve(null);im.src=url;});}
+async function downloadMatchGraphic(m,kind){if(!m){alert('بيانات المباراة غير متاحة');return;}const result=kind==='result',{canvas,ctx}=graphicCanvas();const a=await gImg(m.homeCrest),b=await gImg(m.awayCrest);gText(ctx,result?'FULL TIME':'NEXT MATCH',600,135,30,'#efb8c2',900);gText(ctx,result?'انتهت المباراة':'المباراة القادمة',600,220,68,'#fff',900);gText(ctx,m.competition||'SUNDERLAND AFC',600,275,25,'#f06b82',700);ctx.save();ctx.globalAlpha=.15;ctx.fillStyle='#fff';ctx.font='900 250px Arial';ctx.textAlign='center';ctx.fillText('SAFC',600,650);ctx.restore();[[a,875,m.home],[b,325,m.away]].forEach(v=>{ctx.save();ctx.beginPath();ctx.arc(v[1],565,120,0,Math.PI*2);ctx.fillStyle='rgba(255,255,255,.08)';ctx.fill();ctx.strokeStyle='rgba(255,255,255,.35)';ctx.lineWidth=3;ctx.stroke();if(v[0]){ctx.beginPath();ctx.arc(v[1],565,105,0,Math.PI*2);ctx.clip();ctx.drawImage(v[0],v[1]-105,460,210,210);}else{gText(ctx,String(v[2]||'?').slice(0,1),v[1],585,54,'#fff',900);}ctx.restore();gText(ctx,v[2],v[1],730,30,'#fff',800);});const scored=Number.isFinite(m.homeScore)&&Number.isFinite(m.awayScore);ctx.save();ctx.direction='ltr';ctx.textAlign='center';ctx.fillStyle='#fff';ctx.font='900 96px Arial';ctx.shadowColor='#c8102e';ctx.shadowBlur=25;ctx.fillText(result&&scored?m.homeScore+' - '+m.awayScore:'VS',600,615);ctx.restore();ctx.fillStyle='#c8102e';ctx.fillRect(400,800,400,7);gText(ctx,formatMatchDate(m.date)||'',600,880,30,'#fff',700);gText(ctx,result?'النتيجة النهائية':'موعدنا في الملعب',600,950,24,'#f06b82',700);if(m.venue)gText(ctx,m.venue,600,1010,21,'#ddd',500);gBrand(ctx,1350);saveGraphic(canvas,'sunderland-'+(result?'full-time':'upcoming')+'.png');}
+async function downloadStandingsGraphic(bodyId,competition){const body=document.getElementById(bodyId),rows=body?Array.from(body.querySelectorAll('tr')).filter(r=>r.querySelectorAll('td').length>=8):[];if(!rows.length){alert('الترتيب غير متاح');return;}const {canvas,ctx}=graphicCanvas(1420);gText(ctx,'LEAGUE TABLE',600,110,28,'#efb8c2',900);gText(ctx,competition,600,185,62,'#fff',900);gText(ctx,'الترتيب',600,235,24,'#f06b82',700);const data=await Promise.all(rows.slice(0,20).map(async r=>{const d=[...r.querySelectorAll('td')],im=d[1]?.querySelector('img');return {p:d[0]?.innerText.trim(),n:d[1]?.innerText.trim(),logo:await gImg(im?.src),pl:d[2]?.innerText.trim(),gd:d[6]?.innerText.trim(),pts:d[7]?.innerText.trim(),sun:r.classList.contains('sunderland-row')};}));const top=275,rh=Math.min(49,1050/data.length),col={p:1080,n:820,pl:480,gd:285,pts:125};ctx.fillStyle='#c8102e';ctx.beginPath();ctx.roundRect(75,top,1050,44,7);ctx.fill();[['#',col.p],['النادي',col.n],['لعب',col.pl],['فارق',col.gd],['نقاط',col.pts]].forEach(v=>gText(ctx,v[0],v[1],top+30,18,'#fff',800));data.forEach((r,i)=>{const y=top+48+i*rh;ctx.fillStyle=r.sun?'#8e1832':(i%2?'rgba(255,255,255,.075)':'rgba(255,255,255,.035)');ctx.beginPath();ctx.roundRect(75,y,1050,rh-3,5);ctx.fill();gText(ctx,r.p,col.p,y+rh*.68,18,'#fff',800);if(r.logo){ctx.drawImage(r.logo,col.n-115,y+5,29,29);}gText(ctx,r.n,col.n+18,y+rh*.68,17,'#fff',r.sun?900:600);gText(ctx,r.pl,col.pl,y+rh*.68,18,'#eee',600);gText(ctx,r.gd,col.gd,y+rh*.68,18,'#eee',600);gText(ctx,r.pts,col.pts,y+rh*.68,19,'#fff',900);});gText(ctx,'P  •  GD  •  PTS',600,top+48+data.length*rh+25,16,'#ccc',700);gBrand(ctx,1420);saveGraphic(canvas,'sunderland-'+bodyId+'.png');}
+function downloadFixtureGraphic(id,index,kind){downloadMatchGraphic(window.__fixtureGraphics[id+'-'+index],kind||'upcoming');}// شعار النادي
 function teamLogo(url, name) {
   if (!url) return '';
 
@@ -186,11 +120,7 @@ function renderNextMatch(match) {
       </div>
       <p>${escapeHTML(status)}${liveDetails ? ' • ' + escapeHTML(liveDetails) : ''}</p>
       <p>${escapeHTML(date)}</p>
-      <div class="match-graphic-actions">
-        <button type="button" class="share-graphic-btn" onclick="downloadMatchGraphic(window.__nextMatchGraphic, 'result')">تصميم نهاية المباراة</button>
-        <button type="button" class="share-graphic-btn" onclick="downloadMatchGraphic(window.__nextMatchGraphic, 'upcoming')">صورة المباراة القادمة</button>
-        <button type="button" class="share-graphic-btn matchday-graphic-btn" onclick="downloadMatchGraphic(window.__nextMatchGraphic, 'matchday')">تصميم Matchday</button>
-      </div>
+      <div class="match-graphic-actions"><button type="button" class="share-graphic-btn share-graphic-btn-small" onclick="downloadMatchGraphic(window.__nextMatchGraphic, 'upcoming')">تحميل الصورة</button></div>
     </div>
   `;
 }
