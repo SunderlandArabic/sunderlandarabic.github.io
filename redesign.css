@@ -1681,3 +1681,9 @@ html.dark-theme .main-nav { box-shadow: 0 5px 18px rgba(0,0,0,.22); }
 .standings-panel-heading .standings-download{margin-inline-start:auto!important}
 .fixture-item .share-graphic-btn{display:inline-flex!important}
 @media(max-width:520px){.standings-panel-heading .standings-download{margin:5px 0 0!important}}
+
+/* Hide all match/result image export controls; standings exports remain available. */
+#matchCard .share-graphic-btn,
+#recentResults .share-graphic-btn,
+#upcomingFixtures .share-graphic-btn,
+.match-graphic-actions { display: none !important; }
