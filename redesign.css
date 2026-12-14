@@ -1607,3 +1607,42 @@ html.dark-theme .main-nav { box-shadow: 0 5px 18px rgba(0,0,0,.22); }
   .section-heading span { font-size: 11px; }
   .hero { border-right-width: 4px; }
 }
+
+
+/* COMPACT STANDINGS — all key stats visible without horizontal scrolling */
+#standings .table-wrap { overflow-x: hidden; border-radius: 10px; }
+#standings table {
+  width: 100%; min-width: 0 !important; table-layout: fixed;
+  border-collapse: separate; border-spacing: 0; font-size: 12px;
+}
+#standings th { padding: 9px 2px; font-size: 10px; white-space: nowrap; }
+#standings td { padding: 9px 2px; font-size: 11px; white-space: nowrap; }
+#standings th:nth-child(1), #standings td:nth-child(1) { width: 8%; }
+#standings th:nth-child(2), #standings td:nth-child(2) { width: 38%; }
+#standings th:nth-child(n+3), #standings td:nth-child(n+3) { width: 9%; }
+#standings td.team-cell {
+  overflow: hidden; text-overflow: ellipsis; padding: 8px 5px !important; font-size: 11px;
+}
+#standings td.team-cell .club-crest {
+  width: 19px !important; height: 19px !important; min-width: 19px !important; margin-left: 4px !important;
+}
+#standings td.team-cell span {
+  max-width: calc(100% - 25px) !important; overflow: hidden !important;
+  text-overflow: ellipsis !important; font-size: 11px !important;
+}
+#standings tbody tr.sunderland-row {
+  outline: 1px solid rgba(200,16,46,.25); outline-offset: -1px; border-radius: 8px;
+}
+#standings tbody tr.sunderland-row td:first-child { color: #c8102e; font-weight: 800; }
+@media (max-width: 520px) {
+  #standings th { padding: 8px 1px; font-size: 9px; }
+  #standings td { padding: 8px 1px; font-size: 10px; }
+  #standings th:nth-child(1), #standings td:nth-child(1) { width: 8%; }
+  #standings th:nth-child(2), #standings td:nth-child(2) { width: 36%; }
+  #standings th:nth-child(n+3), #standings td:nth-child(n+3) { width: 9.33%; }
+  #standings td.team-cell { padding: 7px 3px !important; }
+  #standings td.team-cell .club-crest {
+    width: 16px !important; height: 16px !important; min-width: 16px !important; margin-left: 3px !important;
+  }
+  #standings td.team-cell span { font-size: 10px !important; max-width: calc(100% - 21px) !important; }
+}
