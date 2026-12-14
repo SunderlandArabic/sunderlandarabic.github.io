@@ -367,10 +367,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/e9d4e1e0-f716-11f1-8a3c-2140b92d3df4.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-13T17:42:48.658Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-14T09:00:50.096Z",
-    "pendingAttemptedAt": "2026-12-14T05:00:50.096Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 695/10920"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-14T14:05:28.785Z",
+    "pendingAttemptedAt": "2026-12-14T10:05:28.785Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 767/10920"
   },
   {
     "source": "SAFC Official",
@@ -381,10 +381,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/3f21a720-f715-11f1-8fe5-472c62353b90.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-13T17:42:48.658Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-14T09:01:06.812Z",
-    "pendingAttemptedAt": "2026-12-14T05:01:06.812Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 971/10920"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-14T14:06:32.471Z",
+    "pendingAttemptedAt": "2026-12-14T10:06:32.471Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 663/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -393,21 +393,23 @@
     "publishedAt": "2026-12-14T09:00:02.000Z",
     "summary": "Former Sunderland midfielder Dan Neil won the Scottish League Cup with Rangers but suffered a suspected broken collarbone during the final",
     "firstSeenAt": "2026-12-14T09:37:50.853Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-14T09:53:18.469Z",
-    "pendingAttemptedAt": "2026-12-14T09:38:18.469Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-14T10:34:53.421Z",
+    "pendingAttemptedAt": "2026-12-14T10:04:53.421Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2211/2834"
   },
   {
-    "source": "Sunderland Echo",
-    "title": "Nottingham Forest boss Oliver Glasner delivered this brutally honest verdict on Sunderland draw",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-nottingham-forest-news-oliver-glasner-9503342",
-    "publishedAt": "2026-12-14T08:00:38.000Z",
-    "summary": "Sunderland and Nottingham Forest played out a 2-2 draw at the Stadium of Light on Sunday afternoon",
-    "firstSeenAt": "2026-12-14T09:37:50.853Z",
+    "source": "SAFC Official",
+    "title": "How to watch Sunderland Under-21s vs Bournemouth",
+    "url": "https://safc.com/news/2026/december/14/how-to-watch-sunderland-under-21s-vs-bournemouth",
+    "publishedAt": "2026-12-14T10:00:00.000Z",
+    "summary": "The Sunderland Under-21s are back in Premier League 2 action tonight against Bournemouth, and supporters can tune in live on the SAFC App.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/c69fc950-f79e-11f1-9279-2f91c59801ff.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-14T10:03:56.036Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-14T09:53:42.364Z",
-    "pendingAttemptedAt": "2026-12-14T09:38:42.364Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "nextAttemptAt": "2026-12-14T10:19:21.378Z",
+    "pendingAttemptedAt": "2026-12-14T10:04:21.378Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 708/10920"
   }
 ]
