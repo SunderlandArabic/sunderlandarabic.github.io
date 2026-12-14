@@ -393,10 +393,10 @@
     "publishedAt": "2026-12-14T10:00:09.000Z",
     "summary": "The moments you might have missed as Sunderland drew with Nottingham Forest amid VAR controversy, a tactical switch and fresh injury concerns",
     "firstSeenAt": "2026-12-14T10:08:26.168Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-14T12:09:43.966Z",
-    "pendingAttemptedAt": "2026-12-14T11:39:43.966Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 807/1660"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-14T13:49:49.645Z",
+    "pendingAttemptedAt": "2026-12-14T12:49:49.645Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -407,9 +407,23 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/caaa3bc0-f7a3-11f1-94ce-45c0fae01174.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T11:39:08.746Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-14T13:19:31.381Z",
+    "pendingAttemptedAt": "2026-12-14T12:49:31.381Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 705/10920"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "What kit will Sunderland be wearing against Crystal Palace?",
+    "url": "https://safc.com/news/2026/december/14/what-kit-will-sunderland-be-wearing-against-crystal-palace-",
+    "publishedAt": "2026-12-14T11:41:19.000Z",
+    "summary": "Sunderland are looking to book their place in the Carabao Cup semi-final this week when they take on Crystal Palace at the Selhurst Park.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/f0b594a0-f7b1-11f1-8e24-cb066bb8a85b.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-14T12:48:42.022Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-14T11:54:29.728Z",
-    "pendingAttemptedAt": "2026-12-14T11:39:29.728Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 868/10920"
+    "nextAttemptAt": "2026-12-14T13:04:14.733Z",
+    "pendingAttemptedAt": "2026-12-14T12:49:14.733Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 546/10920"
   }
 ]
