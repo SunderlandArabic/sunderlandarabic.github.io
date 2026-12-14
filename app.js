@@ -133,6 +133,7 @@ function renderNextMatch(match) {
     return;
   }
 
+  window.__nextMatchGraphic = match;
   const date = formatMatchDate(match.date);
   const isLive = ['IN_PLAY', 'LIVE', 'PAUSED'].includes(match.status);
   const hasScore =
@@ -169,6 +170,7 @@ function renderNextMatch(match) {
       </div>
       <p>${escapeHTML(status)}${liveDetails ? ' • ' + escapeHTML(liveDetails) : ''}</p>
       <p>${escapeHTML(date)}</p>
+      <button type="button" class="share-graphic-btn" onclick="downloadMatchGraphic(window.__nextMatchGraphic, window.__nextMatchGraphic.status === 'FINISHED' ? 'result' : 'upcoming')">تحميل صورة المباراة</button>
     </div>
   `;
 }
@@ -183,7 +185,8 @@ function renderFixtureList(elementId, matches, isResult = false) {
     return;
   }
 
-  container.innerHTML = matches.slice(0, 3).map(match => {
+  container.innerHTML = matches.slice(0, 3).map((match, index) => {
+    window.__fixtureGraphics[elementId + '-' + index] = match;
     const date = formatMatchDate(match.date);
     const isLive = ['IN_PLAY', 'LIVE', 'PAUSED'].includes(match.status);
     const hasScore =
@@ -212,6 +215,7 @@ function renderFixtureList(elementId, matches, isResult = false) {
           ${date ? ' • ' + escapeHTML(date) : ''}
           ${isLive && match.clock && /^\d/.test(String(match.clock)) ? ' • ' + escapeHTML(match.clock) : ''}
         </span>
+        <button type="button" class="share-graphic-btn" onclick="downloadFixtureGraphic('${elementId}', ${index}, '${isResult ? 'result' : 'upcoming'}')">تحميل الصورة</button>
       </div>
     `;
   }).join('');
