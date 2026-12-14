@@ -1669,3 +1669,9 @@ html.dark-theme .main-nav { box-shadow: 0 5px 18px rgba(0,0,0,.22); }
 @media (max-width: 520px) {
   .standings-panel-heading .standings-download { margin: 5px 0 0; }
 }
+
+/* الهوية الجديدة لتصاميم المشاركة */
+.match-graphic-actions{display:flex;flex-wrap:wrap;gap:10px}
+.match-graphic-actions .share-graphic-btn{flex:1 1 220px}
+.share-graphic-btn.matchday-graphic-btn{background:#20232a;border:1px solid #c8102e}
+.share-graphic-btn.matchday-graphic-btn:hover{background:#30343d}
