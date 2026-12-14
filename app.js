@@ -788,6 +788,17 @@ async function loadSquad() {
 }
 
 // جداول ترتيب البطولات
+function getStandingsDisplayName(teamName) {
+  const name = String(teamName || '').trim();
+  const shortNames = {
+    'Brighton & Hove Albion FC': 'Brighton',
+    'Brighton & Hove Albion': 'Brighton',
+    'Tottenham Hotspur FC': 'Tottenham',
+    'Tottenham Hotspur': 'Tottenham'
+  };
+  return shortNames[name] || name;
+}
+
 function renderStandingsTable(rows, bodyId) {
   const body = document.getElementById(bodyId);
   if (!body) return;
@@ -802,7 +813,7 @@ function renderStandingsTable(rows, bodyId) {
       <td>${escapeHTML(team.pos)}</td>
       <td class="team-cell">
         <img class="club-crest" src="${escapeHTML(team.crest || '')}" alt="${escapeHTML(team.team)}" loading="lazy" onerror="this.style.display='none'">
-        <span>${escapeHTML(team.team)}</span>
+        <span>${escapeHTML(getStandingsDisplayName(team.team))}</span>
       </td>
       <td>${escapeHTML(team.played)}</td>
       <td>${escapeHTML(team.won)}</td>
