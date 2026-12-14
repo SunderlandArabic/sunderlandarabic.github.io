@@ -1675,3 +1675,9 @@ html.dark-theme .main-nav { box-shadow: 0 5px 18px rgba(0,0,0,.22); }
 .match-graphic-actions .share-graphic-btn{flex:1 1 220px}
 .share-graphic-btn.matchday-graphic-btn{background:#20232a;border:1px solid #c8102e}
 .share-graphic-btn.matchday-graphic-btn:hover{background:#30343d}
+
+.match-graphic-actions{display:flex;justify-content:center;margin-top:7px}
+.share-graphic-btn-small,.fixture-item .share-graphic-btn,.standings-download{display:inline-flex!important;width:auto!important;min-height:29px;padding:5px 9px!important;margin:5px 0 0!important;border-radius:6px;font-size:10px!important;font-weight:700}
+.standings-panel-heading .standings-download{margin-inline-start:auto!important}
+.fixture-item .share-graphic-btn{display:inline-flex!important}
+@media(max-width:520px){.standings-panel-heading .standings-download{margin:5px 0 0!important}}
