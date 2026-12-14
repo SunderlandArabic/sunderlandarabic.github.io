@@ -435,9 +435,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/09ba25f0-f7bd-11f1-8c44-03540868868e.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T13:24:36.196Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-14T15:59:41.410Z",
-    "pendingAttemptedAt": "2026-12-14T15:29:41.410Z",
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-14T19:37:11.052Z",
+    "pendingAttemptedAt": "2026-12-14T18:37:11.052Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/14/alex-lienard-signs-first-professional-sunderland-contract"
   },
   {
@@ -447,10 +447,10 @@
     "publishedAt": "2026-12-14T16:30:35.000Z",
     "summary": "Luke O’Nien has explained what happened during his exchange with Newcastle United defender Fabian Schär following Sunderland’s derby victory",
     "firstSeenAt": "2026-12-14T17:07:39.481Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-14T17:23:29.722Z",
-    "pendingAttemptedAt": "2026-12-14T17:08:29.722Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2014/2828"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-14T19:07:08.754Z",
+    "pendingAttemptedAt": "2026-12-14T18:37:08.754Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/luke-onien-fabian-schar-newcastke-united-sunderland-9503175"
   },
   {
     "source": "SAFC Official",
@@ -461,10 +461,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/67cb5820-7acd-11f1-b81e-65931be5c594.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T17:07:39.481Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-14T17:23:58.479Z",
-    "pendingAttemptedAt": "2026-12-14T17:08:58.479Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5395/10920"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-14T19:07:09.752Z",
+    "pendingAttemptedAt": "2026-12-14T18:37:09.752Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/14/what-s-in-this-week-s-membership-monday-"
   },
   {
     "source": "SAFC Official",
@@ -475,9 +475,22 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9f332560-f7d5-11f1-a872-5de293d67f81.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T17:07:39.481Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-14T19:07:10.413Z",
+    "pendingAttemptedAt": "2026-12-14T18:37:10.413Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/14/coventry-city-from-175-black-cats-members"
+  },
+  {
+    "source": "Roker Report",
+    "title": "Haway The Podcast | Monday Supplement | With Nick Barnes",
+    "url": "https://rokerreport.sbnation.com/haway-the-podcast/162464/haway-the-podcast-monday-supplement-with-nick-barnes",
+    "publishedAt": "2026-12-14T16:43:22.000Z",
+    "feedText": "Chris and Martin are joined by BBC Radio Newcastle’s Nick Barnes to discuss all of the action from another Sunday afternoon fixture at the Stadium of Light.\n\n• A point gained, two dropped or something in the middle?\n\n📧 Email us: ⁠ ⁠ HawayThePodcastSAFC@Gmail.com ⁠ ⁠\n\n📱 Social media: We’re @RokerReport on almost every platform.\n\nThis episode is brought to you in association with the fantastic team at Andy’s Man Club Sunderland.\n\nANDYSMANCLUB is a men’s suicide prevention charity offering free, peer-to-peer support groups across the UK and online, helping to end the stigma surrounding men’s mental health through the power of conversation.\n\nSunderland meetings take place every Monday at 7pm (excluding Bank Holidays). No referral or registration is needed, and there’s no pressure to speak.",
+    "summary": "",
+    "firstSeenAt": "2026-12-14T18:36:44.668Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-14T17:24:17.504Z",
-    "pendingAttemptedAt": "2026-12-14T17:09:17.504Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 726/10920"
+    "nextAttemptAt": "2026-12-14T18:52:08.078Z",
+    "pendingAttemptedAt": "2026-12-14T18:37:08.078Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/3، طول الترجمة 426/500"
   }
 ]
