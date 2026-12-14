@@ -407,9 +407,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/caaa3bc0-f7a3-11f1-94ce-45c0fae01174.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T11:39:08.746Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-14T14:24:59.046Z",
-    "pendingAttemptedAt": "2026-12-14T13:24:59.046Z",
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-14T17:29:43.172Z",
+    "pendingAttemptedAt": "2026-12-14T15:29:43.172Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/14/rigg-on-sunderland-s-game"
   },
   {
@@ -421,9 +421,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f0b594a0-f7b1-11f1-8e24-cb066bb8a85b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T12:48:42.022Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-14T13:54:57.435Z",
-    "pendingAttemptedAt": "2026-12-14T13:24:57.435Z",
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-14T16:29:42.305Z",
+    "pendingAttemptedAt": "2026-12-14T15:29:42.305Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/14/what-kit-will-sunderland-be-wearing-against-crystal-palace-"
   },
   {
@@ -435,9 +435,21 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/09ba25f0-f7bd-11f1-8c44-03540868868e.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T13:24:36.196Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-14T13:39:56.632Z",
-    "pendingAttemptedAt": "2026-12-14T13:24:56.632Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-14T15:59:41.410Z",
+    "pendingAttemptedAt": "2026-12-14T15:29:41.410Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/14/alex-lienard-signs-first-professional-sunderland-contract"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Régis Le Bris issues early Sunderland team news update and selection hint for Carabao Cup quarter final",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-crystal-palace-carabao-cup-9504557",
+    "publishedAt": "2026-12-14T13:30:07.000Z",
+    "summary": "Sunderland are back in action in the Carabao Cup when they face Crystal Palace on Wednesday",
+    "firstSeenAt": "2026-12-14T15:29:29.799Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-14T15:44:40.081Z",
+    "pendingAttemptedAt": "2026-12-14T15:29:40.081Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-crystal-palace-carabao-cup-9504557"
   }
 ]
