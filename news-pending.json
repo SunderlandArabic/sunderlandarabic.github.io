@@ -255,10 +255,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f3f47570-f610-11f1-ad19-1330a032cae9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-12T10:00:38.748Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-14T03:56:54.606Z",
-    "pendingAttemptedAt": "2026-12-13T23:56:54.606Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 618/10920"
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2026-12-14T09:02:00.282Z",
+    "pendingAttemptedAt": "2026-12-14T05:02:00.282Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 558/10920"
   },
   {
     "source": "SAFC Official",
@@ -269,10 +269,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d2558fc0-f544-11f1-9c73-41ad21e637aa.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-12T12:00:43.800Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-14T03:56:33.810Z",
-    "pendingAttemptedAt": "2026-12-13T23:56:33.810Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-14T09:01:46.798Z",
+    "pendingAttemptedAt": "2026-12-14T05:01:46.797Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 481/10892"
   },
   {
     "source": "SAFC Official",
@@ -325,10 +325,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/10685120-f712-11f1-8f17-2534701408db.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-13T16:44:47.279Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-14T04:11:50.766Z",
-    "pendingAttemptedAt": "2026-12-14T00:11:50.766Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/13/rlb-update-on-sadiki--talbi-and-isidor"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-14T09:01:19.470Z",
+    "pendingAttemptedAt": "2026-12-14T05:01:19.470Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 945/10920"
   },
   {
     "source": "SAFC Official",
@@ -367,10 +367,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/e9d4e1e0-f716-11f1-8a3c-2140b92d3df4.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-13T17:42:48.658Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-14T04:11:49.170Z",
-    "pendingAttemptedAt": "2026-12-14T00:11:49.170Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/13/le-bris-on-sunderland-s-fight-and-o-nien-s-landmark"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-14T09:00:50.096Z",
+    "pendingAttemptedAt": "2026-12-14T05:00:50.096Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 695/10920"
   },
   {
     "source": "SAFC Official",
@@ -381,9 +381,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/3f21a720-f715-11f1-8fe5-472c62353b90.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-13T17:42:48.658Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-14T04:11:50.023Z",
-    "pendingAttemptedAt": "2026-12-14T00:11:50.023Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/13/o-nien--it-s-a-pinch-me-moment"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-14T09:01:06.812Z",
+    "pendingAttemptedAt": "2026-12-14T05:01:06.812Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 971/10920"
   }
 ]
