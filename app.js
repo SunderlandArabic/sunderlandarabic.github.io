@@ -49,79 +49,80 @@ function matchStatus(status) {
   return statuses[status] || status || '';
 }
 
-// تصدير الصور للمشاركة
+// تصاميم المشاركة بهوية سندرلاند بالعربي
 window.__fixtureGraphics = window.__fixtureGraphics || {};
-function saveGraphic(canvas, name) {
-  if (!canvas || typeof canvas.toBlob !== 'function') {
-    alert('تعذر تجهيز الصورة على هذا المتصفح. حدّث الصفحة وحاول مجددًا.');
-    return;
-  }
-  canvas.toBlob(function(blob) {
-    if (!blob) {
-      alert('تعذر إنشاء ملف الصورة. حاول مرة أخرى.');
-      return;
-    }
-    const url = URL.createObjectURL(blob);
-    const link = document.createElement('a');
-    link.href = url;
-    link.download = name;
-    link.style.display = 'none';
-    document.body.appendChild(link);
-    link.click();
-    link.remove();
-    window.setTimeout(function() { URL.revokeObjectURL(url); }, 60000);
-  }, 'image/png');
+function saveGraphic(canvas,name){
+ if(!canvas||typeof canvas.toBlob!=='function'){alert('تعذر تجهيز الصورة على هذا المتصفح.');return;}
+ canvas.toBlob(function(blob){
+  if(!blob){alert('تعذر إنشاء ملف الصورة. حاول مرة أخرى.');return;}
+  const url=URL.createObjectURL(blob),link=document.createElement('a');
+  link.href=url;link.download=name;link.style.display='none';document.body.appendChild(link);link.click();link.remove();
+  window.setTimeout(function(){URL.revokeObjectURL(url);},60000);
+ },'image/png');
 }
-function downloadStandingsGraphic(bodyId, competition) {
-  const body = document.getElementById(bodyId);
-  const rows = body ? Array.from(body.querySelectorAll('tr')).filter(r => r.querySelectorAll('td').length >= 8) : [];
-  if (!rows.length) { alert('الترتيب غير متاح حاليًا'); return; }
-  const canvas = document.createElement('canvas');
-  canvas.width = 1200; canvas.height = Math.max(1350, 330 + rows.length * 48);
-  const ctx = canvas.getContext('2d');
-  ctx.fillStyle = '#101116'; ctx.fillRect(0,0,1200,canvas.height);
-  ctx.fillStyle = '#c8102e'; ctx.fillRect(0,0,1200,20);
-  ctx.fillStyle = '#20232a'; ctx.fillRect(50,50,1100,canvas.height-100);
-  ctx.direction = 'rtl'; ctx.textAlign = 'right';
-  ctx.fillStyle = '#fff'; ctx.font = 'bold 48px Arial'; ctx.fillText('ترتيب ' + competition,1080,130);
-  ctx.fillStyle = '#e65b72'; ctx.font = 'bold 26px Arial'; ctx.fillText('سندرلاند بالعربي',1080,180);
-  const headers=['المركز','الفريق','لعب','فاز','تعادل','خسر','الفارق','النقاط'];
-  const x=[1080,890,510,400,290,180,95,35];
-  ctx.font='bold 22px Arial'; ctx.fillStyle='#ffb8c4';
-  headers.forEach((v,i)=>ctx.fillText(v,x[i],245));
-  rows.forEach((row,n)=>{
-    const y=280+n*48, cells=Array.from(row.querySelectorAll('td')).map(td=>td.innerText.trim());
-    ctx.fillStyle=row.classList.contains('sunderland-row')?'#57212d':(n%2?'#20232a':'#292d35');
-    ctx.fillRect(75,y-32,1050,42);
-    ctx.fillStyle='#fff'; ctx.font='bold 20px Arial';
-    cells.slice(0,8).forEach((v,i)=>ctx.fillText(String(v||'—').slice(0,22),x[i],y));
-  });
-  saveGraphic(canvas,'sunderland-'+bodyId+'.png');
+function graphicCanvas(height){
+ const canvas=document.createElement('canvas');canvas.width=1200;canvas.height=height;
+ const ctx=canvas.getContext('2d'),bg=ctx.createLinearGradient(0,0,1200,height);
+ bg.addColorStop(0,'#08090d');bg.addColorStop(.55,'#191b22');bg.addColorStop(1,'#08090d');
+ ctx.fillStyle=bg;ctx.fillRect(0,0,1200,height);ctx.fillStyle='#c8102e';ctx.fillRect(0,0,1200,16);
+ ctx.beginPath();ctx.moveTo(0,16);ctx.lineTo(260,16);ctx.lineTo(0,210);ctx.fill();
+ ctx.save();ctx.globalAlpha=.10;ctx.strokeStyle='#fff';ctx.lineWidth=2;
+ for(let i=-height;i<1500;i+=70){ctx.beginPath();ctx.moveTo(i,0);ctx.lineTo(i+height,height);ctx.stroke();}
+ ctx.restore();ctx.fillStyle='#c8102e';ctx.fillRect(64,height-104,1072,3);
+ return {canvas,ctx};
 }
-function downloadMatchGraphic(match, kind) {
-  if (!match) { alert('بيانات المباراة غير متاحة'); return; }
-  const canvas=document.createElement('canvas'); canvas.width=1200; canvas.height=1350;
-  const ctx=canvas.getContext('2d');
-  ctx.fillStyle='#101116';ctx.fillRect(0,0,1200,1350);
-  ctx.fillStyle='#c8102e';ctx.fillRect(0,0,1200,20);
-  ctx.fillStyle='#20232a';ctx.fillRect(50,60,1100,1220);
-  ctx.direction='rtl';ctx.textAlign='center';ctx.fillStyle='#fff';
-  ctx.font='bold 48px Arial';ctx.fillText(kind==='result'?'نتيجة المباراة':'موعد المباراة القادمة',600,160);
-  ctx.fillStyle='#e65b72';ctx.font='bold 26px Arial';ctx.fillText(match.competition||'سندرلاند بالعربي',600,220);
-  ctx.fillStyle='#fff';ctx.font='bold 48px Arial';
-  ctx.fillText(String(match.home||'الفريق المضيف'),850,520,420);
-  ctx.fillText(String(match.away||'الفريق الضيف'),350,520,420);
-  ctx.direction='ltr';ctx.fillStyle='#c8102e';ctx.font='bold 92px Arial';
-  const score=kind==='result'&&Number.isFinite(match.homeScore)&&Number.isFinite(match.awayScore)?match.homeScore+' - '+match.awayScore:'VS';
-  ctx.fillText(score,600,700);
-  ctx.direction='rtl';ctx.fillStyle='#ddd';ctx.font='bold 30px Arial';
-  ctx.fillText(formatMatchDate(match.date),600,830,1000);
-  ctx.fillStyle='#fff';ctx.font='bold 26px Arial';ctx.fillText('SUNDERLAND ARABIC',600,1190);
-  saveGraphic(canvas,'sunderland-'+(kind==='result'?'result':'matchday')+'.png');
+function graphicText(ctx,text,x,y,size,color,weight,maxWidth){
+ ctx.save();ctx.direction='rtl';ctx.textAlign='center';ctx.fillStyle=color||'#fff';
+ ctx.font=(weight||700)+' '+size+'px Arial,sans-serif';ctx.shadowColor='rgba(0,0,0,.35)';ctx.shadowBlur=7;
+ ctx.fillText(String(text||''),x,y,maxWidth||1050);ctx.restore();
 }
-function downloadFixtureGraphic(listId,index,kind) {
-  downloadMatchGraphic(window.__fixtureGraphics[listId+'-'+index],kind);
+function graphicBrand(ctx,height){
+ graphicText(ctx,'سندرلاند بالعربي',600,height-55,32,'#fff',800);
+ graphicText(ctx,'SUNDERLAND  •  BLACK CATS',600,height-24,15,'#e65b72',700);
 }
+function graphicTeam(ctx,name,x,y,width){
+ ctx.save();ctx.fillStyle='#242730';ctx.strokeStyle='#c8102e';ctx.lineWidth=3;
+ ctx.beginPath();ctx.roundRect(x-width/2,y-100,width,230,18);ctx.fill();ctx.stroke();
+ ctx.fillStyle='#c8102e';ctx.beginPath();ctx.arc(x,y-35,43,0,Math.PI*2);ctx.fill();
+ graphicText(ctx,String(name||'?').trim().charAt(0),x,y-19,42,'#fff',800,70);
+ graphicText(ctx,name||'—',x,y+70,30,'#fff',800,width-28);ctx.restore();
+}
+function downloadStandingsGraphic(bodyId,competition){
+ const body=document.getElementById(bodyId),rows=body?Array.from(body.querySelectorAll('tr')).filter(r=>r.querySelectorAll('td').length>=8):[];
+ if(!rows.length){alert('الترتيب غير متاح حاليًا');return;}
+ const height=Math.max(1350,350+rows.length*49),{canvas,ctx}=graphicCanvas(height);
+ graphicText(ctx,'جدول الترتيب',600,115,58,'#fff',800);
+ graphicText(ctx,competition,600,165,28,'#f06b82',700);
+ graphicText(ctx,'الموسم الحالي  •  بيانات الموقع',600,215,19,'#c9cbd1',500);
+ const headers=['المركز','الفريق','لعب','فاز','تعادل','خسر','الفارق','النقاط'],x=[1090,875,650,520,390,260,145,65];
+ ctx.fillStyle='#c8102e';ctx.beginPath();ctx.roundRect(65,255,1070,48,8);ctx.fill();
+ headers.forEach((v,i)=>graphicText(ctx,v,x[i],287,19,'#fff',800,190));
+ rows.forEach((row,n)=>{
+  const y=315+n*49,cells=Array.from(row.querySelectorAll('td')).map(td=>td.innerText.trim().replace(/\s+/g,' '));
+  ctx.fillStyle=row.classList.contains('sunderland-row')?'#702033':(n%2?'#20232a':'#292d35');
+  ctx.beginPath();ctx.roundRect(65,y,1070,43,6);ctx.fill();
+  cells.slice(0,8).forEach((v,i)=>graphicText(ctx,v||'—',x[i],y+29,i===1?17:19,'#fff',row.classList.contains('sunderland-row')?800:600,i===1?205:110));
+ });
+ graphicBrand(ctx,height);saveGraphic(canvas,'sunderland-'+bodyId+'.png');
+}
+function downloadMatchGraphic(match,kind){
+ if(!match){alert('بيانات المباراة غير متاحة');return;}
+ const result=kind==='result',matchday=kind==='matchday',{canvas,ctx}=graphicCanvas(1350);
+ graphicText(ctx,result?'نهاية المباراة':(matchday?'MATCHDAY':'المباراة القادمة'),600,150,matchday?76:58,'#fff',900);
+ graphicText(ctx,match.competition||'سندرلاند بالعربي',600,210,27,'#f06b82',700);
+ ctx.fillStyle='#c8102e';ctx.beginPath();ctx.roundRect(420,245,360,7,4);ctx.fill();
+ graphicTeam(ctx,match.home,875,555,390);graphicTeam(ctx,match.away,325,555,390);
+ ctx.fillStyle='#c8102e';ctx.beginPath();ctx.arc(600,455,76,0,Math.PI*2);ctx.fill();
+ const hasScore=Number.isFinite(match.homeScore)&&Number.isFinite(match.awayScore);
+ ctx.save();ctx.direction='ltr';ctx.textAlign='center';ctx.fillStyle='#fff';ctx.font='900 66px Arial';
+ ctx.fillText(result&&hasScore?match.homeScore+' - '+match.awayScore:'VS',600,478);ctx.restore();
+ graphicText(ctx,formatMatchDate(match.date)||'موعد المباراة',600,790,31,'#fff',700);
+ graphicText(ctx,result?'انتهت المباراة':(['IN_PLAY','LIVE'].includes(match.status)?'المباراة مباشرة':'موعدنا مع المباراة'),600,850,24,'#f06b82',700);
+ if(result&&hasScore)graphicText(ctx,'النتيجة النهائية',600,930,23,'#c9cbd1',600);
+ else if(match.venue)graphicText(ctx,match.venue,600,930,22,'#c9cbd1',600);
+ graphicBrand(ctx,1350);saveGraphic(canvas,'sunderland-'+(result?'full-time':matchday?'matchday':'upcoming')+'.png');
+}
+function downloadFixtureGraphic(listId,index,kind){downloadMatchGraphic(window.__fixtureGraphics[listId+'-'+index],kind);}
 
 // شعار النادي
 function teamLogo(url, name) {
@@ -185,7 +186,11 @@ function renderNextMatch(match) {
       </div>
       <p>${escapeHTML(status)}${liveDetails ? ' • ' + escapeHTML(liveDetails) : ''}</p>
       <p>${escapeHTML(date)}</p>
-      <button type="button" class="share-graphic-btn" onclick="downloadMatchGraphic(window.__nextMatchGraphic, window.__nextMatchGraphic.status === 'FINISHED' ? 'result' : 'upcoming')">تحميل صورة المباراة</button>
+      <div class="match-graphic-actions">
+        <button type="button" class="share-graphic-btn" onclick="downloadMatchGraphic(window.__nextMatchGraphic, 'result')">تصميم نهاية المباراة</button>
+        <button type="button" class="share-graphic-btn" onclick="downloadMatchGraphic(window.__nextMatchGraphic, 'upcoming')">صورة المباراة القادمة</button>
+        <button type="button" class="share-graphic-btn matchday-graphic-btn" onclick="downloadMatchGraphic(window.__nextMatchGraphic, 'matchday')">تصميم Matchday</button>
+      </div>
     </div>
   `;
 }
