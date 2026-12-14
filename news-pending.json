@@ -35,9 +35,9 @@
     "shareUrl": "https://sunderlandarabic.github.io/news/e301c1af2f30.html",
     "qualityReprocess": true,
     "firstSeenAt": "2026-12-09T07:38:42.000Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-13T19:44:12.668Z",
-    "pendingAttemptedAt": "2026-12-13T15:44:12.668Z",
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-14T04:26:09.368Z",
+    "pendingAttemptedAt": "2026-12-14T00:26:09.368Z",
     "lastExtractionError": "تعذر استخراج نص المقال كاملًا"
   },
   {
@@ -68,10 +68,10 @@
     "shareUrl": "https://sunderlandarabic.github.io/news/cc53e1b14ede.html",
     "qualityReprocess": true,
     "firstSeenAt": "2026-12-09T07:00:39.000Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-13T19:44:29.228Z",
-    "pendingAttemptedAt": "2026-12-13T15:44:29.228Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1790/2390"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-14T04:26:41.992Z",
+    "pendingAttemptedAt": "2026-12-14T00:26:41.992Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1433/2356"
   },
   {
     "source": "Roker Report",
@@ -129,9 +129,9 @@
     "shareUrl": "https://sunderlandarabic.github.io/news/a4dccaa0b482.html",
     "qualityReprocess": true,
     "firstSeenAt": "2026-12-09T06:00:00.000Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-13T19:44:29.774Z",
-    "pendingAttemptedAt": "2026-12-13T15:44:29.774Z",
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-14T04:26:42.830Z",
+    "pendingAttemptedAt": "2026-12-14T00:26:42.830Z",
     "lastExtractionError": "تعذر استخراج نص المقال كاملًا"
   },
   {
@@ -185,10 +185,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/28144a80-f560-11f1-b2f2-a5393b2a1188.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-11T12:39:42.850Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-13T19:43:56.611Z",
-    "pendingAttemptedAt": "2026-12-13T15:43:56.611Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3748/10920"
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-14T04:26:01.795Z",
+    "pendingAttemptedAt": "2026-12-14T00:26:01.795Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4111/10920"
   },
   {
     "source": "SAFC Official",
