@@ -52,10 +52,25 @@ function matchStatus(status) {
 // تصدير الصور للمشاركة
 window.__fixtureGraphics = window.__fixtureGraphics || {};
 function saveGraphic(canvas, name) {
-  const a = document.createElement('a');
-  a.download = name;
-  a.href = canvas.toDataURL('image/png');
-  a.click();
+  if (!canvas || typeof canvas.toBlob !== 'function') {
+    alert('تعذر تجهيز الصورة على هذا المتصفح. حدّث الصفحة وحاول مجددًا.');
+    return;
+  }
+  canvas.toBlob(function(blob) {
+    if (!blob) {
+      alert('تعذر إنشاء ملف الصورة. حاول مرة أخرى.');
+      return;
+    }
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = name;
+    link.style.display = 'none';
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    window.setTimeout(function() { URL.revokeObjectURL(url); }, 60000);
+  }, 'image/png');
 }
 function downloadStandingsGraphic(bodyId, competition) {
   const body = document.getElementById(bodyId);
