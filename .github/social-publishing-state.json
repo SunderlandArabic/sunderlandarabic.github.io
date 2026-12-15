@@ -1838,14 +1838,6 @@
       "updatedAt": "2026-12-10T01:43:16.560Z",
       "telegramMessageId": 257
     },
-    "47f56f2ca77745dcdef6": {
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcGpoRFR0ckhoMzVDQ1dhU2VwenQ0SjI4RGE2UVpzeWNTc3FzMFpvRll0NER1VEFPVXpYZUpNTzlrM3ZaTjhXTnQwVXdkTy1EWkZKQ012ZnFMaVBtek1QeHpEYzVWaHlUclBHaXlIQzRlT2xObmJpRnRLMnZWeEhtcGlZMVhsRTRIa21sdndScndMVUNiVlM4ck1WUndjOS1iRHg3aEdVbEk?oc=5",
-      "telegram": false,
-      "x": false,
-      "titleAr": "أخبار جوجل",
-      "backfillPending": false,
-      "updatedAt": "2026-12-10T00:02:48.924Z"
-    },
     "d1d240bd9903b2238949": {
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zSkNhUFZPQXFDODZQMDJpRjhsUE1BbDFwT09IT3FmNF8wYldpY1NJdzhISm42VzlISWhscHBlcnB2M0NPY0x3SG9jTFRDRnFKeWpBR3UzUDdPY3dpYks4Mkptdm5LbjhYMVpNbnBYcFp3SEVQa3dEV0NUa2c4Zw?oc=5",
       "telegram": false,
@@ -3828,7 +3820,7 @@
       "telegramMessageId": 448,
       "titleAr": "ريجيس لي بريس يوضح رسالته للاعبي الفريق بعد الهزيمة المؤلمة أمام ميلان",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:22:02.017Z"
+      "updatedAt": "2026-12-15T15:24:26.739Z"
     },
     "5ed9621fa153eaeadbad": {
       "url": "https://rokerreport.sbnation.com/features/161934/matchday-musings-sunderland-swatted-aside-as-milan-ease-to-victory",
@@ -3837,7 +3829,7 @@
       "telegramMessageId": 449,
       "titleAr": "سندرلاند يسقط بثلاثية نظيفة أمام ميلان في الدوري الأوروبي",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:22:02.368Z"
+      "updatedAt": "2026-12-15T15:24:27.090Z"
     },
     "266a556332910ddb96e0": {
       "url": "https://rokerreport.sbnation.com/opinion/161939/2-up-2-down-no-milanese-miracle-as-sunderland-slide-to-defeat",
@@ -3846,7 +3838,7 @@
       "telegramMessageId": 450,
       "titleAr": "صدمة في ميلانو: سندرلاند يتعثر بسقوط هادئ بعيداً عن المعجزة",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:22:02.718Z"
+      "updatedAt": "2026-12-15T15:24:27.441Z"
     },
     "6eef07256a3930e16b05": {
       "url": "https://rokerreport.sbnation.com/opinion/161990/talking-points-sunderlands-san-siro-sojourn-turns-sour",
@@ -3855,7 +3847,7 @@
       "telegramMessageId": 451,
       "titleAr": "رحلة سندرلاند إلى سان سيرو تتحول إلى كابوس",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:22:03.069Z"
+      "updatedAt": "2026-12-15T15:24:27.791Z"
     },
     "67c84a0cf6433fc68fd0": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/ac-milan-news-europa-league-news-sunderland-9499431",
@@ -3864,7 +3856,7 @@
       "telegramMessageId": 452,
       "titleAr": "روبن أموريم يدلي برأيه بصراحة بعد فوز إيه سي ميلان على سندرلاند في الدوري الأوروبي",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:22:01.667Z"
+      "updatedAt": "2026-12-15T15:24:26.389Z"
     },
     "7386d47a6a53392d7809": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-analysis-ac-milan-europa-league-9499546",
@@ -3873,7 +3865,7 @@
       "telegramMessageId": 453,
       "titleAr": "تأملات صادقة في صباح اليوم التالي لهزيمة سندرلاند المؤلمة في سان سيرو",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:22:00.965Z"
+      "updatedAt": "2026-12-15T15:24:25.688Z"
     },
     "2aadf3b0c6a61d8e749c": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-luke-onien-ac-milan-9499517",
@@ -3882,7 +3874,7 @@
       "telegramMessageId": 454,
       "titleAr": "لوك أوبراين يوجه رسالة مؤثرة لجماهير سندرلاند ويقدم تقييمًا صريحًا بعد الهزيمة أمام ميلان",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:22:01.316Z"
+      "updatedAt": "2026-12-15T15:24:26.038Z"
     },
     "7904a2e72bb22dc88dcf": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-chris-sutton-ally-mccoist-nottingham-forest-9500187",
@@ -3891,7 +3883,7 @@
       "telegramMessageId": 455,
       "titleAr": "أنا قلق حقاً.. كريس سوتون وألي مكويست يختلفان حول نتيجة مواجهة سندرلاند ونوتنغهام فورست",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:59.913Z"
+      "updatedAt": "2026-12-15T15:24:24.636Z"
     },
     "8d55f7d892107bf51422": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-transfer-news-florent-ghisolfi-9499877",
@@ -3900,7 +3892,7 @@
       "telegramMessageId": 456,
       "titleAr": "فلوران جيسولفي، مسؤول الانتقالات في سندرلاند، يجيب على سؤال المهاجمين قبيل فترة الانتقالات الشتوية",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:22:00.264Z"
+      "updatedAt": "2026-12-15T15:24:24.986Z"
     },
     "faff2d149708f146410f": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-san-siro-delayed-entry-ac-milan-9499884",
@@ -3909,7 +3901,7 @@
       "telegramMessageId": 457,
       "titleAr": "سندرلاند يفتح تحقيقاً رسمياً بعد تأخر دخول بعض الجماهير إلى ملعب سان سيرو في مواجهة ميلان",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:22:00.615Z"
+      "updatedAt": "2026-12-15T15:24:25.337Z"
     },
     "387a037feb4863bfca0b": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-transfer-news-geny-catamo-9501427",
@@ -3918,7 +3910,7 @@
       "telegramMessageId": 458,
       "titleAr": "تقارير: هدف سندرلاند البالغ قيمته 50 مليون جنيه استرليني قد يرحل رغم تمديد عقده الوشيك",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:58.160Z"
+      "updatedAt": "2026-12-15T15:24:22.883Z"
     },
     "db2dc384c2bdc0d06fa5": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-ac-milan-europa-league-analysis-9500766",
@@ -3927,7 +3919,7 @@
       "telegramMessageId": 459,
       "titleAr": "أبرز استنتاجات فيل سميث بعد هزيمة سندرلاند أمام ميلان في الدوري الأوروبي",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:58.511Z"
+      "updatedAt": "2026-12-15T15:24:23.233Z"
     },
     "c986988d2f3dfd687bb4": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-ac-milan-moments-missed-9496683",
@@ -3936,7 +3928,7 @@
       "telegramMessageId": 460,
       "titleAr": "اعترافات سندرلاند بالخطأ، أزمة إصابات جديدة، وأرقام كاشفة: أبرز كواليس رحلة ميلان",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:57.458Z"
+      "updatedAt": "2026-12-15T15:24:22.182Z"
     },
     "eaeff7ec1677aefcb30a": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-ac-milan-9500727",
@@ -3945,7 +3937,7 @@
       "telegramMessageId": 461,
       "titleAr": "عانى كثيرا - هكذا قيّمت الصحافة الإيطالية أداء لاعبي سندرلاند بعد الهزيمة أمام ميلان",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:58.861Z"
+      "updatedAt": "2026-12-15T15:24:23.584Z"
     },
     "a6e495504a039479f2c7": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-middlesbrough-fa-cup-tie-live-broadcast-9501046",
@@ -3954,7 +3946,7 @@
       "telegramMessageId": 462,
       "titleAr": "تحديد موعد مباراة سندرلاند وميدلزبره في كأس الإتحاد الإنجليزي بعد اختيارها للبث المباشر",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:59.212Z"
+      "updatedAt": "2026-12-15T15:24:23.934Z"
     },
     "982d4fede3b12536c4de": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-newcastle-united-tim-howard-9498679",
@@ -3963,7 +3955,7 @@
       "telegramMessageId": 463,
       "titleAr": "تيم هاورد يرد بقسوة على رد فعل نيوكاسل يونايتد السخيف بعد هزيمة سندرلاند في ديربي التاين ووير",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:57.809Z"
+      "updatedAt": "2026-12-15T15:24:22.532Z"
     },
     "05c59994b14ebc1c2314": {
       "url": "https://rokerreport.sbnation.com/haway-the-podcast/162076/haway-the-podcast-beyond-90-minutes-football-mental-health-the-bigger-picture-sunderland-v-nottingham-forest",
@@ -3972,7 +3964,7 @@
       "telegramMessageId": 464,
       "titleAr": "بودكاست هاي ذا بودكاست: أبعد من التسعين دقيقة - كرة القدم، الصحة النفسية، والمشهد الأوسع بين سندرلاند ونوتنغهام فوريست",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:57.108Z"
+      "updatedAt": "2026-12-15T15:24:21.831Z"
     },
     "ebf3f3bbd06262a1f88b": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/where-sunderland-sit-in-latest-premier-league-shot-conversion-table-9501292",
@@ -3981,7 +3973,7 @@
       "telegramMessageId": 465,
       "titleAr": "موقف سندرلاند في أحدث جدول لتحويل التسديدات في الدوري الإنجليزي الممتاز",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:56.757Z"
+      "updatedAt": "2026-12-15T15:24:21.480Z"
     },
     "117f9f68cf7e18394bf6": {
       "url": "https://rokerreport.sbnation.com/fan-letters/162074/fan-letters-great-win-but-were-terrible-to-watch",
@@ -3990,7 +3982,7 @@
       "telegramMessageId": 466,
       "titleAr": "رسائل الجماهير: فوز رائع لكننا نقدم أداءً سيئاً للمشاهدة",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:56.407Z"
+      "updatedAt": "2026-12-15T15:24:21.130Z"
     },
     "24c273e025d1998bc867": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-transfer-news-chris-rigg-9500444",
@@ -3999,7 +3991,7 @@
       "telegramMessageId": 467,
       "titleAr": "أخبار الانتقالات: عمالقة القارة يخططون لضم نجم سندرلاند، والقطط السوداء ترتبط بجناح نوتنغهام فورست",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:59.563Z"
+      "updatedAt": "2026-12-15T15:24:24.285Z"
     },
     "ab16056125155c31bdb6": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-europa-league-luke-o-nien-9500469",
@@ -4008,7 +4000,7 @@
       "telegramMessageId": 468,
       "titleAr": "القوة الدافعة: لوك أونين يوجه رسالة لجماهير سندرلاند بعد خيبة الأمل أمام ميلان",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:56.056Z"
+      "updatedAt": "2026-12-15T15:24:20.779Z"
     },
     "2aae675eec00dd9bced7": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-return-dates-9501662",
@@ -4017,7 +4009,7 @@
       "telegramMessageId": 469,
       "titleAr": "آخر تطورات إصابات سندرلاند: موعد العودة المتوقع لنواه صاديكي، رينيلدو، غرانيت تشاكا، برايان بروبي، وحبيب ديارا قبل مواجهة نوتنغهام فورست",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:55.004Z"
+      "updatedAt": "2026-12-15T15:24:19.727Z"
     },
     "5ae0b51e9c45787e6a22": {
       "url": "https://rokerreport.sbnation.com/opinion/162011/sunderlands-wing-woes-a-system-or-player-issue",
@@ -4026,7 +4018,7 @@
       "telegramMessageId": 470,
       "titleAr": "معضلة الأجنحة في سندرلاند: هل هي مشكلة نظام أم مستوى لاعبين؟",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:55.355Z"
+      "updatedAt": "2026-12-15T15:24:20.078Z"
     },
     "5ce84a74eee9b1c8a1a9": {
       "url": "https://rokerreport.sbnation.com/features/162041/otd-12-12-1948-happy-birthday-toddo",
@@ -4035,7 +4027,7 @@
       "telegramMessageId": 471,
       "titleAr": "في ذكرى ميلاده.. كولين تود أسطورة سندرلاند ومنتخب إنجلترا",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:55.705Z"
+      "updatedAt": "2026-12-15T15:24:20.428Z"
     },
     "a79405106fcc6f10b59a": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-kevin-phillips-newcastle-united-9496002",
@@ -4044,7 +4036,7 @@
       "telegramMessageId": 472,
       "titleAr": "كيفن فيليبس يطلق حكمه على فوز سندرلاند \"المذهل\" ضد نيوكاسل يونايتد",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:54.303Z"
+      "updatedAt": "2026-12-15T15:24:19.026Z"
     },
     "9579a27aaefb8fe96477": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-nottingham-forest-oliver-glasner-9500647",
@@ -4053,7 +4045,7 @@
       "telegramMessageId": 473,
       "titleAr": "مدرب نوتينغهام فورست أوليفر غلاسنر يوضح موقف الإصابات الحاسم قبل مواجهة سندرلاند",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:54.653Z"
+      "updatedAt": "2026-12-15T15:24:19.377Z"
     },
     "dd6f3a936d0ac83721ce": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-ac-milan-gallery-newcastle-united-9501898",
@@ -4062,7 +4054,7 @@
       "telegramMessageId": 474,
       "titleAr": "93 صورة لجماهير سندرلاند الأكثر وفاءً في مباراتي نيوكاسل يونايتد وميلان خلال أسبوع تاريخي",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:53.952Z"
+      "updatedAt": "2026-12-15T15:24:18.675Z"
     },
     "7a193ee1148c937beca5": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/contract-calls-sunderland-seven-set-to-leave-9500663",
@@ -4071,7 +4063,7 @@
       "telegramMessageId": 475,
       "titleAr": "تحديات تعاقدية كبرى تواجه سندرلاند مع اقتراب رحيل سبعة لاعبين الصيف المقبل",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:52.900Z"
+      "updatedAt": "2026-12-15T15:24:17.623Z"
     },
     "0e4c26189d2265b128cd": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-europa-league-progression-stats-experts-9500440",
@@ -4080,7 +4072,7 @@
       "telegramMessageId": 476,
       "titleAr": "ما يجب على سندرلاند فعله لضمان التأهل في الدوري الأوروبي بحسب خبراء الإحصاء",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:53.601Z"
+      "updatedAt": "2026-12-15T15:24:18.325Z"
     },
     "5fecdd53bdd6ffc152ef": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-stars-regis-le-bris-premier-league-9500802",
@@ -4089,7 +4081,7 @@
       "telegramMessageId": 477,
       "titleAr": "أبرز نجوم سندرلاند الذين يعتمد عليهم ريجي لي بريس في الدوري الإنجليزي الممتاز هذا الموسم",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:52.549Z"
+      "updatedAt": "2026-12-15T15:24:17.273Z"
     },
     "c1404b8bb0ad1848959c": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/florent-ghisolfi-sunderland-transfer-round-up-9501684",
@@ -4098,7 +4090,7 @@
       "telegramMessageId": 478,
       "titleAr": "فلوران جيسولفي يلمح لخطط سندرلاند الانتقالية وسط اهتمام بضم كريس وود وأطماع نيوكاسل يونايتد وبوروسيا دورتموند بنجم القطط السوداء",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:52.199Z"
+      "updatedAt": "2026-12-15T15:24:16.922Z"
     },
     "68d971605d0d79541c87": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-game-stadium-of-light-uefa-9501940",
@@ -4107,7 +4099,7 @@
       "telegramMessageId": 479,
       "titleAr": "الاتحاد الأوروبي لكرة القدم يفرض غرامة على نادي ياغيلونيا بياويستوك ويقر عقوبة مع وقف التنفيذ بعد مباراته مع سندرلاند",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:53.251Z"
+      "updatedAt": "2026-12-15T15:24:17.974Z"
     },
     "6b4264b8cddd61271ecb": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-nottingham-forest-team-news-9502127",
@@ -4116,7 +4108,7 @@
       "telegramMessageId": 480,
       "titleAr": "عودة لاعبين، أربعة شكوك، واستبعاد ثمانية: آخر أخبار وتشوهات فريقي سندرلاند ونوتنغهام فورست",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:50.094Z"
+      "updatedAt": "2026-12-15T15:24:14.817Z"
     },
     "da71249bca2889f2164c": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-nottingham-forest-predicted-xi-9502202",
@@ -4125,7 +4117,7 @@
       "telegramMessageId": 481,
       "titleAr": "التشكيلة المتوقعة لسندرلاند بقيادة ريجيس لي بريس ضد نوتينغهام فورست مع خمسة تغييرات",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:49.744Z"
+      "updatedAt": "2026-12-15T15:24:14.467Z"
     },
     "75d4fb39e27b792a43aa": {
       "url": "https://rokerreport.sbnation.com/roker-roundtable/161886/score-predictions-can-sunderland-cut-forest-down-to-size",
@@ -4134,7 +4126,7 @@
       "telegramMessageId": 482,
       "titleAr": "توقعات المباريات: هل ينجح سندرلاند في إيقاف نوتنغهام فورست؟",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:50.445Z"
+      "updatedAt": "2026-12-15T15:24:15.169Z"
     },
     "00ea505918c79d5e02f0": {
       "url": "https://rokerreport.sbnation.com/match-previews/161948/match-preview-sunderland-v-nottingham-forest-can-we-build-some-momentum",
@@ -4143,7 +4135,7 @@
       "telegramMessageId": 483,
       "titleAr": "تقديم مباراة سندرلاند ضد نوتنغهام فورست: هل يمكننا بناء الزخم المطلوب؟",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:50.795Z"
+      "updatedAt": "2026-12-15T15:24:15.520Z"
     },
     "27615c2e201b59d56378": {
       "url": "https://rokerreport.sbnation.com/match-previews/162099/starting-xi-two-changes-predicted-for-sunderland-today",
@@ -4152,7 +4144,7 @@
       "telegramMessageId": 484,
       "titleAr": "التشكيلة الأساسية المتوقعة: إجراء تغييرين في صفوف سندرلاند اليوم",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:51.146Z"
+      "updatedAt": "2026-12-15T15:24:15.870Z"
     },
     "fec733c7bff7161b6ed2": {
       "url": "https://rokerreport.sbnation.com/features/162139/otd-13-12-1979-former-sunderland-man-revie-has-his-day-in-court",
@@ -4161,7 +4153,7 @@
       "telegramMessageId": 485,
       "titleAr": "في مثل هذا اليوم (13 ديسمبر 1979): دون ريفي، لاعب سندرلاند السابق، يربح دعواه القضائية",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:51.498Z"
+      "updatedAt": "2026-12-15T15:24:16.221Z"
     },
     "f78b700fa86fa324328a": {
       "url": "https://rokerreport.sbnation.com/fan-letters/162165/fan-letters-when-will-sunderlands-injury-crisis-ease",
@@ -4170,7 +4162,7 @@
       "telegramMessageId": 486,
       "titleAr": "رسائل الجماهير: متى تنفرج أزمة الإصابات في سندرلاند؟",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:51.848Z"
+      "updatedAt": "2026-12-15T15:24:16.572Z"
     },
     "0630a7c5fa844c0db2f4": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-nottingham-forest-team-news-live-score-updates-9502693",
@@ -4179,7 +4171,7 @@
       "telegramMessageId": 487,
       "titleAr": "أخبار الفريق وتحديثات النتيجة المباشرة مع مواجهة سندرلاند لنوتنغهام فورست على ملعب النور",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:49.393Z"
+      "updatedAt": "2026-12-15T15:24:14.116Z"
     },
     "a5fc786efdc8170c8dee": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-nottingham-forest-team-news-9502896",
@@ -4188,7 +4180,7 @@
       "telegramMessageId": 488,
       "titleAr": "تفسير أخبار فريق سندرلاند واضطرار ريجيس لي بري لإجراء تعديلات لمواجهة نوتنغهام فورست",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:49.042Z"
+      "updatedAt": "2026-12-15T15:24:13.766Z"
     },
     "bdaa61d62e5e1738291d": {
       "url": "https://rokerreport.sbnation.com/report-amp-player-ratings/162245/andys-player-ratings-sunderland-2-2-nottingham-forest-onien-strikes-as-points-shared",
@@ -4197,7 +4189,7 @@
       "telegramMessageId": 489,
       "titleAr": "تقييمات لاعبي سندرلاند: تعادل مثير 2-2 أمام نوتنغهام فورست وهدف متأخر لنونين يتقاسم النقاط",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:47.990Z"
+      "updatedAt": "2026-12-15T15:24:12.714Z"
     },
     "5e9887dcbf4ff122d9a6": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-nottingham-forest-premier-league-analysis-9502937",
@@ -4206,7 +4198,7 @@
       "telegramMessageId": 490,
       "titleAr": "تحليل أداء سندرلاند في تعادله المثير أمام نوتنغهام فورست",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:48.692Z"
+      "updatedAt": "2026-12-15T15:24:13.415Z"
     },
     "ce83e45fdeb4dc9a5aa2": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-nottingham-forest-news-regis-le-bris-9503121",
@@ -4215,7 +4207,7 @@
       "telegramMessageId": 491,
       "titleAr": "ريجيس لي بريس يعلق على هدف نوتينغهام فورست المثير للجدل ورابطة الدوري الإنجليزي تصدر بياناً",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:46.938Z"
+      "updatedAt": "2026-12-15T15:24:11.661Z"
     },
     "ef8de9271f326b645bbe": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/chris-rigg-makes-clear-sunderland-relegation-admission-and-delivers-firm-var-verdict-on-controversial-nottingham-forest-goal-9503160",
@@ -4224,7 +4216,7 @@
       "telegramMessageId": 492,
       "titleAr": "كريس ريج يعترف بواقع صراع سندرلاند ضد الهبوط ويطلق تصريحاً حاسماً بشأن تقنية الفيديو في مباراتهم ضد نوتنغهام فورست",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:45.886Z"
+      "updatedAt": "2026-12-15T15:24:10.609Z"
     },
     "0b4a16598e549f40bc96": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/luke-onien-world-cup-sunderland-dressing-toom-9503152",
@@ -4233,7 +4225,7 @@
       "telegramMessageId": 493,
       "titleAr": "لوك أونين يكشف عن \"كلمات قوية\" في غرفة ملابس سندرلاند، ويعترف بأزمة الإصابات، ويصف لحظة هدفه العاطفية \"كأنها في كأس العالم\"",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:46.237Z"
+      "updatedAt": "2026-12-15T15:24:10.960Z"
     },
     "9164f01a7d25b05a8a2d": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/116-amazing-photos-of-sunderland-fans-during-nottingham-forest-clash-can-you-spot-yourself-9503245",
@@ -4241,7 +4233,7 @@
       "x": false,
       "titleAr": "116 صورة مذهلة لجماهير سندرلاند خلال مواجهة نوتنغهام فورست - هل يمكنك رؤية نفسك؟",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:45.535Z",
+      "updatedAt": "2026-12-15T15:24:10.258Z",
       "telegramMessageId": 496
     },
     "47b521f797ecb71f42f1": {
@@ -4251,7 +4243,7 @@
       "telegramMessageId": 494,
       "titleAr": "بودكاست هواي | فرصة ضائعة أم نقطة مكسبة؟ | سندرلاند 2-2 نوتنغهام فورست",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:46.587Z"
+      "updatedAt": "2026-12-15T15:24:11.310Z"
     },
     "99b12205121f6c2e2400": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-news-noah-sadiki-regis-le-bris-9503100",
@@ -4260,7 +4252,7 @@
       "telegramMessageId": 495,
       "titleAr": "ريجيس لي بريس يكشف عن مستجدات إصابات نوا صاديكي وشمس الدين طالبي ويلسون إيسيدور بعد تعادل سندرلاند",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:47.289Z"
+      "updatedAt": "2026-12-15T15:24:12.012Z"
     },
     "d43b920295b9d16ecf85": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/welcome-injury-return-boosts-sunderland-crystal-palace-9503120",
@@ -4269,7 +4261,7 @@
       "telegramMessageId": 497,
       "titleAr": "أنباء سارة عن الإصابات تعزز صفوف سندرلاند قبل مواجهتي كريستال بالاس",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:45.185Z"
+      "updatedAt": "2026-12-15T15:24:09.908Z"
     },
     "d7668316a58a33213b69": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-player-ratings-nottingham-forest-9502969",
@@ -4278,7 +4270,7 @@
       "telegramMessageId": 498,
       "titleAr": "تقييم لاعبي سندرلاند في مواجهة نوتنغهام فورست مع وجود لاعب بآداء بارز يستحق 8 من 10 في التعادل",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:47.640Z"
+      "updatedAt": "2026-12-15T15:24:12.363Z"
     },
     "316370dd5d67ce446c4d": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-regis-le-bris-luke-onien-9503326",
@@ -4287,7 +4279,7 @@
       "telegramMessageId": 499,
       "titleAr": "ريجيس لي بري يعلق على هدف لوك أونين الأول في الدوري الإنجليزي الممتاز بعد تعادل سندرلاند",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:43.081Z"
+      "updatedAt": "2026-12-15T15:24:07.803Z"
     },
     "4825af404f3325395947": {
       "url": "https://rokerreport.sbnation.com/features/161942/otd-14-12-1982-sunderland-in-crisis-as-durban-offers-to-resign",
@@ -4296,7 +4288,7 @@
       "telegramMessageId": 500,
       "titleAr": "مثل هذا اليوم (14 ديسمبر 1982): سندرلاند في أزمة مع عرض ألان دوربان الاستقالة",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:43.432Z"
+      "updatedAt": "2026-12-15T15:24:08.154Z"
     },
     "496cc0143026d503e494": {
       "url": "https://rokerreport.sbnation.com/features/162237/talking-points-another-step-on-sunderlands-road-to-recovery",
@@ -4305,7 +4297,7 @@
       "telegramMessageId": 501,
       "titleAr": "نقاط للنقاش: هل هذه خطوة أخرى على طريق تعافي سندرلاند؟",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:43.783Z"
+      "updatedAt": "2026-12-15T15:24:08.505Z"
     },
     "9d51145bc7604a66aaa8": {
       "url": "https://rokerreport.sbnation.com/opinion/162241/template-2-up-2-down-honours-even-between-sunderland-and-forest",
@@ -4314,7 +4306,7 @@
       "telegramMessageId": 502,
       "titleAr": "تعادل مثير بين سندرلاند ونوتنغهام فورست في الدوري",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:44.133Z"
+      "updatedAt": "2026-12-15T15:24:08.855Z"
     },
     "a85ddffd79fd7c0773da": {
       "url": "https://rokerreport.sbnation.com/features/162395/matchday-musings-sunderland-draw-and-onien-reaches-another-landmark",
@@ -4323,7 +4315,7 @@
       "telegramMessageId": 503,
       "titleAr": "تأملات يوم المباراة: تعادل سندرلاند ولوك أونين يبلغ محطة تاريخية جديدة",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:44.484Z"
+      "updatedAt": "2026-12-15T15:24:09.206Z"
     },
     "3909c410b3af4f29bba1": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/wayne-rooney-var-sunderland-offside-nottingham-forest-9503430",
@@ -4332,7 +4324,7 @@
       "telegramMessageId": 504,
       "titleAr": "واين روني يقدم رأيه الحاسم بشأن حالة تسلل عبر تقنية الفيديو في مباراة سندرلاند ضد نوتنغهام فورست",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:42.380Z"
+      "updatedAt": "2026-12-15T15:24:07.102Z"
     },
     "21440c17d37b564be4ab": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/luke-onien-claims-sunderland-star-does-not-get-enough-credit-and-makes-feelings-clear-on-regis-le-bris-tactical-switch-9503187",
@@ -4341,7 +4333,7 @@
       "telegramMessageId": 505,
       "titleAr": "لوك أونين يؤكد أن نجم سندرلاند لا يحظى بالتقدير الكافي ويتحدث عن التحول التكتيكي للمدرب ريجيس لي بري",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:42.731Z"
+      "updatedAt": "2026-12-15T15:24:07.453Z"
     },
     "877203321822e6a289b4": {
       "url": "https://rokerreport.sbnation.com/opinion/162450/editorial-a-change-of-system-could-it-be-key-to-what-happens-next",
@@ -4350,7 +4342,7 @@
       "telegramMessageId": 506,
       "titleAr": "تغيير الرسم التكتيكي: هل يكون مفتاح النجاح في الفترة القادمة؟",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:44.834Z"
+      "updatedAt": "2026-12-15T15:24:09.557Z"
     },
     "dccad1713cd619259576": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-nottingham-forest-news-oliver-glasner-9503342",
@@ -4359,7 +4351,7 @@
       "telegramMessageId": 507,
       "titleAr": "مدرب نوتينغهام فورست أوليفر غلاسنر يصدر تقييماً صريحاً للغاية بعد التعادل مع سندرلاند",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:42.029Z"
+      "updatedAt": "2026-12-15T15:24:06.751Z"
     },
     "33db67e6207e54d445d2": {
       "url": "https://safc.com/news/2026/december/13/vote-for-your-player-of-the-match-vs-forest",
@@ -4368,7 +4360,7 @@
       "telegramMessageId": 508,
       "titleAr": "التصويت لاختيار رجل المباراة ضد نوتنغهام فورست",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:48.341Z"
+      "updatedAt": "2026-12-15T15:24:13.064Z"
     },
     "c95aa162179fcf7d6edb": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/ex-sunderland-favourite-lifts-first-major-trophy-but-suffers-cruel-injury-blow-in-cup-final-on-his-birthday-9503440",
@@ -4377,7 +4369,7 @@
       "telegramMessageId": 509,
       "titleAr": "النجم السابق لسندرلاند يتوج ببطولة كبرى ويتعرض لإصابة قوية في نهائي الكأس يوم عيد ميلاده",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:41.328Z"
+      "updatedAt": "2026-12-15T15:24:06.050Z"
     },
     "b4bc2537395ad7c9f0df": {
       "url": "https://rokerreport.sbnation.com/haway-the-podcast/162470/haway-the-podcast-monday-supplement-nick-barnes-on-sunderland-2-2-forest",
@@ -4386,7 +4378,7 @@
       "telegramMessageId": 510,
       "titleAr": "بودكاست هواي | ملحق الإثنين | نيك بارنز يناقش تعادل سندرلاند مع نوتنغهام فوريست بهدفين لمثلهما",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:40.627Z"
+      "updatedAt": "2026-12-15T15:24:05.348Z"
     },
     "38569291c50441912462": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-analysis-nottingham-forest-premier-league-9504376",
@@ -4395,7 +4387,7 @@
       "telegramMessageId": 511,
       "titleAr": "فيل سميث: تابعت تعادل سندرلاند مع نوتينغهام فورست وهذه هي استنتاجاتي الرئيسية",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:40.978Z"
+      "updatedAt": "2026-12-15T15:24:05.699Z"
     },
     "5287ea7f2fe182e24074": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/premier-league-sunderland-var-liverpool-statement-9504641",
@@ -4404,7 +4396,7 @@
       "telegramMessageId": 512,
       "titleAr": "الدوري الإنجليزي الممتاز يصدر بياناً وتوضيحاً مطولاً بعد قرار مثير للجدل لتقنية الفيديو في مباراة سندرلاند",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:40.277Z"
+      "updatedAt": "2026-12-15T15:24:04.998Z"
     },
     "77b9d4ed1ee84e703976": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/former-sunderland-star-backs-officials-nottingham-forest-controversy-9503034",
@@ -4413,7 +4405,7 @@
       "telegramMessageId": 513,
       "titleAr": "نجم سندرلاند السابق يدعم الحكام بشأن حالة الجدل التحكيمي لتقنية الفيديو أمام نوتنغهام فورست",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:39.575Z"
+      "updatedAt": "2026-12-15T15:24:04.296Z"
     },
     "5d9afcb8372075bd627a": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-newcastle-united-spitting-tyne-wear-derby-9502955",
@@ -4422,7 +4414,7 @@
       "telegramMessageId": 514,
       "titleAr": "البصق عليّ.. مهاجم سندرلاند السابق يكشف عن تجربة صادمة مع نيوكاسل يونايتد بعد عبور فجوة تاين وير",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:38.873Z"
+      "updatedAt": "2026-12-15T15:24:03.595Z"
     },
     "0fc6a8e1c7ec0124f62d": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-crystal-palace-carabao-cup-9504557",
@@ -4431,7 +4423,7 @@
       "telegramMessageId": 515,
       "titleAr": "ريجيس لي بري يعلن عن أحدث غيابات سندرلاند وتلميحات تشكيلة ربع نهائي كأس الرابطة",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:39.926Z"
+      "updatedAt": "2026-12-15T15:24:04.647Z"
     },
     "675cb3a853029a99847b": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/luke-onien-fabian-schar-newcastke-united-sunderland-9503175",
@@ -4440,7 +4432,7 @@
       "telegramMessageId": 516,
       "titleAr": "لوك أونين يكسر صمته بشأن مشادته مع فابيان شار عقب فوز سندرلاند في ديربي نيوكاسل يونايتد",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:39.225Z"
+      "updatedAt": "2026-12-15T15:24:03.946Z"
     },
     "82f79479a5ee2d6f8dc1": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderkand-moments-missed-nottingham-forest-9502946",
@@ -4449,7 +4441,7 @@
       "telegramMessageId": 517,
       "titleAr": "أبرز اللقطات الخفية في تعادل سندرلاند مع نوتنغهام فورست: التحول التكتيكي، أزمة الإصابات المزدوجة ومناوشات بروبي",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:41.679Z"
+      "updatedAt": "2026-12-15T15:24:06.400Z"
     },
     "71fb32c2e2fb94d05540": {
       "url": "https://rokerreport.sbnation.com/report-amp-player-ratings/162558/andys-player-ratings-bournemouth-u21-2-2-sunderland-u21-points-shared-but-two-goal-lead-lost",
@@ -4458,7 +4450,7 @@
       "telegramMessageId": 518,
       "titleAr": "تقييمات لاعبي سندرلاند تحت 21 عامًا: التعادل 2-2 مع بورنموث بعد تفريط في تقدم بثهداف نظيفة",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:38.522Z"
+      "updatedAt": "2026-12-15T15:24:03.245Z"
     },
     "1f2463ad54a3dddc0aec": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-stadium-of-light-kyril-louis-dreyfus-9506034",
@@ -4467,7 +4459,7 @@
       "telegramMessageId": 519,
       "titleAr": "ماليات سندرلاند: الملاك يتخذون خطوة كبرى بشأن الديون، والكشف عن حجم الرواتب ومستحقات توم بورويل",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:37.119Z"
+      "updatedAt": "2026-12-15T15:24:00.929Z"
     },
     "f893faadaf55bb0a5136": {
       "url": "https://rokerreport.sbnation.com/features/162168/otd-15-12-1979-sunderland-fight-back-to-earn-a-point-at-watford",
@@ -4476,7 +4468,7 @@
       "telegramMessageId": 520,
       "titleAr": "في ذكرى اليوم (15 ديسمبر 1979): سندرلاند يعود في النتيجة وينتزع تعادلاً ثميناً من أرض واتفورد",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:37.470Z"
+      "updatedAt": "2026-12-15T15:24:01.280Z"
     },
     "41ed010a348fc5ca2173": {
       "url": "https://rokerreport.sbnation.com/opinion/162345/wilson-isidor-sunderlands-mercurial-frontman",
@@ -4485,7 +4477,7 @@
       "telegramMessageId": 521,
       "titleAr": "ويلسون إيزيدور: المهاجم المتقلب في صفوف سندرلاند",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:37.821Z"
+      "updatedAt": "2026-12-15T15:24:01.630Z"
     },
     "2ef4acae785c72020a08": {
       "url": "https://rokerreport.sbnation.com/opinion/162472/stick-or-twist-for-sunderland-in-the-league-cup",
@@ -4494,7 +4486,7 @@
       "telegramMessageId": 522,
       "titleAr": "هل يجري سندرلاند تعديلات أم يدفع بالقوة الضاربة في كأس الرابطة؟",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:38.172Z"
+      "updatedAt": "2026-12-15T15:24:01.981Z"
     },
     "dba0ae3b99e9f3717e25": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-crystal-palace-regis-le-bris-suspension-9504456",
@@ -4503,7 +4495,7 @@
       "telegramMessageId": 523,
       "titleAr": "توضيح موقف إيقاف رباعي سندرلاند قبل مواجهتي كريستال بالاس المرتقبتين للمدرب ريجيس لي بريس",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:36.768Z"
+      "updatedAt": "2026-12-15T15:24:00.578Z"
     },
     "8483a6174b7c765f442a": {
       "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-sheffield-wednesday-david-bruce-9506060",
@@ -4512,7 +4504,16 @@
       "telegramMessageId": 524,
       "titleAr": "ديفيد بروس يجلب شخصية بارزة سابقة من سندرلاند إلى شيفيلد وينزداي مع تأكيد تعيينات كبرى",
       "backfillPending": false,
-      "updatedAt": "2026-12-15T11:21:36.419Z"
+      "updatedAt": "2026-12-15T15:24:00.227Z"
+    },
+    "121a60d122a906fdfaa5": {
+      "url": "https://rokerreport.sbnation.com/news/162501/don-hutchison-sunderland-must-rediscover-their-winning-formula",
+      "telegram": true,
+      "x": false,
+      "telegramMessageId": 525,
+      "titleAr": "دون هاتشينسون: يجب على سندرلاند استعادة وصفتهم الفائزة",
+      "backfillPending": false,
+      "updatedAt": "2026-12-15T15:24:02.895Z"
     }
   },
   "telegramBackfillAll": false,
