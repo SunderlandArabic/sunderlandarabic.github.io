@@ -652,9 +652,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b85a70f0-f890-11f1-95fd-2365cd2ca609.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T17:47:12.624Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-15T19:28:20.360Z",
-    "pendingAttemptedAt": "2026-12-15T18:58:20.360Z",
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-15T21:17:16.989Z",
+    "pendingAttemptedAt": "2026-12-15T20:17:16.989Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -664,10 +664,10 @@
     "publishedAt": "2026-12-15T18:00:10.000Z",
     "summary": "Former Sunderland star Gary Bennett has given his verdict on the Black Cats draw with Premier League rivals Nottingham Forest.",
     "firstSeenAt": "2026-12-15T18:56:29.509Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-15T19:11:57.938Z",
-    "pendingAttemptedAt": "2026-12-15T18:56:57.938Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2434/2727"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-15T20:46:06.027Z",
+    "pendingAttemptedAt": "2026-12-15T20:16:06.027Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -678,21 +678,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8beefe60-f894-11f1-b5f9-d55a2dc1defd.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T18:56:29.509Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-15T19:12:36.530Z",
-    "pendingAttemptedAt": "2026-12-15T18:57:36.530Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Newcastle United and Juventus linked with shock move for Sunderland star",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/newcastle-united-juventus-linked-shock-move-sunderland-star-9508706",
-    "publishedAt": "2026-12-15T17:49:57.000Z",
-    "summary": "The latest news from Sunderland as the Black Cats prepare for their Carabao Cup quarter-final tie with Crystal Palace.",
-    "firstSeenAt": "2026-12-15T18:56:29.509Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-15T19:13:04.865Z",
-    "pendingAttemptedAt": "2026-12-15T18:58:04.865Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-15T20:46:44.052Z",
+    "pendingAttemptedAt": "2026-12-15T20:16:44.052Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 838/10920"
   }
 ]
