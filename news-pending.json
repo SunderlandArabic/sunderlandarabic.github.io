@@ -499,10 +499,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/42ab6f00-f866-11f1-8e97-135121e40b7c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T09:42:59.956Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-15T11:51:01.979Z",
-    "pendingAttemptedAt": "2026-12-15T11:21:01.979Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 823/10920"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-15T14:18:15.840Z",
+    "pendingAttemptedAt": "2026-12-15T13:18:15.840Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 800/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -511,10 +511,10 @@
     "publishedAt": "2026-12-15T09:00:55.000Z",
     "summary": "Sunderland are awaiting the results of scans on Wilson Isidor and Chemsdine Talbi, with one injury reportedly causing greater concern on Wearside",
     "firstSeenAt": "2026-12-15T09:42:59.956Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-15T09:58:51.481Z",
-    "pendingAttemptedAt": "2026-12-15T09:43:51.481Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-15T13:49:03.245Z",
+    "pendingAttemptedAt": "2026-12-15T13:19:03.245Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1998/2929"
   },
   {
     "source": "SAFC Official",
@@ -525,10 +525,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/4af607b0-f861-11f1-91d4-db3b97ab271f.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T09:42:59.956Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-15T09:59:35.957Z",
-    "pendingAttemptedAt": "2026-12-15T09:44:35.957Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-15T13:49:33.904Z",
+    "pendingAttemptedAt": "2026-12-15T13:19:33.904Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1054/10920"
   },
   {
     "source": "SAFC Official",
@@ -565,10 +565,10 @@
     "publishedAt": "2026-12-15T11:00:50.000Z",
     "summary": "Sunderland are one victory away from reaching the Carabao Cup semi-finals – but how much could their cup run be worth financially?",
     "firstSeenAt": "2026-12-15T11:19:25.310Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-15T11:35:33.316Z",
-    "pendingAttemptedAt": "2026-12-15T11:20:33.316Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2482/2865"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-15T13:47:17.637Z",
+    "pendingAttemptedAt": "2026-12-15T13:17:17.637Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -633,7 +633,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/40f44790-b7d6-11ef-b3fb-fd2b7aee5da0.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T12:52:32.748Z",
-    "pendingAttempts": 0,
-    "nextAttemptAt": ""
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-15T13:32:38.048Z",
+    "pendingAttemptedAt": "2026-12-15T13:17:38.047Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
