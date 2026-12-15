@@ -1,6 +1,6 @@
 {
   "season": "2026/2027",
-  "cutoff": "2026-12-14",
+  "cutoff": "2026-12-15",
   "cutoffLabel": "من بداية الموسم حتى الآن",
   "source": "11v11 match record, FBref all competitions, FlashSport match-sheet stats",
   "sources": {
@@ -264,5 +264,5 @@
       ]
     ]
   },
-  "updatedAt": "2026-12-14T23:43:56.260Z"
+  "updatedAt": "2026-12-15T00:53:20.671Z"
 }
