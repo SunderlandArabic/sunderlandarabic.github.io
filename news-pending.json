@@ -570,10 +570,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/39a49090-f87e-11f1-95d9-c3ddbeaef4e4.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T12:52:32.748Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-15T18:22:16.259Z",
-    "pendingAttemptedAt": "2026-12-15T16:22:16.259Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1185/10920"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-16T02:47:46.370Z",
+    "pendingAttemptedAt": "2026-12-15T22:47:46.370Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1063/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -582,10 +582,10 @@
     "publishedAt": "2026-12-15T12:00:35.000Z",
     "summary": "Sunderland have confirmed that highly-rated academy youngster Alex Lienard has signed his first professional contract with the club",
     "firstSeenAt": "2026-12-15T12:52:32.748Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-15T18:23:10.011Z",
-    "pendingAttemptedAt": "2026-12-15T16:23:10.011Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-16T02:48:25.163Z",
+    "pendingAttemptedAt": "2026-12-15T22:48:25.163Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1559/2606"
   },
   {
     "source": "SAFC Official",
@@ -596,10 +596,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/46137ca0-f7cb-11f1-b754-bdb203d354d9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T12:52:32.748Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-15T18:23:59.266Z",
-    "pendingAttemptedAt": "2026-12-15T16:23:59.266Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-16T02:48:44.710Z",
+    "pendingAttemptedAt": "2026-12-15T22:48:44.710Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 654/10920"
   },
   {
     "source": "SAFC Official",
@@ -664,10 +664,10 @@
     "publishedAt": "2026-12-15T18:00:10.000Z",
     "summary": "Former Sunderland star Gary Bennett has given his verdict on the Black Cats draw with Premier League rivals Nottingham Forest.",
     "firstSeenAt": "2026-12-15T18:56:29.509Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-15T22:26:02.336Z",
-    "pendingAttemptedAt": "2026-12-15T21:26:02.336Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-16T00:46:31.571Z",
+    "pendingAttemptedAt": "2026-12-15T22:46:31.571Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1977/2730"
   },
   {
     "source": "SAFC Official",
@@ -678,9 +678,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8beefe60-f894-11f1-b5f9-d55a2dc1defd.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T18:56:29.509Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-15T22:26:34.727Z",
-    "pendingAttemptedAt": "2026-12-15T21:26:34.727Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 696/10920"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-16T00:47:04.987Z",
+    "pendingAttemptedAt": "2026-12-15T22:47:04.987Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 727/10920"
   }
 ]
