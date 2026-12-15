@@ -638,10 +638,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b54c5ac0-f7d9-11f1-b4f2-437d3bb9bf9c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T15:14:36.612Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-15T18:47:27.100Z",
-    "pendingAttemptedAt": "2026-12-15T17:47:27.100Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/15/is-extra-time-in-place-for-the-carabao-cup-quarter-finals-"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-15T23:27:32.234Z",
+    "pendingAttemptedAt": "2026-12-15T21:27:32.234Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 761/10920"
   },
   {
     "source": "SAFC Official",
@@ -652,10 +652,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b85a70f0-f890-11f1-95fd-2365cd2ca609.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T17:47:12.624Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-15T21:17:16.989Z",
-    "pendingAttemptedAt": "2026-12-15T20:17:16.989Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-15T23:27:02.630Z",
+    "pendingAttemptedAt": "2026-12-15T21:27:02.630Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 836/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -664,9 +664,9 @@
     "publishedAt": "2026-12-15T18:00:10.000Z",
     "summary": "Former Sunderland star Gary Bennett has given his verdict on the Black Cats draw with Premier League rivals Nottingham Forest.",
     "firstSeenAt": "2026-12-15T18:56:29.509Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-15T20:46:06.027Z",
-    "pendingAttemptedAt": "2026-12-15T20:16:06.027Z",
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-15T22:26:02.336Z",
+    "pendingAttemptedAt": "2026-12-15T21:26:02.336Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -678,9 +678,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8beefe60-f894-11f1-b5f9-d55a2dc1defd.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T18:56:29.509Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-15T20:46:44.052Z",
-    "pendingAttemptedAt": "2026-12-15T20:16:44.052Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 838/10920"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-15T22:26:34.727Z",
+    "pendingAttemptedAt": "2026-12-15T21:26:34.727Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 696/10920"
   }
 ]
