@@ -463,9 +463,9 @@
     "publishedAt": "2026-12-15T07:00:28.000Z",
     "summary": "Luke O’Nien has lifted the lid on the work being undertaken by Sunderland set-piece coach Thor Herdal at the Academy of Light",
     "firstSeenAt": "2026-12-15T07:44:53.195Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-15T08:00:27.047Z",
-    "pendingAttemptedAt": "2026-12-15T07:45:27.047Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-15T10:15:24.745Z",
+    "pendingAttemptedAt": "2026-12-15T09:45:24.745Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -489,5 +489,45 @@
     "firstSeenAt": "2026-12-15T07:44:53.195Z",
     "pendingAttempts": 0,
     "nextAttemptAt": ""
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Preview | SAFC Women host Everton in Subway Players Cup",
+    "url": "https://safc.com/news/2026/december/15/preview---safc-women-host-everton-in-subway-players-cup",
+    "publishedAt": "2026-12-15T09:08:18.000Z",
+    "summary": "",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/42ab6f00-f866-11f1-8e97-135121e40b7c.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-15T09:42:59.956Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-15T09:58:27.019Z",
+    "pendingAttemptedAt": "2026-12-15T09:43:27.019Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 903/10920"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Dan Ballard return timeframe revealed as Sunderland handed fresh Wilson Isidor, Granit Xhaka and Romaine Mundle injury updates",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/dan-ballard-granit-xhaka-sunderland-injuryh-updates-9506260",
+    "publishedAt": "2026-12-15T09:00:55.000Z",
+    "summary": "Sunderland are awaiting the results of scans on Wilson Isidor and Chemsdine Talbi, with one injury reportedly causing greater concern on Wearside",
+    "firstSeenAt": "2026-12-15T09:42:59.956Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-15T09:58:51.481Z",
+    "pendingAttemptedAt": "2026-12-15T09:43:51.481Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Under-21s held by Bournemouth",
+    "url": "https://safc.com/news/2026/december/15/under-21s-held-by-bournemouth",
+    "publishedAt": "2026-12-15T08:27:34.000Z",
+    "summary": "Sunderland Under-21 shared the spoils with Bournemouth Under-21 after a 2-2 draw at Wimborne Town in the Premier League 2.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/4af607b0-f861-11f1-91d4-db3b97ab271f.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-15T09:42:59.956Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-15T09:59:35.957Z",
+    "pendingAttemptedAt": "2026-12-15T09:44:35.957Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
