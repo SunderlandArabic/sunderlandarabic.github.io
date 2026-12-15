@@ -530,10 +530,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/e9c9ca90-a080-11f1-8454-c307f22cede6.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T11:19:25.310Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-15T15:51:04.295Z",
-    "pendingAttemptedAt": "2026-12-15T14:51:04.295Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-16T01:57:45.743Z",
+    "pendingAttemptedAt": "2026-12-15T23:57:45.743Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2967/10920"
   },
   {
     "source": "SAFC Official",
@@ -610,10 +610,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/167c0f80-f874-11f1-be6d-f79334b3108b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T12:52:32.748Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-15T19:47:28.055Z",
-    "pendingAttemptedAt": "2026-12-15T17:47:28.055Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/15/le-bris--team-news-update-and-previews-carabao-cup-quarter-final"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-16T03:57:19.716Z",
+    "pendingAttemptedAt": "2026-12-15T23:57:19.716Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 590/10920"
   },
   {
     "source": "SAFC Official",
@@ -638,10 +638,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b54c5ac0-f7d9-11f1-b4f2-437d3bb9bf9c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T15:14:36.612Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-15T23:27:32.234Z",
-    "pendingAttemptedAt": "2026-12-15T21:27:32.234Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 761/10920"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-16T03:57:06.265Z",
+    "pendingAttemptedAt": "2026-12-15T23:57:06.265Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 802/10644"
   },
   {
     "source": "SAFC Official",
@@ -652,10 +652,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b85a70f0-f890-11f1-95fd-2365cd2ca609.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T17:47:12.624Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-15T23:27:02.630Z",
-    "pendingAttemptedAt": "2026-12-15T21:27:02.630Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 836/10920"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-16T03:56:43.843Z",
+    "pendingAttemptedAt": "2026-12-15T23:56:43.843Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "Sunderland Echo",
