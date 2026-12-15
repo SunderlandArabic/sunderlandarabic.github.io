@@ -644,18 +644,6 @@
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/15/is-extra-time-in-place-for-the-carabao-cup-quarter-finals-"
   },
   {
-    "source": "Sunderland Echo",
-    "title": "Crystal Palace vs Sunderland: TV channel, streaming, kick-off time, tickets and everything you need to know",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/crystal-palace-sunderland-tv-channel-streaming-tickets-9503928",
-    "publishedAt": "2026-12-15T16:00:14.000Z",
-    "summary": "Everything Sunderland supporters need to know ahead of Wednesday’s Carabao Cup quarter-final against Crystal Palace at Selhurst Park",
-    "firstSeenAt": "2026-12-15T16:20:11.881Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-15T18:17:26.144Z",
-    "pendingAttemptedAt": "2026-12-15T17:47:26.144Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/crystal-palace-sunderland-tv-channel-streaming-tickets-9503928"
-  },
-  {
     "source": "SAFC Official",
     "title": "SAFC Women launch part WSL2 season ticket for 2027",
     "url": "https://safc.com/news/2026/december/15/safc-women-launch-part-wsl2-season-ticket-for-2027",
@@ -664,9 +652,47 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b85a70f0-f890-11f1-95fd-2365cd2ca609.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T17:47:12.624Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-15T19:28:20.360Z",
+    "pendingAttemptedAt": "2026-12-15T18:58:20.360Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Sunderland legend explains why Black Cats are ‘disappointed’ with Nottingham Forest draw",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-legend-disappointed-nottingham-forest-draw-9507079",
+    "publishedAt": "2026-12-15T18:00:10.000Z",
+    "summary": "Former Sunderland star Gary Bennett has given his verdict on the Black Cats draw with Premier League rivals Nottingham Forest.",
+    "firstSeenAt": "2026-12-15T18:56:29.509Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-15T18:02:25.198Z",
-    "pendingAttemptedAt": "2026-12-15T17:47:25.198Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/15/safc-women-launch-part-wsl2-season-ticket-for-2027"
+    "nextAttemptAt": "2026-12-15T19:11:57.938Z",
+    "pendingAttemptedAt": "2026-12-15T18:56:57.938Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2434/2727"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Team News: Carabao Cup quarter-final",
+    "url": "https://safc.com/news/2026/december/15/team-news--carabao-cup-quarter-final",
+    "publishedAt": "2026-12-15T18:00:00.000Z",
+    "summary": "Sunderland will be without a number of their key players for the Carabao Cup quarter-final tie against Crystal Palace at Selhurst Park.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/8beefe60-f894-11f1-b5f9-d55a2dc1defd.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-15T18:56:29.509Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-15T19:12:36.530Z",
+    "pendingAttemptedAt": "2026-12-15T18:57:36.530Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Newcastle United and Juventus linked with shock move for Sunderland star",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/newcastle-united-juventus-linked-shock-move-sunderland-star-9508706",
+    "publishedAt": "2026-12-15T17:49:57.000Z",
+    "summary": "The latest news from Sunderland as the Black Cats prepare for their Carabao Cup quarter-final tie with Crystal Palace.",
+    "firstSeenAt": "2026-12-15T18:56:29.509Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-15T19:13:04.865Z",
+    "pendingAttemptedAt": "2026-12-15T18:58:04.865Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
