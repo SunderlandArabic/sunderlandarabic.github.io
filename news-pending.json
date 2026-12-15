@@ -539,10 +539,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/e9c9ca90-a080-11f1-8454-c307f22cede6.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T11:19:25.310Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-15T11:34:44.727Z",
-    "pendingAttemptedAt": "2026-12-15T11:19:44.727Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-15T13:24:52.363Z",
+    "pendingAttemptedAt": "2026-12-15T12:54:52.363Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 864/10920"
   },
   {
     "source": "SAFC Official",
@@ -569,5 +569,71 @@
     "nextAttemptAt": "2026-12-15T11:35:33.316Z",
     "pendingAttemptedAt": "2026-12-15T11:20:33.316Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2482/2865"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Preview: Lads look to reach Carabao Cup semi-finals",
+    "url": "https://safc.com/news/2026/december/15/preview--lads-look-to-reach-carabao-cup-semi-finals",
+    "publishedAt": "2026-12-15T12:01:18.000Z",
+    "summary": "Sunderland travel to London to take on Crystal Palace in the Carabao Cup quarter-finals on Wednesday 16 December, kick-off 7:30pm GMT.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/39a49090-f87e-11f1-95d9-c3ddbeaef4e4.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-15T12:52:32.748Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-15T13:07:53.447Z",
+    "pendingAttemptedAt": "2026-12-15T12:52:53.447Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 949/10920"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Sunderland chief explains decision to hand highly-rated youth international defender new three-year contract",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-chief-explains-decision-to-hand-highly-rated-youth-international-defender-new-three-year-contract-9506057",
+    "publishedAt": "2026-12-15T12:00:35.000Z",
+    "summary": "Sunderland have confirmed that highly-rated academy youngster Alex Lienard has signed his first professional contract with the club",
+    "firstSeenAt": "2026-12-15T12:52:32.748Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-15T13:08:23.231Z",
+    "pendingAttemptedAt": "2026-12-15T12:53:23.231Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1443/2656"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Our Carabao Cup story so far",
+    "url": "https://safc.com/news/2026/december/15/our-carabao-cup-story-so-far",
+    "publishedAt": "2026-12-15T12:00:00.000Z",
+    "summary": "Ahead of our Carabao Cup quarter-final tie against Crystal Palace, let's take a look at how we made it to this stage of the competition.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/46137ca0-f7cb-11f1-b754-bdb203d354d9.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-15T12:52:32.748Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-15T13:08:58.417Z",
+    "pendingAttemptedAt": "2026-12-15T12:53:58.417Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Le Bris gives Injury Update and Carabao Cup Quarter-Final Preview",
+    "url": "https://safc.com/news/2026/december/15/le-bris--team-news-update-and-previews-carabao-cup-quarter-final",
+    "publishedAt": "2026-12-15T11:35:00.000Z",
+    "summary": "Régis Le Bris has admitted that Sunderland will still be missing a number of players for this week's Carabao Cup quarter-final against Crystal Palace.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/167c0f80-f874-11f1-be6d-f79334b3108b.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-15T12:52:32.748Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-15T13:09:20.107Z",
+    "pendingAttemptedAt": "2026-12-15T12:54:20.107Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 784/10920"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Festive opening hours and delivery times confirmed",
+    "url": "https://safc.com/news/2026/december/15/festive-hours-for-winter-2026",
+    "publishedAt": "2026-12-15T10:43:00.000Z",
+    "summary": "Festive hours are now confirmed for winter 2026 and supporters can now plan their visit to our stadium store or ticket office and make sure their last-minute orders arrive in time.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/40f44790-b7d6-11ef-b3fb-fd2b7aee5da0.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-15T12:52:32.748Z",
+    "pendingAttempts": 0,
+    "nextAttemptAt": ""
   }
 ]
