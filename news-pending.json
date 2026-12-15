@@ -499,10 +499,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/42ab6f00-f866-11f1-8e97-135121e40b7c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T09:42:59.956Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-15T14:18:15.840Z",
-    "pendingAttemptedAt": "2026-12-15T13:18:15.840Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 800/10920"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-15T17:18:01.630Z",
+    "pendingAttemptedAt": "2026-12-15T15:18:01.630Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 894/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -553,10 +553,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/7e953730-d697-11f1-937a-038937195b54.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T11:19:25.310Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-15T13:42:45.818Z",
-    "pendingAttemptedAt": "2026-12-15T13:12:45.818Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 779/10920"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-15T16:15:29.822Z",
+    "pendingAttemptedAt": "2026-12-15T15:15:29.822Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "Sunderland Echo",
@@ -565,9 +565,9 @@
     "publishedAt": "2026-12-15T11:00:50.000Z",
     "summary": "Sunderland are one victory away from reaching the Carabao Cup semi-finals – but how much could their cup run be worth financially?",
     "firstSeenAt": "2026-12-15T11:19:25.310Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-15T13:47:17.637Z",
-    "pendingAttemptedAt": "2026-12-15T13:17:17.637Z",
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-15T16:16:11.775Z",
+    "pendingAttemptedAt": "2026-12-15T15:16:11.775Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -633,9 +633,23 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/40f44790-b7d6-11ef-b3fb-fd2b7aee5da0.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T12:52:32.748Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-15T15:47:03.169Z",
+    "pendingAttemptedAt": "2026-12-15T15:17:03.169Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Is extra-time and VAR in place for the Carabao Cup quarter-finals?",
+    "url": "https://safc.com/news/2026/december/15/is-extra-time-in-place-for-the-carabao-cup-quarter-finals-",
+    "publishedAt": "2026-12-15T15:00:00.000Z",
+    "summary": "Sunderland take on Crystal Palace on Wednesday evening in the Carabao Cup quarter-finals, with the tie to be decided on the night without a replay.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/b54c5ac0-f7d9-11f1-b4f2-437d3bb9bf9c.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-15T15:14:36.612Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-15T13:32:38.048Z",
-    "pendingAttemptedAt": "2026-12-15T13:17:38.047Z",
+    "nextAttemptAt": "2026-12-15T15:30:11.078Z",
+    "pendingAttemptedAt": "2026-12-15T15:15:11.078Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
