@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T19:33:27.776Z",
+  "updatedAt": "2026-12-15T01:48:16.017Z",
   "competition": "Premier League",
   "season": "2026-08-21",
   "table": [
@@ -75,6 +75,20 @@
     },
     {
       "pos": 6,
+      "team": "Hull City AFC",
+      "crest": "https://crests.football-data.org/322.png",
+      "played": 15,
+      "won": 6,
+      "draw": 6,
+      "lost": 3,
+      "goalsFor": 21,
+      "goalsAgainst": 14,
+      "gd": 7,
+      "pts": 24,
+      "sunderland": false
+    },
+    {
+      "pos": 7,
       "team": "Leeds United FC",
       "crest": "https://crests.football-data.org/341.png",
       "played": 15,
@@ -88,7 +102,7 @@
       "sunderland": false
     },
     {
-      "pos": 7,
+      "pos": 8,
       "team": "Chelsea FC",
       "crest": "https://crests.football-data.org/61.png",
       "played": 15,
@@ -102,7 +116,7 @@
       "sunderland": false
     },
     {
-      "pos": 8,
+      "pos": 9,
       "team": "Aston Villa FC",
       "crest": "https://crests.football-data.org/58.png",
       "played": 15,
@@ -116,7 +130,7 @@
       "sunderland": false
     },
     {
-      "pos": 9,
+      "pos": 10,
       "team": "Newcastle United FC",
       "crest": "https://crests.football-data.org/67.png",
       "played": 15,
@@ -130,7 +144,7 @@
       "sunderland": false
     },
     {
-      "pos": 10,
+      "pos": 11,
       "team": "AFC Bournemouth",
       "crest": "https://crests.football-data.org/bournemouth.png",
       "played": 15,
@@ -144,30 +158,16 @@
       "sunderland": false
     },
     {
-      "pos": 11,
-      "team": "Hull City AFC",
-      "crest": "https://crests.football-data.org/322.png",
-      "played": 14,
-      "won": 5,
-      "draw": 6,
-      "lost": 3,
-      "goalsFor": 19,
-      "goalsAgainst": 14,
-      "gd": 5,
-      "pts": 21,
-      "sunderland": false
-    },
-    {
       "pos": 12,
       "team": "Tottenham Hotspur FC",
       "crest": "https://crests.football-data.org/73.png",
-      "played": 14,
+      "played": 15,
       "won": 5,
       "draw": 5,
-      "lost": 4,
+      "lost": 5,
       "goalsFor": 16,
-      "goalsAgainst": 13,
-      "gd": 3,
+      "goalsAgainst": 15,
+      "gd": 1,
       "pts": 20,
       "sunderland": false
     },
