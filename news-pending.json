@@ -539,10 +539,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/e9c9ca90-a080-11f1-8454-c307f22cede6.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T11:19:25.310Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-15T13:24:52.363Z",
-    "pendingAttemptedAt": "2026-12-15T12:54:52.363Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 864/10920"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-15T15:51:04.295Z",
+    "pendingAttemptedAt": "2026-12-15T14:51:04.295Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -579,10 +579,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/39a49090-f87e-11f1-95d9-c3ddbeaef4e4.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T12:52:32.748Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-15T13:40:33.637Z",
-    "pendingAttemptedAt": "2026-12-15T13:10:33.637Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 862/10920"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-15T15:49:02.859Z",
+    "pendingAttemptedAt": "2026-12-15T14:49:02.859Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "Sunderland Echo",
@@ -591,9 +591,9 @@
     "publishedAt": "2026-12-15T12:00:35.000Z",
     "summary": "Sunderland have confirmed that highly-rated academy youngster Alex Lienard has signed his first professional contract with the club",
     "firstSeenAt": "2026-12-15T12:52:32.748Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-15T13:41:08.771Z",
-    "pendingAttemptedAt": "2026-12-15T13:11:08.771Z",
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-15T15:49:43.414Z",
+    "pendingAttemptedAt": "2026-12-15T14:49:43.414Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -605,10 +605,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/46137ca0-f7cb-11f1-b754-bdb203d354d9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T12:52:32.748Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-15T13:41:35.648Z",
-    "pendingAttemptedAt": "2026-12-15T13:11:35.648Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 653/10920"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-15T15:50:21.289Z",
+    "pendingAttemptedAt": "2026-12-15T14:50:21.289Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -619,10 +619,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/167c0f80-f874-11f1-be6d-f79334b3108b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T12:52:32.748Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-15T13:41:59.325Z",
-    "pendingAttemptedAt": "2026-12-15T13:11:59.325Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 767/10920"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-15T15:50:50.323Z",
+    "pendingAttemptedAt": "2026-12-15T14:50:50.323Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
