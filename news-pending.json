@@ -610,10 +610,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/167c0f80-f874-11f1-be6d-f79334b3108b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T12:52:32.748Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-15T15:50:50.323Z",
-    "pendingAttemptedAt": "2026-12-15T14:50:50.323Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-15T19:47:28.055Z",
+    "pendingAttemptedAt": "2026-12-15T17:47:28.055Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/15/le-bris--team-news-update-and-previews-carabao-cup-quarter-final"
   },
   {
     "source": "SAFC Official",
@@ -638,10 +638,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b54c5ac0-f7d9-11f1-b4f2-437d3bb9bf9c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T15:14:36.612Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-15T16:51:29.792Z",
-    "pendingAttemptedAt": "2026-12-15T16:21:29.792Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 489/10920"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-15T18:47:27.100Z",
+    "pendingAttemptedAt": "2026-12-15T17:47:27.100Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/15/is-extra-time-in-place-for-the-carabao-cup-quarter-finals-"
   },
   {
     "source": "Sunderland Echo",
@@ -650,9 +650,23 @@
     "publishedAt": "2026-12-15T16:00:14.000Z",
     "summary": "Everything Sunderland supporters need to know ahead of Wednesday’s Carabao Cup quarter-final against Crystal Palace at Selhurst Park",
     "firstSeenAt": "2026-12-15T16:20:11.881Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-15T18:17:26.144Z",
+    "pendingAttemptedAt": "2026-12-15T17:47:26.144Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/crystal-palace-sunderland-tv-channel-streaming-tickets-9503928"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "SAFC Women launch part WSL2 season ticket for 2027",
+    "url": "https://safc.com/news/2026/december/15/safc-women-launch-part-wsl2-season-ticket-for-2027",
+    "publishedAt": "2026-12-15T16:43:48.000Z",
+    "summary": "",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/b85a70f0-f890-11f1-95fd-2365cd2ca609.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-15T17:47:12.624Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-15T16:35:46.972Z",
-    "pendingAttemptedAt": "2026-12-15T16:20:46.972Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "nextAttemptAt": "2026-12-15T18:02:25.198Z",
+    "pendingAttemptedAt": "2026-12-15T17:47:25.198Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/15/safc-women-launch-part-wsl2-season-ticket-for-2027"
   }
 ]
