@@ -499,10 +499,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/42ab6f00-f866-11f1-8e97-135121e40b7c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T09:42:59.956Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-15T09:58:27.019Z",
-    "pendingAttemptedAt": "2026-12-15T09:43:27.019Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 903/10920"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-15T11:51:01.979Z",
+    "pendingAttemptedAt": "2026-12-15T11:21:01.979Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 823/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -529,5 +529,45 @@
     "nextAttemptAt": "2026-12-15T09:59:35.957Z",
     "pendingAttemptedAt": "2026-12-15T09:44:35.957Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Ticket Information: PFC Levski Sofia",
+    "url": "https://safc.com/news/2026/december/15/levski-sofia--tickets-on-sale-15-december",
+    "publishedAt": "2026-12-15T11:15:00.000Z",
+    "summary": "Find out how to secure your tickets for Sunderland AFC v PFC Levski Sofia in the UEFA Europa League on 28 January, including on-sale dates, prices and eligibility.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/e9c9ca90-a080-11f1-8454-c307f22cede6.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-15T11:19:25.310Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-15T11:34:44.727Z",
+    "pendingAttemptedAt": "2026-12-15T11:19:44.727Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Ticket Information: Coventry City",
+    "url": "https://safc.com/news/2026/december/15/ticket-information--coventry-city",
+    "publishedAt": "2026-12-15T11:05:00.000Z",
+    "summary": "Find out how to secure your tickets for Sunderland AFC v Coventry City at the Stadium of Light on Sunday 24 January, including ticket sales and eligibility.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/7e953730-d697-11f1-937a-038937195b54.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-15T11:19:25.310Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-15T11:34:58.803Z",
+    "pendingAttemptedAt": "2026-12-15T11:19:58.803Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1110/10920"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "How much prize money Sunderland could earn from Carabao Cup run as Wembley opportunity emerges",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-carabao-cup-wembley-9503891",
+    "publishedAt": "2026-12-15T11:00:50.000Z",
+    "summary": "Sunderland are one victory away from reaching the Carabao Cup semi-finals – but how much could their cup run be worth financially?",
+    "firstSeenAt": "2026-12-15T11:19:25.310Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-15T11:35:33.316Z",
+    "pendingAttemptedAt": "2026-12-15T11:20:33.316Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2482/2865"
   }
 ]
