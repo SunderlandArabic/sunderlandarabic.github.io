@@ -465,10 +465,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/42ab6f00-f866-11f1-8e97-135121e40b7c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T09:42:59.956Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-16T10:25:56.150Z",
-    "pendingAttemptedAt": "2026-12-16T06:25:56.150Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 863/10920"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-16T16:47:27.219Z",
+    "pendingAttemptedAt": "2026-12-16T12:47:27.219Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 742/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -607,18 +607,6 @@
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 995/10920"
   },
   {
-    "source": "Sunderland Echo",
-    "title": "The Crystal Palace and Sunderland team and injury news with six out and five doubts",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-newcastle-united-team-news-injury-news-9508871",
-    "publishedAt": "2026-12-16T09:00:29.000Z",
-    "summary": "Sunderland are back in action on Wednesday night as they face Crystal Palace in the Carabao Cup",
-    "firstSeenAt": "2026-12-16T09:24:43.112Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-16T12:20:45.455Z",
-    "pendingAttemptedAt": "2026-12-16T11:20:45.455Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
-  },
-  {
     "source": "SAFC Official",
     "title": "Where to go for live coverage and highlights of Crystal Palace vs Sunderland",
     "url": "https://safc.com/news/2026/december/16/where-to-go-for-live-coverage-and-highlights-of-crystal-palace-vs-sunderland",
@@ -627,10 +615,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d78531e0-d216-11f1-b2a1-e19e6534c120.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T09:24:43.112Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-16T12:21:13.922Z",
-    "pendingAttemptedAt": "2026-12-16T11:21:13.922Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 690/10920"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-16T14:46:57.099Z",
+    "pendingAttemptedAt": "2026-12-16T12:46:57.099Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "Sunderland Echo",
@@ -642,6 +630,30 @@
     "pendingAttempts": 3,
     "nextAttemptAt": "2026-12-16T13:00:59.980Z",
     "pendingAttemptedAt": "2026-12-16T12:00:59.980Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Club could be open to January sale for Sunderland summer transfer target - reports",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-transfer-news-geny-catamo-9510085",
+    "publishedAt": "2026-12-16T12:30:06.000Z",
+    "summary": "Sunderland have been linked with a swoop for Sporting CP winger Geny Catamo this year",
+    "firstSeenAt": "2026-12-16T12:45:04.716Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-16T13:00:36.760Z",
+    "pendingAttemptedAt": "2026-12-16T12:45:36.760Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1542/1993"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Luke O’Nien sends clear message amid Sunderland injury crisis and singles out two players after Nottingham Forest draw",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/luke-onien-sends-clear-message-amid-sunderland-injury-crisis-and-singles-out-two-players-after-nottingham-forest-draw-9503186",
+    "publishedAt": "2026-12-16T12:00:38.000Z",
+    "summary": "Luke O’Nien has praised two Sunderland youngsters and outlined his expectations of players afforded opportunities amid the club’s injury problems",
+    "firstSeenAt": "2026-12-16T12:45:04.716Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-16T13:01:05.912Z",
+    "pendingAttemptedAt": "2026-12-16T12:46:05.912Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
