@@ -573,10 +573,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b54c5ac0-f7d9-11f1-b4f2-437d3bb9bf9c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T15:14:36.612Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-16T08:12:55.300Z",
-    "pendingAttemptedAt": "2026-12-16T04:12:55.300Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/15/is-extra-time-in-place-for-the-carabao-cup-quarter-finals-"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-16T14:24:05.807Z",
+    "pendingAttemptedAt": "2026-12-16T10:24:05.807Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -601,10 +601,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8beefe60-f894-11f1-b5f9-d55a2dc1defd.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T18:56:29.509Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-16T09:38:06.926Z",
-    "pendingAttemptedAt": "2026-12-16T05:38:06.926Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 685/10920"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-16T14:23:30.818Z",
+    "pendingAttemptedAt": "2026-12-16T10:23:30.818Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 995/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -625,10 +625,10 @@
     "publishedAt": "2026-12-16T09:00:29.000Z",
     "summary": "Sunderland are back in action on Wednesday night as they face Crystal Palace in the Carabao Cup",
     "firstSeenAt": "2026-12-16T09:24:43.112Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-16T09:39:58.721Z",
-    "pendingAttemptedAt": "2026-12-16T09:24:58.721Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1521/2061"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-16T10:52:37.029Z",
+    "pendingAttemptedAt": "2026-12-16T10:22:37.029Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -639,9 +639,21 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d78531e0-d216-11f1-b2a1-e19e6534c120.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T09:24:43.112Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-16T10:53:00.988Z",
+    "pendingAttemptedAt": "2026-12-16T10:23:00.988Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Six changes: Régis Le Bris’s Sunderland XI and bench to face Crystal Palace predicted",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-crystal-palace-carabao-cup-9508879",
+    "publishedAt": "2026-12-16T10:00:49.000Z",
+    "summary": "Sunderland are back in action at Selhurst Park on Wednesday night",
+    "firstSeenAt": "2026-12-16T10:21:39.263Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-16T09:40:13.072Z",
-    "pendingAttemptedAt": "2026-12-16T09:25:13.072Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 749/10920"
+    "nextAttemptAt": "2026-12-16T10:36:56.054Z",
+    "pendingAttemptedAt": "2026-12-16T10:21:56.054Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1454/2131"
   }
 ]
