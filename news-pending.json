@@ -353,10 +353,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/e9d4e1e0-f716-11f1-8a3c-2140b92d3df4.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-13T17:42:48.658Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-16T08:56:40.887Z",
-    "pendingAttemptedAt": "2026-12-16T04:56:40.887Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 978/10920"
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-17T01:35:12.011Z",
+    "pendingAttemptedAt": "2026-12-16T21:35:12.011Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 704/10920"
   },
   {
     "source": "SAFC Official",
@@ -381,10 +381,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/c69fc950-f79e-11f1-9279-2f91c59801ff.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T10:03:56.036Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-16T08:56:23.039Z",
-    "pendingAttemptedAt": "2026-12-16T04:56:23.039Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 732/10920"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-17T01:34:42.135Z",
+    "pendingAttemptedAt": "2026-12-16T21:34:42.135Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 682/10920"
   },
   {
     "source": "SAFC Official",
@@ -395,10 +395,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/caaa3bc0-f7a3-11f1-94ce-45c0fae01174.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T11:39:08.746Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-16T08:55:49.514Z",
-    "pendingAttemptedAt": "2026-12-16T04:55:49.514Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 814/10920"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-17T01:34:06.841Z",
+    "pendingAttemptedAt": "2026-12-16T21:34:06.841Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 844/10920"
   },
   {
     "source": "SAFC Official",
@@ -545,10 +545,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/46137ca0-f7cb-11f1-b754-bdb203d354d9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T12:52:32.748Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-16T21:14:48.254Z",
-    "pendingAttemptedAt": "2026-12-16T17:14:48.254Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-17T01:33:50.076Z",
+    "pendingAttemptedAt": "2026-12-16T21:33:50.076Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 968/10920"
   },
   {
     "source": "SAFC Official",
@@ -671,5 +671,17 @@
     "nextAttemptAt": "2026-12-16T22:55:27.048Z",
     "pendingAttemptedAt": "2026-12-16T20:55:27.048Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Sunderland squander golden Carabao Cup opportunity as Malick Fofana error proves costly amid fresh injury concern",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-malick-fofana-carabao-cup-crystal-palace-9511545",
+    "publishedAt": "2026-12-16T21:23:30.000Z",
+    "summary": "Sunderland suffered a 1-0 defeat at Crystal Palace as their Carabao Cup hopes ended amid fresh injury fears",
+    "firstSeenAt": "2026-12-16T21:33:22.156Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-16T21:48:24.650Z",
+    "pendingAttemptedAt": "2026-12-16T21:33:24.650Z",
+    "lastExtractionError": "تعذر استخراج نص المقال كاملًا (المصدر حجب الطلب: HTTP 403 https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-malick-fofana-carabao-cup-crystal-palace-9511545)"
   }
 ]
