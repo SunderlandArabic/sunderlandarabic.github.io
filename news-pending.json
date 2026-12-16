@@ -505,10 +505,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/7e953730-d697-11f1-937a-038937195b54.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T11:19:25.310Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-16T07:26:35.024Z",
-    "pendingAttemptedAt": "2026-12-16T03:26:35.024Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4923/10920"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-16T16:03:41.389Z",
+    "pendingAttemptedAt": "2026-12-16T12:03:41.389Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -531,10 +531,10 @@
     "publishedAt": "2026-12-15T12:00:35.000Z",
     "summary": "Sunderland have confirmed that highly-rated academy youngster Alex Lienard has signed his first professional contract with the club",
     "firstSeenAt": "2026-12-15T12:52:32.748Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-16T07:25:47.351Z",
-    "pendingAttemptedAt": "2026-12-16T03:25:47.351Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1500/2598"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-16T16:01:51.519Z",
+    "pendingAttemptedAt": "2026-12-16T12:01:51.519Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -545,10 +545,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/46137ca0-f7cb-11f1-b754-bdb203d354d9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T12:52:32.748Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-16T07:26:15.122Z",
-    "pendingAttemptedAt": "2026-12-16T03:26:15.122Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 873/10920"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-16T16:02:24.539Z",
+    "pendingAttemptedAt": "2026-12-16T12:02:24.539Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -559,10 +559,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/167c0f80-f874-11f1-be6d-f79334b3108b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T12:52:32.748Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-16T08:12:56.157Z",
-    "pendingAttemptedAt": "2026-12-16T04:12:56.157Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/15/le-bris--team-news-update-and-previews-carabao-cup-quarter-final"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-16T16:03:08.239Z",
+    "pendingAttemptedAt": "2026-12-16T12:03:08.239Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 592/10920"
   },
   {
     "source": "SAFC Official",
@@ -639,9 +639,9 @@
     "publishedAt": "2026-12-16T10:00:49.000Z",
     "summary": "Sunderland are back in action at Selhurst Park on Wednesday night",
     "firstSeenAt": "2026-12-16T10:21:39.263Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-16T11:50:17.221Z",
-    "pendingAttemptedAt": "2026-12-16T11:20:17.221Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1279/2131"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-16T13:00:59.980Z",
+    "pendingAttemptedAt": "2026-12-16T12:00:59.980Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
