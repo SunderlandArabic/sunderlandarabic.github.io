@@ -437,10 +437,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/67cb5820-7acd-11f1-b81e-65931be5c594.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T17:07:39.481Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-16T19:55:11.935Z",
-    "pendingAttemptedAt": "2026-12-16T15:55:11.935Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-17T00:18:31.786Z",
+    "pendingAttemptedAt": "2026-12-16T20:18:31.786Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2893/10920"
   },
   {
     "source": "SAFC Official",
@@ -451,10 +451,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9f332560-f7d5-11f1-a872-5de293d67f81.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T17:07:39.481Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-16T19:55:54.452Z",
-    "pendingAttemptedAt": "2026-12-16T15:55:54.452Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-17T00:18:57.471Z",
+    "pendingAttemptedAt": "2026-12-16T20:18:57.471Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2695/10920"
   },
   {
     "source": "SAFC Official",
@@ -491,10 +491,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/4af607b0-f861-11f1-91d4-db3b97ab271f.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T09:42:59.956Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-16T19:19:00.091Z",
-    "pendingAttemptedAt": "2026-12-16T15:19:00.091Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-17T00:18:02.508Z",
+    "pendingAttemptedAt": "2026-12-16T20:18:02.508Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1028/10920"
   },
   {
     "source": "SAFC Official",
@@ -519,10 +519,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/39a49090-f87e-11f1-95d9-c3ddbeaef4e4.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T12:52:32.748Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-16T19:54:39.022Z",
-    "pendingAttemptedAt": "2026-12-16T15:54:39.022Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 785/10920"
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-17T00:17:31.273Z",
+    "pendingAttemptedAt": "2026-12-16T20:17:31.273Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 818/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -653,10 +653,10 @@
     "publishedAt": "2026-12-16T18:15:33.000Z",
     "summary": "Sunderland face Crystal Palace in the quarter-final of the Carabao Cup on Wednesday evening with Régis Le Bris naming a rotated starting XI",
     "firstSeenAt": "2026-12-16T17:46:53.884Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-16T20:02:51.997Z",
-    "pendingAttemptedAt": "2026-12-16T19:02:51.997Z",
-    "lastExtractionError": "تعذر استخراج نص المقال كاملًا (المصدر حجب الطلب: HTTP 403 https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-regis-le-bris-crystal-palace-9511322)"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-16T22:16:56.193Z",
+    "pendingAttemptedAt": "2026-12-16T20:16:56.193Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
