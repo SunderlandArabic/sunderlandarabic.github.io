@@ -465,10 +465,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/42ab6f00-f866-11f1-8e97-135121e40b7c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T09:42:59.956Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-16T16:47:27.219Z",
-    "pendingAttemptedAt": "2026-12-16T12:47:27.219Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 742/10920"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-16T22:20:28.245Z",
+    "pendingAttemptedAt": "2026-12-16T18:20:28.245Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "Sunderland Echo",
@@ -505,9 +505,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/7e953730-d697-11f1-937a-038937195b54.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T11:19:25.310Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-16T16:03:41.389Z",
-    "pendingAttemptedAt": "2026-12-16T12:03:41.389Z",
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-16T22:20:11.451Z",
+    "pendingAttemptedAt": "2026-12-16T18:20:11.451Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -653,10 +653,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9d6a5210-a46c-11f1-aebc-35b21093dd25.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T15:53:36.614Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-16T18:14:09.048Z",
-    "pendingAttemptedAt": "2026-12-16T17:14:09.048Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-16T20:19:46.735Z",
+    "pendingAttemptedAt": "2026-12-16T18:19:46.735Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 401/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -665,9 +665,23 @@
     "publishedAt": "2026-12-16T17:43:55.000Z",
     "summary": "Sunderland face Crystal Palace in the quarter-final of the Carabao Cup on Wednesday evening with Régis Le Bris naming a rotated starting XI",
     "firstSeenAt": "2026-12-16T17:46:53.884Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-16T18:49:34.383Z",
+    "pendingAttemptedAt": "2026-12-16T18:19:34.383Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Team news: Le Bris makes six changes at Crystal Palace",
+    "url": "https://safc.com/news/2026/december/16/team-news--le-bris-makes-six-changes-at-crystal-palace",
+    "publishedAt": "2026-12-16T18:14:00.000Z",
+    "summary": "Régis Le Bris has made six changes to his Sunderland side for tonight’s Carabao Cup quarter-final tie against Crystal Palace, kick-off 7.30pm GMT.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/11075000-d312-11f1-8c47-bf9b7a837765.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-16T18:18:44.989Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-16T18:02:15.013Z",
-    "pendingAttemptedAt": "2026-12-16T17:47:15.013Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2565/2667"
+    "nextAttemptAt": "2026-12-16T18:34:21.292Z",
+    "pendingAttemptedAt": "2026-12-16T18:19:21.292Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
