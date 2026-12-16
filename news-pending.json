@@ -269,10 +269,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d2558fc0-f544-11f1-9c73-41ad21e637aa.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-12T12:00:43.800Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2026-12-15T10:01:48.595Z",
-    "pendingAttemptedAt": "2026-12-15T06:01:48.595Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2026-12-16T10:26:32.544Z",
+    "pendingAttemptedAt": "2026-12-16T06:26:32.544Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 522/10892"
   },
   {
     "source": "SAFC Official",
@@ -283,10 +283,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/70bc2c40-f6e5-11f1-84b3-e984ae0abd40.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-12T13:07:18.114Z",
-    "pendingAttempts": 13,
-    "nextAttemptAt": "2026-12-15T10:01:17.513Z",
-    "pendingAttemptedAt": "2026-12-15T06:01:17.513Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 9265/10920"
+    "pendingAttempts": 14,
+    "nextAttemptAt": "2026-12-16T10:26:15.821Z",
+    "pendingAttemptedAt": "2026-12-16T06:26:15.821Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1638/10920"
   },
   {
     "source": "SAFC Official",
@@ -465,10 +465,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/42ab6f00-f866-11f1-8e97-135121e40b7c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T09:42:59.956Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-16T05:57:22.046Z",
-    "pendingAttemptedAt": "2026-12-16T01:57:22.046Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 827/10920"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-16T10:25:56.150Z",
+    "pendingAttemptedAt": "2026-12-16T06:25:56.150Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 863/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -613,9 +613,21 @@
     "publishedAt": "2026-12-16T05:00:09.000Z",
     "summary": "Sunderland beat Newcastle United 1-0 in the recent Tyne-Wear derby at St James’ Park",
     "firstSeenAt": "2026-12-16T05:37:37.612Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-16T06:55:30.747Z",
+    "pendingAttemptedAt": "2026-12-16T06:25:30.747Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2601/3069"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Luke O’Nien makes Sunderland trophy ambitions clear ahead of Crystal Palace quarter-final in Carabao Cup",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/luke-onien-sunderland-crystal-palace-9503181",
+    "publishedAt": "2026-12-16T06:00:47.000Z",
+    "summary": "Luke O’Nien has outlined Sunderland’s silverware ambitions ahead of their Carabao Cup quarter-final against Crystal Palace",
+    "firstSeenAt": "2026-12-16T06:24:31.443Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-16T05:52:47.137Z",
-    "pendingAttemptedAt": "2026-12-16T05:37:47.137Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "nextAttemptAt": "2026-12-16T06:39:49.709Z",
+    "pendingAttemptedAt": "2026-12-16T06:24:49.709Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2659/2811"
   }
 ]
