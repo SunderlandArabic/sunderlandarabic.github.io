@@ -1,44 +1,8 @@
 {
-  "updatedAt": "2026-12-15T07:31:29.249Z",
-  "updatedLabel": "١٥ ديسمبر ٢٠٢٦",
+  "updatedAt": "2026-12-16T06:33:58.626Z",
+  "updatedLabel": "١٦ ديسمبر ٢٠٢٦",
   "note": "هذه مرشحات من مصادر صحفية وليست حالات معتمدة. راجع الرابط قبل إضافتها إلى مركز الغيابات.",
   "candidates": [
-    {
-      "name": "غرانيت تشاكا",
-      "type": "injury",
-      "source": "Sunderland Echo",
-      "title": "Sunderland injury latest: Noah Sadiki, Reinildo, Granit Xhaka, Brian Brobbey and Habib Diarra expected return dates ahead of Nottingham Forest clash",
-      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-return-dates-9501662",
-      "sourceDate": "2026-12-12T06:00:41.000Z",
-      "excerpt": "Sunderland injury latest: Noah Sadiki, Reinildo, Granit Xhaka, Brian Brobbey and Habib Diarra expected return dates ahead of Nottingham Forest clash آخر تطورات إصابات سندرلاند: موعد العودة المتوقع لنواه صاديكي، رينيلدو، غرانيت تشاكا، برايان بروبي، وحبيب ديارا قبل مواجهة نوتنغهام فورست Régis Le Bris has issued an update"
-    },
-    {
-      "name": "حبيب ديارا",
-      "type": "injury",
-      "source": "Sunderland Echo",
-      "title": "Sunderland injury latest: Noah Sadiki, Reinildo, Granit Xhaka, Brian Brobbey and Habib Diarra expected return dates ahead of Nottingham Forest clash",
-      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-return-dates-9501662",
-      "sourceDate": "2026-12-12T06:00:41.000Z",
-      "excerpt": "Sunderland injury latest: Noah Sadiki, Reinildo, Granit Xhaka, Brian Brobbey and Habib Diarra expected return dates ahead of Nottingham Forest clash آخر تطورات إصابات سندرلاند: موعد العودة المتوقع لنواه صاديكي، رينيلدو، غرانيت تشاكا، برايان بروبي، وحبيب ديارا قبل مواجهة نوتنغهام فورست Régis Le Bris has issued an update on Sunderland’s injury situation"
-    },
-    {
-      "name": "برايان بروبي",
-      "type": "injury",
-      "source": "Sunderland Echo",
-      "title": "Sunderland injury latest: Noah Sadiki, Reinildo, Granit Xhaka, Brian Brobbey and Habib Diarra expected return dates ahead of Nottingham Forest clash",
-      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-return-dates-9501662",
-      "sourceDate": "2026-12-12T06:00:41.000Z",
-      "excerpt": "Sunderland injury latest: Noah Sadiki, Reinildo, Granit Xhaka, Brian Brobbey and Habib Diarra expected return dates ahead of Nottingham Forest clash آخر تطورات إصابات سندرلاند: موعد العودة المتوقع لنواه صاديكي، رينيلدو، غرانيت تشاكا، برايان بروبي، وحبيب ديارا قبل مواجهة نوتنغهام فورست Régis Le Bris has issued an update on Sunderland’s"
-    },
-    {
-      "name": "نواه صديقي",
-      "type": "injury",
-      "source": "Sunderland Echo",
-      "title": "Sunderland injury latest: Noah Sadiki, Reinildo, Granit Xhaka, Brian Brobbey and Habib Diarra expected return dates ahead of Nottingham Forest clash",
-      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-return-dates-9501662",
-      "sourceDate": "2026-12-12T06:00:41.000Z",
-      "excerpt": "Sunderland injury latest: Noah Sadiki, Reinildo, Granit Xhaka, Brian Brobbey and Habib Diarra expected return dates ahead of Nottingham Forest clash آخر تطورات إصابات سندرلاند: موعد العودة المتوقع لنواه صاديكي، رينيلدو، غرانيت تشاكا، برايان بروبي، وحبيب ديارا قبل مواجهة نوتنغهام فورست Régis Le Br"
-    },
     {
       "name": "شمس الدين طالبي",
       "type": "injury",
@@ -49,6 +13,15 @@
       "excerpt": "Régis Le Bris issues Noah Sadiki, Chemsdine Talbi and Wilson Isidor injury updates after Sunderland draw ريجيس لي بريس يكشف عن مستجدات إصابات نوا صاديكي وشمس الدين طالبي ويلسون إيسيدور بعد تعادل سندرلاند Sunderland are back in action against Crystal Palace in the Carabao Cup on Wednesday night قدم مدرب سندرل"
     },
     {
+      "name": "نواه صديقي",
+      "type": "injury",
+      "source": "Sunderland Echo",
+      "title": "Régis Le Bris issues Noah Sadiki, Chemsdine Talbi and Wilson Isidor injury updates after Sunderland draw",
+      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-news-noah-sadiki-regis-le-bris-9503100",
+      "sourceDate": "2026-12-13T16:52:17.000Z",
+      "excerpt": "Régis Le Bris issues Noah Sadiki, Chemsdine Talbi and Wilson Isidor injury updates after Sunderland draw ريجيس لي بريس يكشف عن مستجدات إصابات نوا صاديكي وشمس الدين طالبي ويلسون إيسيدور بعد تعادل سندرلاند Sunderland are back in action against Crystal Palace in the Carabao Cup on Wednesday nig"
+    },
+    {
       "name": "Wilson Isidor",
       "type": "injury",
       "source": "Sunderland Echo",
@@ -56,6 +29,15 @@
       "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-news-noah-sadiki-regis-le-bris-9503100",
       "sourceDate": "2026-12-13T16:52:17.000Z",
       "excerpt": "Régis Le Bris issues Noah Sadiki, Chemsdine Talbi and Wilson Isidor injury updates after Sunderland draw ريجيس لي بريس يكشف عن مستجدات إصابات نوا صاديكي وشمس الدين طالبي ويلسون إيسيدور بعد تعادل سندرلاند Sunderland are back in action against Crystal Palace in the Carabao Cup on Wednesday night قدم مدرب سندرلاند ريجيس لي بريس"
+    },
+    {
+      "name": "برايان بروبي",
+      "type": "injury",
+      "source": "Sunderland Echo",
+      "title": "Welcome injury news can boost Sunderland in key area ahead of Crystal Palace double header",
+      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/welcome-injury-return-boosts-sunderland-crystal-palace-9503120",
+      "sourceDate": "2026-12-13T20:00:24.000Z",
+      "excerpt": "Welcome injury news can boost Sunderland in key area ahead of Crystal Palace double header أنباء سارة عن الإصابات تعزز صفوف سندرلاند قبل مواجهتي كريستال بالاس Sunderland striker Brian Brobbey made his return from injury in Sunday’s draw with Premier League rivals Nottingham Forest. تلقى نادي سندرلاند دفعة معنوية كبيرة بعودة المهاجم الهولندي بريان بروبي من الإصابة خلال تعريضه الأخير أمام نوتينغهام فورست، في وقت ينتظر "
     }
   ]
 }
