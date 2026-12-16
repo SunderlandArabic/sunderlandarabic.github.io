@@ -423,10 +423,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/09ba25f0-f7bd-11f1-8c44-03540868868e.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T13:24:36.196Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-15T06:39:55.346Z",
-    "pendingAttemptedAt": "2026-12-15T02:39:55.346Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 953/10920"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-16T06:41:02.266Z",
+    "pendingAttemptedAt": "2026-12-16T02:41:02.266Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -437,10 +437,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/67cb5820-7acd-11f1-b81e-65931be5c594.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T17:07:39.481Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-15T08:17:38.390Z",
-    "pendingAttemptedAt": "2026-12-15T04:17:38.390Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/14/what-s-in-this-week-s-membership-monday-"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-16T06:40:12.695Z",
+    "pendingAttemptedAt": "2026-12-16T02:40:12.695Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -451,10 +451,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9f332560-f7d5-11f1-a872-5de293d67f81.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T17:07:39.481Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-15T08:17:39.235Z",
-    "pendingAttemptedAt": "2026-12-15T04:17:39.235Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/14/coventry-city-from-175-black-cats-members"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-16T06:40:45.688Z",
+    "pendingAttemptedAt": "2026-12-16T02:40:45.688Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3767/10644"
   },
   {
     "source": "SAFC Official",
@@ -495,20 +495,6 @@
     "nextAttemptAt": "2026-12-16T03:58:15.643Z",
     "pendingAttemptedAt": "2026-12-16T01:58:15.643Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 937/10920"
-  },
-  {
-    "source": "SAFC Official",
-    "title": "Ticket Information: PFC Levski Sofia",
-    "url": "https://safc.com/news/2026/december/15/levski-sofia--tickets-on-sale-15-december",
-    "publishedAt": "2026-12-15T11:15:00.000Z",
-    "summary": "Find out how to secure your tickets for Sunderland AFC v PFC Levski Sofia in the UEFA Europa League on 28 January, including on-sale dates, prices and eligibility.",
-    "image": "https://images.gc.safcservices.com/fit-in/1200x675/e9c9ca90-a080-11f1-8454-c307f22cede6.jpg",
-    "officialGamechanger": true,
-    "firstSeenAt": "2026-12-15T11:19:25.310Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-16T01:57:45.743Z",
-    "pendingAttemptedAt": "2026-12-15T23:57:45.743Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2967/10920"
   },
   {
     "source": "SAFC Official",
@@ -577,20 +563,6 @@
     "nextAttemptAt": "2026-12-16T03:57:19.716Z",
     "pendingAttemptedAt": "2026-12-15T23:57:19.716Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 590/10920"
-  },
-  {
-    "source": "SAFC Official",
-    "title": "Festive opening hours and delivery times confirmed",
-    "url": "https://safc.com/news/2026/december/15/festive-hours-for-winter-2026",
-    "publishedAt": "2026-12-15T10:43:00.000Z",
-    "summary": "Festive hours are now confirmed for winter 2026 and supporters can now plan their visit to our stadium store or ticket office and make sure their last-minute orders arrive in time.",
-    "image": "https://images.gc.safcservices.com/fit-in/1200x675/40f44790-b7d6-11ef-b3fb-fd2b7aee5da0.jpg",
-    "officialGamechanger": true,
-    "firstSeenAt": "2026-12-15T12:52:32.748Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-16T02:00:27.985Z",
-    "pendingAttemptedAt": "2026-12-16T01:00:27.985Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/15/festive-hours-for-winter-2026"
   },
   {
     "source": "SAFC Official",
