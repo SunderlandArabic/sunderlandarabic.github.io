@@ -477,10 +477,10 @@
     "publishedAt": "2026-12-15T09:00:55.000Z",
     "summary": "Sunderland are awaiting the results of scans on Wilson Isidor and Chemsdine Talbi, with one injury reportedly causing greater concern on Wearside",
     "firstSeenAt": "2026-12-15T09:42:59.956Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-16T19:18:22.954Z",
-    "pendingAttemptedAt": "2026-12-16T15:18:22.954Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-16T23:39:53.145Z",
+    "pendingAttemptedAt": "2026-12-16T19:39:53.145Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2698/2917"
   },
   {
     "source": "SAFC Official",
@@ -573,10 +573,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b54c5ac0-f7d9-11f1-b4f2-437d3bb9bf9c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T15:14:36.612Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-16T18:34:56.708Z",
-    "pendingAttemptedAt": "2026-12-16T14:34:56.708Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-16T23:39:23.929Z",
+    "pendingAttemptedAt": "2026-12-16T19:39:23.929Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 862/10920"
   },
   {
     "source": "SAFC Official",
@@ -587,10 +587,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b85a70f0-f890-11f1-95fd-2365cd2ca609.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T17:47:12.624Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-16T18:34:23.018Z",
-    "pendingAttemptedAt": "2026-12-16T14:34:23.018Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 678/10920"
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-16T23:39:09.874Z",
+    "pendingAttemptedAt": "2026-12-16T19:39:09.874Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 751/10920"
   },
   {
     "source": "SAFC Official",
@@ -615,9 +615,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d78531e0-d216-11f1-b2a1-e19e6534c120.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T09:24:43.112Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-16T19:17:44.202Z",
-    "pendingAttemptedAt": "2026-12-16T15:17:44.202Z",
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-16T23:38:56.752Z",
+    "pendingAttemptedAt": "2026-12-16T19:38:56.752Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -667,9 +667,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/11075000-d312-11f1-8c47-bf9b7a837765.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T18:18:44.989Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-16T19:33:32.241Z",
-    "pendingAttemptedAt": "2026-12-16T19:03:32.241Z",
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-16T20:38:35.157Z",
+    "pendingAttemptedAt": "2026-12-16T19:38:35.157Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
