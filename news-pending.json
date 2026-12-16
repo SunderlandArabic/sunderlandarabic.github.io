@@ -545,9 +545,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/46137ca0-f7cb-11f1-b754-bdb203d354d9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T12:52:32.748Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-16T16:02:24.539Z",
-    "pendingAttemptedAt": "2026-12-16T12:02:24.539Z",
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-16T21:14:48.254Z",
+    "pendingAttemptedAt": "2026-12-16T17:14:48.254Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -653,9 +653,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9d6a5210-a46c-11f1-aebc-35b21093dd25.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T15:53:36.614Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-16T17:03:05.112Z",
-    "pendingAttemptedAt": "2026-12-16T16:33:05.112Z",
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-16T18:14:09.048Z",
+    "pendingAttemptedAt": "2026-12-16T17:14:09.048Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -665,9 +665,33 @@
     "publishedAt": "2026-12-16T16:00:46.000Z",
     "summary": "Ex-Sunderland loanee Amad Diallo has been linked with a move away from Manchester United in January",
     "firstSeenAt": "2026-12-16T16:31:58.705Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-16T17:43:25.748Z",
+    "pendingAttemptedAt": "2026-12-16T17:13:25.748Z",
+    "lastExtractionError": "تعذر استخراج نص المقال كاملًا (المصدر حجب الطلب: HTTP 403 https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-amad-diallo-transfer-news-9510527)"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Team news and live score updates as Sunderland face Crystal Palace in Carabao Cup quarter final",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/crystal-palace-sunderland-team-news-live-score-update-9511246",
+    "publishedAt": "2026-12-16T16:58:52.000Z",
+    "summary": "Sunderland’s busy schedule continues as they travel to Selhurst Park this evening",
+    "firstSeenAt": "2026-12-16T17:13:19.695Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-16T16:47:25.454Z",
-    "pendingAttemptedAt": "2026-12-16T16:32:25.454Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "nextAttemptAt": "2026-12-16T17:28:22.125Z",
+    "pendingAttemptedAt": "2026-12-16T17:13:22.125Z",
+    "lastExtractionError": "تعذر استخراج نص المقال كاملًا (المصدر حجب الطلب: HTTP 403 https://sunderlandecho.com/sport/football/sunderland-afc/crystal-palace-sunderland-team-news-live-score-update-9511246)"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Sunderland chief issues Kyril Louis-Dreyfus and front-of-shirt sponsorship update",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-stadium-of-light-kyril-louis-dreyfus-9511155",
+    "publishedAt": "2026-12-16T16:38:14.000Z",
+    "summary": "Tim Greenwell has met fans having assumed the role of Chief Operating Officer at Sunderland earlier this year",
+    "firstSeenAt": "2026-12-16T17:13:19.695Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-16T17:28:24.032Z",
+    "pendingAttemptedAt": "2026-12-16T17:13:24.032Z",
+    "lastExtractionError": "تعذر استخراج نص المقال كاملًا (المصدر حجب الطلب: HTTP 403 https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-stadium-of-light-kyril-louis-dreyfus-9511155)"
   }
 ]
