@@ -559,10 +559,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/167c0f80-f874-11f1-be6d-f79334b3108b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T12:52:32.748Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-16T16:03:08.239Z",
-    "pendingAttemptedAt": "2026-12-16T12:03:08.239Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 592/10920"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-16T21:48:29.397Z",
+    "pendingAttemptedAt": "2026-12-16T17:48:29.397Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 630/10920"
   },
   {
     "source": "SAFC Official",
@@ -660,38 +660,14 @@
   },
   {
     "source": "Sunderland Echo",
-    "title": "Transfer news: Ex-Sunderland favourite Amad Diallo linked with January exit from Manchester United",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-amad-diallo-transfer-news-9510527",
-    "publishedAt": "2026-12-16T16:00:46.000Z",
-    "summary": "Ex-Sunderland loanee Amad Diallo has been linked with a move away from Manchester United in January",
-    "firstSeenAt": "2026-12-16T16:31:58.705Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-16T17:43:25.748Z",
-    "pendingAttemptedAt": "2026-12-16T17:13:25.748Z",
-    "lastExtractionError": "تعذر استخراج نص المقال كاملًا (المصدر حجب الطلب: HTTP 403 https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-amad-diallo-transfer-news-9510527)"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Team news and live score updates as Sunderland face Crystal Palace in Carabao Cup quarter final",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/crystal-palace-sunderland-team-news-live-score-update-9511246",
-    "publishedAt": "2026-12-16T16:58:52.000Z",
-    "summary": "Sunderland’s busy schedule continues as they travel to Selhurst Park this evening",
-    "firstSeenAt": "2026-12-16T17:13:19.695Z",
+    "title": "Sunderland team news explained as Régis Le Bris makes six changes for Crystal Palace Carabao Cup quarter-final clash",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-regis-le-bris-crystal-palace-9511322",
+    "publishedAt": "2026-12-16T17:43:55.000Z",
+    "summary": "Sunderland face Crystal Palace in the quarter-final of the Carabao Cup on Wednesday evening with Régis Le Bris naming a rotated starting XI",
+    "firstSeenAt": "2026-12-16T17:46:53.884Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-16T17:28:22.125Z",
-    "pendingAttemptedAt": "2026-12-16T17:13:22.125Z",
-    "lastExtractionError": "تعذر استخراج نص المقال كاملًا (المصدر حجب الطلب: HTTP 403 https://sunderlandecho.com/sport/football/sunderland-afc/crystal-palace-sunderland-team-news-live-score-update-9511246)"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Sunderland chief issues Kyril Louis-Dreyfus and front-of-shirt sponsorship update",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-stadium-of-light-kyril-louis-dreyfus-9511155",
-    "publishedAt": "2026-12-16T16:38:14.000Z",
-    "summary": "Tim Greenwell has met fans having assumed the role of Chief Operating Officer at Sunderland earlier this year",
-    "firstSeenAt": "2026-12-16T17:13:19.695Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-16T17:28:24.032Z",
-    "pendingAttemptedAt": "2026-12-16T17:13:24.032Z",
-    "lastExtractionError": "تعذر استخراج نص المقال كاملًا (المصدر حجب الطلب: HTTP 403 https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-stadium-of-light-kyril-louis-dreyfus-9511155)"
+    "nextAttemptAt": "2026-12-16T18:02:15.013Z",
+    "pendingAttemptedAt": "2026-12-16T17:47:15.013Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2565/2667"
   }
 ]
