@@ -573,9 +573,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b54c5ac0-f7d9-11f1-b4f2-437d3bb9bf9c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T15:14:36.612Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-16T14:24:05.807Z",
-    "pendingAttemptedAt": "2026-12-16T10:24:05.807Z",
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-16T18:34:56.708Z",
+    "pendingAttemptedAt": "2026-12-16T14:34:56.708Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -587,10 +587,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b85a70f0-f890-11f1-95fd-2365cd2ca609.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T17:47:12.624Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-16T13:26:08.699Z",
-    "pendingAttemptedAt": "2026-12-16T09:26:08.699Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 711/10920"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-16T18:34:23.018Z",
+    "pendingAttemptedAt": "2026-12-16T14:34:23.018Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 678/10920"
   },
   {
     "source": "SAFC Official",
@@ -601,10 +601,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8beefe60-f894-11f1-b5f9-d55a2dc1defd.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T18:56:29.509Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-16T14:23:30.818Z",
-    "pendingAttemptedAt": "2026-12-16T10:23:30.818Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 995/10920"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-16T18:33:26.589Z",
+    "pendingAttemptedAt": "2026-12-16T14:33:26.589Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 734/10920"
   },
   {
     "source": "SAFC Official",
@@ -627,9 +627,9 @@
     "publishedAt": "2026-12-16T13:18:40.000Z",
     "summary": "The panel has delivered their verdict on a controversial call in the Tyne-Wear derby between Newcastle United and Sunderland.",
     "firstSeenAt": "2026-12-16T13:39:07.938Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-16T13:54:46.519Z",
-    "pendingAttemptedAt": "2026-12-16T13:39:46.519Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-16T15:02:09.867Z",
+    "pendingAttemptedAt": "2026-12-16T14:32:09.867Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -639,9 +639,9 @@
     "publishedAt": "2026-12-16T13:00:43.000Z",
     "summary": "Former Sunderland star Dan Neil has been praised for the impact he has made at Rangers.",
     "firstSeenAt": "2026-12-16T13:39:07.938Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-16T13:55:13.702Z",
-    "pendingAttemptedAt": "2026-12-16T13:40:13.702Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-16T15:02:46.834Z",
+    "pendingAttemptedAt": "2026-12-16T14:32:46.834Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
