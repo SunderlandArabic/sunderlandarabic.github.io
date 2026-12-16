@@ -587,10 +587,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b85a70f0-f890-11f1-95fd-2365cd2ca609.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T17:47:12.624Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-16T08:12:54.494Z",
-    "pendingAttemptedAt": "2026-12-16T04:12:54.494Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/15/safc-women-launch-part-wsl2-season-ticket-for-2027"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-16T13:26:08.699Z",
+    "pendingAttemptedAt": "2026-12-16T09:26:08.699Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 711/10920"
   },
   {
     "source": "SAFC Official",
@@ -608,26 +608,40 @@
   },
   {
     "source": "Sunderland Echo",
-    "title": "‘Took a risk: Pro Ref chief explains penalty decision that left Newcastle United furious in Tyne-Wear derby",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-newcastle-united-news-premier-leaguesun-9508863",
-    "publishedAt": "2026-12-16T05:00:09.000Z",
-    "summary": "Sunderland beat Newcastle United 1-0 in the recent Tyne-Wear derby at St James’ Park",
-    "firstSeenAt": "2026-12-16T05:37:37.612Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-16T06:55:30.747Z",
-    "pendingAttemptedAt": "2026-12-16T06:25:30.747Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2601/3069"
-  },
-  {
-    "source": "Sunderland Echo",
     "title": "Régis Le Bris issues clear Habib Diarra Sunderland comeback message ahead of crucial fixtures",
     "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-regis-le-bris-habib-diarra-9504895",
     "publishedAt": "2026-12-16T07:00:51.000Z",
     "summary": "Sunderland are back in action when they face Crystal Palace in the Carabao Cup quarter final",
     "firstSeenAt": "2026-12-16T07:34:22.965Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-16T08:58:38.824Z",
-    "pendingAttemptedAt": "2026-12-16T08:28:38.824Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2259/2518"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-16T10:25:38.534Z",
+    "pendingAttemptedAt": "2026-12-16T09:25:38.534Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2204/2541"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "The Crystal Palace and Sunderland team and injury news with six out and five doubts",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-newcastle-united-team-news-injury-news-9508871",
+    "publishedAt": "2026-12-16T09:00:29.000Z",
+    "summary": "Sunderland are back in action on Wednesday night as they face Crystal Palace in the Carabao Cup",
+    "firstSeenAt": "2026-12-16T09:24:43.112Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-16T09:39:58.721Z",
+    "pendingAttemptedAt": "2026-12-16T09:24:58.721Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1521/2061"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Where to go for live coverage and highlights of Crystal Palace vs Sunderland",
+    "url": "https://safc.com/news/2026/december/16/where-to-go-for-live-coverage-and-highlights-of-crystal-palace-vs-sunderland",
+    "publishedAt": "2026-12-16T08:55:56.000Z",
+    "summary": "",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/d78531e0-d216-11f1-b2a1-e19e6534c120.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-16T09:24:43.112Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-16T09:40:13.072Z",
+    "pendingAttemptedAt": "2026-12-16T09:25:13.072Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 749/10920"
   }
 ]
