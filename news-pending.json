@@ -519,10 +519,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/39a49090-f87e-11f1-95d9-c3ddbeaef4e4.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T12:52:32.748Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-16T07:25:12.239Z",
-    "pendingAttemptedAt": "2026-12-16T03:25:12.239Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-16T15:22:05.993Z",
+    "pendingAttemptedAt": "2026-12-16T11:22:05.993Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 892/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -608,26 +608,14 @@
   },
   {
     "source": "Sunderland Echo",
-    "title": "Régis Le Bris issues clear Habib Diarra Sunderland comeback message ahead of crucial fixtures",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-regis-le-bris-habib-diarra-9504895",
-    "publishedAt": "2026-12-16T07:00:51.000Z",
-    "summary": "Sunderland are back in action when they face Crystal Palace in the Carabao Cup quarter final",
-    "firstSeenAt": "2026-12-16T07:34:22.965Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-16T10:25:38.534Z",
-    "pendingAttemptedAt": "2026-12-16T09:25:38.534Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2204/2541"
-  },
-  {
-    "source": "Sunderland Echo",
     "title": "The Crystal Palace and Sunderland team and injury news with six out and five doubts",
     "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-newcastle-united-team-news-injury-news-9508871",
     "publishedAt": "2026-12-16T09:00:29.000Z",
     "summary": "Sunderland are back in action on Wednesday night as they face Crystal Palace in the Carabao Cup",
     "firstSeenAt": "2026-12-16T09:24:43.112Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-16T10:52:37.029Z",
-    "pendingAttemptedAt": "2026-12-16T10:22:37.029Z",
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-16T12:20:45.455Z",
+    "pendingAttemptedAt": "2026-12-16T11:20:45.455Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -639,10 +627,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d78531e0-d216-11f1-b2a1-e19e6534c120.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T09:24:43.112Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-16T10:53:00.988Z",
-    "pendingAttemptedAt": "2026-12-16T10:23:00.988Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-16T12:21:13.922Z",
+    "pendingAttemptedAt": "2026-12-16T11:21:13.922Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 690/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -651,9 +639,9 @@
     "publishedAt": "2026-12-16T10:00:49.000Z",
     "summary": "Sunderland are back in action at Selhurst Park on Wednesday night",
     "firstSeenAt": "2026-12-16T10:21:39.263Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-16T10:36:56.054Z",
-    "pendingAttemptedAt": "2026-12-16T10:21:56.054Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1454/2131"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-16T11:50:17.221Z",
+    "pendingAttemptedAt": "2026-12-16T11:20:17.221Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1279/2131"
   }
 ]
