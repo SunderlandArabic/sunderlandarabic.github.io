@@ -457,31 +457,6 @@
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/14/coventry-city-from-175-black-cats-members"
   },
   {
-    "source": "Sunderland Echo",
-    "title": "Luke O’Nien issues clear response to Sunderland fan criticism of new set-piece coach after Nottingham Forest draw",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/luke-onien-sunderland-set-piece-coach-9503179",
-    "publishedAt": "2026-12-15T07:00:28.000Z",
-    "summary": "Luke O’Nien has lifted the lid on the work being undertaken by Sunderland set-piece coach Thor Herdal at the Academy of Light",
-    "firstSeenAt": "2026-12-15T07:44:53.195Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-15T16:22:44.446Z",
-    "pendingAttemptedAt": "2026-12-15T15:22:44.446Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
-  },
-  {
-    "source": "Roker Report",
-    "title": "Fan Letters: VAR Frustration and Festive Optimism",
-    "url": "https://rokerreport.sbnation.com/fan-letters/162518/fan-letters-var-frustration-and-festive-optimism",
-    "publishedAt": "2026-12-15T06:00:00.000Z",
-    "feedText": "As the full-time whistle blew on Sunday, it felt like a missed opportunity to get three points.\n\nAt times, we played well, especially in the first half, but then came a sucker punch right on half time.\n\nThe highlight of the day was the Cheshire cat smile all over Luke O’Nien’s face when he scored. That was priceless!\n\nNow we’re out of the bottom three, let’s be positive. Let’s kick on over the Christmas period.\n\nEd’s Note [Phil]: Hi, Mark. Thank you for your letter.\n\nI fully agree about the sense of a missed opportunity at the end of Sunday’s draw with Forest.\n\nFor the first thirty minutes in particular, I thought we were excellent; lively and looking well up for the challenge. That said, after falling 1-2 behind, we seemed to lose our way a little bit and although the draw was salvaged thanks to Luke O’Nien’s maiden top flight goal, I did feel that it was an OK result but little more.\n\nCrystal Palace next Sunday is now a must-win for us. They’ll be fancying their chances after beating Manchester United last time out, and we’ve simply got to find a way to get three points on the board.\n\nI definitely think it’s about time that the governing bodies scrapped the VAR system as there have been far too many mistakes since it was introduced.\n\nAnd revert back to the way the game used to be played, with only the referee in charge. After all, it takes far too long to make a decision, only for them to ask the referee to look at the screen.\n\nSo come on — scrap the VAR system once and for all!\n\nEd’s Note [Phil]: Hi, Ian. Thank you for your letter.\n\nEven though VAR has been in the spotlight when it comes to Sunderland on a number of occasions this season, I still believe the system itself could be used effectively if those operating it were smarter and more switched on.\n\nIt was always going to take time to master the technology. We’re still not there yet and quite how they’re incapable of adjudging whether the ball has crossed the dead ball line during the build up to a goal is beyond me.",
-    "summary": "",
-    "firstSeenAt": "2026-12-15T07:44:53.195Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-15T15:38:24.868Z",
-    "pendingAttemptedAt": "2026-12-15T15:23:24.868Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
-  },
-  {
     "source": "SAFC Official",
     "title": "Preview | SAFC Women host Everton in Subway Players Cup",
     "url": "https://safc.com/news/2026/december/15/preview---safc-women-host-everton-in-subway-players-cup",
@@ -490,10 +465,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/42ab6f00-f866-11f1-8e97-135121e40b7c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T09:42:59.956Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-15T17:18:01.630Z",
-    "pendingAttemptedAt": "2026-12-15T15:18:01.630Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 894/10920"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-16T05:57:22.046Z",
+    "pendingAttemptedAt": "2026-12-16T01:57:22.046Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 827/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -502,10 +477,10 @@
     "publishedAt": "2026-12-15T09:00:55.000Z",
     "summary": "Sunderland are awaiting the results of scans on Wilson Isidor and Chemsdine Talbi, with one injury reportedly causing greater concern on Wearside",
     "firstSeenAt": "2026-12-15T09:42:59.956Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-15T16:21:24.635Z",
-    "pendingAttemptedAt": "2026-12-15T15:21:24.635Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-16T03:57:55.421Z",
+    "pendingAttemptedAt": "2026-12-16T01:57:55.421Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2553/2882"
   },
   {
     "source": "SAFC Official",
@@ -516,10 +491,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/4af607b0-f861-11f1-91d4-db3b97ab271f.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T09:42:59.956Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-15T16:22:04.593Z",
-    "pendingAttemptedAt": "2026-12-15T15:22:04.593Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-16T03:58:15.643Z",
+    "pendingAttemptedAt": "2026-12-16T01:58:15.643Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 937/10920"
   },
   {
     "source": "SAFC Official",
