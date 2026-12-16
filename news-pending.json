@@ -325,10 +325,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/10685120-f712-11f1-8f17-2534701408db.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-13T16:44:47.279Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-15T08:17:40.821Z",
-    "pendingAttemptedAt": "2026-12-15T04:17:40.821Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/13/rlb-update-on-sadiki--talbi-and-isidor"
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2026-12-16T08:57:29.812Z",
+    "pendingAttemptedAt": "2026-12-16T04:57:29.812Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1094/10920"
   },
   {
     "source": "SAFC Official",
@@ -353,10 +353,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/e9d4e1e0-f716-11f1-8a3c-2140b92d3df4.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-13T17:42:48.658Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-15T06:41:06.058Z",
-    "pendingAttemptedAt": "2026-12-15T02:41:06.058Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 854/10920"
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2026-12-16T08:56:40.887Z",
+    "pendingAttemptedAt": "2026-12-16T04:56:40.887Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 978/10920"
   },
   {
     "source": "SAFC Official",
@@ -367,10 +367,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/3f21a720-f715-11f1-8fe5-472c62353b90.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-13T17:42:48.658Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-15T06:41:19.146Z",
-    "pendingAttemptedAt": "2026-12-15T02:41:19.146Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 844/10920"
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2026-12-16T08:56:55.611Z",
+    "pendingAttemptedAt": "2026-12-16T04:56:55.611Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -381,10 +381,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/c69fc950-f79e-11f1-9279-2f91c59801ff.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T10:03:56.036Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-15T09:59:58.355Z",
-    "pendingAttemptedAt": "2026-12-15T05:59:58.355Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 720/10920"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-16T08:56:23.039Z",
+    "pendingAttemptedAt": "2026-12-16T04:56:23.039Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 732/10920"
   },
   {
     "source": "SAFC Official",
@@ -395,10 +395,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/caaa3bc0-f7a3-11f1-94ce-45c0fae01174.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T11:39:08.746Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-15T06:40:35.362Z",
-    "pendingAttemptedAt": "2026-12-15T02:40:35.362Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 777/10920"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-16T08:55:49.514Z",
+    "pendingAttemptedAt": "2026-12-16T04:55:49.514Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 814/10920"
   },
   {
     "source": "SAFC Official",
