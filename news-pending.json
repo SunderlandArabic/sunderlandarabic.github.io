@@ -531,9 +531,9 @@
     "publishedAt": "2026-12-15T12:00:35.000Z",
     "summary": "Sunderland have confirmed that highly-rated academy youngster Alex Lienard has signed his first professional contract with the club",
     "firstSeenAt": "2026-12-15T12:52:32.748Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-16T16:01:51.519Z",
-    "pendingAttemptedAt": "2026-12-16T12:01:51.519Z",
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-16T20:35:12.909Z",
+    "pendingAttemptedAt": "2026-12-16T16:35:12.909Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -627,9 +627,9 @@
     "publishedAt": "2026-12-16T13:18:40.000Z",
     "summary": "The panel has delivered their verdict on a controversial call in the Tyne-Wear derby between Newcastle United and Sunderland.",
     "firstSeenAt": "2026-12-16T13:39:07.938Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-16T16:16:41.709Z",
-    "pendingAttemptedAt": "2026-12-16T15:16:41.709Z",
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-16T18:33:51.998Z",
+    "pendingAttemptedAt": "2026-12-16T16:33:51.998Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -639,9 +639,9 @@
     "publishedAt": "2026-12-16T13:00:43.000Z",
     "summary": "Former Sunderland star Dan Neil has been praised for the impact he has made at Rangers.",
     "firstSeenAt": "2026-12-16T13:39:07.938Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-16T16:17:10.626Z",
-    "pendingAttemptedAt": "2026-12-16T15:17:10.626Z",
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-16T18:34:30.446Z",
+    "pendingAttemptedAt": "2026-12-16T16:34:30.446Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -653,9 +653,21 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9d6a5210-a46c-11f1-aebc-35b21093dd25.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T15:53:36.614Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-16T17:03:05.112Z",
+    "pendingAttemptedAt": "2026-12-16T16:33:05.112Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Transfer news: Ex-Sunderland favourite Amad Diallo linked with January exit from Manchester United",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-amad-diallo-transfer-news-9510527",
+    "publishedAt": "2026-12-16T16:00:46.000Z",
+    "summary": "Ex-Sunderland loanee Amad Diallo has been linked with a move away from Manchester United in January",
+    "firstSeenAt": "2026-12-16T16:31:58.705Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-16T16:08:53.740Z",
-    "pendingAttemptedAt": "2026-12-16T15:53:53.740Z",
+    "nextAttemptAt": "2026-12-16T16:47:25.454Z",
+    "pendingAttemptedAt": "2026-12-16T16:32:25.454Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
