@@ -409,10 +409,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f0b594a0-f7b1-11f1-8e24-cb066bb8a85b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T12:48:42.022Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-15T08:17:40.089Z",
-    "pendingAttemptedAt": "2026-12-15T04:17:40.089Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/14/what-kit-will-sunderland-be-wearing-against-crystal-palace-"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-16T07:26:58.320Z",
+    "pendingAttemptedAt": "2026-12-16T03:26:58.320Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5563/10920"
   },
   {
     "source": "SAFC Official",
@@ -505,10 +505,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/7e953730-d697-11f1-937a-038937195b54.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T11:19:25.310Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-16T03:00:21.814Z",
-    "pendingAttemptedAt": "2026-12-16T01:00:21.814Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/15/ticket-information--coventry-city"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-16T07:26:35.024Z",
+    "pendingAttemptedAt": "2026-12-16T03:26:35.024Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4923/10920"
   },
   {
     "source": "SAFC Official",
@@ -519,10 +519,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/39a49090-f87e-11f1-95d9-c3ddbeaef4e4.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T12:52:32.748Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-16T02:47:46.370Z",
-    "pendingAttemptedAt": "2026-12-15T22:47:46.370Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1063/10920"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-16T07:25:12.239Z",
+    "pendingAttemptedAt": "2026-12-16T03:25:12.239Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "Sunderland Echo",
@@ -531,10 +531,10 @@
     "publishedAt": "2026-12-15T12:00:35.000Z",
     "summary": "Sunderland have confirmed that highly-rated academy youngster Alex Lienard has signed his first professional contract with the club",
     "firstSeenAt": "2026-12-15T12:52:32.748Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-16T02:48:25.163Z",
-    "pendingAttemptedAt": "2026-12-15T22:48:25.163Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1559/2606"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-16T07:25:47.351Z",
+    "pendingAttemptedAt": "2026-12-16T03:25:47.351Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1500/2598"
   },
   {
     "source": "SAFC Official",
@@ -545,10 +545,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/46137ca0-f7cb-11f1-b754-bdb203d354d9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T12:52:32.748Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-16T02:48:44.710Z",
-    "pendingAttemptedAt": "2026-12-15T22:48:44.710Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 654/10920"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-16T07:26:15.122Z",
+    "pendingAttemptedAt": "2026-12-16T03:26:15.122Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 873/10920"
   },
   {
     "source": "SAFC Official",
