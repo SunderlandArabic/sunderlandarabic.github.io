@@ -601,10 +601,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8beefe60-f894-11f1-b5f9-d55a2dc1defd.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T18:56:29.509Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-16T18:33:26.589Z",
-    "pendingAttemptedAt": "2026-12-16T14:33:26.589Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 734/10920"
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-16T23:04:54.045Z",
+    "pendingAttemptedAt": "2026-12-16T19:04:54.045Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1029/10920"
   },
   {
     "source": "SAFC Official",
@@ -627,22 +627,10 @@
     "publishedAt": "2026-12-16T13:18:40.000Z",
     "summary": "The panel has delivered their verdict on a controversial call in the Tyne-Wear derby between Newcastle United and Sunderland.",
     "firstSeenAt": "2026-12-16T13:39:07.938Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-16T18:33:51.998Z",
-    "pendingAttemptedAt": "2026-12-16T16:33:51.998Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Former Sunderland favourite hailed for Rangers impact after summer move",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/former-sunderland-favourite-hailed-rangers-impact-9510042",
-    "publishedAt": "2026-12-16T13:00:43.000Z",
-    "summary": "Former Sunderland star Dan Neil has been praised for the impact he has made at Rangers.",
-    "firstSeenAt": "2026-12-16T13:39:07.938Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-16T18:34:30.446Z",
-    "pendingAttemptedAt": "2026-12-16T16:34:30.446Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-16T23:04:06.063Z",
+    "pendingAttemptedAt": "2026-12-16T19:04:06.063Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2045/2825"
   },
   {
     "source": "SAFC Official",
@@ -662,13 +650,13 @@
     "source": "Sunderland Echo",
     "title": "Sunderland team news explained as Régis Le Bris makes six changes for Crystal Palace Carabao Cup quarter-final clash",
     "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-regis-le-bris-crystal-palace-9511322",
-    "publishedAt": "2026-12-16T17:43:55.000Z",
+    "publishedAt": "2026-12-16T18:15:33.000Z",
     "summary": "Sunderland face Crystal Palace in the quarter-final of the Carabao Cup on Wednesday evening with Régis Le Bris naming a rotated starting XI",
     "firstSeenAt": "2026-12-16T17:46:53.884Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-16T18:49:34.383Z",
-    "pendingAttemptedAt": "2026-12-16T18:19:34.383Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-16T20:02:51.997Z",
+    "pendingAttemptedAt": "2026-12-16T19:02:51.997Z",
+    "lastExtractionError": "تعذر استخراج نص المقال كاملًا (المصدر حجب الطلب: HTTP 403 https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-regis-le-bris-crystal-palace-9511322)"
   },
   {
     "source": "SAFC Official",
@@ -679,9 +667,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/11075000-d312-11f1-8c47-bf9b7a837765.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T18:18:44.989Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-16T18:34:21.292Z",
-    "pendingAttemptedAt": "2026-12-16T18:19:21.292Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-16T19:33:32.241Z",
+    "pendingAttemptedAt": "2026-12-16T19:03:32.241Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
