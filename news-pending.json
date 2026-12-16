@@ -673,19 +673,6 @@
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
-    "source": "Roker Report",
-    "title": "Andy’s Player Ratings: Crystal Palace 1-0 Sunderland – Black Cats Knocked Out",
-    "url": "https://rokerreport.sbnation.com/report-amp-player-ratings/162688/andys-player-ratings-crystal-palace-1-0-sunderland-black-cats-knocked-out",
-    "publishedAt": "2026-12-16T21:48:38.000Z",
-    "feedText": "Wasn’t impressed with his short passing, as he looked quite shaky at times but his long kicking and shot stopping were good. Made some fantastic saves that could have seen the defeat being more comprehensive.\n\nKept Palace quiet down his side but didn’t see much of him going forward, which is an issue when he’s playing wing back.\n\nPlayed more conservatively than he usually does, with very few forays forward.\n\nDefended well all night, although he and Ellborg didn’t look too comfortable when passing to each other. Good in the air when defending set pieces.\n\nDefended well and played some good balls forward for the attackers to attack.\n\nDidn’t charge forward much, other than one beyond Fofana in the first half that resulted in a good cross into the box. Made a good recovery tackle in the first half but misjudged the ball a few times and ended up on the wrong side of his man.\n\nPlenty of defensive contributions at the back, particularly in his own 18-yard box. Showed composure on the ball and had a good goal ruled out – correctly – for offside.\n\nCompeted well in the middle of the pitch and used the ball well but went off at half time.\n\nAlthough it’s not saying much at all, he was our most dangerous player going forward. Especially early on, when he won the ball cut inside and curled a shot just over, then backheeled a pass into the path of Tutierov to force a save. Had quite a few other bright moments but lost the ball a little too much too.\n\nHad some rare moments where he showed something, turning quickly in the first half and setting Methalie away and had a little bit more success in the second half but was rarely in the game and was overly passive when he was. Did well to get the ball clear before the goal but then turned his back on the shot.\n\nHad some chances, his best coming early on when Ta Bi sent him away with a back heel but Henderson made a good save. Had one attempt blocked in the first half when he turned in loads of space and then after the break he got a weak effort off when he really should have played it through to Fofana. Worked incredibly hard off the ball, always chasing down defenders.\n\nCame on for Rigg at half time and was tidy in the middle of the park.\n\nWon a few free kicks after skipping away from a challenge, always too far from goal though.\n\nBarely had a touch of the ball after coming on.\n\nCame on to play just inside Methalie and was fine.\n\nWon a free kick after getting past his man on the half way line but had nothing where it mattered.\n\nI don’t think anyone put in a proper man of the match performance, with the team playing in second gear but I’ll give MOTM to Ellborg for making a few good saves that stopped the scoreline getting worse. He made a great one in the first half when Palace were one vs. one, another from a flick at a set piece to tip the ball over and then a good reaction with his feet when the ball might have been trickling over the line.",
-    "summary": "",
-    "firstSeenAt": "2026-12-16T22:12:57.865Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-16T22:28:30.227Z",
-    "pendingAttemptedAt": "2026-12-16T22:13:30.227Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
-  },
-  {
     "source": "SAFC Official",
     "title": "Le Bris: We must learn and respond",
     "url": "https://safc.com/news/2026/december/16/Le-Bris--We-must-learn-and-respond",
@@ -694,22 +681,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/5ff76f80-f999-11f1-b93b-090b08187cad.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T22:12:57.866Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-16T22:29:06.104Z",
-    "pendingAttemptedAt": "2026-12-16T22:14:06.104Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 596/10920"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Phil Smith’s Sunderland AFC player ratings v Crystal Palace with low marks but two 7/10s in cup exit",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-crystal-palace-carabao-cup-player-ratings-9511552",
-    "publishedAt": "2026-12-16T21:38:25.000Z",
-    "summary": "Sunderland were knocked out of the Carabao Cup in the quarter final on Wednesday night",
-    "firstSeenAt": "2026-12-16T22:12:57.866Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-16T22:29:23.732Z",
-    "pendingAttemptedAt": "2026-12-16T22:14:23.732Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1035/1963"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-16T23:17:37.535Z",
+    "pendingAttemptedAt": "2026-12-16T22:47:37.535Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 602/10920"
   },
   {
     "source": "SAFC Official",
@@ -724,5 +699,31 @@
     "nextAttemptAt": "2026-12-16T22:29:37.349Z",
     "pendingAttemptedAt": "2026-12-16T22:14:37.349Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 678/10920"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Report | SAFC Women beat WSL1-side Everton at Eppleton",
+    "url": "https://safc.com/news/2026/december/16/report---safc-women-beat-wsl1-side-everton-at-eppleton",
+    "publishedAt": "2026-12-16T22:34:56.000Z",
+    "summary": "",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/93e3f5f0-f9a0-11f1-83f5-bf37cf7b25f8.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-16T22:46:44.307Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-16T23:01:59.509Z",
+    "pendingAttemptedAt": "2026-12-16T22:46:59.509Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 908/10920"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Régis Le Bris reveals Chemsdine Talbi’s injury timeframe, issues Chris Rigg update and makes Sunderland shot-blocking admission",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/regis-le-bris-reveals-chemsdine-talbis-injury-timeframe-issues-chris-rigg-update-and-makes-sunderland-shot-blocking-admission-9511583",
+    "publishedAt": "2026-12-16T22:15:41.000Z",
+    "summary": "Régis Le Bris has issued injury updates on several Sunderland players following the Carabao Cup loss to Crystal Palace",
+    "firstSeenAt": "2026-12-16T22:46:44.307Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-16T23:02:24.879Z",
+    "pendingAttemptedAt": "2026-12-16T22:47:24.879Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2252/3024"
   }
 ]
