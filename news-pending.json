@@ -647,18 +647,6 @@
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
-    "source": "Sunderland Echo",
-    "title": "Sunderland team news explained as Régis Le Bris makes six changes for Crystal Palace Carabao Cup quarter-final clash",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-regis-le-bris-crystal-palace-9511322",
-    "publishedAt": "2026-12-16T18:15:33.000Z",
-    "summary": "Sunderland face Crystal Palace in the quarter-final of the Carabao Cup on Wednesday evening with Régis Le Bris naming a rotated starting XI",
-    "firstSeenAt": "2026-12-16T17:46:53.884Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-16T22:16:56.193Z",
-    "pendingAttemptedAt": "2026-12-16T20:16:56.193Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
-  },
-  {
     "source": "SAFC Official",
     "title": "Team news: Le Bris makes six changes at Crystal Palace",
     "url": "https://safc.com/news/2026/december/16/team-news--le-bris-makes-six-changes-at-crystal-palace",
@@ -667,10 +655,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/11075000-d312-11f1-8c47-bf9b7a837765.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T18:18:44.989Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-16T22:55:27.048Z",
-    "pendingAttemptedAt": "2026-12-16T20:55:27.048Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-17T03:16:05.215Z",
+    "pendingAttemptedAt": "2026-12-16T23:16:05.215Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 713/10920"
   },
   {
     "source": "SAFC Official",
@@ -695,10 +683,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/c33e47e0-f998-11f1-b93b-090b08187cad.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T22:12:57.866Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-16T22:29:37.349Z",
-    "pendingAttemptedAt": "2026-12-16T22:14:37.349Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 678/10920"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-16T23:45:33.852Z",
+    "pendingAttemptedAt": "2026-12-16T23:15:33.852Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 691/10920"
   },
   {
     "source": "SAFC Official",
@@ -709,10 +697,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/93e3f5f0-f9a0-11f1-83f5-bf37cf7b25f8.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T22:46:44.307Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-16T23:01:59.509Z",
-    "pendingAttemptedAt": "2026-12-16T22:46:59.509Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 908/10920"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-16T23:44:50.457Z",
+    "pendingAttemptedAt": "2026-12-16T23:14:50.457Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1199/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -721,9 +709,9 @@
     "publishedAt": "2026-12-16T22:15:41.000Z",
     "summary": "Régis Le Bris has issued injury updates on several Sunderland players following the Carabao Cup loss to Crystal Palace",
     "firstSeenAt": "2026-12-16T22:46:44.307Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-16T23:02:24.879Z",
-    "pendingAttemptedAt": "2026-12-16T22:47:24.879Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2252/3024"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-16T23:45:10.862Z",
+    "pendingAttemptedAt": "2026-12-16T23:15:10.862Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2249/3024"
   }
 ]
