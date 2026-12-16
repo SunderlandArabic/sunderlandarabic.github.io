@@ -587,10 +587,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b85a70f0-f890-11f1-95fd-2365cd2ca609.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T17:47:12.624Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-16T23:39:09.874Z",
-    "pendingAttemptedAt": "2026-12-16T19:39:09.874Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 751/10920"
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2026-12-17T03:46:13.087Z",
+    "pendingAttemptedAt": "2026-12-16T23:46:13.087Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 662/10920"
   },
   {
     "source": "SAFC Official",
@@ -601,10 +601,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8beefe60-f894-11f1-b5f9-d55a2dc1defd.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T18:56:29.509Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-16T23:04:54.045Z",
-    "pendingAttemptedAt": "2026-12-16T19:04:54.045Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1029/10920"
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2026-12-17T03:45:57.891Z",
+    "pendingAttemptedAt": "2026-12-16T23:45:57.891Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 822/10920"
   },
   {
     "source": "SAFC Official",
@@ -615,10 +615,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d78531e0-d216-11f1-b2a1-e19e6534c120.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T09:24:43.112Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-16T23:38:56.752Z",
-    "pendingAttemptedAt": "2026-12-16T19:38:56.752Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-17T03:45:22.324Z",
+    "pendingAttemptedAt": "2026-12-16T23:45:22.324Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3020/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -627,10 +627,10 @@
     "publishedAt": "2026-12-16T13:18:40.000Z",
     "summary": "The panel has delivered their verdict on a controversial call in the Tyne-Wear derby between Newcastle United and Sunderland.",
     "firstSeenAt": "2026-12-16T13:39:07.938Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-16T23:04:06.063Z",
-    "pendingAttemptedAt": "2026-12-16T19:04:06.063Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2045/2825"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-17T03:45:06.387Z",
+    "pendingAttemptedAt": "2026-12-16T23:45:06.387Z",
+    "lastExtractionError": "تعذر استخراج نص المقال كاملًا (المصدر حجب الطلب: HTTP 403 https://sunderlandecho.com/sport/football/sunderland-afc/premier-league-var-call-newcastle-sunderland-controversy-9510250)"
   },
   {
     "source": "SAFC Official",
@@ -669,10 +669,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/5ff76f80-f999-11f1-b93b-090b08187cad.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T22:12:57.866Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-16T23:17:37.535Z",
-    "pendingAttemptedAt": "2026-12-16T22:47:37.535Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 602/10920"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-17T00:45:03.944Z",
+    "pendingAttemptedAt": "2026-12-16T23:45:03.944Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 838/10920"
   },
   {
     "source": "SAFC Official",
