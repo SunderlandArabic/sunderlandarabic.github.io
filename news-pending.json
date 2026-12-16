@@ -423,9 +423,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/09ba25f0-f7bd-11f1-8c44-03540868868e.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T13:24:36.196Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-16T06:41:02.266Z",
-    "pendingAttemptedAt": "2026-12-16T02:41:02.266Z",
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-16T19:56:27.406Z",
+    "pendingAttemptedAt": "2026-12-16T15:56:27.406Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -437,9 +437,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/67cb5820-7acd-11f1-b81e-65931be5c594.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T17:07:39.481Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-16T06:40:12.695Z",
-    "pendingAttemptedAt": "2026-12-16T02:40:12.695Z",
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-16T19:55:11.935Z",
+    "pendingAttemptedAt": "2026-12-16T15:55:11.935Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -451,10 +451,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9f332560-f7d5-11f1-a872-5de293d67f81.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T17:07:39.481Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-16T06:40:45.688Z",
-    "pendingAttemptedAt": "2026-12-16T02:40:45.688Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3767/10644"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-16T19:55:54.452Z",
+    "pendingAttemptedAt": "2026-12-16T15:55:54.452Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -519,10 +519,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/39a49090-f87e-11f1-95d9-c3ddbeaef4e4.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T12:52:32.748Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-16T15:22:05.993Z",
-    "pendingAttemptedAt": "2026-12-16T11:22:05.993Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 892/10920"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-16T19:54:39.022Z",
+    "pendingAttemptedAt": "2026-12-16T15:54:39.022Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 785/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -642,6 +642,20 @@
     "pendingAttempts": 3,
     "nextAttemptAt": "2026-12-16T16:17:10.626Z",
     "pendingAttemptedAt": "2026-12-16T15:17:10.626Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Supporter Collective: December's meeting minutes",
+    "url": "https://safc.com/news/2026/december/16/supporter-collective--december-s-meeting-minutes",
+    "publishedAt": "2026-12-16T14:20:07.000Z",
+    "summary": "Sunderland AFC's latest Supporters' Collective meeting took place on 1 December 2026.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/9d6a5210-a46c-11f1-aebc-35b21093dd25.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-16T15:53:36.614Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-16T16:08:53.740Z",
+    "pendingAttemptedAt": "2026-12-16T15:53:53.740Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
