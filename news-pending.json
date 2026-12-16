@@ -477,10 +477,10 @@
     "publishedAt": "2026-12-15T09:00:55.000Z",
     "summary": "Sunderland are awaiting the results of scans on Wilson Isidor and Chemsdine Talbi, with one injury reportedly causing greater concern on Wearside",
     "firstSeenAt": "2026-12-15T09:42:59.956Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-16T08:12:57.219Z",
-    "pendingAttemptedAt": "2026-12-16T04:12:57.219Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/dan-ballard-granit-xhaka-sunderland-injuryh-updates-9506260"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-16T19:18:22.954Z",
+    "pendingAttemptedAt": "2026-12-16T15:18:22.954Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -491,10 +491,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/4af607b0-f861-11f1-91d4-db3b97ab271f.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T09:42:59.956Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-16T08:12:57.954Z",
-    "pendingAttemptedAt": "2026-12-16T04:12:57.954Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/15/under-21s-held-by-bournemouth"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-16T19:19:00.091Z",
+    "pendingAttemptedAt": "2026-12-16T15:19:00.091Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -615,9 +615,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d78531e0-d216-11f1-b2a1-e19e6534c120.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T09:24:43.112Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-16T14:46:57.099Z",
-    "pendingAttemptedAt": "2026-12-16T12:46:57.099Z",
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-16T19:17:44.202Z",
+    "pendingAttemptedAt": "2026-12-16T15:17:44.202Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -627,9 +627,9 @@
     "publishedAt": "2026-12-16T13:18:40.000Z",
     "summary": "The panel has delivered their verdict on a controversial call in the Tyne-Wear derby between Newcastle United and Sunderland.",
     "firstSeenAt": "2026-12-16T13:39:07.938Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-16T15:02:09.867Z",
-    "pendingAttemptedAt": "2026-12-16T14:32:09.867Z",
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-16T16:16:41.709Z",
+    "pendingAttemptedAt": "2026-12-16T15:16:41.709Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -639,9 +639,9 @@
     "publishedAt": "2026-12-16T13:00:43.000Z",
     "summary": "Former Sunderland star Dan Neil has been praised for the impact he has made at Rangers.",
     "firstSeenAt": "2026-12-16T13:39:07.938Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-16T15:02:46.834Z",
-    "pendingAttemptedAt": "2026-12-16T14:32:46.834Z",
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-16T16:17:10.626Z",
+    "pendingAttemptedAt": "2026-12-16T15:17:10.626Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
