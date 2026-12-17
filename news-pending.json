@@ -423,10 +423,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/09ba25f0-f7bd-11f1-8c44-03540868868e.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T13:24:36.196Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2026-12-17T22:19:09.133Z",
-    "pendingAttemptedAt": "2026-12-17T18:19:09.133Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 649/10920"
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2026-12-18T02:47:30.581Z",
+    "pendingAttemptedAt": "2026-12-17T22:47:30.581Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 758/10920"
   },
   {
     "source": "SAFC Official",
@@ -437,10 +437,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/67cb5820-7acd-11f1-b81e-65931be5c594.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T17:07:39.481Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2026-12-17T22:18:38.564Z",
-    "pendingAttemptedAt": "2026-12-17T18:18:38.564Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4674/10920"
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2026-12-18T02:46:55.004Z",
+    "pendingAttemptedAt": "2026-12-17T22:46:55.004Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2898/10920"
   },
   {
     "source": "SAFC Official",
@@ -451,10 +451,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9f332560-f7d5-11f1-a872-5de293d67f81.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T17:07:39.481Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2026-12-17T22:18:55.349Z",
-    "pendingAttemptedAt": "2026-12-17T18:18:55.349Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 658/10920"
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2026-12-18T02:47:16.859Z",
+    "pendingAttemptedAt": "2026-12-17T22:47:16.859Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5104/10920"
   },
   {
     "source": "SAFC Official",
@@ -479,10 +479,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/4af607b0-f861-11f1-91d4-db3b97ab271f.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T09:42:59.956Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-17T22:18:11.369Z",
-    "pendingAttemptedAt": "2026-12-17T18:18:11.369Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 943/10920"
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2026-12-18T02:46:39.618Z",
+    "pendingAttemptedAt": "2026-12-17T22:46:39.618Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 979/10920"
   },
   {
     "source": "SAFC Official",
@@ -715,10 +715,10 @@
     "publishedAt": "2026-12-17T17:00:47.000Z",
     "summary": "Ex-Sunderland man Kristjaan Speakman is now director of football at FC Copenhagen.",
     "firstSeenAt": "2026-12-17T17:12:22.121Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-17T22:17:50.601Z",
-    "pendingAttemptedAt": "2026-12-17T20:17:50.601Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-18T02:46:26.359Z",
+    "pendingAttemptedAt": "2026-12-17T22:46:26.359Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1474/2539"
   },
   {
     "source": "Sunderland Echo",
