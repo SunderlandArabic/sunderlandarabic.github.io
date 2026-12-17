@@ -703,26 +703,15 @@
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2773/2824"
   },
   {
-    "source": "Roker Report",
-    "title": "OTD (17/12/99) Rupert Murdoch’s BSkyB Buys Sunderland Stake",
-    "url": "https://rokerreport.sbnation.com/features/162737/otd-17-12-99-rupert-murdochs-bskyb-buys-sunderland-stake",
-    "publishedAt": "2026-12-17T06:00:00.000Z",
-    "feedText": "Sunderland were attracting a whole lot of attention due to their Premiership displays in the late 90s, and on this day 27 years ago it was announced the club had sold a 5% state to BSkyB in a deal with £13m.\n\nThe broadcaster, a key instigator of the revolution the English topflight had undergone in the 90s, paid £6.5m for the shares and agreed to put in a further £6.5m into the club with a tie-up as exclusive commercial and media agent/\n\nIt was a deal that football analysts described as ‘staggering’, given the Murdoch-owned BSkyB evidently valued the club at double its current worth – and the club had a significant chunk earmarked for investment into the academy, as well as an extension of the North Stand at the Stadium of Light.\n\nThe deal followed similar deals with BSkyB buying into Manchester United, Leeds United and Manchester City, while up the road Newcastle had sold a stake to NTL. (Rumours at the time suggested that stood for Nee Trophies Lads.)\n\nSunderland chairman Bob Murray described the deal as ‘awesome’ and ‘historic’.\n\nThere can’t have been better days for the club off the field than this.\n\nSunderland has been courted by a number of potential media partners who were very keen to become involved with big Premier League clubs.\n\nThe fact that BSkyB is prepared to invest in the club demonstrates their confidence and long-term commitment to Sunderland and we feel it makes them the ideal partners.\n\nReports suggested this meant the prospect of Sunderland’s own TV channel was close, while BSkyB’s involvement would strengthen the club’s position as the broadcaster went into pay-per-view TV European competitions, radio and the internet on behalf of Sunderland.\n\nSunderland AFC has a great heritage, excellent support and strong management as well as a magnificent new stadium. The cash injection in the club and investment in the academy will help Sunderland to compete at the highest level and continue to develop.\n\nMeanwhile, analyst Vinay Bedi. a stockbroker (in Newcastle by the way) said:\n\nSunderland has extracted a staggering price from BSkyB. This is really an excellent piece of business for the club and it’s an indication of how highly they are thought by BSkyB.\n\nThe money was earmarked for developing the Academy, a Stadium expansion and team strengthening, too.\n\nSunderland chief executive John Fickling said:\n\nThe development of the academy is something we have talked about for some time and we were originally going to develop over a period of time.\n\nWe have always said the academy is as important to the future of the club as the Stadium of Light has been.\n\nThanks to this new partnership with Sky, it is now our intention to build the academy in one phase and to have all the facilities made available as soon as possible.\n\nIt means we could have the academy up and running within nine months of securing planning permission.\n\nWe are expecting the Secretary of State’s decision on the academy in January and we are hopeful for the right result. We would hope the academy is up and running by this time next year.\n\nWe have recently visited the academies at Arsenal, Liverpool and Middlesbrough and they have left us behind in their slipstream. But while we may be one of the last to develop, we are determined to be the best. The facilities we aim to develop should also attract high-calibre senior players.\n\nFor Sunderland, the investment maybe didn’t have the desired effect – on the field, at least, the impact from memory was minimal.\n\nWhile the club did extend the North Stand and establish the still-excellent Academy Of Light, the team went backwards rather than forwards over the next few years. Peter Reid for one was frustrated at the club prioritising the Stadium expansion rather than squad strengthening – and he ultimately paid the price.",
-    "summary": "",
-    "firstSeenAt": "2026-12-17T06:26:13.903Z",
-    "pendingAttempts": 0,
-    "nextAttemptAt": ""
-  },
-  {
     "source": "Sunderland Echo",
     "title": "Phil Smith: What I made of Sunderland’s performance in cup exit against Crystal Palace",
     "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-carabao-cup-crystal-palace-analysis-9511590",
     "publishedAt": "2026-12-17T07:00:48.000Z",
     "summary": "Sunderland were knocked out of the Carabao Cup by Crystal Palace at Selhurst Park on Wednesday night",
     "firstSeenAt": "2026-12-17T07:36:12.440Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-17T07:51:40.583Z",
-    "pendingAttemptedAt": "2026-12-17T07:36:40.583Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-17T09:02:24.803Z",
+    "pendingAttemptedAt": "2026-12-17T08:32:24.803Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -734,10 +723,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/bfee33c0-ea48-11f1-868a-ddb5d687fe48.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-17T07:36:12.440Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-17T07:52:08.136Z",
-    "pendingAttemptedAt": "2026-12-17T07:37:08.136Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 773/10920"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-17T09:03:02.187Z",
+    "pendingAttemptedAt": "2026-12-17T08:33:02.187Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 866/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -746,9 +735,21 @@
     "publishedAt": "2026-12-17T06:30:20.000Z",
     "summary": "Thomas Frank has issued an Adam Wharton fitness update ahead of Sunday’s clash with Sunderland at the Stadium of Light",
     "firstSeenAt": "2026-12-17T07:36:12.440Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-17T09:03:30.776Z",
+    "pendingAttemptedAt": "2026-12-17T08:33:30.776Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "‘Can’t turn backs’ – Luke O’Nien delivers blunt Sunderland shot-blocking verdict after Crystal Palace goal and makes personal admission",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/luke-onien-sunderland-shot-blocking-palace-goal-9511633",
+    "publishedAt": "2026-12-17T08:00:58.000Z",
+    "summary": "Luke O’Nien has addressed Sunderland’s defensive shortcomings following their defeat at Crystal Palace at Selhurst Parl",
+    "firstSeenAt": "2026-12-17T08:31:36.742Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-17T07:52:30.751Z",
-    "pendingAttemptedAt": "2026-12-17T07:37:30.751Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2268/2977"
+    "nextAttemptAt": "2026-12-17T08:46:58.973Z",
+    "pendingAttemptedAt": "2026-12-17T08:31:58.973Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
