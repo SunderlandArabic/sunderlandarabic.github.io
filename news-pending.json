@@ -703,29 +703,6 @@
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2773/2824"
   },
   {
-    "source": "Sunderland Echo",
-    "title": "‘We have to stick together’ – Régis Le Bris sends clear Sunderland message after Carabao Cup exit ahead of crunch Crystal Palace clash",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/regis-le-bris-crystal-palace-sunderland-message-9511586",
-    "publishedAt": "2026-12-17T06:00:15.000Z",
-    "summary": "Régis Le Bris has urged Sunderland to stick together following their disappointing Carabao Cup exit on Wednesday night",
-    "firstSeenAt": "2026-12-17T06:26:13.903Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-17T06:41:14.869Z",
-    "pendingAttemptedAt": "2026-12-17T06:26:14.869Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/regis-le-bris-crystal-palace-sunderland-message-9511586"
-  },
-  {
-    "source": "Roker Report",
-    "title": "Talking Points: All Dressed Up With Nowhere To Go",
-    "url": "https://rokerreport.sbnation.com/opinion/162726/talking-points-all-dressed-up-with-nowhere-to-go",
-    "publishedAt": "2026-12-17T06:00:00.000Z",
-    "feedText": "With it being December, I’ve been spending time of late reflecting on my 2026. The highs, the lows and everything in between. As part of this reflection, I’ve come to the realisation that my proudest achievement this year was cementing my son as a Sunderland fanatic amongst a sea of United, City, Liverpool and Stockport County fans. If I somehow manage to muster a passable Talking Points article out of that match tonight, it might just be the greatest achievement of my entire life, let alone 2026.\n\nOK, let’s get the really important stuff out of the way first. That blue kit is absolutely lush. I even love it with the golden-brown shorts and socks which I appreciate isn’t quite as widely held an opinion. My wife blushed watching the Liverpool game as she thought our lads were running around with their arses out from the wide camera angle. Whatever you think of the different variations, however, that all-blue combo is special. My stance on the pink monstrosity had softened a little after the Mags away but it’s men against boys when it comes to our second and third kits, let’s be real. But did we put in a performance befitting of the kit?!\n\nIn the 1950s, Lionel and Roger Penrose created the concept of The Penrose Steps. An “impossible staircase” upon which you appear to continually climb a set of stairs without ever actually getting higher. It struck me tonight that watching Sunderland’s litany of wingers gives me that exact same feeling. I’ve spent huge chunks of this season trying to figure out which of them is best but it’s like trying to decide which vegan cheese is best. They’re all crap. At certain points, it appeared as though each of them could claim to be the most effective performer but this always seems to coincide with them not being in the starting XI at that particular moment. Take Ta Bi tonight. He showed some flashes and at least wants to beat his man. But that second half showed exactly why he’s been nowhere near a start in the league. Some of the wingers at least try to ascend the staircase whereas Fofana just stands waiting for the lift. He’s terrified of the ball. Both receiving it and, seemingly, blocking it which is something of an issue for a footballer.\n\nBelieve it or not, there were some positives to take from that game. Two, to be precise. Unless I’ve missed an update on Rigg’s withdrawal, we appear to have come through the game without any further injuries. That, plus additional minutes for Brobbey and Diarra as they continue their recovery, can only be good news given our current injury woes. The second positive is that Palace also look completely shite so we have nothing to fear at the weekend (Mateta aside). Get straight into them, lads. Or just do something. Anything.&nbsp;\n\nUnsurprisingly given our league position and current list of absentees, just how seriously Sunderland should have taken this quarter-final was hotly debated across the fanbase (Roker Report group chat) over the last couple of days. Some felt it was an unnecessary distraction, we should rest anybody within spitting distance of our first-choice XI and if we lose then so be it. I personally came down on the other side of the debate and felt it was an opportunity to do something and that fielding a strong side in a Carabao quarter final in December would have relatively little impact on whether we stay up come May.\n\nWhen you look back over the last few years under Le Bris, we have been completely defined by moments. Maybe I should have used this article’s word count to simply list all of the moments again just to feel something. We’ve rarely been a team who hit their groove and blow teams away consistently, but when the chips have been down for specific games then we have usually stepped up and delivered. The problem with being a team of moments is that you rarely have control over when those moments appear. You just find yourself in them and Big Dan Ballard scores a header in the 857th minute of extra time. So when there’s even a sniff of a moment, you have to try and grab that with both hands. Tonight, for me, felt like an opportunity that we willingly let slip by. Yes, we likely would have got City or Liverpool in the semi-final but what are we all here for if we’re sacking off cup quarter finals?!",
-    "summary": "",
-    "firstSeenAt": "2026-12-17T06:26:13.903Z",
-    "pendingAttempts": 0,
-    "nextAttemptAt": ""
-  },
-  {
     "source": "Roker Report",
     "title": "OTD (17/12/99) Rupert Murdoch’s BSkyB Buys Sunderland Stake",
     "url": "https://rokerreport.sbnation.com/features/162737/otd-17-12-99-rupert-murdochs-bskyb-buys-sunderland-stake",
@@ -735,5 +712,43 @@
     "firstSeenAt": "2026-12-17T06:26:13.903Z",
     "pendingAttempts": 0,
     "nextAttemptAt": ""
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Phil Smith: What I made of Sunderland’s performance in cup exit against Crystal Palace",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-carabao-cup-crystal-palace-analysis-9511590",
+    "publishedAt": "2026-12-17T07:00:48.000Z",
+    "summary": "Sunderland were knocked out of the Carabao Cup by Crystal Palace at Selhurst Park on Wednesday night",
+    "firstSeenAt": "2026-12-17T07:36:12.440Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-17T07:51:40.583Z",
+    "pendingAttemptedAt": "2026-12-17T07:36:40.583Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  },
+  {
+    "source": "SAFC Official",
+    "title": "When is Régis Le Bris speaking ahead of Crystal Palace?",
+    "url": "https://safc.com/news/2026/december/17/when-is-r-gis-le-bris-speaking-ahead-of-crystal-palace-",
+    "publishedAt": "2026-12-17T07:00:00.000Z",
+    "summary": "Sunderland will face Crystal Palace again on Sunday at the Stadium of Light, and Régis Le Bris will be speaking to the media at 12:45pm GMT today to preview the game.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/bfee33c0-ea48-11f1-868a-ddb5d687fe48.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-17T07:36:12.440Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-17T07:52:08.136Z",
+    "pendingAttemptedAt": "2026-12-17T07:37:08.136Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 773/10920"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Crystal Palace boss offers Adam Wharton fitness update ahead of Sunderland clash and reacts to Carabao Cup victory",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/crystal-palace-sunderland-adam-wharton-thomas-frank-9511605",
+    "publishedAt": "2026-12-17T06:30:20.000Z",
+    "summary": "Thomas Frank has issued an Adam Wharton fitness update ahead of Sunday’s clash with Sunderland at the Stadium of Light",
+    "firstSeenAt": "2026-12-17T07:36:12.440Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-17T07:52:30.751Z",
+    "pendingAttemptedAt": "2026-12-17T07:37:30.751Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2268/2977"
   }
 ]
