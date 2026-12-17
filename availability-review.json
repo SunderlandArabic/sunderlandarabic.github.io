@@ -1,43 +1,70 @@
 {
-  "updatedAt": "2026-12-16T06:33:58.626Z",
-  "updatedLabel": "١٦ ديسمبر ٢٠٢٦",
+  "updatedAt": "2026-12-17T06:35:43.132Z",
+  "updatedLabel": "١٧ ديسمبر ٢٠٢٦",
   "note": "هذه مرشحات من مصادر صحفية وليست حالات معتمدة. راجع الرابط قبل إضافتها إلى مركز الغيابات.",
   "candidates": [
-    {
-      "name": "شمس الدين طالبي",
-      "type": "injury",
-      "source": "Sunderland Echo",
-      "title": "Régis Le Bris issues Noah Sadiki, Chemsdine Talbi and Wilson Isidor injury updates after Sunderland draw",
-      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-news-noah-sadiki-regis-le-bris-9503100",
-      "sourceDate": "2026-12-13T16:52:17.000Z",
-      "excerpt": "Régis Le Bris issues Noah Sadiki, Chemsdine Talbi and Wilson Isidor injury updates after Sunderland draw ريجيس لي بريس يكشف عن مستجدات إصابات نوا صاديكي وشمس الدين طالبي ويلسون إيسيدور بعد تعادل سندرلاند Sunderland are back in action against Crystal Palace in the Carabao Cup on Wednesday night قدم مدرب سندرل"
-    },
-    {
-      "name": "نواه صديقي",
-      "type": "injury",
-      "source": "Sunderland Echo",
-      "title": "Régis Le Bris issues Noah Sadiki, Chemsdine Talbi and Wilson Isidor injury updates after Sunderland draw",
-      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-news-noah-sadiki-regis-le-bris-9503100",
-      "sourceDate": "2026-12-13T16:52:17.000Z",
-      "excerpt": "Régis Le Bris issues Noah Sadiki, Chemsdine Talbi and Wilson Isidor injury updates after Sunderland draw ريجيس لي بريس يكشف عن مستجدات إصابات نوا صاديكي وشمس الدين طالبي ويلسون إيسيدور بعد تعادل سندرلاند Sunderland are back in action against Crystal Palace in the Carabao Cup on Wednesday nig"
-    },
-    {
-      "name": "Wilson Isidor",
-      "type": "injury",
-      "source": "Sunderland Echo",
-      "title": "Régis Le Bris issues Noah Sadiki, Chemsdine Talbi and Wilson Isidor injury updates after Sunderland draw",
-      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-news-noah-sadiki-regis-le-bris-9503100",
-      "sourceDate": "2026-12-13T16:52:17.000Z",
-      "excerpt": "Régis Le Bris issues Noah Sadiki, Chemsdine Talbi and Wilson Isidor injury updates after Sunderland draw ريجيس لي بريس يكشف عن مستجدات إصابات نوا صاديكي وشمس الدين طالبي ويلسون إيسيدور بعد تعادل سندرلاند Sunderland are back in action against Crystal Palace in the Carabao Cup on Wednesday night قدم مدرب سندرلاند ريجيس لي بريس"
-    },
     {
       "name": "برايان بروبي",
       "type": "injury",
       "source": "Sunderland Echo",
-      "title": "Welcome injury news can boost Sunderland in key area ahead of Crystal Palace double header",
-      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/welcome-injury-return-boosts-sunderland-crystal-palace-9503120",
-      "sourceDate": "2026-12-13T20:00:24.000Z",
-      "excerpt": "Welcome injury news can boost Sunderland in key area ahead of Crystal Palace double header أنباء سارة عن الإصابات تعزز صفوف سندرلاند قبل مواجهتي كريستال بالاس Sunderland striker Brian Brobbey made his return from injury in Sunday’s draw with Premier League rivals Nottingham Forest. تلقى نادي سندرلاند دفعة معنوية كبيرة بعودة المهاجم الهولندي بريان بروبي من الإصابة خلال تعريضه الأخير أمام نوتينغهام فورست، في وقت ينتظر "
+      "title": "Sunderland moments missed: Régis Le Bris’ tactical switch, double injury blow and Brian Brobbey flashpoint",
+      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderkand-moments-missed-nottingham-forest-9502946",
+      "sourceDate": "2026-12-14T10:00:09.000Z",
+      "excerpt": "Sunderland moments missed: Régis Le Bris’ tactical switch, double injury blow and Brian Brobbey flashpoint أبرز اللقطات الخفية في تعادل سندرلاند مع نوتنغهام فورست: التحول التكتيكي، أزمة الإصابات المزدوجة ومناوشات بروبي The moments you might have missed as Sunderland drew with Nottingham Forest amid VAR controversy, a tactical switch and fresh injury con"
+    },
+    {
+      "name": "Wilson Isidor",
+      "type": "injury",
+      "source": "Roker Report",
+      "title": "Wilson Isidor: Sunderland’s Mercurial Frontman",
+      "sourceUrl": "https://rokerreport.sbnation.com/opinion/162345/wilson-isidor-sunderlands-mercurial-frontman",
+      "sourceDate": "2026-12-15T06:00:00.000Z",
+      "excerpt": "Wilson Isidor: Sunderland’s Mercurial Frontman ويلسون إيزيدور: المهاجم المتقلب في صفوف سندرلاند تقرير تحليلي يتناول أداء المهاجم ويلسون إيزيدور مع نادي سندرلاند، مسلطاً الضوء على هدفه في مرمى نوتنغهام فورست، وطريقة لعبه، وتأثيره المتقلب على الفريق وسط تحديات الإصابات ومنا"
+    },
+    {
+      "name": "رومين ماندل",
+      "type": "injury",
+      "source": "Sunderland Echo",
+      "title": "Dan Ballard return timeframe revealed as Sunderland handed fresh Wilson Isidor, Granit Xhaka and Romaine Mundle injury updates",
+      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/dan-ballard-granit-xhaka-sunderland-injuryh-updates-9506260",
+      "sourceDate": "2026-12-15T09:00:55.000Z",
+      "excerpt": "Dan Ballard return timeframe revealed as Sunderland handed fresh Wilson Isidor, Granit Xhaka and Romaine Mundle injury updates الكشف عن موعد عودة دان بالارد وتحديثات هامة حول إصابات ويلسون إيزيدور وغرانيت تشاكا ورومين موندل Sunderland are awaiting the results of scans on Wilson Isidor and Chemsdine Talbi, with one injury reportedly causing greater concern on Wearside ي"
+    },
+    {
+      "name": "دان بالارد",
+      "type": "injury",
+      "source": "Sunderland Echo",
+      "title": "Dan Ballard return timeframe revealed as Sunderland handed fresh Wilson Isidor, Granit Xhaka and Romaine Mundle injury updates",
+      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/dan-ballard-granit-xhaka-sunderland-injuryh-updates-9506260",
+      "sourceDate": "2026-12-15T09:00:55.000Z",
+      "excerpt": "Dan Ballard return timeframe revealed as Sunderland handed fresh Wilson Isidor, Granit Xhaka and Romaine Mundle injury updates الكشف عن موعد عودة دان بالارد وتحديثات هامة حول إصابات ويلسون إيزيدور وغرانيت تشاكا ورومين موندل Sunderland are awaiting the results of scans on"
+    },
+    {
+      "name": "غرانيت تشاكا",
+      "type": "injury",
+      "source": "Sunderland Echo",
+      "title": "Dan Ballard return timeframe revealed as Sunderland handed fresh Wilson Isidor, Granit Xhaka and Romaine Mundle injury updates",
+      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/dan-ballard-granit-xhaka-sunderland-injuryh-updates-9506260",
+      "sourceDate": "2026-12-15T09:00:55.000Z",
+      "excerpt": "Dan Ballard return timeframe revealed as Sunderland handed fresh Wilson Isidor, Granit Xhaka and Romaine Mundle injury updates الكشف عن موعد عودة دان بالارد وتحديثات هامة حول إصابات ويلسون إيزيدور وغرانيت تشاكا ورومين موندل Sunderland are awaiting the results of scans on Wilson Isidor and Chemsdine Talbi, with one injury reportedly causing greater co"
+    },
+    {
+      "name": "شمس الدين طالبي",
+      "type": "injury",
+      "source": "Sunderland Echo",
+      "title": "Dan Ballard return timeframe revealed as Sunderland handed fresh Wilson Isidor, Granit Xhaka and Romaine Mundle injury updates",
+      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/dan-ballard-granit-xhaka-sunderland-injuryh-updates-9506260",
+      "sourceDate": "2026-12-15T09:00:55.000Z",
+      "excerpt": "e injury updates الكشف عن موعد عودة دان بالارد وتحديثات هامة حول إصابات ويلسون إيزيدور وغرانيت تشاكا ورومين موندل Sunderland are awaiting the results of scans on Wilson Isidor and Chemsdine Talbi, with one injury reportedly causing greater concern on Wearside يقدم نادي سندرلاند تحديثات بشأن الإصابات التي ضربت صفوف الفريق، بما في ذلك موقف ويلسون إيزيدور وشمس الدين طالبي، إلى جانب تفاصيل حول عودة دان بالارد وموقف بقية "
+    },
+    {
+      "name": "Malick Fofana",
+      "type": "injury",
+      "source": "Sunderland Echo",
+      "title": "Sunderland squander golden Carabao Cup opportunity as Malick Fofana error proves costly amid fresh injury concern",
+      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-malick-fofana-carabao-cup-crystal-palace-9511545",
+      "sourceDate": "2026-12-16T21:23:30.000Z",
+      "excerpt": "Sunderland squander golden Carabao Cup opportunity as Malick Fofana error proves costly amid fresh injury concern سندرلاند يفرط في فرصة ذهبية بكأس كاراباو وخطأ فوفانا يكلفه غاليًا وسط قلق من إصابة جديدة Sunderland suffered a 1-0 defeat at Crystal Palace as their Carabao Cup hopes ended amid fresh injury fears ودع نادي سندرلان"
     }
   ]
 }
