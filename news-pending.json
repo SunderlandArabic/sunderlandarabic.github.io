@@ -493,10 +493,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/7e953730-d697-11f1-937a-038937195b54.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T11:19:25.310Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-17T05:16:01.575Z",
-    "pendingAttemptedAt": "2026-12-17T01:16:01.575Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3962/10644"
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-17T09:39:59.483Z",
+    "pendingAttemptedAt": "2026-12-17T05:39:59.483Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4163/10920"
   },
   {
     "source": "SAFC Official",
@@ -507,10 +507,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/39a49090-f87e-11f1-95d9-c3ddbeaef4e4.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T12:52:32.748Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-17T05:14:56.431Z",
-    "pendingAttemptedAt": "2026-12-17T01:14:56.431Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 939/10920"
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-17T09:39:22.325Z",
+    "pendingAttemptedAt": "2026-12-17T05:39:22.325Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 869/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -519,10 +519,10 @@
     "publishedAt": "2026-12-15T12:00:35.000Z",
     "summary": "Sunderland have confirmed that highly-rated academy youngster Alex Lienard has signed his first professional contract with the club",
     "firstSeenAt": "2026-12-15T12:52:32.748Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-17T05:15:21.897Z",
-    "pendingAttemptedAt": "2026-12-17T01:15:21.897Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2203/2644"
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-17T09:39:40.763Z",
+    "pendingAttemptedAt": "2026-12-17T05:39:40.763Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2484/2650"
   },
   {
     "source": "SAFC Official",
@@ -617,10 +617,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9d6a5210-a46c-11f1-aebc-35b21093dd25.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T15:53:36.614Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-17T05:14:24.095Z",
-    "pendingAttemptedAt": "2026-12-17T01:14:24.095Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3312/10920"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-17T09:39:08.812Z",
+    "pendingAttemptedAt": "2026-12-17T05:39:08.812Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4850/10920"
   },
   {
     "source": "SAFC Official",
@@ -689,5 +689,17 @@
     "nextAttemptAt": "2026-12-17T08:13:32.230Z",
     "pendingAttemptedAt": "2026-12-17T04:13:32.230Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2291/3041"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "‘For sure’ - Kevin Phillips issues heartening points verdict ahead of vital Sunderland festive fixture run",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-kevin-phillips-9510796",
+    "publishedAt": "2026-12-17T05:00:22.000Z",
+    "summary": "Sunderland are set for a busy festive period in their bid for Premier League survival...",
+    "firstSeenAt": "2026-12-17T05:38:38.088Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-17T05:53:49.978Z",
+    "pendingAttemptedAt": "2026-12-17T05:38:49.978Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2773/2824"
   }
 ]
