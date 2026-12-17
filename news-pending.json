@@ -507,10 +507,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/39a49090-f87e-11f1-95d9-c3ddbeaef4e4.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T12:52:32.748Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2026-12-17T09:39:22.325Z",
-    "pendingAttemptedAt": "2026-12-17T05:39:22.325Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 869/10920"
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2026-12-17T16:09:17.684Z",
+    "pendingAttemptedAt": "2026-12-17T12:09:17.684Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1005/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -561,10 +561,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b54c5ac0-f7d9-11f1-b4f2-437d3bb9bf9c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T15:14:36.612Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2026-12-17T08:58:17.310Z",
-    "pendingAttemptedAt": "2026-12-17T04:58:17.310Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 801/10920"
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2026-12-17T16:08:55.974Z",
+    "pendingAttemptedAt": "2026-12-17T12:08:55.974Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 572/10920"
   },
   {
     "source": "SAFC Official",
@@ -575,10 +575,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b85a70f0-f890-11f1-95fd-2365cd2ca609.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T17:47:12.624Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2026-12-17T08:58:03.983Z",
-    "pendingAttemptedAt": "2026-12-17T04:58:03.983Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 807/10920"
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2026-12-17T16:08:40.086Z",
+    "pendingAttemptedAt": "2026-12-17T12:08:40.086Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 681/10920"
   },
   {
     "source": "SAFC Official",
@@ -589,10 +589,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8beefe60-f894-11f1-b5f9-d55a2dc1defd.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T18:56:29.509Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2026-12-17T08:57:49.925Z",
-    "pendingAttemptedAt": "2026-12-17T04:57:49.925Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 894/10920"
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2026-12-17T16:08:16.666Z",
+    "pendingAttemptedAt": "2026-12-17T12:08:16.666Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1032/10920"
   },
   {
     "source": "SAFC Official",
@@ -697,10 +697,10 @@
     "publishedAt": "2026-12-17T05:00:22.000Z",
     "summary": "Sunderland are set for a busy festive period in their bid for Premier League survival...",
     "firstSeenAt": "2026-12-17T05:38:38.088Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-17T11:56:09.107Z",
-    "pendingAttemptedAt": "2026-12-17T10:56:09.107Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2230/2807"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-17T14:08:02.301Z",
+    "pendingAttemptedAt": "2026-12-17T12:08:02.301Z",
+    "lastExtractionError": "تعذر استخراج نص المقال كاملًا (المصدر حجب الطلب: HTTP 403 https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-kevin-phillips-9510796)"
   },
   {
     "source": "SAFC Official",
