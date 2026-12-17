@@ -679,18 +679,6 @@
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/regis-le-bris-reveals-chemsdine-talbis-injury-timeframe-issues-chris-rigg-update-and-makes-sunderland-shot-blocking-admission-9511583"
   },
   {
-    "source": "Sunderland Echo",
-    "title": "‘For sure’ - Kevin Phillips issues heartening points verdict ahead of vital Sunderland festive fixture run",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-kevin-phillips-9510796",
-    "publishedAt": "2026-12-17T05:00:22.000Z",
-    "summary": "Sunderland are set for a busy festive period in their bid for Premier League survival...",
-    "firstSeenAt": "2026-12-17T05:38:38.088Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-17T14:08:02.301Z",
-    "pendingAttemptedAt": "2026-12-17T12:08:02.301Z",
-    "lastExtractionError": "تعذر استخراج نص المقال كاملًا (المصدر حجب الطلب: HTTP 403 https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-kevin-phillips-9510796)"
-  },
-  {
     "source": "SAFC Official",
     "title": "When is Régis Le Bris speaking ahead of Crystal Palace?",
     "url": "https://safc.com/news/2026/december/17/when-is-r-gis-le-bris-speaking-ahead-of-crystal-palace-",
@@ -702,18 +690,6 @@
     "pendingAttempts": 5,
     "nextAttemptAt": "2026-12-17T17:07:45.786Z",
     "pendingAttemptedAt": "2026-12-17T13:07:45.786Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "‘Can’t turn backs’ – Luke O’Nien delivers blunt Sunderland shot-blocking verdict after Crystal Palace goal and makes personal admission",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/luke-onien-sunderland-shot-blocking-palace-goal-9511633",
-    "publishedAt": "2026-12-17T08:00:58.000Z",
-    "summary": "Luke O’Nien has addressed Sunderland’s defensive shortcomings following their defeat at Crystal Palace at Selhurst Parl",
-    "firstSeenAt": "2026-12-17T08:31:36.742Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-17T13:32:51.815Z",
-    "pendingAttemptedAt": "2026-12-17T11:32:51.815Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -737,9 +713,23 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9eadf120-ef14-11f1-99be-cf7e5b975abe.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-17T13:06:12.251Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-17T14:40:22.378Z",
+    "pendingAttemptedAt": "2026-12-17T14:10:22.378Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 814/10920"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Le Bris: The Results Will Come",
+    "url": "https://safc.com/news/2026/december/17/le-bris--stick-to-the-sund",
+    "publishedAt": "2026-12-17T13:22:15.000Z",
+    "summary": "Head coach Régis Le Bris has called for his side to stick to the 'key pillars of Sunderland' as they look ahead to a massive Premier League game against Crystal Palace.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/c53db560-fa1c-11f1-aed4-b9ccc28cf6a4.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-17T14:08:17.872Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-17T13:21:34.707Z",
-    "pendingAttemptedAt": "2026-12-17T13:06:34.707Z",
+    "nextAttemptAt": "2026-12-17T14:23:55.707Z",
+    "pendingAttemptedAt": "2026-12-17T14:08:55.707Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
