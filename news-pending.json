@@ -633,10 +633,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/5ff76f80-f999-11f1-b93b-090b08187cad.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T22:12:57.866Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-17T19:00:40.227Z",
-    "pendingAttemptedAt": "2026-12-17T15:00:40.227Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 607/10920"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-17T23:40:11.583Z",
+    "pendingAttemptedAt": "2026-12-17T19:40:11.583Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 579/10920"
   },
   {
     "source": "SAFC Official",
@@ -681,18 +681,6 @@
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
-    "source": "Sunderland Echo",
-    "title": "Crystal Palace announcer trolls Sunderland as Trai Hume vents at teammate and fresh injury fears emerge – moments missed",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-moments-missed-carabao-cup-crystal-palace-9508723",
-    "publishedAt": "2026-12-17T10:00:47.000Z",
-    "summary": "The moments you might have missed during Sunderland’s Carabao Cup quarter-final against Crystal Palace at Selhurst Park",
-    "firstSeenAt": "2026-12-17T10:15:40.677Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-17T19:36:30.577Z",
-    "pendingAttemptedAt": "2026-12-17T15:36:30.577Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 1/4، طول الترجمة 207/1671"
-  },
-  {
     "source": "SAFC Official",
     "title": "Sunderland Injury Update Ahead of Crystal Palace",
     "url": "https://safc.com/news/2026/december/17/sunderland-injury-update-ahead-of-crystal-palace",
@@ -715,10 +703,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/c53db560-fa1c-11f1-aed4-b9ccc28cf6a4.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-17T14:08:17.872Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-17T19:13:36.168Z",
-    "pendingAttemptedAt": "2026-12-17T17:13:36.168Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 818/10920"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-17T23:39:33.138Z",
+    "pendingAttemptedAt": "2026-12-17T19:39:33.138Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 706/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -734,14 +722,14 @@
   },
   {
     "source": "Sunderland Echo",
-    "title": "Ex-international teammate claims ‘plenty more to come’ from Sunderland star - an inspiration for League One talent",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-trai-hume-9512887",
-    "publishedAt": "2026-12-17T18:00:48.000Z",
-    "summary": "Trai Hume continues to impress for Sunderland.",
-    "firstSeenAt": "2026-12-17T18:17:29.775Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-17T19:32:03.329Z",
-    "pendingAttemptedAt": "2026-12-17T19:02:03.329Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2079/2758"
+    "title": "Sky Sports pundit backs Sunderland to seek January signing in bid to ease burden on key talent",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-transfer-news-9512845",
+    "publishedAt": "2026-12-17T19:00:47.000Z",
+    "summary": "Alan Smith has suggested that Sunderland could look to sign a striker next month.",
+    "firstSeenAt": "2026-12-17T19:38:45.217Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-17T19:54:03.041Z",
+    "pendingAttemptedAt": "2026-12-17T19:39:03.041Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1500/2499"
   }
 ]
