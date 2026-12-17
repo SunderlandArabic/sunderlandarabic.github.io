@@ -513,18 +513,6 @@
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1005/10920"
   },
   {
-    "source": "Sunderland Echo",
-    "title": "Sunderland chief explains decision to hand highly-rated youth international defender new three-year contract",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-chief-explains-decision-to-hand-highly-rated-youth-international-defender-new-three-year-contract-9506057",
-    "publishedAt": "2026-12-15T12:00:35.000Z",
-    "summary": "Sunderland have confirmed that highly-rated academy youngster Alex Lienard has signed his first professional contract with the club",
-    "firstSeenAt": "2026-12-15T12:52:32.748Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2026-12-17T09:39:40.763Z",
-    "pendingAttemptedAt": "2026-12-17T05:39:40.763Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2484/2650"
-  },
-  {
     "source": "SAFC Official",
     "title": "Our Carabao Cup story so far",
     "url": "https://safc.com/news/2026/december/15/our-carabao-cup-story-so-far",
@@ -533,10 +521,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/46137ca0-f7cb-11f1-b754-bdb203d354d9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T12:52:32.748Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-17T06:01:05.564Z",
-    "pendingAttemptedAt": "2026-12-17T02:01:05.564Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 789/10920"
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-17T17:08:27.710Z",
+    "pendingAttemptedAt": "2026-12-17T13:08:27.710Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -711,9 +699,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/bfee33c0-ea48-11f1-868a-ddb5d687fe48.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-17T07:36:12.440Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-17T12:55:30.886Z",
-    "pendingAttemptedAt": "2026-12-17T10:55:30.886Z",
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-17T17:07:45.786Z",
+    "pendingAttemptedAt": "2026-12-17T13:07:45.786Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -735,9 +723,23 @@
     "publishedAt": "2026-12-17T10:00:47.000Z",
     "summary": "The moments you might have missed during Sunderland’s Carabao Cup quarter-final against Crystal Palace at Selhurst Park",
     "firstSeenAt": "2026-12-17T10:15:40.677Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-17T12:32:23.514Z",
-    "pendingAttemptedAt": "2026-12-17T11:32:23.514Z",
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-17T15:07:06.960Z",
+    "pendingAttemptedAt": "2026-12-17T13:07:06.960Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Sunderland Injury Update Ahead of Crystal Palace",
+    "url": "https://safc.com/news/2026/december/17/sunderland-injury-update-ahead-of-crystal-palace",
+    "publishedAt": "2026-12-17T12:59:20.000Z",
+    "summary": "Régis Le Bris has given a full injury update on the Sunderland squad ahead of the return to the Premier League this weekend against Crystal Palace.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/9eadf120-ef14-11f1-99be-cf7e5b975abe.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-17T13:06:12.251Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-17T13:21:34.707Z",
+    "pendingAttemptedAt": "2026-12-17T13:06:34.707Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
