@@ -559,10 +559,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/167c0f80-f874-11f1-be6d-f79334b3108b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T12:52:32.748Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-16T21:48:29.397Z",
-    "pendingAttemptedAt": "2026-12-16T17:48:29.397Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 630/10920"
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-17T04:15:22.823Z",
+    "pendingAttemptedAt": "2026-12-17T00:15:22.823Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 737/10920"
   },
   {
     "source": "SAFC Official",
@@ -573,10 +573,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b54c5ac0-f7d9-11f1-b4f2-437d3bb9bf9c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T15:14:36.612Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-16T23:39:23.929Z",
-    "pendingAttemptedAt": "2026-12-16T19:39:23.929Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 862/10920"
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2026-12-17T04:15:07.047Z",
+    "pendingAttemptedAt": "2026-12-17T00:15:07.047Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -683,10 +683,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/c33e47e0-f998-11f1-b93b-090b08187cad.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T22:12:57.866Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-16T23:45:33.852Z",
-    "pendingAttemptedAt": "2026-12-16T23:15:33.852Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 691/10920"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-17T01:14:56.556Z",
+    "pendingAttemptedAt": "2026-12-17T00:14:56.556Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 698/10920"
   },
   {
     "source": "SAFC Official",
@@ -697,10 +697,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/93e3f5f0-f9a0-11f1-83f5-bf37cf7b25f8.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T22:46:44.307Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-16T23:44:50.457Z",
-    "pendingAttemptedAt": "2026-12-16T23:14:50.457Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1199/10920"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-17T01:14:25.900Z",
+    "pendingAttemptedAt": "2026-12-17T00:14:25.900Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 799/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -709,9 +709,9 @@
     "publishedAt": "2026-12-16T22:15:41.000Z",
     "summary": "Régis Le Bris has issued injury updates on several Sunderland players following the Carabao Cup loss to Crystal Palace",
     "firstSeenAt": "2026-12-16T22:46:44.307Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-16T23:45:10.862Z",
-    "pendingAttemptedAt": "2026-12-16T23:15:10.862Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2249/3024"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-17T01:14:50.342Z",
+    "pendingAttemptedAt": "2026-12-17T00:14:50.342Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2281/3005"
   }
 ]
