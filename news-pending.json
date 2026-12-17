@@ -703,18 +703,6 @@
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2773/2824"
   },
   {
-    "source": "Sunderland Echo",
-    "title": "Phil Smith: What I made of Sunderland’s performance in cup exit against Crystal Palace",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-carabao-cup-crystal-palace-analysis-9511590",
-    "publishedAt": "2026-12-17T07:00:48.000Z",
-    "summary": "Sunderland were knocked out of the Carabao Cup by Crystal Palace at Selhurst Park on Wednesday night",
-    "firstSeenAt": "2026-12-17T07:36:12.440Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-17T09:02:24.803Z",
-    "pendingAttemptedAt": "2026-12-17T08:32:24.803Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
-  },
-  {
     "source": "SAFC Official",
     "title": "When is Régis Le Bris speaking ahead of Crystal Palace?",
     "url": "https://safc.com/news/2026/december/17/when-is-r-gis-le-bris-speaking-ahead-of-crystal-palace-",
@@ -723,22 +711,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/bfee33c0-ea48-11f1-868a-ddb5d687fe48.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-17T07:36:12.440Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-17T09:03:02.187Z",
-    "pendingAttemptedAt": "2026-12-17T08:33:02.187Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 866/10920"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Crystal Palace boss offers Adam Wharton fitness update ahead of Sunderland clash and reacts to Carabao Cup victory",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/crystal-palace-sunderland-adam-wharton-thomas-frank-9511605",
-    "publishedAt": "2026-12-17T06:30:20.000Z",
-    "summary": "Thomas Frank has issued an Adam Wharton fitness update ahead of Sunday’s clash with Sunderland at the Stadium of Light",
-    "firstSeenAt": "2026-12-17T07:36:12.440Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-17T09:03:30.776Z",
-    "pendingAttemptedAt": "2026-12-17T08:33:30.776Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-17T10:21:46.844Z",
+    "pendingAttemptedAt": "2026-12-17T09:21:46.844Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 990/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -747,9 +723,9 @@
     "publishedAt": "2026-12-17T08:00:58.000Z",
     "summary": "Luke O’Nien has addressed Sunderland’s defensive shortcomings following their defeat at Crystal Palace at Selhurst Parl",
     "firstSeenAt": "2026-12-17T08:31:36.742Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-17T08:46:58.973Z",
-    "pendingAttemptedAt": "2026-12-17T08:31:58.973Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-17T09:51:27.510Z",
+    "pendingAttemptedAt": "2026-12-17T09:21:27.510Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
