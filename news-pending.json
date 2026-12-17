@@ -661,22 +661,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/93e3f5f0-f9a0-11f1-83f5-bf37cf7b25f8.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T22:46:44.307Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-17T18:59:18.151Z",
-    "pendingAttemptedAt": "2026-12-17T14:59:18.151Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Régis Le Bris reveals Chemsdine Talbi’s injury timeframe, issues Chris Rigg update and makes Sunderland shot-blocking admission",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/regis-le-bris-reveals-chemsdine-talbis-injury-timeframe-issues-chris-rigg-update-and-makes-sunderland-shot-blocking-admission-9511583",
-    "publishedAt": "2026-12-16T22:15:41.000Z",
-    "summary": "Régis Le Bris has issued injury updates on several Sunderland players following the Carabao Cup loss to Crystal Palace",
-    "firstSeenAt": "2026-12-16T22:46:44.307Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-17T19:00:04.750Z",
-    "pendingAttemptedAt": "2026-12-17T15:00:04.750Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-17T23:03:27.239Z",
+    "pendingAttemptedAt": "2026-12-17T19:03:27.239Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 905/10920"
   },
   {
     "source": "SAFC Official",
@@ -713,10 +701,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9eadf120-ef14-11f1-99be-cf7e5b975abe.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-17T13:06:12.251Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-17T18:23:00.446Z",
-    "pendingAttemptedAt": "2026-12-17T16:23:00.446Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1097/10920"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-17T23:03:03.841Z",
+    "pendingAttemptedAt": "2026-12-17T19:03:03.841Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 774/10920"
   },
   {
     "source": "SAFC Official",
@@ -739,10 +727,10 @@
     "publishedAt": "2026-12-17T17:00:47.000Z",
     "summary": "Ex-Sunderland man Kristjaan Speakman is now director of football at FC Copenhagen.",
     "firstSeenAt": "2026-12-17T17:12:22.121Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-17T18:18:19.049Z",
-    "pendingAttemptedAt": "2026-12-17T17:48:19.049Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-17T20:02:25.878Z",
+    "pendingAttemptedAt": "2026-12-17T19:02:25.878Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1832/2486"
   },
   {
     "source": "Sunderland Echo",
@@ -751,9 +739,9 @@
     "publishedAt": "2026-12-17T18:00:48.000Z",
     "summary": "Trai Hume continues to impress for Sunderland.",
     "firstSeenAt": "2026-12-17T18:17:29.775Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-17T18:32:45.680Z",
-    "pendingAttemptedAt": "2026-12-17T18:17:45.680Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2289/2758"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-17T19:32:03.329Z",
+    "pendingAttemptedAt": "2026-12-17T19:02:03.329Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2079/2758"
   }
 ]
