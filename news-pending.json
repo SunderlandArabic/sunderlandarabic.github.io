@@ -423,10 +423,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/09ba25f0-f7bd-11f1-8c44-03540868868e.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T13:24:36.196Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-17T00:56:43.996Z",
-    "pendingAttemptedAt": "2026-12-16T20:56:43.996Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 713/10920"
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2026-12-17T06:43:00.743Z",
+    "pendingAttemptedAt": "2026-12-17T02:43:00.743Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 773/10920"
   },
   {
     "source": "SAFC Official",
@@ -437,10 +437,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/67cb5820-7acd-11f1-b81e-65931be5c594.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T17:07:39.481Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-17T00:18:31.786Z",
-    "pendingAttemptedAt": "2026-12-16T20:18:31.786Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2893/10920"
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2026-12-17T06:41:50.505Z",
+    "pendingAttemptedAt": "2026-12-17T02:41:50.505Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2985/10920"
   },
   {
     "source": "SAFC Official",
@@ -451,10 +451,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9f332560-f7d5-11f1-a872-5de293d67f81.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T17:07:39.481Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-17T00:18:57.471Z",
-    "pendingAttemptedAt": "2026-12-16T20:18:57.471Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2695/10920"
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2026-12-17T06:42:29.431Z",
+    "pendingAttemptedAt": "2026-12-17T02:42:29.431Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 821/10920"
   },
   {
     "source": "SAFC Official",
@@ -471,18 +471,6 @@
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 835/10920"
   },
   {
-    "source": "Sunderland Echo",
-    "title": "Dan Ballard return timeframe revealed as Sunderland handed fresh Wilson Isidor, Granit Xhaka and Romaine Mundle injury updates",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/dan-ballard-granit-xhaka-sunderland-injuryh-updates-9506260",
-    "publishedAt": "2026-12-15T09:00:55.000Z",
-    "summary": "Sunderland are awaiting the results of scans on Wilson Isidor and Chemsdine Talbi, with one injury reportedly causing greater concern on Wearside",
-    "firstSeenAt": "2026-12-15T09:42:59.956Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-16T23:39:53.145Z",
-    "pendingAttemptedAt": "2026-12-16T19:39:53.145Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2698/2917"
-  },
-  {
     "source": "SAFC Official",
     "title": "Under-21s held by Bournemouth",
     "url": "https://safc.com/news/2026/december/15/under-21s-held-by-bournemouth",
@@ -491,10 +479,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/4af607b0-f861-11f1-91d4-db3b97ab271f.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T09:42:59.956Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-17T00:18:02.508Z",
-    "pendingAttemptedAt": "2026-12-16T20:18:02.508Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1028/10920"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-17T06:41:14.807Z",
+    "pendingAttemptedAt": "2026-12-17T02:41:14.807Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 948/10920"
   },
   {
     "source": "SAFC Official",
