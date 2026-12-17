@@ -645,10 +645,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/5ff76f80-f999-11f1-b93b-090b08187cad.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T22:12:57.866Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-17T07:23:30.417Z",
-    "pendingAttemptedAt": "2026-12-17T03:23:30.417Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/16/Le-Bris--We-must-learn-and-respond"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-17T14:56:20.912Z",
+    "pendingAttemptedAt": "2026-12-17T10:56:20.912Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 732/10920"
   },
   {
     "source": "SAFC Official",
@@ -659,10 +659,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/c33e47e0-f998-11f1-b93b-090b08187cad.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T22:12:57.866Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-17T08:13:46.313Z",
-    "pendingAttemptedAt": "2026-12-17T04:13:46.313Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 749/10920"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-17T14:56:41.735Z",
+    "pendingAttemptedAt": "2026-12-17T10:56:41.735Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -697,10 +697,10 @@
     "publishedAt": "2026-12-17T05:00:22.000Z",
     "summary": "Sunderland are set for a busy festive period in their bid for Premier League survival...",
     "firstSeenAt": "2026-12-17T05:38:38.088Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-17T10:45:42.247Z",
-    "pendingAttemptedAt": "2026-12-17T10:15:42.247Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-kevin-phillips-9510796"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-17T11:56:09.107Z",
+    "pendingAttemptedAt": "2026-12-17T10:56:09.107Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2230/2807"
   },
   {
     "source": "SAFC Official",
@@ -711,10 +711,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/bfee33c0-ea48-11f1-868a-ddb5d687fe48.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-17T07:36:12.440Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-17T10:21:46.844Z",
-    "pendingAttemptedAt": "2026-12-17T09:21:46.844Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 990/10920"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-17T12:55:30.886Z",
+    "pendingAttemptedAt": "2026-12-17T10:55:30.886Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "Sunderland Echo",
@@ -735,9 +735,9 @@
     "publishedAt": "2026-12-17T10:00:47.000Z",
     "summary": "The moments you might have missed during Sunderland’s Carabao Cup quarter-final against Crystal Palace at Selhurst Park",
     "firstSeenAt": "2026-12-17T10:15:40.677Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-17T10:30:41.638Z",
-    "pendingAttemptedAt": "2026-12-17T10:15:41.638Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-moments-missed-carabao-cup-crystal-palace-9508723"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-17T11:25:06.764Z",
+    "pendingAttemptedAt": "2026-12-17T10:55:06.764Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 694/1685"
   }
 ]
