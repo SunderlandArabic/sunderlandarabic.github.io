@@ -673,10 +673,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/93e3f5f0-f9a0-11f1-83f5-bf37cf7b25f8.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T22:46:44.307Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-17T08:13:10.562Z",
-    "pendingAttemptedAt": "2026-12-17T04:13:10.562Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-17T14:15:43.595Z",
+    "pendingAttemptedAt": "2026-12-17T10:15:43.595Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/16/report---safc-women-beat-wsl1-side-everton-at-eppleton"
   },
   {
     "source": "Sunderland Echo",
@@ -685,10 +685,10 @@
     "publishedAt": "2026-12-16T22:15:41.000Z",
     "summary": "Régis Le Bris has issued injury updates on several Sunderland players following the Carabao Cup loss to Crystal Palace",
     "firstSeenAt": "2026-12-16T22:46:44.307Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-17T08:13:32.230Z",
-    "pendingAttemptedAt": "2026-12-17T04:13:32.230Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2291/3041"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-17T14:15:43.903Z",
+    "pendingAttemptedAt": "2026-12-17T10:15:43.903Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/regis-le-bris-reveals-chemsdine-talbis-injury-timeframe-issues-chris-rigg-update-and-makes-sunderland-shot-blocking-admission-9511583"
   },
   {
     "source": "Sunderland Echo",
@@ -697,10 +697,10 @@
     "publishedAt": "2026-12-17T05:00:22.000Z",
     "summary": "Sunderland are set for a busy festive period in their bid for Premier League survival...",
     "firstSeenAt": "2026-12-17T05:38:38.088Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-17T05:53:49.978Z",
-    "pendingAttemptedAt": "2026-12-17T05:38:49.978Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2773/2824"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-17T10:45:42.247Z",
+    "pendingAttemptedAt": "2026-12-17T10:15:42.247Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-kevin-phillips-9510796"
   },
   {
     "source": "SAFC Official",
@@ -723,9 +723,21 @@
     "publishedAt": "2026-12-17T08:00:58.000Z",
     "summary": "Luke O’Nien has addressed Sunderland’s defensive shortcomings following their defeat at Crystal Palace at Selhurst Parl",
     "firstSeenAt": "2026-12-17T08:31:36.742Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-17T09:51:27.510Z",
-    "pendingAttemptedAt": "2026-12-17T09:21:27.510Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-17T11:15:41.964Z",
+    "pendingAttemptedAt": "2026-12-17T10:15:41.964Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/luke-onien-sunderland-shot-blocking-palace-goal-9511633"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Crystal Palace announcer trolls Sunderland as Trai Hume vents at teammate and fresh injury fears emerge – moments missed",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-moments-missed-carabao-cup-crystal-palace-9508723",
+    "publishedAt": "2026-12-17T10:00:47.000Z",
+    "summary": "The moments you might have missed during Sunderland’s Carabao Cup quarter-final against Crystal Palace at Selhurst Park",
+    "firstSeenAt": "2026-12-17T10:15:40.677Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-17T10:30:41.638Z",
+    "pendingAttemptedAt": "2026-12-17T10:15:41.638Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-moments-missed-carabao-cup-crystal-palace-9508723"
   }
 ]
