@@ -603,22 +603,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d78531e0-d216-11f1-b2a1-e19e6534c120.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T09:24:43.112Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-17T03:45:22.324Z",
-    "pendingAttemptedAt": "2026-12-16T23:45:22.324Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3020/10920"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Panel of experts support VAR call in Newcastle United v Sunderland Premier League penalty controversy",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/premier-league-var-call-newcastle-sunderland-controversy-9510250",
-    "publishedAt": "2026-12-16T13:18:40.000Z",
-    "summary": "The panel has delivered their verdict on a controversial call in the Tyne-Wear derby between Newcastle United and Sunderland.",
-    "firstSeenAt": "2026-12-16T13:39:07.938Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-17T03:45:06.387Z",
-    "pendingAttemptedAt": "2026-12-16T23:45:06.387Z",
-    "lastExtractionError": "تعذر استخراج نص المقال كاملًا (المصدر حجب الطلب: HTTP 403 https://sunderlandecho.com/sport/football/sunderland-afc/premier-league-var-call-newcastle-sunderland-controversy-9510250)"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-17T08:14:09.229Z",
+    "pendingAttemptedAt": "2026-12-17T04:14:09.229Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5287/10920"
   },
   {
     "source": "SAFC Official",
@@ -671,10 +659,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/c33e47e0-f998-11f1-b93b-090b08187cad.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T22:12:57.866Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-17T04:00:37.816Z",
-    "pendingAttemptedAt": "2026-12-17T02:00:37.816Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 717/10920"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-17T08:13:46.313Z",
+    "pendingAttemptedAt": "2026-12-17T04:13:46.313Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 749/10920"
   },
   {
     "source": "SAFC Official",
@@ -685,10 +673,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/93e3f5f0-f9a0-11f1-83f5-bf37cf7b25f8.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T22:46:44.307Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-17T04:00:07.309Z",
-    "pendingAttemptedAt": "2026-12-17T02:00:07.309Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 679/10920"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-17T08:13:10.562Z",
+    "pendingAttemptedAt": "2026-12-17T04:13:10.562Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "Sunderland Echo",
@@ -697,9 +685,9 @@
     "publishedAt": "2026-12-16T22:15:41.000Z",
     "summary": "Régis Le Bris has issued injury updates on several Sunderland players following the Carabao Cup loss to Crystal Palace",
     "firstSeenAt": "2026-12-16T22:46:44.307Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-17T04:00:09.457Z",
-    "pendingAttemptedAt": "2026-12-17T02:00:09.457Z",
-    "lastExtractionError": "تعذر استخراج نص المقال كاملًا (المصدر حجب الطلب: HTTP 403 https://sunderlandecho.com/sport/football/sunderland-afc/regis-le-bris-reveals-chemsdine-talbis-injury-timeframe-issues-chris-rigg-update-and-makes-sunderland-shot-blocking-admission-9511583)"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-17T08:13:32.230Z",
+    "pendingAttemptedAt": "2026-12-17T04:13:32.230Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2291/3041"
   }
 ]
