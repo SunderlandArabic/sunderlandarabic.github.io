@@ -633,10 +633,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/5ff76f80-f999-11f1-b93b-090b08187cad.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T22:12:57.866Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-17T14:56:20.912Z",
-    "pendingAttemptedAt": "2026-12-17T10:56:20.912Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 732/10920"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-17T19:00:40.227Z",
+    "pendingAttemptedAt": "2026-12-17T15:00:40.227Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 607/10920"
   },
   {
     "source": "SAFC Official",
@@ -661,10 +661,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/93e3f5f0-f9a0-11f1-83f5-bf37cf7b25f8.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T22:46:44.307Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-17T14:15:43.595Z",
-    "pendingAttemptedAt": "2026-12-17T10:15:43.595Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/16/report---safc-women-beat-wsl1-side-everton-at-eppleton"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-17T18:59:18.151Z",
+    "pendingAttemptedAt": "2026-12-17T14:59:18.151Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "Sunderland Echo",
@@ -673,10 +673,10 @@
     "publishedAt": "2026-12-16T22:15:41.000Z",
     "summary": "Régis Le Bris has issued injury updates on several Sunderland players following the Carabao Cup loss to Crystal Palace",
     "firstSeenAt": "2026-12-16T22:46:44.307Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-17T14:15:43.903Z",
-    "pendingAttemptedAt": "2026-12-17T10:15:43.903Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/regis-le-bris-reveals-chemsdine-talbis-injury-timeframe-issues-chris-rigg-update-and-makes-sunderland-shot-blocking-admission-9511583"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-17T19:00:04.750Z",
+    "pendingAttemptedAt": "2026-12-17T15:00:04.750Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -713,10 +713,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9eadf120-ef14-11f1-99be-cf7e5b975abe.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-17T13:06:12.251Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-17T14:40:22.378Z",
-    "pendingAttemptedAt": "2026-12-17T14:10:22.378Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 814/10920"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-17T15:58:46.513Z",
+    "pendingAttemptedAt": "2026-12-17T14:58:46.513Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -727,9 +727,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/c53db560-fa1c-11f1-aed4-b9ccc28cf6a4.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-17T14:08:17.872Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-17T14:23:55.707Z",
-    "pendingAttemptedAt": "2026-12-17T14:08:55.707Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-17T15:28:20.105Z",
+    "pendingAttemptedAt": "2026-12-17T14:58:20.105Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 760/10920"
   }
 ]
