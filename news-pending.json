@@ -409,10 +409,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f0b594a0-f7b1-11f1-8e24-cb066bb8a85b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T12:48:42.022Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-17T07:23:32.126Z",
-    "pendingAttemptedAt": "2026-12-17T03:23:32.126Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/14/what-kit-will-sunderland-be-wearing-against-crystal-palace-"
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2026-12-18T00:56:32.868Z",
+    "pendingAttemptedAt": "2026-12-17T20:56:32.868Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 703/10920"
   },
   {
     "source": "SAFC Official",
@@ -563,10 +563,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b85a70f0-f890-11f1-95fd-2365cd2ca609.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T17:47:12.624Z",
-    "pendingAttempts": 13,
-    "nextAttemptAt": "2026-12-17T20:24:27.579Z",
-    "pendingAttemptedAt": "2026-12-17T16:24:27.579Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 14,
+    "nextAttemptAt": "2026-12-18T00:56:12.029Z",
+    "pendingAttemptedAt": "2026-12-17T20:56:12.029Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 728/10920"
   },
   {
     "source": "SAFC Official",
@@ -577,10 +577,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8beefe60-f894-11f1-b5f9-d55a2dc1defd.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T18:56:29.509Z",
-    "pendingAttempts": 13,
-    "nextAttemptAt": "2026-12-17T20:23:49.585Z",
-    "pendingAttemptedAt": "2026-12-17T16:23:49.585Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 952/10920"
+    "pendingAttempts": 14,
+    "nextAttemptAt": "2026-12-18T00:55:49.853Z",
+    "pendingAttemptedAt": "2026-12-17T20:55:49.853Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 731/10920"
   },
   {
     "source": "SAFC Official",
@@ -591,10 +591,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d78531e0-d216-11f1-b2a1-e19e6534c120.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T09:24:43.112Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-17T20:23:19.659Z",
-    "pendingAttemptedAt": "2026-12-17T16:23:19.659Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-18T00:55:28.077Z",
+    "pendingAttemptedAt": "2026-12-17T20:55:28.077Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 767/10920"
   },
   {
     "source": "SAFC Official",
@@ -727,9 +727,9 @@
     "publishedAt": "2026-12-17T19:00:47.000Z",
     "summary": "Alan Smith has suggested that Sunderland could look to sign a striker next month.",
     "firstSeenAt": "2026-12-17T19:38:45.217Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-17T20:47:32.257Z",
-    "pendingAttemptedAt": "2026-12-17T20:17:32.257Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1904/2499"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-17T21:54:52.030Z",
+    "pendingAttemptedAt": "2026-12-17T20:54:52.030Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1293/2446"
   }
 ]
