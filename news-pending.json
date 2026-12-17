@@ -603,10 +603,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d78531e0-d216-11f1-b2a1-e19e6534c120.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T09:24:43.112Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-17T08:14:09.229Z",
-    "pendingAttemptedAt": "2026-12-17T04:14:09.229Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5287/10920"
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-17T15:33:49.920Z",
+    "pendingAttemptedAt": "2026-12-17T11:33:49.920Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -617,10 +617,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9d6a5210-a46c-11f1-aebc-35b21093dd25.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T15:53:36.614Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-17T09:39:08.812Z",
-    "pendingAttemptedAt": "2026-12-17T05:39:08.812Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4850/10920"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-17T15:33:32.156Z",
+    "pendingAttemptedAt": "2026-12-17T11:33:32.156Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 591/10920"
   },
   {
     "source": "SAFC Official",
@@ -631,10 +631,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/11075000-d312-11f1-8c47-bf9b7a837765.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T18:18:44.989Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-17T07:23:31.261Z",
-    "pendingAttemptedAt": "2026-12-17T03:23:31.261Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/16/team-news--le-bris-makes-six-changes-at-crystal-palace"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-17T15:33:04.497Z",
+    "pendingAttemptedAt": "2026-12-17T11:33:04.497Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 693/10920"
   },
   {
     "source": "SAFC Official",
@@ -723,10 +723,10 @@
     "publishedAt": "2026-12-17T08:00:58.000Z",
     "summary": "Luke O’Nien has addressed Sunderland’s defensive shortcomings following their defeat at Crystal Palace at Selhurst Parl",
     "firstSeenAt": "2026-12-17T08:31:36.742Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-17T11:15:41.964Z",
-    "pendingAttemptedAt": "2026-12-17T10:15:41.964Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/luke-onien-sunderland-shot-blocking-palace-goal-9511633"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-17T13:32:51.815Z",
+    "pendingAttemptedAt": "2026-12-17T11:32:51.815Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "Sunderland Echo",
@@ -735,9 +735,9 @@
     "publishedAt": "2026-12-17T10:00:47.000Z",
     "summary": "The moments you might have missed during Sunderland’s Carabao Cup quarter-final against Crystal Palace at Selhurst Park",
     "firstSeenAt": "2026-12-17T10:15:40.677Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-17T11:25:06.764Z",
-    "pendingAttemptedAt": "2026-12-17T10:55:06.764Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 694/1685"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-17T12:32:23.514Z",
+    "pendingAttemptedAt": "2026-12-17T11:32:23.514Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
