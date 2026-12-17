@@ -605,10 +605,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9d6a5210-a46c-11f1-aebc-35b21093dd25.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T15:53:36.614Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-17T15:33:32.156Z",
-    "pendingAttemptedAt": "2026-12-17T11:33:32.156Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 591/10920"
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-17T19:37:51.659Z",
+    "pendingAttemptedAt": "2026-12-17T15:37:51.659Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 653/10920"
   },
   {
     "source": "SAFC Official",
@@ -619,10 +619,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/11075000-d312-11f1-8c47-bf9b7a837765.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T18:18:44.989Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-17T15:33:04.497Z",
-    "pendingAttemptedAt": "2026-12-17T11:33:04.497Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 693/10920"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-17T19:37:25.717Z",
+    "pendingAttemptedAt": "2026-12-17T15:37:25.717Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 756/10920"
   },
   {
     "source": "SAFC Official",
@@ -647,9 +647,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/c33e47e0-f998-11f1-b93b-090b08187cad.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T22:12:57.866Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-17T14:56:41.735Z",
-    "pendingAttemptedAt": "2026-12-17T10:56:41.735Z",
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-17T19:37:01.534Z",
+    "pendingAttemptedAt": "2026-12-17T15:37:01.534Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -699,10 +699,10 @@
     "publishedAt": "2026-12-17T10:00:47.000Z",
     "summary": "The moments you might have missed during Sunderland’s Carabao Cup quarter-final against Crystal Palace at Selhurst Park",
     "firstSeenAt": "2026-12-17T10:15:40.677Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-17T15:07:06.960Z",
-    "pendingAttemptedAt": "2026-12-17T13:07:06.960Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-17T19:36:30.577Z",
+    "pendingAttemptedAt": "2026-12-17T15:36:30.577Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 1/4، طول الترجمة 207/1671"
   },
   {
     "source": "SAFC Official",
@@ -727,9 +727,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/c53db560-fa1c-11f1-aed4-b9ccc28cf6a4.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-17T14:08:17.872Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-17T15:28:20.105Z",
-    "pendingAttemptedAt": "2026-12-17T14:58:20.105Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 760/10920"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-17T16:35:54.335Z",
+    "pendingAttemptedAt": "2026-12-17T15:35:54.335Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 632/10920"
   }
 ]
