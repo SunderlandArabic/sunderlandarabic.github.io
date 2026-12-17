@@ -423,10 +423,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/09ba25f0-f7bd-11f1-8c44-03540868868e.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T13:24:36.196Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-17T06:43:00.743Z",
-    "pendingAttemptedAt": "2026-12-17T02:43:00.743Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 773/10920"
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-17T22:19:09.133Z",
+    "pendingAttemptedAt": "2026-12-17T18:19:09.133Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 649/10920"
   },
   {
     "source": "SAFC Official",
@@ -437,10 +437,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/67cb5820-7acd-11f1-b81e-65931be5c594.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T17:07:39.481Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-17T06:41:50.505Z",
-    "pendingAttemptedAt": "2026-12-17T02:41:50.505Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2985/10920"
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-17T22:18:38.564Z",
+    "pendingAttemptedAt": "2026-12-17T18:18:38.564Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4674/10920"
   },
   {
     "source": "SAFC Official",
@@ -451,10 +451,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9f332560-f7d5-11f1-a872-5de293d67f81.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T17:07:39.481Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-17T06:42:29.431Z",
-    "pendingAttemptedAt": "2026-12-17T02:42:29.431Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 821/10920"
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-17T22:18:55.349Z",
+    "pendingAttemptedAt": "2026-12-17T18:18:55.349Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 658/10920"
   },
   {
     "source": "SAFC Official",
@@ -479,10 +479,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/4af607b0-f861-11f1-91d4-db3b97ab271f.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T09:42:59.956Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-17T06:41:14.807Z",
-    "pendingAttemptedAt": "2026-12-17T02:41:14.807Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 948/10920"
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-17T22:18:11.369Z",
+    "pendingAttemptedAt": "2026-12-17T18:18:11.369Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 943/10920"
   },
   {
     "source": "SAFC Official",
@@ -743,5 +743,17 @@
     "nextAttemptAt": "2026-12-17T18:18:19.049Z",
     "pendingAttemptedAt": "2026-12-17T17:48:19.049Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Ex-international teammate claims ‘plenty more to come’ from Sunderland star - an inspiration for League One talent",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-trai-hume-9512887",
+    "publishedAt": "2026-12-17T18:00:48.000Z",
+    "summary": "Trai Hume continues to impress for Sunderland.",
+    "firstSeenAt": "2026-12-17T18:17:29.775Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-17T18:32:45.680Z",
+    "pendingAttemptedAt": "2026-12-17T18:17:45.680Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2289/2758"
   }
 ]
