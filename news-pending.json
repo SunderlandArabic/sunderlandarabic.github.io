@@ -381,10 +381,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/c69fc950-f79e-11f1-9279-2f91c59801ff.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T10:03:56.036Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-17T01:34:42.135Z",
-    "pendingAttemptedAt": "2026-12-16T21:34:42.135Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 682/10920"
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-18T01:32:20.558Z",
+    "pendingAttemptedAt": "2026-12-17T21:32:20.558Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/14/how-to-watch-sunderland-under-21s-vs-bournemouth"
   },
   {
     "source": "SAFC Official",
@@ -395,10 +395,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/caaa3bc0-f7a3-11f1-94ce-45c0fae01174.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T11:39:08.746Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-17T08:58:51.816Z",
-    "pendingAttemptedAt": "2026-12-17T04:58:51.816Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 733/10920"
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2026-12-18T01:32:19.703Z",
+    "pendingAttemptedAt": "2026-12-17T21:32:19.703Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/14/rigg-on-sunderland-s-game"
   },
   {
     "source": "SAFC Official",
@@ -507,10 +507,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/39a49090-f87e-11f1-95d9-c3ddbeaef4e4.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T12:52:32.748Z",
-    "pendingAttempts": 13,
-    "nextAttemptAt": "2026-12-17T21:15:30.064Z",
-    "pendingAttemptedAt": "2026-12-17T17:15:30.064Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 14,
+    "nextAttemptAt": "2026-12-18T01:32:18.798Z",
+    "pendingAttemptedAt": "2026-12-17T21:32:18.798Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/15/preview--lads-look-to-reach-carabao-cup-semi-finals"
   },
   {
     "source": "SAFC Official",
@@ -549,10 +549,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b54c5ac0-f7d9-11f1-b4f2-437d3bb9bf9c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T15:14:36.612Z",
-    "pendingAttempts": 13,
-    "nextAttemptAt": "2026-12-17T21:14:53.001Z",
-    "pendingAttemptedAt": "2026-12-17T17:14:53.001Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 14,
+    "nextAttemptAt": "2026-12-18T01:32:17.990Z",
+    "pendingAttemptedAt": "2026-12-17T21:32:17.990Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/15/is-extra-time-in-place-for-the-carabao-cup-quarter-finals-"
   },
   {
     "source": "SAFC Official",
@@ -675,10 +675,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/bfee33c0-ea48-11f1-868a-ddb5d687fe48.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-17T07:36:12.440Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-17T21:13:57.642Z",
-    "pendingAttemptedAt": "2026-12-17T17:13:57.642Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-18T01:32:17.203Z",
+    "pendingAttemptedAt": "2026-12-17T21:32:17.203Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/17/when-is-r-gis-le-bris-speaking-ahead-of-crystal-palace-"
   },
   {
     "source": "SAFC Official",
