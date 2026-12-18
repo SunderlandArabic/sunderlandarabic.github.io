@@ -689,9 +689,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9eadf120-ef14-11f1-99be-cf7e5b975abe.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-17T13:06:12.251Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-18T15:58:13.693Z",
-    "pendingAttemptedAt": "2026-12-18T11:58:13.693Z",
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2026-12-18T20:25:21.730Z",
+    "pendingAttemptedAt": "2026-12-18T16:25:21.730Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -767,9 +767,9 @@
     "publishedAt": "2026-12-18T13:00:36.000Z",
     "summary": "A round-up of the latest Sunderland related transfer news and speculation...",
     "firstSeenAt": "2026-12-18T13:38:27.619Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-18T16:15:13.564Z",
-    "pendingAttemptedAt": "2026-12-18T15:15:13.564Z",
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-18T18:24:55.539Z",
+    "pendingAttemptedAt": "2026-12-18T16:24:55.539Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -781,10 +781,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8c796a50-fa24-11f1-8bc5-f794a4b4d789.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T15:14:08.506Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-18T16:20:22.224Z",
-    "pendingAttemptedAt": "2026-12-18T15:50:22.224Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 704/10920"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-18T17:24:24.384Z",
+    "pendingAttemptedAt": "2026-12-18T16:24:24.384Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "Sunderland Echo",
@@ -793,9 +793,21 @@
     "publishedAt": "2026-12-18T15:31:00.000Z",
     "summary": "The latest team news from Crystal Palace ahead of their visit to Sunderland this weekend",
     "firstSeenAt": "2026-12-18T15:48:55.640Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-18T16:53:40.332Z",
+    "pendingAttemptedAt": "2026-12-18T16:23:40.332Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2759/3090"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Sunderland icon set to be inducted into club Hall of Fame during Crystal Palace clash",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-thomas-sorensen-9515504",
+    "publishedAt": "2026-12-18T16:00:04.000Z",
+    "summary": "Thomas Sørensen is set to be recognised for his achievements in a Sunderland shirt",
+    "firstSeenAt": "2026-12-18T16:22:06.738Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-18T16:04:53.495Z",
-    "pendingAttemptedAt": "2026-12-18T15:49:53.495Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2679/3090"
+    "nextAttemptAt": "2026-12-18T16:37:55.793Z",
+    "pendingAttemptedAt": "2026-12-18T16:22:55.793Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
