@@ -241,10 +241,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/e7993590-f55c-11f1-8048-e74ddebfa1ee.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-11T20:07:53.011Z",
-    "pendingAttempts": 13,
-    "nextAttemptAt": "2026-12-14T16:52:21.747Z",
-    "pendingAttemptedAt": "2026-12-14T12:52:21.747Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 859/10920"
+    "pendingAttempts": 14,
+    "nextAttemptAt": "2026-12-18T04:12:30.985Z",
+    "pendingAttemptedAt": "2026-12-18T00:12:30.985Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 834/10920"
   },
   {
     "source": "SAFC Official",
@@ -255,10 +255,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f3f47570-f610-11f1-ad19-1330a032cae9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-12T10:00:38.748Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-15T06:41:43.092Z",
-    "pendingAttemptedAt": "2026-12-15T02:41:43.092Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 552/10920"
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2026-12-18T04:12:17.871Z",
+    "pendingAttemptedAt": "2026-12-18T00:12:17.871Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 553/10920"
   },
   {
     "source": "SAFC Official",
@@ -269,10 +269,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d2558fc0-f544-11f1-9c73-41ad21e637aa.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-12T12:00:43.800Z",
-    "pendingAttempts": 15,
-    "nextAttemptAt": "2026-12-16T10:26:32.544Z",
-    "pendingAttemptedAt": "2026-12-16T06:26:32.544Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 522/10892"
+    "pendingAttempts": 16,
+    "nextAttemptAt": "2026-12-18T04:11:50.251Z",
+    "pendingAttemptedAt": "2026-12-18T00:11:50.251Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 902/10892"
   },
   {
     "source": "SAFC Official",
@@ -283,10 +283,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/70bc2c40-f6e5-11f1-84b3-e984ae0abd40.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-12T13:07:18.114Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2026-12-16T10:26:15.821Z",
-    "pendingAttemptedAt": "2026-12-16T06:26:15.821Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1638/10920"
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2026-12-18T04:11:37.651Z",
+    "pendingAttemptedAt": "2026-12-18T00:11:37.651Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 7085/10920"
   },
   {
     "source": "SAFC Official",
@@ -727,9 +727,9 @@
     "publishedAt": "2026-12-17T19:00:47.000Z",
     "summary": "Alan Smith has suggested that Sunderland could look to sign a striker next month.",
     "firstSeenAt": "2026-12-17T19:38:45.217Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-18T00:06:31.469Z",
-    "pendingAttemptedAt": "2026-12-17T22:06:31.469Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-transfer-news-9512845"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-18T04:11:15.751Z",
+    "pendingAttemptedAt": "2026-12-18T00:11:15.751Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1812/2408"
   }
 ]
