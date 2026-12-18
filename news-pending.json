@@ -710,18 +710,6 @@
   },
   {
     "source": "Sunderland Echo",
-    "title": "Sky Sports pundit backs Sunderland to seek January signing in bid to ease burden on key talent",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-transfer-news-9512845",
-    "publishedAt": "2026-12-17T19:00:47.000Z",
-    "summary": "Alan Smith has suggested that Sunderland could look to sign a striker next month.",
-    "firstSeenAt": "2026-12-17T19:38:45.217Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-18T12:30:28.146Z",
-    "pendingAttemptedAt": "2026-12-18T08:30:28.146Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-transfer-news-9512845"
-  },
-  {
-    "source": "Sunderland Echo",
     "title": "Régis Le Bris drops Jocelin Ta Bi selection hint and gives early view on January loan question",
     "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-regis-le-bris-premier-league-jocelin-ta-bi-9513480",
     "publishedAt": "2026-12-18T06:00:55.000Z",
@@ -755,10 +743,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/064c0ec0-fad2-11f1-b4e5-7bc8c715146d.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T11:19:51.276Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-18T13:44:30.373Z",
-    "pendingAttemptedAt": "2026-12-18T12:44:30.373Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-18T16:32:05.970Z",
+    "pendingAttemptedAt": "2026-12-18T14:32:05.970Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 844/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -767,22 +755,10 @@
     "publishedAt": "2026-12-18T12:30:40.000Z",
     "summary": "Sunderland will face Premier League rivals Crystal Palace this weekend.",
     "firstSeenAt": "2026-12-18T12:42:45.352Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-18T14:08:28.740Z",
-    "pendingAttemptedAt": "2026-12-18T13:38:28.740Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-crystal-palace-referee-ticket-details-live-television-9514881"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "What Sunderland’s latest accounts tell us about their short and longer-term SCR position",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-accounts-finances-scr-premier-league-9512113",
-    "publishedAt": "2026-12-18T12:00:32.000Z",
-    "summary": "Sunderland are heading towards a crucial January transfer window in their bid to secure Premier League survival.",
-    "firstSeenAt": "2026-12-18T12:42:45.352Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-18T14:08:28.989Z",
-    "pendingAttemptedAt": "2026-12-18T13:38:28.989Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-accounts-finances-scr-premier-league-9512113"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-18T15:31:11.874Z",
+    "pendingAttemptedAt": "2026-12-18T14:31:11.874Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "Sunderland Echo",
@@ -791,9 +767,9 @@
     "publishedAt": "2026-12-18T13:00:36.000Z",
     "summary": "A round-up of the latest Sunderland related transfer news and speculation...",
     "firstSeenAt": "2026-12-18T13:38:27.619Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-18T13:53:28.353Z",
-    "pendingAttemptedAt": "2026-12-18T13:38:28.353Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/transfer-news-9515241"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-18T14:59:51.216Z",
+    "pendingAttemptedAt": "2026-12-18T14:29:51.216Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2623/3158"
   }
 ]
