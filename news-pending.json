@@ -661,10 +661,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/93e3f5f0-f9a0-11f1-83f5-bf37cf7b25f8.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T22:46:44.307Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-18T07:27:12.132Z",
-    "pendingAttemptedAt": "2026-12-18T03:27:12.132Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1118/10920"
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-18T12:30:30.610Z",
+    "pendingAttemptedAt": "2026-12-18T08:30:30.610Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/16/report---safc-women-beat-wsl1-side-everton-at-eppleton"
   },
   {
     "source": "SAFC Official",
@@ -703,10 +703,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/c53db560-fa1c-11f1-aed4-b9ccc28cf6a4.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-17T14:08:17.872Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-18T08:18:10.814Z",
-    "pendingAttemptedAt": "2026-12-18T04:18:10.814Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 873/10920"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-18T12:30:29.751Z",
+    "pendingAttemptedAt": "2026-12-18T08:30:29.751Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/17/le-bris--stick-to-the-sund"
   },
   {
     "source": "Sunderland Echo",
@@ -715,10 +715,10 @@
     "publishedAt": "2026-12-17T19:00:47.000Z",
     "summary": "Alan Smith has suggested that Sunderland could look to sign a striker next month.",
     "firstSeenAt": "2026-12-17T19:38:45.217Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-18T08:17:54.161Z",
-    "pendingAttemptedAt": "2026-12-18T04:17:54.161Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1314/2459"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-18T12:30:28.146Z",
+    "pendingAttemptedAt": "2026-12-18T08:30:28.146Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-transfer-news-9512845"
   },
   {
     "source": "Sunderland Echo",
@@ -727,10 +727,10 @@
     "publishedAt": "2026-12-18T06:00:55.000Z",
     "summary": "Jocelin Ta Bi was one of the main positives from Sunderland’s Carabao Cup campaign having almost left on loan in the summer",
     "firstSeenAt": "2026-12-18T06:20:37.069Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-18T08:10:37.160Z",
-    "pendingAttemptedAt": "2026-12-18T07:40:37.160Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2004/2505"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-18T09:30:27.668Z",
+    "pendingAttemptedAt": "2026-12-18T08:30:27.668Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-regis-le-bris-premier-league-jocelin-ta-bi-9513480"
   },
   {
     "source": "Sunderland Echo",
@@ -739,9 +739,9 @@
     "publishedAt": "2026-12-18T07:00:03.000Z",
     "summary": "Luke O’Nien has addressed Sunderland’s dressing room stance on Régis Le Bris following their Carabao Cup exit",
     "firstSeenAt": "2026-12-18T07:40:11.626Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-18T07:55:20.317Z",
-    "pendingAttemptedAt": "2026-12-18T07:40:20.317Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2243/2956"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-18T09:00:24.928Z",
+    "pendingAttemptedAt": "2026-12-18T08:30:24.928Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/luke-onien-regis-le-bris-crystal-palace-loss-9511684"
   }
 ]
