@@ -325,10 +325,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/10685120-f712-11f1-8f17-2534701408db.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-13T16:44:47.279Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2026-12-18T03:14:44.748Z",
-    "pendingAttemptedAt": "2026-12-17T23:14:44.748Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 773/10920"
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2026-12-18T09:00:58.167Z",
+    "pendingAttemptedAt": "2026-12-18T05:00:58.167Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 960/10920"
   },
   {
     "source": "SAFC Official",
@@ -339,10 +339,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/cb711c30-f709-11f1-a083-ddf9538c3de0.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-13T16:44:47.279Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-18T03:44:22.427Z",
-    "pendingAttemptedAt": "2026-12-17T23:44:22.427Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 921/10920"
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-18T09:01:18.251Z",
+    "pendingAttemptedAt": "2026-12-18T05:01:18.251Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 833/10920"
   },
   {
     "source": "SAFC Official",
@@ -353,10 +353,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/e9d4e1e0-f716-11f1-8a3c-2140b92d3df4.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-13T17:42:48.658Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-18T03:14:14.099Z",
-    "pendingAttemptedAt": "2026-12-17T23:14:14.099Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 668/10920"
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2026-12-18T09:00:24.848Z",
+    "pendingAttemptedAt": "2026-12-18T05:00:24.848Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 663/10920"
   },
   {
     "source": "SAFC Official",
@@ -367,10 +367,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/3f21a720-f715-11f1-8fe5-472c62353b90.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-13T17:42:48.658Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2026-12-18T03:14:28.468Z",
-    "pendingAttemptedAt": "2026-12-17T23:14:28.468Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 745/10920"
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2026-12-18T09:00:45.447Z",
+    "pendingAttemptedAt": "2026-12-18T05:00:45.447Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 795/10920"
   },
   {
     "source": "SAFC Official",
@@ -381,10 +381,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/c69fc950-f79e-11f1-9279-2f91c59801ff.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T10:03:56.036Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-18T01:32:20.558Z",
-    "pendingAttemptedAt": "2026-12-17T21:32:20.558Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/14/how-to-watch-sunderland-under-21s-vs-bournemouth"
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2026-12-18T09:00:10.365Z",
+    "pendingAttemptedAt": "2026-12-18T05:00:10.365Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 804/10920"
   },
   {
     "source": "SAFC Official",
