@@ -527,6 +527,10 @@ async function loadNews() {
         .map(item => String(item.source || '').trim())
         .filter(Boolean))].sort((a, b) => a.localeCompare(b, 'ar'));
 
+      if (searchInput) {
+        searchInput.value = new URLSearchParams(window.location.search).get('q') || '';
+      }
+
       if (sourceSelect) {
         sourceSelect.innerHTML = '<option value="">كل المصادر</option>' +
           sources.map(source =>
@@ -575,7 +579,7 @@ async function loadNews() {
 
     renderBreakingNews(validNews);
 
-    // الصفحة الرئيسية تعرض أحدث خبر تتوفر له صورة صالحة؛ الأرشيف يحتفظ بكل الأخبار.
+    // تعرض الرئيسية الخبر الأبرز ثم ثلاثة أخبار إضافية؛ الأرشيف يحتفظ بكل الأخبار.
     const latestNews = [...validNews]
       .filter(item => /^https?:\/\//i.test(String(item.image || '').trim()))
       .sort((a, b) => {
@@ -583,11 +587,11 @@ async function loadNews() {
         const dateB = new Date(b.publishedAt || b.date || 0).getTime() || 0;
         return dateB - dateA;
       })
-      .slice(0, 1);
+      .slice(0, 4);
 
     if (featured) {
       featured.innerHTML = latestNews.length
-        ? newsCard(latestNews[0], true)
+        ? latestNews.map((item, index) => newsCard(item, index === 0)).join('')
         : '<p>لا يوجد حاليًا خبر بصورة متاحة للعرض في الرئيسية. يمكنك متابعة جميع الأخبار من الأرشيف.</p>';
     }
 
@@ -694,9 +698,12 @@ async function loadAvailability() {
     }
 
     render();
-    if (updated && data.updatedAt) {
-      updated.textContent = 'آخر تحقق من البيانات: ' +
-        new Date(data.updatedAt).toLocaleString('ar-SA', {
+    if (updated && (data.checkedAt || data.updatedAt)) {
+      const checkedAt = data.checkedAt || data.updatedAt;
+      const checkedDate = new Date(checkedAt);
+      const isStale = Number.isFinite(checkedDate.getTime()) && Date.now() - checkedDate.getTime() > 36 * 60 * 60 * 1000;
+      updated.textContent = (isStale ? 'تنبيه: آخر تحقق قديم — ' : 'آخر تحقق من البيانات: ') +
+        checkedDate.toLocaleString('ar-SA', {
           dateStyle: 'medium',
           timeStyle: 'short',
           timeZone: 'Asia/Riyadh'
@@ -786,6 +793,23 @@ async function loadSquad() {
     }
 
     squadGrid.innerHTML = players.map(createPlayerCard).join('');
+
+    const squadSearch = document.getElementById('squadSearch');
+    squadSearch?.addEventListener('input', () => {
+      const query = squadSearch.value.trim().toLocaleLowerCase('ar');
+      squadGrid.querySelectorAll('.player-card, article, [data-player-card]').forEach(card => {
+        card.hidden = !card.textContent.toLocaleLowerCase('ar').includes(query);
+      });
+    });
+
+    const squadSearch = document.getElementById('squadSearch');
+    squadSearch?.addEventListener('input', () => {
+      const query = squadSearch.value.trim().toLocaleLowerCase('ar');
+      squadGrid.querySelectorAll('.player-card, article, [data-player-card]').forEach(card => {
+        const matches = card.textContent.toLocaleLowerCase('ar').includes(query);
+        card.hidden = !matches;
+      });
+    });
 
     console.log(
       `تم تحميل ${players.length} لاعبًا من squad.json`,
@@ -905,6 +929,19 @@ document.querySelectorAll('[data-standings-tab]').forEach(button => {
     document.getElementById('europaPanel').hidden = selected !== 'europa';
   });
 });
+
+// فلتر سريع لإظهار سندرلاند وحده في جدول الدوري الأوروبي.
+const europaOnlyButton = document.getElementById('europaSunderlandOnly');
+if (europaOnlyButton) {
+  europaOnlyButton.addEventListener('click', () => {
+    const onlySunderland = europaOnlyButton.getAttribute('aria-pressed') !== 'true';
+    europaOnlyButton.setAttribute('aria-pressed', String(onlySunderland));
+    europaOnlyButton.textContent = onlySunderland ? 'عرض جميع الفرق' : 'سندرلاند فقط';
+    document.querySelectorAll('#europaTableBody tr').forEach(row => {
+      row.hidden = onlySunderland && !row.classList.contains('sunderland-row');
+    });
+  });
+}
 
 // قائمة الجوال
 const menuToggle = document.getElementById('menuToggle');
