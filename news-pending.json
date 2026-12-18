@@ -325,10 +325,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/10685120-f712-11f1-8f17-2534701408db.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-13T16:44:47.279Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-18T09:00:58.167Z",
-    "pendingAttemptedAt": "2026-12-18T05:00:58.167Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 960/10920"
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2026-12-19T00:20:55.760Z",
+    "pendingAttemptedAt": "2026-12-18T20:20:55.760Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 683/10920"
   },
   {
     "source": "SAFC Official",
@@ -353,10 +353,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/e9d4e1e0-f716-11f1-8a3c-2140b92d3df4.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-13T17:42:48.658Z",
-    "pendingAttempts": 13,
-    "nextAttemptAt": "2026-12-18T09:00:24.848Z",
-    "pendingAttemptedAt": "2026-12-18T05:00:24.848Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 663/10920"
+    "pendingAttempts": 14,
+    "nextAttemptAt": "2026-12-19T00:19:58.241Z",
+    "pendingAttemptedAt": "2026-12-18T20:19:58.241Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -367,10 +367,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/3f21a720-f715-11f1-8fe5-472c62353b90.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-13T17:42:48.658Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-18T09:00:45.447Z",
-    "pendingAttemptedAt": "2026-12-18T05:00:45.447Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 795/10920"
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2026-12-19T00:20:19.240Z",
+    "pendingAttemptedAt": "2026-12-18T20:20:19.240Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 889/10920"
   },
   {
     "source": "SAFC Official",
@@ -381,10 +381,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/c69fc950-f79e-11f1-9279-2f91c59801ff.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T10:03:56.036Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-18T09:00:10.365Z",
-    "pendingAttemptedAt": "2026-12-18T05:00:10.365Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 804/10920"
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-19T00:19:31.413Z",
+    "pendingAttemptedAt": "2026-12-18T20:19:31.412Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 656/10920"
   },
   {
     "source": "SAFC Official",
@@ -781,10 +781,10 @@
     "publishedAt": "2026-12-18T15:31:00.000Z",
     "summary": "The latest team news from Crystal Palace ahead of their visit to Sunderland this weekend",
     "firstSeenAt": "2026-12-18T15:48:55.640Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-18T20:16:13.128Z",
-    "pendingAttemptedAt": "2026-12-18T18:16:13.128Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-19T00:18:55.249Z",
+    "pendingAttemptedAt": "2026-12-18T20:18:55.249Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2721/3039"
   },
   {
     "source": "SAFC Official",
