@@ -546,7 +546,9 @@ async function loadNews() {
         const filtered = validNews.filter(item => {
           const searchable = [
             item.titleAr,
+            item.title,
             item.summaryAr,
+            item.summary,
             item.source,
             item.category
           ].filter(Boolean).join(' ').toLocaleLowerCase('ar');
@@ -795,12 +797,21 @@ async function loadSquad() {
     squadGrid.innerHTML = players.map(createPlayerCard).join('');
 
     const squadSearch = document.getElementById('squadSearch');
+    const squadSearchEmpty = document.createElement('p');
+    squadSearchEmpty.className = 'squad-search-empty';
+    squadSearchEmpty.textContent = 'لا توجد نتائج مطابقة لبحثك.';
+    squadSearchEmpty.hidden = true;
+    squadGrid.after(squadSearchEmpty);
     squadSearch?.addEventListener('input', () => {
       const query = squadSearch.value.trim().toLocaleLowerCase('ar');
-      squadGrid.querySelectorAll('.player-card, article, [data-player-card]').forEach(card => {
-        const matches = card.textContent.toLocaleLowerCase('ar').includes(query);
+      const cards = [...squadGrid.querySelectorAll('.player-card, article, [data-player-card]')];
+      let visibleCount = 0;
+      cards.forEach(card => {
+        const matches = !query || card.textContent.toLocaleLowerCase('ar').includes(query);
         card.hidden = !matches;
+        if (matches) visibleCount++;
       });
+      squadSearchEmpty.hidden = visibleCount > 0;
     });
 
     console.log(
