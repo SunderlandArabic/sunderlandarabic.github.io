@@ -1687,3 +1687,33 @@ html.dark-theme .main-nav { box-shadow: 0 5px 18px rgba(0,0,0,.22); }
 #recentResults .share-graphic-btn,
 #upcomingFixtures .share-graphic-btn,
 .match-graphic-actions { display: none !important; }
+
+
+/* Homepage editorial improvements */
+.home-news-search{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 22px;padding:14px 16px;border:1px solid var(--line);border-radius:10px;background:#111}
+.home-news-search label,.squad-search-label{font-size:13px;font-weight:700;color:var(--muted)}
+.home-news-search>div{display:flex;gap:8px;flex:1;min-width:min(100%,260px)}
+.home-news-search input,.squad-search{width:100%;min-height:42px;padding:9px 12px;border:1px solid #393939;border-radius:7px;background:#080808;color:#fff;font:inherit}
+.home-news-search button{padding:9px 20px;border:0;border-radius:7px;background:#c8102e;color:#fff;font:700 14px inherit;cursor:pointer}
+.featured-news-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.featured-news-grid>.featured-news{grid-column:span 2;grid-row:span 2}
+.featured-news-grid>.featured-news .news-image{width:100%;max-height:330px;object-fit:cover}
+.featured-news-grid>.news-card{min-width:0;padding:12px;border:1px solid #292929;border-radius:10px}
+.featured-news-grid>.news-card .news-image{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:7px}
+.featured-news-grid>.news-card h3{font-size:16px;line-height:1.7}
+.featured-news-grid>.news-card p{font-size:13px;line-height:1.8}
+.squad-search-label{display:block;margin:0 0 7px}
+.squad-search{max-width:440px;margin-bottom:16px}
+.standings-filter-btn{padding:7px 11px;border:1px solid #c8102e;border-radius:6px;background:#171717;color:#fff;font:700 11px inherit;cursor:pointer}
+.standings-filter-btn[aria-pressed="true"]{background:#c8102e}
+[hidden]{display:none!important}
+@media(max-width:700px){
+ .featured-news-grid{grid-template-columns:1fr 1fr;gap:10px}
+ .featured-news-grid>.featured-news{grid-column:1/-1;grid-row:auto}
+ .featured-news-grid>.news-card{padding:9px}
+ .featured-news-grid>.news-card h3{font-size:14px}
+ .home-news-search{align-items:stretch}
+ .home-news-search>div{min-width:100%}
+ .home-news-search button{white-space:nowrap}
+}
+@media(max-width:420px){.featured-news-grid{grid-template-columns:1fr}}
