@@ -633,10 +633,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/5ff76f80-f999-11f1-b93b-090b08187cad.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T22:12:57.866Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-18T19:16:52.453Z",
-    "pendingAttemptedAt": "2026-12-18T15:16:52.453Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 833/10920"
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2026-12-18T23:41:41.802Z",
+    "pendingAttemptedAt": "2026-12-18T19:41:41.802Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 731/10920"
   },
   {
     "source": "SAFC Official",
@@ -661,9 +661,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/93e3f5f0-f9a0-11f1-83f5-bf37cf7b25f8.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T22:46:44.307Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-18T19:16:24.776Z",
-    "pendingAttemptedAt": "2026-12-18T15:16:24.776Z",
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2026-12-18T23:41:15.887Z",
+    "pendingAttemptedAt": "2026-12-18T19:41:15.887Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -703,9 +703,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/c53db560-fa1c-11f1-aed4-b9ccc28cf6a4.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-17T14:08:17.872Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-18T19:15:38.803Z",
-    "pendingAttemptedAt": "2026-12-18T15:15:38.803Z",
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2026-12-18T23:40:31.096Z",
+    "pendingAttemptedAt": "2026-12-18T19:40:31.096Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -807,10 +807,10 @@
     "publishedAt": "2026-12-18T18:00:12.000Z",
     "summary": "Sunderland legend Kevin Phillips has been discussing Luke O’Nien",
     "firstSeenAt": "2026-12-18T18:14:36.155Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-18T19:30:11.428Z",
-    "pendingAttemptedAt": "2026-12-18T19:00:11.428Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-18T20:40:19.529Z",
+    "pendingAttemptedAt": "2026-12-18T19:40:19.529Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2623/2762"
   },
   {
     "source": "SAFC Official",
@@ -821,9 +821,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/96491b80-fb13-11f1-b599-410845fec4c5.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T18:59:22.970Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-18T19:14:42.646Z",
-    "pendingAttemptedAt": "2026-12-18T18:59:42.646Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-18T20:09:32.224Z",
+    "pendingAttemptedAt": "2026-12-18T19:39:32.224Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1188/10920"
   }
 ]
