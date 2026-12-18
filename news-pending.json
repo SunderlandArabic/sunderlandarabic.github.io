@@ -761,18 +761,6 @@
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
-    "source": "Sunderland Echo",
-    "title": "Transfer news: Aston Villa and Leeds United linked with swoop for £29m-rated Sunderland star",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/transfer-news-9515241",
-    "publishedAt": "2026-12-18T13:00:36.000Z",
-    "summary": "A round-up of the latest Sunderland related transfer news and speculation...",
-    "firstSeenAt": "2026-12-18T13:38:27.619Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-18T18:24:55.539Z",
-    "pendingAttemptedAt": "2026-12-18T16:24:55.539Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
-  },
-  {
     "source": "SAFC Official",
     "title": "Why FPL managers should consider Ahoka",
     "url": "https://safc.com/news/2026/december/18/ahoka-one-to-watch-on-fpl",
@@ -807,22 +795,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/6f810550-fae4-11f1-820f-e5def4abea36.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T17:06:18.207Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-18T18:15:39.382Z",
-    "pendingAttemptedAt": "2026-12-18T17:45:39.382Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1082/10920"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Sunderland star named in Team of the Season so far alongside Man City and Liverpool talents",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-nordi-mukiele-9515661",
-    "publishedAt": "2026-12-18T16:30:09.000Z",
-    "summary": "Sunderland defender Nordi Mukiele has impressed on Wearside this season",
-    "firstSeenAt": "2026-12-18T17:06:18.207Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-18T18:16:09.317Z",
-    "pendingAttemptedAt": "2026-12-18T17:46:09.317Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1671/2564"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-18T20:01:04.165Z",
+    "pendingAttemptedAt": "2026-12-18T19:01:04.165Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 951/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -831,9 +807,23 @@
     "publishedAt": "2026-12-18T18:00:12.000Z",
     "summary": "Sunderland legend Kevin Phillips has been discussing Luke O’Nien",
     "firstSeenAt": "2026-12-18T18:14:36.155Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-18T19:30:11.428Z",
+    "pendingAttemptedAt": "2026-12-18T19:00:11.428Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Under-18s narrowly lose out to Derby",
+    "url": "https://safc.com/news/2026/december/18/under-18s-narrowly-lose-a",
+    "publishedAt": "2026-12-18T18:57:58.000Z",
+    "summary": "Sunderland Under-18 suffered a narrow 2-1 defeat against Derby County in the Under-18 Premier League at the Academy of Light.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/96491b80-fb13-11f1-b599-410845fec4c5.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-18T18:59:22.970Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-18T18:30:25.705Z",
-    "pendingAttemptedAt": "2026-12-18T18:15:25.705Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2133/2780"
+    "nextAttemptAt": "2026-12-18T19:14:42.646Z",
+    "pendingAttemptedAt": "2026-12-18T18:59:42.646Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
