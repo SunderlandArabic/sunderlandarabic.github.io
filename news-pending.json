@@ -465,10 +465,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/42ab6f00-f866-11f1-8e97-135121e40b7c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T09:42:59.956Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-18T06:42:10.779Z",
-    "pendingAttemptedAt": "2026-12-18T02:42:10.779Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 815/10920"
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2026-12-18T15:21:36.178Z",
+    "pendingAttemptedAt": "2026-12-18T11:21:36.178Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -479,10 +479,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/4af607b0-f861-11f1-91d4-db3b97ab271f.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T09:42:59.956Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2026-12-18T07:27:29.866Z",
-    "pendingAttemptedAt": "2026-12-18T03:27:29.866Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1295/10920"
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2026-12-18T15:22:12.998Z",
+    "pendingAttemptedAt": "2026-12-18T11:22:12.998Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -493,10 +493,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/7e953730-d697-11f1-937a-038937195b54.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T11:19:25.310Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-18T06:41:55.178Z",
-    "pendingAttemptedAt": "2026-12-18T02:41:55.178Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5986/10920"
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2026-12-18T15:21:15.324Z",
+    "pendingAttemptedAt": "2026-12-18T11:21:15.324Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 822/10920"
   },
   {
     "source": "SAFC Official",
@@ -753,9 +753,23 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f391bc10-fa2e-11f1-8e22-618f3669bab4.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T10:38:17.948Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-18T11:50:47.467Z",
+    "pendingAttemptedAt": "2026-12-18T11:20:47.467Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 773/10920"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Thomas Sørensen to be inducted into Sunderland AFC Hall of Fame",
+    "url": "https://safc.com/news/2026/december/18/thomas-s-rensen-to-be-inducted-into-sunderland-afc-hall-of-fame",
+    "publishedAt": "2026-12-18T10:59:07.000Z",
+    "summary": "Former Sunderland AFC goalkeeper Thomas Sørensen will be inducted into the Sunderland AFC Hall of Fame at Sunday's Premier League fixture against Crystal Palace.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/064c0ec0-fad2-11f1-b4e5-7bc8c715146d.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-18T11:19:51.276Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-18T10:53:54.610Z",
-    "pendingAttemptedAt": "2026-12-18T10:38:54.609Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 759/10920"
+    "nextAttemptAt": "2026-12-18T11:35:25.144Z",
+    "pendingAttemptedAt": "2026-12-18T11:20:25.144Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 731/10920"
   }
 ]
