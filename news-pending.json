@@ -743,10 +743,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/064c0ec0-fad2-11f1-b4e5-7bc8c715146d.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T11:19:51.276Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-18T21:09:53.094Z",
-    "pendingAttemptedAt": "2026-12-18T17:09:53.094Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 806/10920"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-19T01:30:30.020Z",
+    "pendingAttemptedAt": "2026-12-18T21:30:30.020Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 821/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -821,9 +821,21 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/96491b80-fb13-11f1-b599-410845fec4c5.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T18:59:22.970Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-18T21:11:35.736Z",
-    "pendingAttemptedAt": "2026-12-18T20:11:35.736Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1077/10920"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-18T23:30:16.221Z",
+    "pendingAttemptedAt": "2026-12-18T21:30:16.221Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 858/10920"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "UEFA punish Sunderland’s next Europa League Stadium of Light opponents PFC Levski Sofia with away fan ban",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/uefa-sunderland-europa-league-punish-9516621",
+    "publishedAt": "2026-12-18T21:27:22.000Z",
+    "summary": "UEFA have punished Sunderland’s next opponents at the Stadium of Light in the Europa League",
+    "firstSeenAt": "2026-12-18T21:29:05.283Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-18T21:44:41.061Z",
+    "pendingAttemptedAt": "2026-12-18T21:29:41.061Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3054/3225"
   }
 ]
