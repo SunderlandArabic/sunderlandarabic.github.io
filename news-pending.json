@@ -605,10 +605,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9d6a5210-a46c-11f1-aebc-35b21093dd25.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T15:53:36.614Z",
-    "pendingAttempts": 13,
-    "nextAttemptAt": "2026-12-18T13:59:26.122Z",
-    "pendingAttemptedAt": "2026-12-18T09:59:26.122Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/16/supporter-collective--december-s-meeting-minutes"
+    "pendingAttempts": 14,
+    "nextAttemptAt": "2026-12-18T22:17:45.469Z",
+    "pendingAttemptedAt": "2026-12-18T18:17:45.469Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 527/10920"
   },
   {
     "source": "SAFC Official",
@@ -619,10 +619,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/11075000-d312-11f1-8c47-bf9b7a837765.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T18:18:44.989Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-18T13:59:25.078Z",
-    "pendingAttemptedAt": "2026-12-18T09:59:25.078Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/16/team-news--le-bris-makes-six-changes-at-crystal-palace"
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2026-12-18T22:17:25.560Z",
+    "pendingAttemptedAt": "2026-12-18T18:17:25.560Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 654/10920"
   },
   {
     "source": "SAFC Official",
@@ -755,9 +755,9 @@
     "publishedAt": "2026-12-18T12:30:40.000Z",
     "summary": "Sunderland will face Premier League rivals Crystal Palace this weekend.",
     "firstSeenAt": "2026-12-18T12:42:45.352Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-18T17:50:53.227Z",
-    "pendingAttemptedAt": "2026-12-18T15:50:53.227Z",
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-18T22:16:44.640Z",
+    "pendingAttemptedAt": "2026-12-18T18:16:44.640Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -793,9 +793,9 @@
     "publishedAt": "2026-12-18T15:31:00.000Z",
     "summary": "The latest team news from Crystal Palace ahead of their visit to Sunderland this weekend",
     "firstSeenAt": "2026-12-18T15:48:55.640Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-18T18:09:07.926Z",
-    "pendingAttemptedAt": "2026-12-18T17:09:07.926Z",
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-18T20:16:13.128Z",
+    "pendingAttemptedAt": "2026-12-18T18:16:13.128Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -823,5 +823,17 @@
     "nextAttemptAt": "2026-12-18T18:16:09.317Z",
     "pendingAttemptedAt": "2026-12-18T17:46:09.317Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1671/2564"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Kevin Phillips ‘absolutely delighted’ by ‘huge’ personal moment for Sunderland star",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-kevin-phillips-9510927",
+    "publishedAt": "2026-12-18T18:00:12.000Z",
+    "summary": "Sunderland legend Kevin Phillips has been discussing Luke O’Nien",
+    "firstSeenAt": "2026-12-18T18:14:36.155Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-18T18:30:25.705Z",
+    "pendingAttemptedAt": "2026-12-18T18:15:25.705Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2133/2780"
   }
 ]
