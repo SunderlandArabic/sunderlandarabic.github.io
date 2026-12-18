@@ -1717,3 +1717,5 @@ html.dark-theme .main-nav { box-shadow: 0 5px 18px rgba(0,0,0,.22); }
  .home-news-search button{white-space:nowrap}
 }
 @media(max-width:420px){.featured-news-grid{grid-template-columns:1fr}}
+
+.squad-search-empty{padding:14px;border:1px dashed #555;border-radius:8px;color:#aaa;text-align:center}
