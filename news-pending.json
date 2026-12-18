@@ -675,10 +675,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/bfee33c0-ea48-11f1-868a-ddb5d687fe48.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-17T07:36:12.440Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-18T11:41:15.232Z",
-    "pendingAttemptedAt": "2026-12-18T07:41:15.232Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 791/10920"
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2026-12-18T15:58:29.452Z",
+    "pendingAttemptedAt": "2026-12-18T11:58:29.452Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 876/10920"
   },
   {
     "source": "SAFC Official",
@@ -689,10 +689,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9eadf120-ef14-11f1-99be-cf7e5b975abe.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-17T13:06:12.251Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-18T11:41:01.666Z",
-    "pendingAttemptedAt": "2026-12-18T07:41:01.666Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 919/10920"
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-18T15:58:13.693Z",
+    "pendingAttemptedAt": "2026-12-18T11:58:13.693Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -753,10 +753,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f391bc10-fa2e-11f1-8e22-618f3669bab4.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T10:38:17.948Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-18T11:50:47.467Z",
-    "pendingAttemptedAt": "2026-12-18T11:20:47.467Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 773/10920"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-18T12:57:53.914Z",
+    "pendingAttemptedAt": "2026-12-18T11:57:53.914Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 871/10920"
   },
   {
     "source": "SAFC Official",
@@ -767,9 +767,21 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/064c0ec0-fad2-11f1-b4e5-7bc8c715146d.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T11:19:51.276Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-18T12:27:36.660Z",
+    "pendingAttemptedAt": "2026-12-18T11:57:36.660Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 701/10920"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Chris Sutton and Ally McCoist agree on outcome of vital Sunderland clash vs Crystal Palace",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-chris-sutton-ally-mccoist-crystal-palace-9514855",
+    "publishedAt": "2026-12-18T11:17:59.000Z",
+    "summary": "Sunderland face Crystal Palace in the Premier League this weekend",
+    "firstSeenAt": "2026-12-18T11:57:02.130Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-18T11:35:25.144Z",
-    "pendingAttemptedAt": "2026-12-18T11:20:25.144Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 731/10920"
+    "nextAttemptAt": "2026-12-18T12:12:08.056Z",
+    "pendingAttemptedAt": "2026-12-18T11:57:08.056Z",
+    "lastExtractionError": "تعذر استخراج نص المقال كاملًا (المصدر حجب الطلب: HTTP 403 https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-chris-sutton-ally-mccoist-crystal-palace-9514855)"
   }
 ]
