@@ -62,60 +62,84 @@ async function downloadStandingsGraphic(bodyId,competition){
   const rows=body?Array.from(body.querySelectorAll('tr')).filter(r=>!r.hidden&&r.querySelectorAll('td').length>=8):[];
   if(!rows.length){alert('الترتيب غير متاح');return;}
 
-  // بطاقة طولية واضحة ومقروءة، مستوحاة من جداول ترتيب البريميرليغ المنشورة.
+  // تصميم مستوحى من بطاقات ترتيب الدوريات: جدول واضح على خلفية سوداء وحمراء.
   const {canvas,ctx}=await graphicCanvas(1600);
   const brandLogo=await gImg('https://sunderlandarabic.github.io/assets/sunderland-ar-logo.png');
-  gHandleTopLeft(ctx); // مكان المنشن كما هو
-  gText(ctx,'LEAGUE TABLE',600,178,27,'#f1a9b5',900);
-  gText(ctx,competition,600,244,57,'#fff',900);
-  gText(ctx,'جدول الترتيب',600,286,25,'#e75a73',800);
+  gHandleTopLeft(ctx);
+
+  // عنوان البطولة
+  gText(ctx,'جدول الترتيب',600,220,54,'#fff',900);
+  gText(ctx,competition,600,270,25,'#f2aab6',800);
+  ctx.save();
+  ctx.fillStyle='#c8102e';
+  ctx.fillRect(470,298,260,6);
+  ctx.restore();
 
   const data=await Promise.all(rows.slice(0,20).map(async r=>{
     const d=[...r.querySelectorAll('td')],im=d[1]?.querySelector('img');
     return {
-      p:d[0]?.innerText.trim(),n:d[1]?.querySelector('span')?.innerText.trim()||d[1]?.innerText.trim(),
-      logo:await gImg(im?.src),pl:d[2]?.innerText.trim(),w:d[3]?.innerText.trim(),
-      dr:d[4]?.innerText.trim(),l:d[5]?.innerText.trim(),gd:d[6]?.innerText.trim(),
-      pts:d[7]?.innerText.trim(),sun:r.classList.contains('sunderland-row')
+      p:d[0]?.innerText.trim(),
+      n:d[1]?.querySelector('span')?.innerText.trim()||d[1]?.innerText.trim(),
+      logo:await gImg(im?.src),
+      pl:d[2]?.innerText.trim(),
+      gd:d[6]?.innerText.trim(),
+      pts:d[7]?.innerText.trim(),
+      sun:r.classList.contains('sunderland-row')
     };
   }));
 
-  const left=55,width=1090,top=330,headH=54,rowH=Math.min(55,1050/Math.max(data.length,1));
-  const col={pos:1090,club:820,played:660,won:565,draw:470,lost:375,gd:270,pts:150};
-  ctx.save();
-  ctx.shadowColor='rgba(0,0,0,.38)';ctx.shadowBlur=20;
-  ctx.fillStyle='#a90d27';ctx.beginPath();ctx.roundRect(left,top,width,headH,10);ctx.fill();ctx.restore();
+  const left=55,width=1090,top=350,headH=64,rowH=Math.min(55,1090/Math.max(data.length,1));
+  // ترتيب الأعمدة من اليمين إلى اليسار
+  const col={pos:1085,club:825,crest:645,played:485,gd:365,pts:225};
 
-  const headers=[['#',col.pos],['النادي',col.club],['لعب',col.played],['ف',col.won],['ت',col.draw],['خ',col.lost],['+/−',col.gd],['نقاط',col.pts]];
-  headers.forEach(([label,x])=>gText(ctx,label,x,top+36,19,'#fff',900));
+  ctx.save();
+  ctx.shadowColor='rgba(0,0,0,.45)';ctx.shadowBlur=18;
+  ctx.fillStyle='#c8102e';ctx.beginPath();ctx.roundRect(left,top,width,headH,8);ctx.fill();
+  ctx.restore();
+
+  [['#',col.pos],['النادي',col.club],['لعب',col.played],['الفارق',col.gd],['النقاط',col.pts]].forEach(([label,x])=>{
+    gText(ctx,label,x,top+42,23,'#fff',900);
+  });
 
   data.forEach((r,i)=>{
     const y=top+headH+i*rowH;
-    ctx.fillStyle=r.sun?'rgba(200,16,46,.48)':(i%2?'rgba(255,255,255,.075)':'rgba(255,255,255,.035)');
-    ctx.beginPath();ctx.roundRect(left,y+3,width,rowH-5,7);ctx.fill();
-    ctx.fillStyle=r.sun?'#f02748':'rgba(255,255,255,.12)';
-    ctx.fillRect(left+width-5,y+3,5,rowH-5);
+    ctx.save();
+    ctx.fillStyle=r.sun?'rgba(200,16,46,.72)':(i%2?'rgba(255,255,255,.075)':'rgba(255,255,255,.035)');
+    ctx.beginPath();ctx.roundRect(left,y+3,width,rowH-5,6);ctx.fill();
+    if(r.sun){ctx.fillStyle='#fff';ctx.fillRect(left+width-5,y+3,5,rowH-5);}
+    ctx.restore();
 
-    gText(ctx,r.p,col.pos,y+rowH*.68,21,r.sun?'#fff':'#e7e7e7',800);
+    gText(ctx,r.p,col.pos,y+rowH*.68,23,'#fff',850);
 
-    // الشعار على يمين اسم النادي، بجودة عرض أعلى ومساحة أكبر.
+    // شعار النادي بجوار اسمه من الجهة اليمنى
     if(r.logo){
-      const size=40,logoX=col.club+132;
-      ctx.save();ctx.shadowColor='rgba(255,255,255,.18)';ctx.shadowBlur=5;
-      ctx.drawImage(r.logo,logoX-size/2,y+(rowH-size)/2,size,size);ctx.restore();
+      const size=38;
+      ctx.save();
+      ctx.shadowColor='rgba(255,255,255,.2)';ctx.shadowBlur=5;
+      ctx.drawImage(r.logo,col.crest-size/2,y+(rowH-size)/2,size,size);
+      ctx.restore();
     }
-    ctx.save();ctx.direction='rtl';ctx.textAlign='center';ctx.textBaseline='alphabetic';
-    ctx.fillStyle='#fff';ctx.font=(r.sun?'900 ':'650 ')+'20px Arial,sans-serif';
-    ctx.shadowColor='rgba(0,0,0,.5)';ctx.shadowBlur=5;
-    ctx.fillText(String(r.n||''),col.club,y+rowH*.68,220);ctx.restore();
 
-    [[r.pl,col.played],[r.w,col.won],[r.dr,col.draw],[r.l,col.lost],[r.gd,col.gd],[r.pts,col.pts]].forEach(([v,x],j)=>{
-      gText(ctx,v,x,y+rowH*.68,j===5?22:19,j===5?'#fff':'#dedede',j===5?900:650);
-    });
+    ctx.save();
+    ctx.direction='rtl';ctx.textAlign='center';
+    ctx.fillStyle='#fff';
+    ctx.font=(r.sun?'900 ':'650 ')+'23px Arial,sans-serif';
+    ctx.shadowColor='rgba(0,0,0,.55)';ctx.shadowBlur=5;
+    ctx.fillText(String(r.n||''),col.club,y+rowH*.68,260);
+    ctx.restore();
+
+    gText(ctx,r.pl,col.played,y+rowH*.68,23,'#fff',700);
+    gText(ctx,r.gd,col.gd,y+rowH*.68,23,'#fff',700);
+    gText(ctx,r.pts,col.pts,y+rowH*.68,25,'#ff526e',900);
   });
 
-  // الشعار في موضعه الحالي أسفل التصميم، والمنشن بقي أعلى اليسار.
-  gLogoFooter(ctx,1600,brandLogo);
+  // الشعار أسفل اليمين كما طلبت
+  if(brandLogo){
+    ctx.save();
+    ctx.globalAlpha=.98;
+    ctx.drawImage(brandLogo,1010,1600-125,92,92);
+    ctx.restore();
+  }
   saveGraphic(canvas,'sunderland-'+bodyId+'.png');
 }
 function downloadFixtureGraphic(id,index,kind){downloadMatchGraphic(window.__fixtureGraphics[id+'-'+index],kind||'upcoming');}// شعار النادي
