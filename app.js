@@ -112,9 +112,12 @@ async function downloadStandingsGraphic(bodyId,competition){
 
     // شعار النادي بجوار اسمه من الجهة اليمنى
     if(r.logo){
-      const size=38;
+      // تكبير مساحة الشعار وتحسين تنعيم الحواف عند تصدير الصورة.
+      const size=46;
       ctx.save();
-      ctx.shadowColor='rgba(255,255,255,.2)';ctx.shadowBlur=5;
+      ctx.imageSmoothingEnabled=true;
+      ctx.imageSmoothingQuality='high';
+      ctx.shadowColor='rgba(255,255,255,.16)';ctx.shadowBlur=3;
       ctx.drawImage(r.logo,col.crest-size/2,y+(rowH-size)/2,size,size);
       ctx.restore();
     }
