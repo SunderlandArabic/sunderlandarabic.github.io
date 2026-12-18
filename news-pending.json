@@ -521,10 +521,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/46137ca0-f7cb-11f1-b754-bdb203d354d9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T12:52:32.748Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2026-12-18T06:41:07.281Z",
-    "pendingAttemptedAt": "2026-12-18T02:41:07.281Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 814/10920"
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2026-12-18T14:40:14.428Z",
+    "pendingAttemptedAt": "2026-12-18T10:40:14.428Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -535,10 +535,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/167c0f80-f874-11f1-be6d-f79334b3108b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T12:52:32.748Z",
-    "pendingAttempts": 13,
-    "nextAttemptAt": "2026-12-18T06:41:28.364Z",
-    "pendingAttemptedAt": "2026-12-18T02:41:28.364Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 680/10920"
+    "pendingAttempts": 14,
+    "nextAttemptAt": "2026-12-18T14:40:35.933Z",
+    "pendingAttemptedAt": "2026-12-18T10:40:35.933Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -577,10 +577,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8beefe60-f894-11f1-b5f9-d55a2dc1defd.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T18:56:29.509Z",
-    "pendingAttempts": 16,
-    "nextAttemptAt": "2026-12-18T09:39:06.581Z",
-    "pendingAttemptedAt": "2026-12-18T05:39:06.581Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 803/10920"
+    "pendingAttempts": 17,
+    "nextAttemptAt": "2026-12-18T14:39:53.008Z",
+    "pendingAttemptedAt": "2026-12-18T10:39:53.008Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -739,9 +739,23 @@
     "publishedAt": "2026-12-18T07:00:03.000Z",
     "summary": "Luke O’Nien has addressed Sunderland’s dressing room stance on Régis Le Bris following their Carabao Cup exit",
     "firstSeenAt": "2026-12-18T07:40:11.626Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-18T10:17:25.247Z",
-    "pendingAttemptedAt": "2026-12-18T09:17:25.247Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2349/2925"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-18T12:39:23.653Z",
+    "pendingAttemptedAt": "2026-12-18T10:39:23.653Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Preview: Sunderland host Crystal Palace at the Stadium of Light",
+    "url": "https://safc.com/news/2026/december/18/preview--sunderland-host-crystal-palace-at-the-stadium-of-light",
+    "publishedAt": "2026-12-18T10:00:00.000Z",
+    "summary": "Sunderland are back in Premier League action against Crystal Palace on Sunday at the Stadium of Light, kick-off 2pm GMT.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/f391bc10-fa2e-11f1-8e22-618f3669bab4.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-18T10:38:17.948Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-18T10:53:54.610Z",
+    "pendingAttemptedAt": "2026-12-18T10:38:54.609Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 759/10920"
   }
 ]
