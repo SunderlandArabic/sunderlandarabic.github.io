@@ -591,10 +591,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d78531e0-d216-11f1-b2a1-e19e6534c120.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T09:24:43.112Z",
-    "pendingAttempts": 13,
-    "nextAttemptAt": "2026-12-18T09:38:51.127Z",
-    "pendingAttemptedAt": "2026-12-18T05:38:51.127Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 861/10920"
+    "pendingAttempts": 14,
+    "nextAttemptAt": "2026-12-18T13:59:26.996Z",
+    "pendingAttemptedAt": "2026-12-18T09:59:26.996Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/16/where-to-go-for-live-coverage-and-highlights-of-crystal-palace-vs-sunderland"
   },
   {
     "source": "SAFC Official",
@@ -605,10 +605,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9d6a5210-a46c-11f1-aebc-35b21093dd25.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T15:53:36.614Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-18T09:38:21.136Z",
-    "pendingAttemptedAt": "2026-12-18T05:38:21.136Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5517/10920"
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2026-12-18T13:59:26.122Z",
+    "pendingAttemptedAt": "2026-12-18T09:59:26.122Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/16/supporter-collective--december-s-meeting-minutes"
   },
   {
     "source": "SAFC Official",
@@ -619,10 +619,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/11075000-d312-11f1-8c47-bf9b7a837765.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T18:18:44.989Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2026-12-18T09:37:56.124Z",
-    "pendingAttemptedAt": "2026-12-18T05:37:56.124Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2026-12-18T13:59:25.078Z",
+    "pendingAttemptedAt": "2026-12-18T09:59:25.078Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/16/team-news--le-bris-makes-six-changes-at-crystal-palace"
   },
   {
     "source": "SAFC Official",
@@ -647,10 +647,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/c33e47e0-f998-11f1-b93b-090b08187cad.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T22:12:57.866Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-18T09:37:40.811Z",
-    "pendingAttemptedAt": "2026-12-18T05:37:40.811Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 853/10920"
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-18T13:59:24.224Z",
+    "pendingAttemptedAt": "2026-12-18T09:59:24.224Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/16/sunderland-exit-carabao-cup-at-quarter-final-stage"
   },
   {
     "source": "SAFC Official",
@@ -727,9 +727,9 @@
     "publishedAt": "2026-12-18T06:00:55.000Z",
     "summary": "Jocelin Ta Bi was one of the main positives from Sunderland’s Carabao Cup campaign having almost left on loan in the summer",
     "firstSeenAt": "2026-12-18T06:20:37.069Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-18T09:30:27.668Z",
-    "pendingAttemptedAt": "2026-12-18T08:30:27.668Z",
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-18T11:59:22.404Z",
+    "pendingAttemptedAt": "2026-12-18T09:59:22.404Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-regis-le-bris-premier-league-jocelin-ta-bi-9513480"
   },
   {
