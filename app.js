@@ -64,7 +64,6 @@ async function downloadStandingsGraphic(bodyId,competition){
 
   // تصميم مستوحى من بطاقات ترتيب الدوريات: جدول واضح على خلفية سوداء وحمراء.
   const {canvas,ctx}=await graphicCanvas(1600);
-  const brandLogo=await gImg('https://sunderlandarabic.github.io/assets/sunderland-ar-logo.png');
   gHandleTopLeft(ctx);
 
   // عنوان البطولة
@@ -133,13 +132,6 @@ async function downloadStandingsGraphic(bodyId,competition){
     gText(ctx,r.pts,col.pts,y+rowH*.68,25,'#ff526e',900);
   });
 
-  // الشعار أسفل اليمين كما طلبت
-  if(brandLogo){
-    ctx.save();
-    ctx.globalAlpha=.98;
-    ctx.drawImage(brandLogo,1010,1600-125,92,92);
-    ctx.restore();
-  }
   saveGraphic(canvas,'sunderland-'+bodyId+'.png');
 }
 function downloadFixtureGraphic(id,index,kind){downloadMatchGraphic(window.__fixtureGraphics[id+'-'+index],kind||'upcoming');}// شعار النادي
