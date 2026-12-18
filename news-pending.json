@@ -647,10 +647,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/c33e47e0-f998-11f1-b93b-090b08187cad.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T22:12:57.866Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2026-12-18T13:59:24.224Z",
-    "pendingAttemptedAt": "2026-12-18T09:59:24.224Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/16/sunderland-exit-carabao-cup-at-quarter-final-stage"
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2026-12-18T19:52:22.454Z",
+    "pendingAttemptedAt": "2026-12-18T15:52:22.454Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 720/10920"
   },
   {
     "source": "SAFC Official",
@@ -729,10 +729,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f391bc10-fa2e-11f1-8e22-618f3669bab4.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T10:38:17.948Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-18T15:38:29.856Z",
-    "pendingAttemptedAt": "2026-12-18T13:38:29.856Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/18/preview--sunderland-host-crystal-palace-at-the-stadium-of-light"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-18T19:51:37.304Z",
+    "pendingAttemptedAt": "2026-12-18T15:51:37.304Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 801/10920"
   },
   {
     "source": "SAFC Official",
@@ -755,9 +755,9 @@
     "publishedAt": "2026-12-18T12:30:40.000Z",
     "summary": "Sunderland will face Premier League rivals Crystal Palace this weekend.",
     "firstSeenAt": "2026-12-18T12:42:45.352Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-18T15:31:11.874Z",
-    "pendingAttemptedAt": "2026-12-18T14:31:11.874Z",
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-18T17:50:53.227Z",
+    "pendingAttemptedAt": "2026-12-18T15:50:53.227Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -781,9 +781,21 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8c796a50-fa24-11f1-8bc5-f794a4b4d789.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T15:14:08.506Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-18T16:20:22.224Z",
+    "pendingAttemptedAt": "2026-12-18T15:50:22.224Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 704/10920"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Crystal Palace dealt double injury blow ahead of Sunderland trip as ‘angry’ Thomas Frank hits out as fixture chaos",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/crystal-palace-double-injury-blow-sunderland-trip-fixture-chaos-9515792",
+    "publishedAt": "2026-12-18T15:31:00.000Z",
+    "summary": "The latest team news from Crystal Palace ahead of their visit to Sunderland this weekend",
+    "firstSeenAt": "2026-12-18T15:48:55.640Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-18T15:29:47.449Z",
-    "pendingAttemptedAt": "2026-12-18T15:14:47.449Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "nextAttemptAt": "2026-12-18T16:04:53.495Z",
+    "pendingAttemptedAt": "2026-12-18T15:49:53.495Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2679/3090"
   }
 ]
