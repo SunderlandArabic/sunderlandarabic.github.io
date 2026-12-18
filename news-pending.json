@@ -395,10 +395,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/caaa3bc0-f7a3-11f1-94ce-45c0fae01174.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T11:39:08.746Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-18T01:32:19.703Z",
-    "pendingAttemptedAt": "2026-12-17T21:32:19.703Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/14/rigg-on-sunderland-s-game"
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-18T06:42:24.591Z",
+    "pendingAttemptedAt": "2026-12-18T02:42:24.591Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -465,10 +465,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/42ab6f00-f866-11f1-8e97-135121e40b7c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T09:42:59.956Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2026-12-18T02:06:34.128Z",
-    "pendingAttemptedAt": "2026-12-17T22:06:34.128Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/15/preview---safc-women-host-everton-in-subway-players-cup"
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2026-12-18T06:42:10.779Z",
+    "pendingAttemptedAt": "2026-12-18T02:42:10.779Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 815/10920"
   },
   {
     "source": "SAFC Official",
@@ -493,10 +493,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/7e953730-d697-11f1-937a-038937195b54.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T11:19:25.310Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2026-12-18T02:06:33.522Z",
-    "pendingAttemptedAt": "2026-12-17T22:06:33.522Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/15/ticket-information--coventry-city"
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2026-12-18T06:41:55.178Z",
+    "pendingAttemptedAt": "2026-12-18T02:41:55.178Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5986/10920"
   },
   {
     "source": "SAFC Official",
@@ -521,10 +521,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/46137ca0-f7cb-11f1-b754-bdb203d354d9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T12:52:32.748Z",
-    "pendingAttempts": 13,
-    "nextAttemptAt": "2026-12-18T02:06:32.356Z",
-    "pendingAttemptedAt": "2026-12-17T22:06:32.356Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/15/our-carabao-cup-story-so-far"
+    "pendingAttempts": 14,
+    "nextAttemptAt": "2026-12-18T06:41:07.281Z",
+    "pendingAttemptedAt": "2026-12-18T02:41:07.281Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 814/10920"
   },
   {
     "source": "SAFC Official",
@@ -535,10 +535,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/167c0f80-f874-11f1-be6d-f79334b3108b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T12:52:32.748Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-18T02:06:33.005Z",
-    "pendingAttemptedAt": "2026-12-17T22:06:33.005Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/15/le-bris--team-news-update-and-previews-carabao-cup-quarter-final"
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2026-12-18T06:41:28.364Z",
+    "pendingAttemptedAt": "2026-12-18T02:41:28.364Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 680/10920"
   },
   {
     "source": "SAFC Official",
