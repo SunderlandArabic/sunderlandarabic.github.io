@@ -49,7 +49,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="redesign.css?v=14">
+  <link rel="stylesheet" href="redesign.css?v=15">
   <link rel="stylesheet" href="live-match-banner.css?v=1">
 
   <style>
@@ -319,7 +319,8 @@
         <span>أحدث تغطية من سندرلاند بالعربي</span>
       </div>
 
-      <div id="featuredNews"></div>
+      <form class="home-news-search" action="all-news.html" method="get" role="search"><label for="homeNewsQuery">ابحث عن خبر أو لاعب</label><div><input id="homeNewsQuery" name="q" type="search" placeholder="مثال: تشاكا، موكييلي، الانتقالات..." autocomplete="off"><button type="submit">بحث</button></div></form>
+      <div id="featuredNews" class="featured-news-grid"></div>
       <a href="all-news.html" class="all-news-link">
         كل الأخبار ←
       </a>
@@ -375,7 +376,7 @@
       <div class="standings-panel" id="europaPanel" role="tabpanel" aria-labelledby="europaTab" hidden>
         <div class="standings-panel-heading">
           <strong>جدول الدوري الأوروبي – مرحلة الدوري</strong>
-          <span id="europaUpdated">جارٍ تحميل الترتيب...</span><button type="button" class="share-graphic-btn standings-download" onclick="downloadStandingsGraphic('europaTableBody', 'الدوري الأوروبي')">تحميل صورة الترتيب</button>
+          <span id="europaUpdated">جارٍ تحميل الترتيب...</span><button type="button" id="europaSunderlandOnly" class="standings-filter-btn" aria-pressed="false">سندرلاند فقط</button><button type="button" class="share-graphic-btn standings-download" onclick="downloadStandingsGraphic('europaTableBody', 'الدوري الأوروبي')">تحميل صورة الترتيب</button>
         </div>
         <div class="table-wrap">
           <table>
@@ -399,6 +400,7 @@
         <span>لاعبو سندرلاند</span>
       </div>
 
+      <label class="squad-search-label" for="squadSearch">ابحث عن لاعب</label><input id="squadSearch" class="squad-search" type="search" placeholder="اكتب اسم اللاعب..." autocomplete="off">
       <div id="squadGrid"></div>
     </section>
 
@@ -480,7 +482,7 @@
   </footer>
 
   <script src="data.js"></script>
-  <script src="app.js?v=27"></script>
+  <script src="app.js?v=28"></script>
   <script src="live-match-banner.js?v=2" defer></script>
 
   <script>
