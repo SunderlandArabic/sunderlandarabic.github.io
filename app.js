@@ -798,14 +798,6 @@ async function loadSquad() {
     squadSearch?.addEventListener('input', () => {
       const query = squadSearch.value.trim().toLocaleLowerCase('ar');
       squadGrid.querySelectorAll('.player-card, article, [data-player-card]').forEach(card => {
-        card.hidden = !card.textContent.toLocaleLowerCase('ar').includes(query);
-      });
-    });
-
-    const squadSearch = document.getElementById('squadSearch');
-    squadSearch?.addEventListener('input', () => {
-      const query = squadSearch.value.trim().toLocaleLowerCase('ar');
-      squadGrid.querySelectorAll('.player-card, article, [data-player-card]').forEach(card => {
         const matches = card.textContent.toLocaleLowerCase('ar').includes(query);
         card.hidden = !matches;
       });
