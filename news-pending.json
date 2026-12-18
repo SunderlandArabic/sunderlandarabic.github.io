@@ -409,10 +409,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f0b594a0-f7b1-11f1-8e24-cb066bb8a85b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T12:48:42.022Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-18T00:56:32.868Z",
-    "pendingAttemptedAt": "2026-12-17T20:56:32.868Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 703/10920"
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-18T06:02:30.828Z",
+    "pendingAttemptedAt": "2026-12-18T02:02:30.828Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -507,10 +507,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/39a49090-f87e-11f1-95d9-c3ddbeaef4e4.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T12:52:32.748Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2026-12-18T01:32:18.798Z",
-    "pendingAttemptedAt": "2026-12-17T21:32:18.798Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/15/preview--lads-look-to-reach-carabao-cup-semi-finals"
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2026-12-18T06:02:18.237Z",
+    "pendingAttemptedAt": "2026-12-18T02:02:18.237Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1093/10920"
   },
   {
     "source": "SAFC Official",
@@ -549,10 +549,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b54c5ac0-f7d9-11f1-b4f2-437d3bb9bf9c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T15:14:36.612Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2026-12-18T01:32:17.990Z",
-    "pendingAttemptedAt": "2026-12-17T21:32:17.990Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/15/is-extra-time-in-place-for-the-carabao-cup-quarter-finals-"
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2026-12-18T06:01:42.586Z",
+    "pendingAttemptedAt": "2026-12-18T02:01:42.586Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 733/10920"
   },
   {
     "source": "SAFC Official",
@@ -563,10 +563,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b85a70f0-f890-11f1-95fd-2365cd2ca609.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T17:47:12.624Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2026-12-18T00:56:12.029Z",
-    "pendingAttemptedAt": "2026-12-17T20:56:12.029Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 728/10920"
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2026-12-18T06:01:08.458Z",
+    "pendingAttemptedAt": "2026-12-18T02:01:08.458Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 697/10920"
   },
   {
     "source": "SAFC Official",
@@ -675,10 +675,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/bfee33c0-ea48-11f1-868a-ddb5d687fe48.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-17T07:36:12.440Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-18T01:32:17.203Z",
-    "pendingAttemptedAt": "2026-12-17T21:32:17.203Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/17/when-is-r-gis-le-bris-speaking-ahead-of-crystal-palace-"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-18T06:00:37.870Z",
+    "pendingAttemptedAt": "2026-12-18T02:00:37.870Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 799/10920"
   },
   {
     "source": "SAFC Official",
