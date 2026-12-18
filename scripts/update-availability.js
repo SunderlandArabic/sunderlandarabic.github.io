@@ -150,6 +150,9 @@ async function main() {
     fs.writeFileSync(AVAILABILITY_FILE, JSON.stringify(availability, null, 2) + "\n", "utf8");
   }
 
+  availability.checkedAt = now.toISOString();
+  fs.writeFileSync(AVAILABILITY_FILE, JSON.stringify(availability, null, 2) + "\n", "utf8");
+
   const review = {
     updatedAt: now.toISOString(),
     updatedLabel: label,
