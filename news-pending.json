@@ -35,9 +35,9 @@
     "shareUrl": "https://sunderlandarabic.github.io/news/e301c1af2f30.html",
     "qualityReprocess": true,
     "firstSeenAt": "2026-12-09T07:38:42.000Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-14T04:26:09.368Z",
-    "pendingAttemptedAt": "2026-12-14T00:26:09.368Z",
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-19T00:37:11.696Z",
+    "pendingAttemptedAt": "2026-12-18T20:37:11.696Z",
     "lastExtractionError": "تعذر استخراج نص المقال كاملًا"
   },
   {
@@ -68,10 +68,10 @@
     "shareUrl": "https://sunderlandarabic.github.io/news/cc53e1b14ede.html",
     "qualityReprocess": true,
     "firstSeenAt": "2026-12-09T07:00:39.000Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-14T04:26:41.992Z",
-    "pendingAttemptedAt": "2026-12-14T00:26:41.992Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1433/2356"
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-19T00:37:47.475Z",
+    "pendingAttemptedAt": "2026-12-18T20:37:47.475Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "Roker Report",
@@ -129,9 +129,9 @@
     "shareUrl": "https://sunderlandarabic.github.io/news/a4dccaa0b482.html",
     "qualityReprocess": true,
     "firstSeenAt": "2026-12-09T06:00:00.000Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-14T04:26:42.830Z",
-    "pendingAttemptedAt": "2026-12-14T00:26:42.830Z",
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-19T00:37:48.045Z",
+    "pendingAttemptedAt": "2026-12-18T20:37:48.045Z",
     "lastExtractionError": "تعذر استخراج نص المقال كاملًا"
   },
   {
