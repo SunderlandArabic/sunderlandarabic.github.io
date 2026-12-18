@@ -507,10 +507,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/39a49090-f87e-11f1-95d9-c3ddbeaef4e4.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T12:52:32.748Z",
-    "pendingAttempts": 16,
-    "nextAttemptAt": "2026-12-18T13:18:55.994Z",
-    "pendingAttemptedAt": "2026-12-18T09:18:55.994Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 956/10920"
+    "pendingAttempts": 17,
+    "nextAttemptAt": "2026-12-18T23:46:38.594Z",
+    "pendingAttemptedAt": "2026-12-18T19:46:38.594Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1179/10920"
   },
   {
     "source": "SAFC Official",
@@ -549,10 +549,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b54c5ac0-f7d9-11f1-b4f2-437d3bb9bf9c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T15:14:36.612Z",
-    "pendingAttempts": 16,
-    "nextAttemptAt": "2026-12-18T13:18:38.084Z",
-    "pendingAttemptedAt": "2026-12-18T09:18:38.084Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 860/10920"
+    "pendingAttempts": 17,
+    "nextAttemptAt": "2026-12-18T23:46:09.846Z",
+    "pendingAttemptedAt": "2026-12-18T19:46:09.846Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 835/10920"
   },
   {
     "source": "SAFC Official",
@@ -563,10 +563,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b85a70f0-f890-11f1-95fd-2365cd2ca609.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T17:47:12.624Z",
-    "pendingAttempts": 16,
-    "nextAttemptAt": "2026-12-18T13:18:14.086Z",
-    "pendingAttemptedAt": "2026-12-18T09:18:14.086Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 659/10920"
+    "pendingAttempts": 17,
+    "nextAttemptAt": "2026-12-18T23:45:26.848Z",
+    "pendingAttemptedAt": "2026-12-18T19:45:26.848Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 685/10920"
   },
   {
     "source": "SAFC Official",
@@ -577,10 +577,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8beefe60-f894-11f1-b5f9-d55a2dc1defd.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T18:56:29.509Z",
-    "pendingAttempts": 17,
-    "nextAttemptAt": "2026-12-18T14:39:53.008Z",
-    "pendingAttemptedAt": "2026-12-18T10:39:53.008Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 18,
+    "nextAttemptAt": "2026-12-18T23:44:57.548Z",
+    "pendingAttemptedAt": "2026-12-18T19:44:57.548Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 778/10920"
   },
   {
     "source": "SAFC Official",
@@ -591,10 +591,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d78531e0-d216-11f1-b2a1-e19e6534c120.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T09:24:43.112Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2026-12-18T13:59:26.996Z",
-    "pendingAttemptedAt": "2026-12-18T09:59:26.996Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/16/where-to-go-for-live-coverage-and-highlights-of-crystal-palace-vs-sunderland"
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2026-12-18T23:44:21.057Z",
+    "pendingAttemptedAt": "2026-12-18T19:44:21.057Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
