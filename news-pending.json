@@ -807,10 +807,10 @@
     "publishedAt": "2026-12-18T18:00:12.000Z",
     "summary": "Sunderland legend Kevin Phillips has been discussing Luke O’Nien",
     "firstSeenAt": "2026-12-18T18:14:36.155Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-18T22:54:01.949Z",
-    "pendingAttemptedAt": "2026-12-18T20:54:01.949Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-kevin-phillips-9510927"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-19T03:01:11.966Z",
+    "pendingAttemptedAt": "2026-12-18T23:01:11.966Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -833,9 +833,9 @@
     "publishedAt": "2026-12-18T21:27:22.000Z",
     "summary": "UEFA have punished Sunderland’s next opponents at the Stadium of Light in the Europa League",
     "firstSeenAt": "2026-12-18T21:29:05.283Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-18T22:31:53.781Z",
-    "pendingAttemptedAt": "2026-12-18T22:01:53.781Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3099/3248"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-19T00:00:45.379Z",
+    "pendingAttemptedAt": "2026-12-18T23:00:45.379Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3122/3272"
   }
 ]
