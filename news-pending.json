@@ -731,5 +731,17 @@
     "nextAttemptAt": "2026-12-18T08:17:54.161Z",
     "pendingAttemptedAt": "2026-12-18T04:17:54.161Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1314/2459"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Régis Le Bris drops Jocelin Ta Bi selection hint and gives early view on January loan question",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-regis-le-bris-premier-league-jocelin-ta-bi-9513480",
+    "publishedAt": "2026-12-18T06:00:55.000Z",
+    "summary": "Jocelin Ta Bi was one of the main positives from Sunderland’s Carabao Cup campaign having almost left on loan in the summer",
+    "firstSeenAt": "2026-12-18T06:20:37.069Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-18T06:36:01.842Z",
+    "pendingAttemptedAt": "2026-12-18T06:21:01.842Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2069/2497"
   }
 ]
