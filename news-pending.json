@@ -743,10 +743,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/064c0ec0-fad2-11f1-b4e5-7bc8c715146d.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T11:19:51.276Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-18T16:32:05.970Z",
-    "pendingAttemptedAt": "2026-12-18T14:32:05.970Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 844/10920"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-18T21:09:53.094Z",
+    "pendingAttemptedAt": "2026-12-18T17:09:53.094Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 806/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -793,21 +793,35 @@
     "publishedAt": "2026-12-18T15:31:00.000Z",
     "summary": "The latest team news from Crystal Palace ahead of their visit to Sunderland this weekend",
     "firstSeenAt": "2026-12-18T15:48:55.640Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-18T16:53:40.332Z",
-    "pendingAttemptedAt": "2026-12-18T16:23:40.332Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2759/3090"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-18T18:09:07.926Z",
+    "pendingAttemptedAt": "2026-12-18T17:09:07.926Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Preview | SAFC Women face final 2026 clash at Bramall Lane",
+    "url": "https://safc.com/news/2026/december/18/preview---safc-women-face-final-2026-clash-at-bramall-lane",
+    "publishedAt": "2026-12-18T16:53:15.000Z",
+    "summary": "",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/6f810550-fae4-11f1-820f-e5def4abea36.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-18T17:06:18.207Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-18T17:22:05.718Z",
+    "pendingAttemptedAt": "2026-12-18T17:07:05.718Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1011/10920"
   },
   {
     "source": "Sunderland Echo",
-    "title": "Sunderland icon set to be inducted into club Hall of Fame during Crystal Palace clash",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-thomas-sorensen-9515504",
-    "publishedAt": "2026-12-18T16:00:04.000Z",
-    "summary": "Thomas Sørensen is set to be recognised for his achievements in a Sunderland shirt",
-    "firstSeenAt": "2026-12-18T16:22:06.738Z",
+    "title": "Sunderland star named in Team of the Season so far alongside Man City and Liverpool talents",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-nordi-mukiele-9515661",
+    "publishedAt": "2026-12-18T16:30:09.000Z",
+    "summary": "Sunderland defender Nordi Mukiele has impressed on Wearside this season",
+    "firstSeenAt": "2026-12-18T17:06:18.207Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-18T16:37:55.793Z",
-    "pendingAttemptedAt": "2026-12-18T16:22:55.793Z",
+    "nextAttemptAt": "2026-12-18T17:22:47.022Z",
+    "pendingAttemptedAt": "2026-12-18T17:07:47.022Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
