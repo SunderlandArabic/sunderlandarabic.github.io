@@ -757,10 +757,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8c796a50-fa24-11f1-8bc5-f794a4b4d789.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T15:14:08.506Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-19T08:34:17.068Z",
-    "pendingAttemptedAt": "2026-12-19T04:34:17.068Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 620/10920"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-19T13:11:03.427Z",
+    "pendingAttemptedAt": "2026-12-19T09:11:03.427Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 711/10920"
   },
   {
     "source": "SAFC Official",
@@ -797,10 +797,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/96491b80-fb13-11f1-b599-410845fec4c5.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T18:59:22.970Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-19T08:33:47.386Z",
-    "pendingAttemptedAt": "2026-12-19T04:33:47.386Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1016/10920"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-19T13:10:34.906Z",
+    "pendingAttemptedAt": "2026-12-19T09:10:34.906Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "Sunderland Echo",
@@ -821,9 +821,35 @@
     "publishedAt": "2026-12-19T08:00:57.000Z",
     "summary": "Jules Ahoka has been in fine form for Sunderland in recent weeks amid Granit Xhaka’s ongoing injury absence.",
     "firstSeenAt": "2026-12-19T08:33:40.026Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-19T09:40:06.312Z",
+    "pendingAttemptedAt": "2026-12-19T09:10:06.312Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-kevin-phillips-granit-xhaka-ahoka-9511116"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "The Sunderland and Crystal Palace team and injury news with nine ruled out and seven doubts",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-injury-news-crystal-palace-9513888",
+    "publishedAt": "2026-12-19T09:00:53.000Z",
+    "summary": "Sunderland resume their Premier League campaign when they face Crystal Palace at the Stadium of Light on Sunday afternoon",
+    "firstSeenAt": "2026-12-19T09:09:08.577Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-19T08:48:50.212Z",
-    "pendingAttemptedAt": "2026-12-19T08:33:50.212Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2041/2467"
+    "nextAttemptAt": "2026-12-19T09:24:39.562Z",
+    "pendingAttemptedAt": "2026-12-19T09:09:39.562Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1136/2061"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Where to go for live coverage and highlights of Sunderland vs Crystal Palace",
+    "url": "https://safc.com/news/2026/december/19/where-to-go-for-live-coverage-of-sunderland-vs-crystal-palace",
+    "publishedAt": "2026-12-19T09:00:00.000Z",
+    "summary": "Sunderland return to Premier League action at the Stadium of Light this weekend against Crystal Palace - and you can enjoy comprehensive coverage of the game on safc.com",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/93322fb0-fa30-11f1-9cdd-85fa9774c172.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-19T09:09:08.577Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-19T09:25:05.407Z",
+    "pendingAttemptedAt": "2026-12-19T09:10:05.407Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3827/10920"
   }
 ]
