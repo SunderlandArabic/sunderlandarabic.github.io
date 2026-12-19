@@ -367,10 +367,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/3f21a720-f715-11f1-8fe5-472c62353b90.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-13T17:42:48.658Z",
-    "pendingAttempts": 13,
-    "nextAttemptAt": "2026-12-19T00:20:19.240Z",
-    "pendingAttemptedAt": "2026-12-18T20:20:19.240Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 889/10920"
+    "pendingAttempts": 14,
+    "nextAttemptAt": "2026-12-19T21:16:16.013Z",
+    "pendingAttemptedAt": "2026-12-19T17:16:16.013Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -605,10 +605,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9d6a5210-a46c-11f1-aebc-35b21093dd25.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T15:53:36.614Z",
-    "pendingAttempts": 18,
-    "nextAttemptAt": "2026-12-19T16:59:11.424Z",
-    "pendingAttemptedAt": "2026-12-19T12:59:11.424Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 601/10920"
+    "pendingAttempts": 19,
+    "nextAttemptAt": "2026-12-19T21:16:01.827Z",
+    "pendingAttemptedAt": "2026-12-19T17:16:01.827Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 607/10920"
   },
   {
     "source": "SAFC Official",
@@ -619,10 +619,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/11075000-d312-11f1-8c47-bf9b7a837765.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T18:18:44.989Z",
-    "pendingAttempts": 17,
-    "nextAttemptAt": "2026-12-19T16:58:59.472Z",
-    "pendingAttemptedAt": "2026-12-19T12:58:59.472Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 750/10920"
+    "pendingAttempts": 18,
+    "nextAttemptAt": "2026-12-19T21:15:48.385Z",
+    "pendingAttemptedAt": "2026-12-19T17:15:48.385Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 629/10920"
   },
   {
     "source": "SAFC Official",
@@ -675,10 +675,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/bfee33c0-ea48-11f1-868a-ddb5d687fe48.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-17T07:36:12.440Z",
-    "pendingAttempts": 15,
-    "nextAttemptAt": "2026-12-19T16:58:45.166Z",
-    "pendingAttemptedAt": "2026-12-19T12:58:45.166Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 811/10920"
+    "pendingAttempts": 16,
+    "nextAttemptAt": "2026-12-19T21:15:37.165Z",
+    "pendingAttemptedAt": "2026-12-19T17:15:37.165Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1002/10920"
   },
   {
     "source": "SAFC Official",
@@ -827,5 +827,17 @@
     "nextAttemptAt": "2026-12-19T20:49:00.565Z",
     "pendingAttemptedAt": "2026-12-19T16:49:00.565Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-crystal-palace-premier-league-regis-le-bris-9514117"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Sunderland v Crystal Palace: Average xG, possession & clean sheet record compared",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-crystal-palace-xg-possession-clean-sheet-9516270",
+    "publishedAt": "2026-12-19T17:00:07.000Z",
+    "summary": "Average xG, possession & clean sheet record compared ahead of Sunderland v Palace",
+    "firstSeenAt": "2026-12-19T17:15:01.779Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-19T17:30:22.309Z",
+    "pendingAttemptedAt": "2026-12-19T17:15:22.309Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3130/3158"
   }
 ]
