@@ -703,10 +703,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/c53db560-fa1c-11f1-aed4-b9ccc28cf6a4.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-17T14:08:17.872Z",
-    "pendingAttempts": 13,
-    "nextAttemptAt": "2026-12-19T14:17:41.516Z",
-    "pendingAttemptedAt": "2026-12-19T10:17:41.516Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 806/10920"
+    "pendingAttempts": 14,
+    "nextAttemptAt": "2026-12-19T18:45:53.412Z",
+    "pendingAttemptedAt": "2026-12-19T14:45:53.412Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 922/10920"
   },
   {
     "source": "SAFC Official",
@@ -731,10 +731,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/064c0ec0-fad2-11f1-b4e5-7bc8c715146d.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T11:19:51.276Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-19T14:17:15.229Z",
-    "pendingAttemptedAt": "2026-12-19T10:17:15.229Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2026-12-19T18:45:41.541Z",
+    "pendingAttemptedAt": "2026-12-19T14:45:41.541Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 843/10920"
   },
   {
     "source": "SAFC Official",
@@ -809,10 +809,10 @@
     "publishedAt": "2026-12-19T09:00:53.000Z",
     "summary": "Sunderland resume their Premier League campaign when they face Crystal Palace at the Stadium of Light on Sunday afternoon",
     "firstSeenAt": "2026-12-19T09:09:08.577Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-19T14:14:31.939Z",
-    "pendingAttemptedAt": "2026-12-19T12:14:31.939Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1366/2043"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-19T18:44:57.060Z",
+    "pendingAttemptedAt": "2026-12-19T14:44:57.060Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-injury-news-crystal-palace-9513888"
   },
   {
     "source": "SAFC Official",
@@ -823,10 +823,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/93322fb0-fa30-11f1-9cdd-85fa9774c172.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-19T09:09:08.577Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-19T14:14:53.846Z",
-    "pendingAttemptedAt": "2026-12-19T12:14:53.846Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5750/10920"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-19T18:45:09.716Z",
+    "pendingAttemptedAt": "2026-12-19T14:45:09.716Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 986/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -835,9 +835,9 @@
     "publishedAt": "2026-12-19T12:00:26.000Z",
     "summary": "Sunderland are back in Premier League action on Sunday afternoon as they face Crystal Palace at the Stadium of Light",
     "firstSeenAt": "2026-12-19T12:14:01.853Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-19T14:36:00.748Z",
-    "pendingAttemptedAt": "2026-12-19T13:36:00.748Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-crystal-palace-premier-league-regis-le-bris-9514117"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-19T16:44:56.181Z",
+    "pendingAttemptedAt": "2026-12-19T14:44:56.181Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1325/2094"
   }
 ]
