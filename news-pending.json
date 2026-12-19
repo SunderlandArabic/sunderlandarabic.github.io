@@ -549,10 +549,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b54c5ac0-f7d9-11f1-b4f2-437d3bb9bf9c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T15:14:36.612Z",
-    "pendingAttempts": 18,
-    "nextAttemptAt": "2026-12-19T05:41:30.564Z",
-    "pendingAttemptedAt": "2026-12-19T01:41:30.564Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 701/10920"
+    "pendingAttempts": 19,
+    "nextAttemptAt": "2026-12-19T09:50:29.235Z",
+    "pendingAttemptedAt": "2026-12-19T05:50:29.235Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 549/10920"
   },
   {
     "source": "SAFC Official",
@@ -563,10 +563,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b85a70f0-f890-11f1-95fd-2365cd2ca609.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T17:47:12.624Z",
-    "pendingAttempts": 18,
-    "nextAttemptAt": "2026-12-19T05:41:18.627Z",
-    "pendingAttemptedAt": "2026-12-19T01:41:18.627Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 726/10920"
+    "pendingAttempts": 19,
+    "nextAttemptAt": "2026-12-19T09:49:55.848Z",
+    "pendingAttemptedAt": "2026-12-19T05:49:55.848Z",
+    "lastExtractionError": "Gemini 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 2h10m4.158712102s."
   },
   {
     "source": "SAFC Official",
@@ -577,10 +577,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8beefe60-f894-11f1-b5f9-d55a2dc1defd.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T18:56:29.509Z",
-    "pendingAttempts": 19,
-    "nextAttemptAt": "2026-12-19T05:41:01.495Z",
-    "pendingAttemptedAt": "2026-12-19T01:41:01.495Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1093/10920"
+    "pendingAttempts": 20,
+    "nextAttemptAt": "2026-12-19T09:49:23.552Z",
+    "pendingAttemptedAt": "2026-12-19T05:49:23.552Z",
+    "lastExtractionError": "Gemini 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 2h10m36.454176469s."
   },
   {
     "source": "SAFC Official",
@@ -591,10 +591,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d78531e0-d216-11f1-b2a1-e19e6534c120.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T09:24:43.112Z",
-    "pendingAttempts": 16,
-    "nextAttemptAt": "2026-12-19T05:40:48.874Z",
-    "pendingAttemptedAt": "2026-12-19T01:40:48.874Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 939/10920"
+    "pendingAttempts": 17,
+    "nextAttemptAt": "2026-12-19T09:48:59.104Z",
+    "pendingAttemptedAt": "2026-12-19T05:48:59.104Z",
+    "lastExtractionError": "Gemini 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 2h11m0.902382609s."
   },
   {
     "source": "SAFC Official",
@@ -743,10 +743,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/064c0ec0-fad2-11f1-b4e5-7bc8c715146d.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T11:19:51.276Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-19T05:40:35.367Z",
-    "pendingAttemptedAt": "2026-12-19T01:40:35.367Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 858/10920"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-19T09:48:47.218Z",
+    "pendingAttemptedAt": "2026-12-19T05:48:47.218Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 956/10920"
   },
   {
     "source": "SAFC Official",
