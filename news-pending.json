@@ -437,10 +437,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/67cb5820-7acd-11f1-b81e-65931be5c594.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T17:07:39.481Z",
-    "pendingAttempts": 16,
-    "nextAttemptAt": "2026-12-19T19:45:01.702Z",
-    "pendingAttemptedAt": "2026-12-19T15:45:01.702Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5120/10920"
+    "pendingAttempts": 17,
+    "nextAttemptAt": "2026-12-20T00:59:29.628Z",
+    "pendingAttemptedAt": "2026-12-19T20:59:29.628Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 6081/10920"
   },
   {
     "source": "SAFC Official",
@@ -451,10 +451,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9f332560-f7d5-11f1-a872-5de293d67f81.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T17:07:39.481Z",
-    "pendingAttempts": 16,
-    "nextAttemptAt": "2026-12-19T19:45:19.207Z",
-    "pendingAttemptedAt": "2026-12-19T15:45:19.207Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 17,
+    "nextAttemptAt": "2026-12-20T00:59:46.772Z",
+    "pendingAttemptedAt": "2026-12-19T20:59:46.772Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3300/10920"
   },
   {
     "source": "SAFC Official",
@@ -465,10 +465,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/42ab6f00-f866-11f1-8e97-135121e40b7c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T09:42:59.956Z",
-    "pendingAttempts": 16,
-    "nextAttemptAt": "2026-12-19T18:14:15.656Z",
-    "pendingAttemptedAt": "2026-12-19T14:14:15.656Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 762/10920"
+    "pendingAttempts": 17,
+    "nextAttemptAt": "2026-12-20T00:58:52.953Z",
+    "pendingAttemptedAt": "2026-12-19T20:58:52.953Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 799/10920"
   },
   {
     "source": "SAFC Official",
@@ -479,10 +479,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/4af607b0-f861-11f1-91d4-db3b97ab271f.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T09:42:59.956Z",
-    "pendingAttempts": 15,
-    "nextAttemptAt": "2026-12-19T18:14:28.537Z",
-    "pendingAttemptedAt": "2026-12-19T14:14:28.537Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1011/10920"
+    "pendingAttempts": 16,
+    "nextAttemptAt": "2026-12-20T00:59:08.847Z",
+    "pendingAttemptedAt": "2026-12-19T20:59:08.847Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 968/10920"
   },
   {
     "source": "SAFC Official",
@@ -815,18 +815,6 @@
     "nextAttemptAt": "2026-12-19T22:54:01.519Z",
     "pendingAttemptedAt": "2026-12-19T18:54:01.519Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 830/10920"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Seven changes: Régis Le Bris’s Sunderland XI and bench to face Crystal Palace predicted",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-crystal-palace-premier-league-regis-le-bris-9514117",
-    "publishedAt": "2026-12-19T12:00:26.000Z",
-    "summary": "Sunderland are back in Premier League action on Sunday afternoon as they face Crystal Palace at the Stadium of Light",
-    "firstSeenAt": "2026-12-19T12:14:01.853Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-19T20:49:00.565Z",
-    "pendingAttemptedAt": "2026-12-19T16:49:00.565Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-crystal-palace-premier-league-regis-le-bris-9514117"
   },
   {
     "source": "Sunderland Echo",
