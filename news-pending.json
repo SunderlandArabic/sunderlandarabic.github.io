@@ -507,10 +507,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/39a49090-f87e-11f1-95d9-c3ddbeaef4e4.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T12:52:32.748Z",
-    "pendingAttempts": 17,
-    "nextAttemptAt": "2026-12-18T23:46:38.594Z",
-    "pendingAttemptedAt": "2026-12-18T19:46:38.594Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1179/10920"
+    "pendingAttempts": 18,
+    "nextAttemptAt": "2026-12-19T06:25:25.377Z",
+    "pendingAttemptedAt": "2026-12-19T02:25:25.377Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 837/10920"
   },
   {
     "source": "SAFC Official",
@@ -521,10 +521,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/46137ca0-f7cb-11f1-b754-bdb203d354d9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T12:52:32.748Z",
-    "pendingAttempts": 16,
-    "nextAttemptAt": "2026-12-18T23:50:42.843Z",
-    "pendingAttemptedAt": "2026-12-18T19:50:42.843Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 17,
+    "nextAttemptAt": "2026-12-19T06:25:41.031Z",
+    "pendingAttemptedAt": "2026-12-19T02:25:41.031Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 785/10920"
   },
   {
     "source": "SAFC Official",
@@ -535,10 +535,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/167c0f80-f874-11f1-be6d-f79334b3108b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T12:52:32.748Z",
-    "pendingAttempts": 15,
-    "nextAttemptAt": "2026-12-18T23:51:15.114Z",
-    "pendingAttemptedAt": "2026-12-18T19:51:15.114Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 662/10920"
+    "pendingAttempts": 16,
+    "nextAttemptAt": "2026-12-19T06:26:00.182Z",
+    "pendingAttemptedAt": "2026-12-19T02:26:00.182Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 727/10920"
   },
   {
     "source": "SAFC Official",
@@ -675,10 +675,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/bfee33c0-ea48-11f1-868a-ddb5d687fe48.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-17T07:36:12.440Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-19T02:02:52.563Z",
-    "pendingAttemptedAt": "2026-12-18T22:02:52.563Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 849/10920"
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2026-12-19T06:25:12.444Z",
+    "pendingAttemptedAt": "2026-12-19T02:25:12.444Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 768/10920"
   },
   {
     "source": "SAFC Official",
@@ -715,10 +715,10 @@
     "publishedAt": "2026-12-18T06:00:55.000Z",
     "summary": "Jocelin Ta Bi was one of the main positives from Sunderland’s Carabao Cup campaign having almost left on loan in the summer",
     "firstSeenAt": "2026-12-18T06:20:37.069Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-19T02:02:36.984Z",
-    "pendingAttemptedAt": "2026-12-18T22:02:36.984Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1953/2530"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-19T06:25:00.155Z",
+    "pendingAttemptedAt": "2026-12-19T02:25:00.155Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
