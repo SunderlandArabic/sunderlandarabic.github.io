@@ -325,10 +325,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/10685120-f712-11f1-8f17-2534701408db.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-13T16:44:47.279Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2026-12-19T21:42:39.676Z",
-    "pendingAttemptedAt": "2026-12-19T17:42:39.676Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 831/10920"
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2026-12-20T02:26:27.278Z",
+    "pendingAttemptedAt": "2026-12-19T22:26:27.278Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 829/10920"
   },
   {
     "source": "SAFC Official",
@@ -339,10 +339,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/cb711c30-f709-11f1-a083-ddf9538c3de0.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-13T16:44:47.279Z",
-    "pendingAttempts": 13,
-    "nextAttemptAt": "2026-12-19T22:09:35.747Z",
-    "pendingAttemptedAt": "2026-12-19T18:09:35.747Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 959/10920"
+    "pendingAttempts": 14,
+    "nextAttemptAt": "2026-12-20T02:26:55.848Z",
+    "pendingAttemptedAt": "2026-12-19T22:26:55.848Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 833/10920"
   },
   {
     "source": "SAFC Official",
@@ -353,10 +353,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/e9d4e1e0-f716-11f1-8a3c-2140b92d3df4.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-13T17:42:48.658Z",
-    "pendingAttempts": 15,
-    "nextAttemptAt": "2026-12-19T20:49:57.227Z",
-    "pendingAttemptedAt": "2026-12-19T16:49:57.227Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 724/10920"
+    "pendingAttempts": 16,
+    "nextAttemptAt": "2026-12-20T02:25:41.398Z",
+    "pendingAttemptedAt": "2026-12-19T22:25:41.398Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 726/10920"
   },
   {
     "source": "SAFC Official",
@@ -367,10 +367,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/3f21a720-f715-11f1-8fe5-472c62353b90.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-13T17:42:48.658Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2026-12-19T21:16:16.013Z",
-    "pendingAttemptedAt": "2026-12-19T17:16:16.013Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2026-12-20T02:26:10.320Z",
+    "pendingAttemptedAt": "2026-12-19T22:26:10.320Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 689/10920"
   },
   {
     "source": "SAFC Official",
@@ -823,9 +823,9 @@
     "publishedAt": "2026-12-19T17:00:07.000Z",
     "summary": "Average xG, possession & clean sheet record compared ahead of Sunderland v Palace",
     "firstSeenAt": "2026-12-19T17:15:01.779Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-19T21:57:46.044Z",
-    "pendingAttemptedAt": "2026-12-19T19:57:46.044Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-crystal-palace-xg-possession-clean-sheet-9516270"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-20T02:25:27.813Z",
+    "pendingAttemptedAt": "2026-12-19T22:25:27.813Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2901/3178"
   }
 ]
