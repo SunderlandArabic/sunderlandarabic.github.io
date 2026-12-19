@@ -729,10 +729,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f391bc10-fa2e-11f1-8e22-618f3669bab4.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T10:38:17.948Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-19T08:34:41.214Z",
-    "pendingAttemptedAt": "2026-12-19T04:34:41.214Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 814/10920"
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-19T13:51:33.931Z",
+    "pendingAttemptedAt": "2026-12-19T09:51:33.931Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 853/10920"
   },
   {
     "source": "SAFC Official",
@@ -809,10 +809,10 @@
     "publishedAt": "2026-12-19T07:00:15.000Z",
     "summary": "Luke O’Nien has addressed Sunderland supporters after their disappointing Carabao Cup quarter-final exit.",
     "firstSeenAt": "2026-12-19T07:12:58.862Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-19T09:34:09.862Z",
-    "pendingAttemptedAt": "2026-12-19T08:34:09.862Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2801/3115"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-19T11:51:11.080Z",
+    "pendingAttemptedAt": "2026-12-19T09:51:11.080Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "Sunderland Echo",
@@ -821,10 +821,10 @@
     "publishedAt": "2026-12-19T08:00:57.000Z",
     "summary": "Jules Ahoka has been in fine form for Sunderland in recent weeks amid Granit Xhaka’s ongoing injury absence.",
     "firstSeenAt": "2026-12-19T08:33:40.026Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-19T09:40:06.312Z",
-    "pendingAttemptedAt": "2026-12-19T09:10:06.312Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-kevin-phillips-granit-xhaka-ahoka-9511116"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-19T10:50:30.202Z",
+    "pendingAttemptedAt": "2026-12-19T09:50:30.202Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "Sunderland Echo",
@@ -833,10 +833,10 @@
     "publishedAt": "2026-12-19T09:00:53.000Z",
     "summary": "Sunderland resume their Premier League campaign when they face Crystal Palace at the Stadium of Light on Sunday afternoon",
     "firstSeenAt": "2026-12-19T09:09:08.577Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-19T09:24:39.562Z",
-    "pendingAttemptedAt": "2026-12-19T09:09:39.562Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1136/2061"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-19T10:19:09.474Z",
+    "pendingAttemptedAt": "2026-12-19T09:49:09.474Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1124/2030"
   },
   {
     "source": "SAFC Official",
@@ -847,9 +847,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/93322fb0-fa30-11f1-9cdd-85fa9774c172.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-19T09:09:08.577Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-19T09:25:05.407Z",
-    "pendingAttemptedAt": "2026-12-19T09:10:05.407Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3827/10920"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-19T10:19:36.409Z",
+    "pendingAttemptedAt": "2026-12-19T09:49:36.409Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
