@@ -605,10 +605,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9d6a5210-a46c-11f1-aebc-35b21093dd25.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T15:53:36.614Z",
-    "pendingAttempts": 16,
-    "nextAttemptAt": "2026-12-19T07:53:44.183Z",
-    "pendingAttemptedAt": "2026-12-19T03:53:44.183Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3726/10920"
+    "pendingAttempts": 17,
+    "nextAttemptAt": "2026-12-19T11:57:06.121Z",
+    "pendingAttemptedAt": "2026-12-19T07:57:06.121Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 417/10920"
   },
   {
     "source": "SAFC Official",
@@ -619,10 +619,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/11075000-d312-11f1-8c47-bf9b7a837765.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T18:18:44.989Z",
-    "pendingAttempts": 15,
-    "nextAttemptAt": "2026-12-19T07:12:13.021Z",
-    "pendingAttemptedAt": "2026-12-19T03:12:13.021Z",
-    "lastExtractionError": "Gemini 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 46.983586391s."
+    "pendingAttempts": 16,
+    "nextAttemptAt": "2026-12-19T11:56:30.822Z",
+    "pendingAttemptedAt": "2026-12-19T07:56:30.822Z",
+    "lastExtractionError": "Gemini 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 3m29.187021125s."
   },
   {
     "source": "SAFC Official",
@@ -675,10 +675,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/bfee33c0-ea48-11f1-868a-ddb5d687fe48.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-17T07:36:12.440Z",
-    "pendingAttempts": 13,
-    "nextAttemptAt": "2026-12-19T06:25:12.444Z",
-    "pendingAttemptedAt": "2026-12-19T02:25:12.444Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 768/10920"
+    "pendingAttempts": 14,
+    "nextAttemptAt": "2026-12-19T11:55:58.439Z",
+    "pendingAttemptedAt": "2026-12-19T07:55:58.439Z",
+    "lastExtractionError": "Gemini 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 4m1.569401257s."
   },
   {
     "source": "SAFC Official",
@@ -715,10 +715,10 @@
     "publishedAt": "2026-12-18T06:00:55.000Z",
     "summary": "Jocelin Ta Bi was one of the main positives from Sunderland’s Carabao Cup campaign having almost left on loan in the summer",
     "firstSeenAt": "2026-12-18T06:20:37.069Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-19T06:25:00.155Z",
-    "pendingAttemptedAt": "2026-12-19T02:25:00.155Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-19T11:55:37.981Z",
+    "pendingAttemptedAt": "2026-12-19T07:55:37.981Z",
+    "lastExtractionError": "Gemini 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 4m22.029421855s."
   },
   {
     "source": "SAFC Official",
@@ -809,9 +809,9 @@
     "publishedAt": "2026-12-19T07:00:15.000Z",
     "summary": "Luke O’Nien has addressed Sunderland supporters after their disappointing Carabao Cup quarter-final exit.",
     "firstSeenAt": "2026-12-19T07:12:58.862Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-19T07:28:04.723Z",
-    "pendingAttemptedAt": "2026-12-19T07:13:04.723Z",
-    "lastExtractionError": "تعذر استخراج نص المقال كاملًا (المصدر حجب الطلب: HTTP 403 https://sunderlandecho.com/sport/football/sunderland-afc/luke-onien-carabao-cup-exit-sunderland-away-fans-9511690)"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-19T08:25:08.631Z",
+    "pendingAttemptedAt": "2026-12-19T07:55:08.631Z",
+    "lastExtractionError": "Gemini 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 4m51.377399735s."
   }
 ]
