@@ -709,18 +709,6 @@
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 806/10920"
   },
   {
-    "source": "Sunderland Echo",
-    "title": "Régis Le Bris drops Jocelin Ta Bi selection hint and gives early view on January loan question",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-regis-le-bris-premier-league-jocelin-ta-bi-9513480",
-    "publishedAt": "2026-12-18T06:00:55.000Z",
-    "summary": "Jocelin Ta Bi was one of the main positives from Sunderland’s Carabao Cup campaign having almost left on loan in the summer",
-    "firstSeenAt": "2026-12-18T06:20:37.069Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-19T11:55:37.981Z",
-    "pendingAttemptedAt": "2026-12-19T07:55:37.981Z",
-    "lastExtractionError": "Gemini 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 4m22.029421855s."
-  },
-  {
     "source": "SAFC Official",
     "title": "Preview: Sunderland host Crystal Palace at the Stadium of Light",
     "url": "https://safc.com/news/2026/december/18/preview--sunderland-host-crystal-palace-at-the-stadium-of-light",
@@ -804,18 +792,6 @@
   },
   {
     "source": "Sunderland Echo",
-    "title": "Luke O’Nien sends heartfelt message to Sunderland away fans & rejects suggestion Carabao Cup exit is blessing in disguise",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/luke-onien-carabao-cup-exit-sunderland-away-fans-9511690",
-    "publishedAt": "2026-12-19T07:00:15.000Z",
-    "summary": "Luke O’Nien has addressed Sunderland supporters after their disappointing Carabao Cup quarter-final exit.",
-    "firstSeenAt": "2026-12-19T07:12:58.862Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-19T11:51:11.080Z",
-    "pendingAttemptedAt": "2026-12-19T09:51:11.080Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
-  },
-  {
-    "source": "Sunderland Echo",
     "title": "Kevin Phillips issues verdict on ‘big debate’ surrounding ‘outstanding’ Sunderland star",
     "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-kevin-phillips-granit-xhaka-ahoka-9511116",
     "publishedAt": "2026-12-19T08:00:57.000Z",
@@ -833,10 +809,10 @@
     "publishedAt": "2026-12-19T09:00:53.000Z",
     "summary": "Sunderland resume their Premier League campaign when they face Crystal Palace at the Stadium of Light on Sunday afternoon",
     "firstSeenAt": "2026-12-19T09:09:08.577Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-19T11:46:03.292Z",
-    "pendingAttemptedAt": "2026-12-19T10:46:03.292Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1245/2050"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-19T14:14:31.939Z",
+    "pendingAttemptedAt": "2026-12-19T12:14:31.939Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1366/2043"
   },
   {
     "source": "SAFC Official",
@@ -847,10 +823,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/93322fb0-fa30-11f1-9cdd-85fa9774c172.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-19T09:09:08.577Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-19T11:46:10.689Z",
-    "pendingAttemptedAt": "2026-12-19T10:46:10.689Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 971/10920"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-19T14:14:53.846Z",
+    "pendingAttemptedAt": "2026-12-19T12:14:53.846Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5750/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -863,5 +839,17 @@
     "nextAttemptAt": "2026-12-19T12:44:35.121Z",
     "pendingAttemptedAt": "2026-12-19T11:44:35.121Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/niall-huggins-amazing-sunderland-fans-stadium-light-spell-9515462"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Seven changes: Régis Le Bris’s Sunderland XI and bench to face Crystal Palace predicted",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-crystal-palace-premier-league-regis-le-bris-9514117",
+    "publishedAt": "2026-12-19T12:00:26.000Z",
+    "summary": "Sunderland are back in Premier League action on Sunday afternoon as they face Crystal Palace at the Stadium of Light",
+    "firstSeenAt": "2026-12-19T12:14:01.853Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-19T12:29:16.282Z",
+    "pendingAttemptedAt": "2026-12-19T12:14:16.282Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1462/2087"
   }
 ]
