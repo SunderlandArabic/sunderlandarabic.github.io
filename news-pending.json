@@ -381,10 +381,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/c69fc950-f79e-11f1-9279-2f91c59801ff.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T10:03:56.036Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2026-12-19T00:19:31.413Z",
-    "pendingAttemptedAt": "2026-12-18T20:19:31.412Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 656/10920"
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2026-12-19T10:20:50.529Z",
+    "pendingAttemptedAt": "2026-12-19T06:20:50.529Z",
+    "lastExtractionError": "Gemini 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 1h39m9.481045723s."
   },
   {
     "source": "SAFC Official",
@@ -395,10 +395,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/caaa3bc0-f7a3-11f1-94ce-45c0fae01174.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T11:39:08.746Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-19T00:13:18.560Z",
-    "pendingAttemptedAt": "2026-12-18T20:13:18.560Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 741/10920"
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2026-12-19T10:20:13.921Z",
+    "pendingAttemptedAt": "2026-12-19T06:20:13.921Z",
+    "lastExtractionError": "Gemini 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 1h39m46.088239688s."
   },
   {
     "source": "SAFC Official",
@@ -409,10 +409,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f0b594a0-f7b1-11f1-8e24-cb066bb8a85b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T12:48:42.022Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-19T00:13:02.587Z",
-    "pendingAttemptedAt": "2026-12-18T20:13:02.587Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 688/10920"
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2026-12-19T10:19:46.901Z",
+    "pendingAttemptedAt": "2026-12-19T06:19:46.901Z",
+    "lastExtractionError": "Gemini 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 1h40m13.10920472s."
   },
   {
     "source": "SAFC Official",
@@ -423,10 +423,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/09ba25f0-f7bd-11f1-8c44-03540868868e.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T13:24:36.196Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2026-12-19T00:12:36.917Z",
-    "pendingAttemptedAt": "2026-12-18T20:12:36.917Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 733/10920"
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2026-12-19T10:19:35.780Z",
+    "pendingAttemptedAt": "2026-12-19T06:19:35.780Z",
+    "lastExtractionError": "Gemini 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 1h40m24.228862037s."
   },
   {
     "source": "SAFC Official",
@@ -813,5 +813,17 @@
     "nextAttemptAt": "2026-12-19T07:11:27.502Z",
     "pendingAttemptedAt": "2026-12-19T03:11:27.502Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3037/3257"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Régis Le Bris discusses Sunderland’s recent formation change ahead of crucial Premier League clash",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-regis-le-bris-premier-league-crystal-palace-9514132",
+    "publishedAt": "2026-12-19T06:00:06.000Z",
+    "summary": "Sunderland have changed formation as they try and navigate a major injury crisis",
+    "firstSeenAt": "2026-12-19T06:19:16.954Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-19T06:34:23.969Z",
+    "pendingAttemptedAt": "2026-12-19T06:19:23.969Z",
+    "lastExtractionError": "Gemini 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 1h40m36.040670337s."
   }
 ]
