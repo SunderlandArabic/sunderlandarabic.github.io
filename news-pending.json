@@ -619,10 +619,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/11075000-d312-11f1-8c47-bf9b7a837765.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T18:18:44.989Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2026-12-19T02:30:25.234Z",
-    "pendingAttemptedAt": "2026-12-18T22:30:25.234Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/16/team-news--le-bris-makes-six-changes-at-crystal-palace"
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2026-12-19T07:12:13.021Z",
+    "pendingAttemptedAt": "2026-12-19T03:12:13.021Z",
+    "lastExtractionError": "Gemini 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 46.983586391s."
   },
   {
     "source": "SAFC Official",
@@ -749,18 +749,6 @@
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 858/10920"
   },
   {
-    "source": "Sunderland Echo",
-    "title": "Sunderland v Crystal Palace: Referee, ticket details and live television coverage",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-crystal-palace-referee-ticket-details-live-television-9514881",
-    "publishedAt": "2026-12-18T12:30:40.000Z",
-    "summary": "Sunderland will face Premier League rivals Crystal Palace this weekend.",
-    "firstSeenAt": "2026-12-18T12:42:45.352Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-19T02:30:24.523Z",
-    "pendingAttemptedAt": "2026-12-18T22:30:24.523Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-crystal-palace-referee-ticket-details-live-television-9514881"
-  },
-  {
     "source": "SAFC Official",
     "title": "Why FPL managers should consider Ahoka",
     "url": "https://safc.com/news/2026/december/18/ahoka-one-to-watch-on-fpl",
@@ -795,10 +783,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/6f810550-fae4-11f1-820f-e5def4abea36.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T17:06:18.207Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-19T02:30:23.587Z",
-    "pendingAttemptedAt": "2026-12-18T22:30:23.587Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/18/preview---safc-women-face-final-2026-clash-at-bramall-lane"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-19T07:11:58.894Z",
+    "pendingAttemptedAt": "2026-12-19T03:11:58.894Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 965/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -807,10 +795,10 @@
     "publishedAt": "2026-12-18T18:00:12.000Z",
     "summary": "Sunderland legend Kevin Phillips has been discussing Luke O’Nien",
     "firstSeenAt": "2026-12-18T18:14:36.155Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-19T03:01:11.966Z",
-    "pendingAttemptedAt": "2026-12-18T23:01:11.966Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-19T07:11:45.435Z",
+    "pendingAttemptedAt": "2026-12-19T03:11:45.435Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2551/2772"
   },
   {
     "source": "SAFC Official",
@@ -833,9 +821,9 @@
     "publishedAt": "2026-12-18T21:27:22.000Z",
     "summary": "UEFA have punished Sunderland’s next opponents at the Stadium of Light in the Europa League",
     "firstSeenAt": "2026-12-18T21:29:05.283Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-19T02:46:06.606Z",
-    "pendingAttemptedAt": "2026-12-19T00:46:06.606Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3051/3300"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-19T07:11:27.502Z",
+    "pendingAttemptedAt": "2026-12-19T03:11:27.502Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3037/3257"
   }
 ]
