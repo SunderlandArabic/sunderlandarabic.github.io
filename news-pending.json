@@ -241,10 +241,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/e7993590-f55c-11f1-8048-e74ddebfa1ee.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-11T20:07:53.011Z",
-    "pendingAttempts": 15,
-    "nextAttemptAt": "2026-12-19T00:28:38.289Z",
-    "pendingAttemptedAt": "2026-12-18T20:28:38.289Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 843/10920"
+    "pendingAttempts": 16,
+    "nextAttemptAt": "2026-12-20T03:23:04.109Z",
+    "pendingAttemptedAt": "2026-12-19T23:23:04.109Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/11/preview--sunderland-host-nottingham-forest"
   },
   {
     "source": "SAFC Official",
@@ -255,10 +255,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f3f47570-f610-11f1-ad19-1330a032cae9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-12T10:00:38.748Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2026-12-19T00:28:13.698Z",
-    "pendingAttemptedAt": "2026-12-18T20:28:13.698Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 509/10920"
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2026-12-20T03:23:03.514Z",
+    "pendingAttemptedAt": "2026-12-19T23:23:03.514Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/12/the-day-sunderland-stole-a-milanese-heart"
   },
   {
     "source": "SAFC Official",
@@ -269,10 +269,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d2558fc0-f544-11f1-9c73-41ad21e637aa.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-12T12:00:43.800Z",
-    "pendingAttempts": 18,
-    "nextAttemptAt": "2026-12-19T22:10:28.156Z",
-    "pendingAttemptedAt": "2026-12-19T18:10:28.156Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 540/10892"
+    "pendingAttempts": 19,
+    "nextAttemptAt": "2026-12-20T03:23:02.882Z",
+    "pendingAttemptedAt": "2026-12-19T23:23:02.882Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/12/quiz--name-the-safc-xi-who-beat-forest-in-2017"
   },
   {
     "source": "SAFC Official",
@@ -283,10 +283,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/70bc2c40-f6e5-11f1-84b3-e984ae0abd40.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-12T13:07:18.114Z",
-    "pendingAttempts": 17,
-    "nextAttemptAt": "2026-12-19T22:10:15.301Z",
-    "pendingAttemptedAt": "2026-12-19T18:10:15.301Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 18,
+    "nextAttemptAt": "2026-12-20T03:23:02.281Z",
+    "pendingAttemptedAt": "2026-12-19T23:23:02.281Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/12/what-s-in-this-week-s-match-day-programme-"
   },
   {
     "source": "SAFC Official",
@@ -297,10 +297,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9941f2b0-f63d-11f1-9702-b77d1e3b42aa.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-12T15:43:10.975Z",
-    "pendingAttempts": 17,
-    "nextAttemptAt": "2026-12-19T22:10:03.045Z",
-    "pendingAttemptedAt": "2026-12-19T18:10:03.045Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 822/10920"
+    "pendingAttempts": 18,
+    "nextAttemptAt": "2026-12-20T03:23:01.747Z",
+    "pendingAttemptedAt": "2026-12-19T23:23:01.747Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/12/report---safc-women-exit-adobe-fa-cup-with-forest-defeat"
   },
   {
     "source": "SAFC Official",
