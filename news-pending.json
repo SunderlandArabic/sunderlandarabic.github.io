@@ -381,10 +381,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/c69fc950-f79e-11f1-9279-2f91c59801ff.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T10:03:56.036Z",
-    "pendingAttempts": 13,
-    "nextAttemptAt": "2026-12-19T20:49:42.280Z",
-    "pendingAttemptedAt": "2026-12-19T16:49:42.280Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 934/10920"
+    "pendingAttempts": 14,
+    "nextAttemptAt": "2026-12-20T01:58:36.701Z",
+    "pendingAttemptedAt": "2026-12-19T21:58:36.701Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4514/10920"
   },
   {
     "source": "SAFC Official",
@@ -395,10 +395,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/caaa3bc0-f7a3-11f1-94ce-45c0fae01174.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T11:39:08.746Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2026-12-19T20:49:27.810Z",
-    "pendingAttemptedAt": "2026-12-19T16:49:27.810Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 913/10920"
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2026-12-20T01:58:21.524Z",
+    "pendingAttemptedAt": "2026-12-19T21:58:21.524Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 801/10920"
   },
   {
     "source": "SAFC Official",
@@ -745,10 +745,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8c796a50-fa24-11f1-8bc5-f794a4b4d789.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T15:14:08.506Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-19T21:42:25.347Z",
-    "pendingAttemptedAt": "2026-12-19T17:42:25.347Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 641/10920"
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-20T01:58:10.728Z",
+    "pendingAttemptedAt": "2026-12-19T21:58:10.728Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5806/10920"
   },
   {
     "source": "SAFC Official",
@@ -773,10 +773,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/96491b80-fb13-11f1-b599-410845fec4c5.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T18:59:22.970Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-19T21:41:58.311Z",
-    "pendingAttemptedAt": "2026-12-19T17:41:58.311Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1165/10920"
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2026-12-20T01:57:54.786Z",
+    "pendingAttemptedAt": "2026-12-19T21:57:54.786Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1178/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -785,10 +785,10 @@
     "publishedAt": "2026-12-19T08:00:57.000Z",
     "summary": "Jules Ahoka has been in fine form for Sunderland in recent weeks amid Granit Xhaka’s ongoing injury absence.",
     "firstSeenAt": "2026-12-19T08:33:40.026Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-19T21:41:43.210Z",
-    "pendingAttemptedAt": "2026-12-19T17:41:43.210Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-kevin-phillips-granit-xhaka-ahoka-9511116"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-20T01:57:38.282Z",
+    "pendingAttemptedAt": "2026-12-19T21:57:38.282Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2202/2481"
   },
   {
     "source": "Sunderland Echo",
