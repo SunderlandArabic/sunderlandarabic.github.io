@@ -549,10 +549,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b54c5ac0-f7d9-11f1-b4f2-437d3bb9bf9c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T15:14:36.612Z",
-    "pendingAttempts": 19,
-    "nextAttemptAt": "2026-12-19T09:50:29.235Z",
-    "pendingAttemptedAt": "2026-12-19T05:50:29.235Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 549/10920"
+    "pendingAttempts": 20,
+    "nextAttemptAt": "2026-12-19T15:13:23.951Z",
+    "pendingAttemptedAt": "2026-12-19T11:13:23.951Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 707/10920"
   },
   {
     "source": "SAFC Official",
@@ -563,10 +563,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b85a70f0-f890-11f1-95fd-2365cd2ca609.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T17:47:12.624Z",
-    "pendingAttempts": 19,
-    "nextAttemptAt": "2026-12-19T09:49:55.848Z",
-    "pendingAttemptedAt": "2026-12-19T05:49:55.848Z",
-    "lastExtractionError": "Gemini 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 2h10m4.158712102s."
+    "pendingAttempts": 20,
+    "nextAttemptAt": "2026-12-19T15:13:10.603Z",
+    "pendingAttemptedAt": "2026-12-19T11:13:10.603Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 738/10920"
   },
   {
     "source": "SAFC Official",
@@ -577,10 +577,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8beefe60-f894-11f1-b5f9-d55a2dc1defd.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T18:56:29.509Z",
-    "pendingAttempts": 20,
-    "nextAttemptAt": "2026-12-19T09:49:23.552Z",
-    "pendingAttemptedAt": "2026-12-19T05:49:23.552Z",
-    "lastExtractionError": "Gemini 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 2h10m36.454176469s."
+    "pendingAttempts": 21,
+    "nextAttemptAt": "2026-12-19T15:12:42.733Z",
+    "pendingAttemptedAt": "2026-12-19T11:12:42.733Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1012/10920"
   },
   {
     "source": "SAFC Official",
@@ -591,10 +591,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d78531e0-d216-11f1-b2a1-e19e6534c120.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T09:24:43.112Z",
-    "pendingAttempts": 17,
-    "nextAttemptAt": "2026-12-19T09:48:59.104Z",
-    "pendingAttemptedAt": "2026-12-19T05:48:59.104Z",
-    "lastExtractionError": "Gemini 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 2h11m0.902382609s."
+    "pendingAttempts": 18,
+    "nextAttemptAt": "2026-12-19T15:12:30.058Z",
+    "pendingAttemptedAt": "2026-12-19T11:12:30.058Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3879/10920"
   },
   {
     "source": "SAFC Official",
@@ -821,10 +821,10 @@
     "publishedAt": "2026-12-19T08:00:57.000Z",
     "summary": "Jules Ahoka has been in fine form for Sunderland in recent weeks amid Granit Xhaka’s ongoing injury absence.",
     "firstSeenAt": "2026-12-19T08:33:40.026Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-19T10:50:30.202Z",
-    "pendingAttemptedAt": "2026-12-19T09:50:30.202Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-19T13:12:14.001Z",
+    "pendingAttemptedAt": "2026-12-19T11:12:14.001Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1591/2465"
   },
   {
     "source": "Sunderland Echo",
