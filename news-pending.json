@@ -423,10 +423,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/09ba25f0-f7bd-11f1-8c44-03540868868e.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T13:24:36.196Z",
-    "pendingAttempts": 15,
-    "nextAttemptAt": "2026-12-19T10:19:35.780Z",
-    "pendingAttemptedAt": "2026-12-19T06:19:35.780Z",
-    "lastExtractionError": "Gemini 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 1h40m24.228862037s."
+    "pendingAttempts": 16,
+    "nextAttemptAt": "2026-12-19T20:16:25.286Z",
+    "pendingAttemptedAt": "2026-12-19T16:16:25.286Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 745/10920"
   },
   {
     "source": "SAFC Official",
@@ -507,10 +507,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/39a49090-f87e-11f1-95d9-c3ddbeaef4e4.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T12:52:32.748Z",
-    "pendingAttempts": 19,
-    "nextAttemptAt": "2026-12-19T15:44:37.806Z",
-    "pendingAttemptedAt": "2026-12-19T11:44:37.806Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/15/preview--lads-look-to-reach-carabao-cup-semi-finals"
+    "pendingAttempts": 20,
+    "nextAttemptAt": "2026-12-19T20:15:48.012Z",
+    "pendingAttemptedAt": "2026-12-19T16:15:48.012Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1077/10920"
   },
   {
     "source": "SAFC Official",
@@ -521,10 +521,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/46137ca0-f7cb-11f1-b754-bdb203d354d9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T12:52:32.748Z",
-    "pendingAttempts": 18,
-    "nextAttemptAt": "2026-12-19T15:44:38.813Z",
-    "pendingAttemptedAt": "2026-12-19T11:44:38.813Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/15/our-carabao-cup-story-so-far"
+    "pendingAttempts": 19,
+    "nextAttemptAt": "2026-12-19T20:16:11.716Z",
+    "pendingAttemptedAt": "2026-12-19T16:16:11.716Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 764/10920"
   },
   {
     "source": "SAFC Official",
@@ -759,22 +759,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/6f810550-fae4-11f1-820f-e5def4abea36.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T17:06:18.207Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-19T15:44:36.980Z",
-    "pendingAttemptedAt": "2026-12-19T11:44:36.980Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/18/preview---safc-women-face-final-2026-clash-at-bramall-lane"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Kevin Phillips ‘absolutely delighted’ by ‘huge’ personal moment for Sunderland star",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-kevin-phillips-9510927",
-    "publishedAt": "2026-12-18T18:00:12.000Z",
-    "summary": "Sunderland legend Kevin Phillips has been discussing Luke O’Nien",
-    "firstSeenAt": "2026-12-18T18:14:36.155Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-19T15:44:35.467Z",
-    "pendingAttemptedAt": "2026-12-19T11:44:35.467Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-kevin-phillips-9510927"
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-19T20:15:24.410Z",
+    "pendingAttemptedAt": "2026-12-19T16:15:24.410Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 938/10920"
   },
   {
     "source": "SAFC Official",
