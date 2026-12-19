@@ -437,10 +437,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/67cb5820-7acd-11f1-b81e-65931be5c594.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T17:07:39.481Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2026-12-18T23:55:50.001Z",
-    "pendingAttemptedAt": "2026-12-18T19:55:50.001Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 6341/10920"
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2026-12-19T07:54:48.066Z",
+    "pendingAttemptedAt": "2026-12-19T03:54:48.066Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4329/10920"
   },
   {
     "source": "SAFC Official",
@@ -465,10 +465,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/42ab6f00-f866-11f1-8e97-135121e40b7c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T09:42:59.956Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2026-12-18T23:51:50.533Z",
-    "pendingAttemptedAt": "2026-12-18T19:51:50.533Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 926/10920"
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2026-12-19T07:54:10.986Z",
+    "pendingAttemptedAt": "2026-12-19T03:54:10.986Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 797/10920"
   },
   {
     "source": "SAFC Official",
@@ -479,10 +479,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/4af607b0-f861-11f1-91d4-db3b97ab271f.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T09:42:59.956Z",
-    "pendingAttempts": 13,
-    "nextAttemptAt": "2026-12-18T23:54:59.061Z",
-    "pendingAttemptedAt": "2026-12-18T19:54:59.061Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1023/10920"
+    "pendingAttempts": 14,
+    "nextAttemptAt": "2026-12-19T07:54:23.094Z",
+    "pendingAttemptedAt": "2026-12-19T03:54:23.094Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1019/10920"
   },
   {
     "source": "SAFC Official",
@@ -493,10 +493,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/7e953730-d697-11f1-937a-038937195b54.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T11:19:25.310Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2026-12-18T23:51:35.282Z",
-    "pendingAttemptedAt": "2026-12-18T19:51:35.282Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2026-12-19T07:53:56.640Z",
+    "pendingAttemptedAt": "2026-12-19T03:53:56.640Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1968/10920"
   },
   {
     "source": "SAFC Official",
@@ -605,10 +605,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9d6a5210-a46c-11f1-aebc-35b21093dd25.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T15:53:36.614Z",
-    "pendingAttempts": 15,
-    "nextAttemptAt": "2026-12-19T02:30:26.084Z",
-    "pendingAttemptedAt": "2026-12-18T22:30:26.084Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/16/supporter-collective--december-s-meeting-minutes"
+    "pendingAttempts": 16,
+    "nextAttemptAt": "2026-12-19T07:53:44.183Z",
+    "pendingAttemptedAt": "2026-12-19T03:53:44.183Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3726/10920"
   },
   {
     "source": "SAFC Official",
