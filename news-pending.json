@@ -605,10 +605,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9d6a5210-a46c-11f1-aebc-35b21093dd25.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T15:53:36.614Z",
-    "pendingAttempts": 17,
-    "nextAttemptAt": "2026-12-19T11:57:06.121Z",
-    "pendingAttemptedAt": "2026-12-19T07:57:06.121Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 417/10920"
+    "pendingAttempts": 18,
+    "nextAttemptAt": "2026-12-19T16:59:11.424Z",
+    "pendingAttemptedAt": "2026-12-19T12:59:11.424Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 601/10920"
   },
   {
     "source": "SAFC Official",
@@ -619,10 +619,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/11075000-d312-11f1-8c47-bf9b7a837765.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T18:18:44.989Z",
-    "pendingAttempts": 16,
-    "nextAttemptAt": "2026-12-19T11:56:30.822Z",
-    "pendingAttemptedAt": "2026-12-19T07:56:30.822Z",
-    "lastExtractionError": "Gemini 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 3m29.187021125s."
+    "pendingAttempts": 17,
+    "nextAttemptAt": "2026-12-19T16:58:59.472Z",
+    "pendingAttemptedAt": "2026-12-19T12:58:59.472Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 750/10920"
   },
   {
     "source": "SAFC Official",
@@ -675,10 +675,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/bfee33c0-ea48-11f1-868a-ddb5d687fe48.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-17T07:36:12.440Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2026-12-19T11:55:58.439Z",
-    "pendingAttemptedAt": "2026-12-19T07:55:58.439Z",
-    "lastExtractionError": "Gemini 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 4m1.569401257s."
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2026-12-19T16:58:45.166Z",
+    "pendingAttemptedAt": "2026-12-19T12:58:45.166Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 811/10920"
   },
   {
     "source": "SAFC Official",
@@ -830,26 +830,14 @@
   },
   {
     "source": "Sunderland Echo",
-    "title": "Niall Huggins thanks ‘amazing’ Sunderland supporters and reflects on Stadium of Light spell",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/niall-huggins-amazing-sunderland-fans-stadium-light-spell-9515462",
-    "publishedAt": "2026-12-19T10:00:57.000Z",
-    "summary": "Former Sunderland defender Niall Huggins has reflected on his time at the Stadium of Light",
-    "firstSeenAt": "2026-12-19T10:16:01.286Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-19T12:44:35.121Z",
-    "pendingAttemptedAt": "2026-12-19T11:44:35.121Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/niall-huggins-amazing-sunderland-fans-stadium-light-spell-9515462"
-  },
-  {
-    "source": "Sunderland Echo",
     "title": "Seven changes: Régis Le Bris’s Sunderland XI and bench to face Crystal Palace predicted",
     "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-crystal-palace-premier-league-regis-le-bris-9514117",
     "publishedAt": "2026-12-19T12:00:26.000Z",
     "summary": "Sunderland are back in Premier League action on Sunday afternoon as they face Crystal Palace at the Stadium of Light",
     "firstSeenAt": "2026-12-19T12:14:01.853Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-19T12:29:16.282Z",
-    "pendingAttemptedAt": "2026-12-19T12:14:16.282Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1462/2087"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-19T13:28:10.140Z",
+    "pendingAttemptedAt": "2026-12-19T12:58:10.140Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1380/2087"
   }
 ]
