@@ -661,10 +661,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/93e3f5f0-f9a0-11f1-83f5-bf37cf7b25f8.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T22:46:44.307Z",
-    "pendingAttempts": 15,
-    "nextAttemptAt": "2026-12-19T08:35:26.661Z",
-    "pendingAttemptedAt": "2026-12-19T04:35:26.661Z",
-    "lastExtractionError": "Gemini 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 3h24m33.342592036s."
+    "pendingAttempts": 16,
+    "nextAttemptAt": "2026-12-19T14:18:30.599Z",
+    "pendingAttemptedAt": "2026-12-19T10:18:30.599Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -689,10 +689,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9eadf120-ef14-11f1-99be-cf7e5b975abe.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-17T13:06:12.251Z",
-    "pendingAttempts": 13,
-    "nextAttemptAt": "2026-12-19T09:10:01.763Z",
-    "pendingAttemptedAt": "2026-12-19T05:10:01.763Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 704/10920"
+    "pendingAttempts": 14,
+    "nextAttemptAt": "2026-12-19T14:18:01.668Z",
+    "pendingAttemptedAt": "2026-12-19T10:18:01.668Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -703,10 +703,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/c53db560-fa1c-11f1-aed4-b9ccc28cf6a4.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-17T14:08:17.872Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-19T08:34:52.656Z",
-    "pendingAttemptedAt": "2026-12-19T04:34:52.656Z",
-    "lastExtractionError": "Gemini 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 3h25m7.34860369s."
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2026-12-19T14:17:41.516Z",
+    "pendingAttemptedAt": "2026-12-19T10:17:41.516Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 806/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -743,10 +743,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/064c0ec0-fad2-11f1-b4e5-7bc8c715146d.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T11:19:51.276Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-19T09:48:47.218Z",
-    "pendingAttemptedAt": "2026-12-19T05:48:47.218Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 956/10920"
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-19T14:17:15.229Z",
+    "pendingAttemptedAt": "2026-12-19T10:17:15.229Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -850,6 +850,18 @@
     "pendingAttempts": 2,
     "nextAttemptAt": "2026-12-19T10:19:36.409Z",
     "pendingAttemptedAt": "2026-12-19T09:49:36.409Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Niall Huggins thanks ‘amazing’ Sunderland supporters and reflects on Stadium of Light spell",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/niall-huggins-amazing-sunderland-fans-stadium-light-spell-9515462",
+    "publishedAt": "2026-12-19T10:00:57.000Z",
+    "summary": "Former Sunderland defender Niall Huggins has reflected on his time at the Stadium of Light",
+    "firstSeenAt": "2026-12-19T10:16:01.286Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-19T10:31:39.122Z",
+    "pendingAttemptedAt": "2026-12-19T10:16:39.122Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
