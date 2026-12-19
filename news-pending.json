@@ -717,10 +717,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f391bc10-fa2e-11f1-8e22-618f3669bab4.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T10:38:17.948Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-19T18:13:06.368Z",
-    "pendingAttemptedAt": "2026-12-19T14:13:06.368Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-19T22:54:26.376Z",
+    "pendingAttemptedAt": "2026-12-19T18:54:26.376Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 876/10920"
   },
   {
     "source": "SAFC Official",
@@ -731,10 +731,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/064c0ec0-fad2-11f1-b4e5-7bc8c715146d.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T11:19:51.276Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-19T18:45:41.541Z",
-    "pendingAttemptedAt": "2026-12-19T14:45:41.541Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 843/10920"
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-19T22:54:14.213Z",
+    "pendingAttemptedAt": "2026-12-19T18:54:14.213Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 885/10920"
   },
   {
     "source": "SAFC Official",
@@ -797,10 +797,10 @@
     "publishedAt": "2026-12-19T09:00:53.000Z",
     "summary": "Sunderland resume their Premier League campaign when they face Crystal Palace at the Stadium of Light on Sunday afternoon",
     "firstSeenAt": "2026-12-19T09:09:08.577Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-19T18:44:57.060Z",
-    "pendingAttemptedAt": "2026-12-19T14:44:57.060Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-injury-news-crystal-palace-9513888"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-19T22:53:46.430Z",
+    "pendingAttemptedAt": "2026-12-19T18:53:46.430Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1096/2086"
   },
   {
     "source": "SAFC Official",
@@ -811,10 +811,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/93322fb0-fa30-11f1-9cdd-85fa9774c172.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-19T09:09:08.577Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-19T18:45:09.716Z",
-    "pendingAttemptedAt": "2026-12-19T14:45:09.716Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 986/10920"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-19T22:54:01.519Z",
+    "pendingAttemptedAt": "2026-12-19T18:54:01.519Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 830/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -835,9 +835,9 @@
     "publishedAt": "2026-12-19T17:00:07.000Z",
     "summary": "Average xG, possession & clean sheet record compared ahead of Sunderland v Palace",
     "firstSeenAt": "2026-12-19T17:15:01.779Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-19T18:11:41.340Z",
-    "pendingAttemptedAt": "2026-12-19T17:41:41.340Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2703/3192"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-19T19:53:24.128Z",
+    "pendingAttemptedAt": "2026-12-19T18:53:24.128Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2704/3197"
   }
 ]
