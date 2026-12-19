@@ -745,10 +745,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8c796a50-fa24-11f1-8bc5-f794a4b4d789.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T15:14:08.506Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-19T13:11:03.427Z",
-    "pendingAttemptedAt": "2026-12-19T09:11:03.427Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 711/10920"
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-19T17:36:28.648Z",
+    "pendingAttemptedAt": "2026-12-19T13:36:28.648Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3173/10920"
   },
   {
     "source": "SAFC Official",
@@ -785,10 +785,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/96491b80-fb13-11f1-b599-410845fec4c5.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T18:59:22.970Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-19T13:10:34.906Z",
-    "pendingAttemptedAt": "2026-12-19T09:10:34.906Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-19T17:36:15.629Z",
+    "pendingAttemptedAt": "2026-12-19T13:36:15.629Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1370/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -797,10 +797,10 @@
     "publishedAt": "2026-12-19T08:00:57.000Z",
     "summary": "Jules Ahoka has been in fine form for Sunderland in recent weeks amid Granit Xhaka’s ongoing injury absence.",
     "firstSeenAt": "2026-12-19T08:33:40.026Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-19T13:12:14.001Z",
-    "pendingAttemptedAt": "2026-12-19T11:12:14.001Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1591/2465"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-19T17:36:01.073Z",
+    "pendingAttemptedAt": "2026-12-19T13:36:01.073Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-kevin-phillips-granit-xhaka-ahoka-9511116"
   },
   {
     "source": "Sunderland Echo",
@@ -835,9 +835,9 @@
     "publishedAt": "2026-12-19T12:00:26.000Z",
     "summary": "Sunderland are back in Premier League action on Sunday afternoon as they face Crystal Palace at the Stadium of Light",
     "firstSeenAt": "2026-12-19T12:14:01.853Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-19T13:28:10.140Z",
-    "pendingAttemptedAt": "2026-12-19T12:58:10.140Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1380/2087"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-19T14:36:00.748Z",
+    "pendingAttemptedAt": "2026-12-19T13:36:00.748Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-crystal-palace-premier-league-regis-le-bris-9514117"
   }
 ]
