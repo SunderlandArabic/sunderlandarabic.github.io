@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T06:55:16.682Z",
+  "updatedAt": "2026-12-19T12:52:21.265Z",
   "competition": "Premier League",
   "season": "2026-08-21",
   "table": [
@@ -19,6 +19,20 @@
     },
     {
       "pos": 2,
+      "team": "Brentford FC",
+      "crest": "https://crests.football-data.org/402.png",
+      "played": 16,
+      "won": 7,
+      "draw": 7,
+      "lost": 2,
+      "goalsFor": 29,
+      "goalsAgainst": 13,
+      "gd": 16,
+      "pts": 28,
+      "sunderland": false
+    },
+    {
+      "pos": 3,
       "team": "Manchester City FC",
       "crest": "https://crests.football-data.org/65.png",
       "played": 15,
@@ -32,7 +46,7 @@
       "sunderland": false
     },
     {
-      "pos": 3,
+      "pos": 4,
       "team": "Brighton & Hove Albion FC",
       "crest": "https://crests.football-data.org/397.png",
       "played": 15,
@@ -46,7 +60,7 @@
       "sunderland": false
     },
     {
-      "pos": 4,
+      "pos": 5,
       "team": "Liverpool FC",
       "crest": "https://crests.football-data.org/64.png",
       "played": 15,
@@ -57,20 +71,6 @@
       "goalsAgainst": 15,
       "gd": 6,
       "pts": 26,
-      "sunderland": false
-    },
-    {
-      "pos": 5,
-      "team": "Brentford FC",
-      "crest": "https://crests.football-data.org/402.png",
-      "played": 15,
-      "won": 6,
-      "draw": 7,
-      "lost": 2,
-      "goalsFor": 28,
-      "goalsAgainst": 13,
-      "gd": 15,
-      "pts": 25,
       "sunderland": false
     },
     {
@@ -131,26 +131,26 @@
     },
     {
       "pos": 10,
-      "team": "Newcastle United FC",
-      "crest": "https://crests.football-data.org/67.png",
-      "played": 15,
-      "won": 6,
-      "draw": 4,
-      "lost": 5,
-      "goalsFor": 21,
-      "goalsAgainst": 20,
-      "gd": 1,
-      "pts": 22,
-      "sunderland": false
-    },
-    {
-      "pos": 11,
       "team": "AFC Bournemouth",
       "crest": "https://crests.football-data.org/bournemouth.png",
       "played": 15,
       "won": 6,
       "draw": 4,
       "lost": 5,
+      "goalsFor": 21,
+      "goalsAgainst": 21,
+      "gd": 0,
+      "pts": 22,
+      "sunderland": false
+    },
+    {
+      "pos": 10,
+      "team": "Newcastle United FC",
+      "crest": "https://crests.football-data.org/67.png",
+      "played": 16,
+      "won": 6,
+      "draw": 4,
+      "lost": 6,
       "goalsFor": 21,
       "goalsAgainst": 21,
       "gd": 0,
