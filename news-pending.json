@@ -549,10 +549,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b54c5ac0-f7d9-11f1-b4f2-437d3bb9bf9c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T15:14:36.612Z",
-    "pendingAttempts": 21,
-    "nextAttemptAt": "2026-12-19T19:44:41.319Z",
-    "pendingAttemptedAt": "2026-12-19T15:44:41.319Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 725/10920"
+    "pendingAttempts": 22,
+    "nextAttemptAt": "2026-12-19T23:57:48.908Z",
+    "pendingAttemptedAt": "2026-12-19T19:57:48.908Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/15/is-extra-time-in-place-for-the-carabao-cup-quarter-finals-"
   },
   {
     "source": "SAFC Official",
@@ -563,10 +563,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b85a70f0-f890-11f1-95fd-2365cd2ca609.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T17:47:12.624Z",
-    "pendingAttempts": 21,
-    "nextAttemptAt": "2026-12-19T19:44:26.029Z",
-    "pendingAttemptedAt": "2026-12-19T15:44:26.029Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 855/10920"
+    "pendingAttempts": 22,
+    "nextAttemptAt": "2026-12-19T23:57:48.176Z",
+    "pendingAttemptedAt": "2026-12-19T19:57:48.176Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/15/safc-women-launch-part-wsl2-season-ticket-for-2027"
   },
   {
     "source": "SAFC Official",
@@ -577,10 +577,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8beefe60-f894-11f1-b5f9-d55a2dc1defd.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T18:56:29.509Z",
-    "pendingAttempts": 22,
-    "nextAttemptAt": "2026-12-19T19:44:11.678Z",
-    "pendingAttemptedAt": "2026-12-19T15:44:11.678Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 23,
+    "nextAttemptAt": "2026-12-19T23:57:47.531Z",
+    "pendingAttemptedAt": "2026-12-19T19:57:47.531Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/15/team-news--carabao-cup-quarter-final"
   },
   {
     "source": "SAFC Official",
@@ -591,10 +591,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d78531e0-d216-11f1-b2a1-e19e6534c120.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T09:24:43.112Z",
-    "pendingAttempts": 19,
-    "nextAttemptAt": "2026-12-19T19:15:33.274Z",
-    "pendingAttemptedAt": "2026-12-19T15:15:33.274Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 20,
+    "nextAttemptAt": "2026-12-19T23:57:46.927Z",
+    "pendingAttemptedAt": "2026-12-19T19:57:46.927Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/16/where-to-go-for-live-coverage-and-highlights-of-crystal-palace-vs-sunderland"
   },
   {
     "source": "SAFC Official",
@@ -835,9 +835,9 @@
     "publishedAt": "2026-12-19T17:00:07.000Z",
     "summary": "Average xG, possession & clean sheet record compared ahead of Sunderland v Palace",
     "firstSeenAt": "2026-12-19T17:15:01.779Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-19T19:53:24.128Z",
-    "pendingAttemptedAt": "2026-12-19T18:53:24.128Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2704/3197"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-19T21:57:46.044Z",
+    "pendingAttemptedAt": "2026-12-19T19:57:46.044Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-crystal-palace-xg-possession-clean-sheet-9516270"
   }
 ]
