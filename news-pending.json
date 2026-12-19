@@ -661,10 +661,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/93e3f5f0-f9a0-11f1-83f5-bf37cf7b25f8.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T22:46:44.307Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2026-12-19T03:58:53.046Z",
-    "pendingAttemptedAt": "2026-12-18T23:58:53.046Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 976/10920"
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2026-12-19T08:35:26.661Z",
+    "pendingAttemptedAt": "2026-12-19T04:35:26.661Z",
+    "lastExtractionError": "Gemini 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 3h24m33.342592036s."
   },
   {
     "source": "SAFC Official",
@@ -703,10 +703,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/c53db560-fa1c-11f1-aed4-b9ccc28cf6a4.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-17T14:08:17.872Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2026-12-19T03:58:40.587Z",
-    "pendingAttemptedAt": "2026-12-18T23:58:40.587Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 999/10920"
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2026-12-19T08:34:52.656Z",
+    "pendingAttemptedAt": "2026-12-19T04:34:52.656Z",
+    "lastExtractionError": "Gemini 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 3h25m7.34860369s."
   },
   {
     "source": "Sunderland Echo",
@@ -729,10 +729,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f391bc10-fa2e-11f1-8e22-618f3669bab4.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T10:38:17.948Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-19T03:58:22.933Z",
-    "pendingAttemptedAt": "2026-12-18T23:58:22.933Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 667/10920"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-19T08:34:41.214Z",
+    "pendingAttemptedAt": "2026-12-19T04:34:41.214Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 814/10920"
   },
   {
     "source": "SAFC Official",
@@ -757,10 +757,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8c796a50-fa24-11f1-8bc5-f794a4b4d789.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T15:14:08.506Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-19T03:58:11.457Z",
-    "pendingAttemptedAt": "2026-12-18T23:58:11.457Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 619/10920"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-19T08:34:17.068Z",
+    "pendingAttemptedAt": "2026-12-19T04:34:17.068Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 620/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -809,10 +809,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/96491b80-fb13-11f1-b599-410845fec4c5.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T18:59:22.970Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-19T03:57:55.334Z",
-    "pendingAttemptedAt": "2026-12-18T23:57:55.334Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 971/10920"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-19T08:33:47.386Z",
+    "pendingAttemptedAt": "2026-12-19T04:33:47.386Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1016/10920"
   },
   {
     "source": "Sunderland Echo",
