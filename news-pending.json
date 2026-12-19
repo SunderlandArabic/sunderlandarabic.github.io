@@ -633,10 +633,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/5ff76f80-f999-11f1-b93b-090b08187cad.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T22:12:57.866Z",
-    "pendingAttempts": 13,
-    "nextAttemptAt": "2026-12-18T23:41:41.802Z",
-    "pendingAttemptedAt": "2026-12-18T19:41:41.802Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 731/10920"
+    "pendingAttempts": 14,
+    "nextAttemptAt": "2026-12-19T04:47:29.585Z",
+    "pendingAttemptedAt": "2026-12-19T00:47:29.585Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -647,10 +647,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/c33e47e0-f998-11f1-b93b-090b08187cad.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T22:12:57.866Z",
-    "pendingAttempts": 13,
-    "nextAttemptAt": "2026-12-18T23:54:14.955Z",
-    "pendingAttemptedAt": "2026-12-18T19:54:14.955Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 755/10920"
+    "pendingAttempts": 14,
+    "nextAttemptAt": "2026-12-19T04:48:00.050Z",
+    "pendingAttemptedAt": "2026-12-19T00:48:00.050Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 758/10920"
   },
   {
     "source": "SAFC Official",
@@ -689,10 +689,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9eadf120-ef14-11f1-99be-cf7e5b975abe.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-17T13:06:12.251Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2026-12-19T00:27:44.291Z",
-    "pendingAttemptedAt": "2026-12-18T20:27:44.291Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 586/10920"
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2026-12-19T04:47:00.426Z",
+    "pendingAttemptedAt": "2026-12-19T00:47:00.426Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -781,10 +781,10 @@
     "publishedAt": "2026-12-18T15:31:00.000Z",
     "summary": "The latest team news from Crystal Palace ahead of their visit to Sunderland this weekend",
     "firstSeenAt": "2026-12-18T15:48:55.640Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-19T00:18:55.249Z",
-    "pendingAttemptedAt": "2026-12-18T20:18:55.249Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2721/3039"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-19T04:46:40.403Z",
+    "pendingAttemptedAt": "2026-12-19T00:46:40.403Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -833,9 +833,9 @@
     "publishedAt": "2026-12-18T21:27:22.000Z",
     "summary": "UEFA have punished Sunderland’s next opponents at the Stadium of Light in the Europa League",
     "firstSeenAt": "2026-12-18T21:29:05.283Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-19T00:00:45.379Z",
-    "pendingAttemptedAt": "2026-12-18T23:00:45.379Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3122/3272"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-19T02:46:06.606Z",
+    "pendingAttemptedAt": "2026-12-19T00:46:06.606Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3051/3300"
   }
 ]
