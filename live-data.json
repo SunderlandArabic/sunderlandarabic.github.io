@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T18:46:57.688Z",
+  "updatedAt": "2026-12-20T01:00:24.431Z",
   "competition": "Premier League",
   "season": "2026-08-21",
   "table": [
@@ -39,8 +39,8 @@
       "won": 8,
       "draw": 5,
       "lost": 3,
-      "goalsFor": 22,
-      "goalsAgainst": 15,
+      "goalsFor": 23,
+      "goalsAgainst": 16,
       "gd": 7,
       "pts": 29,
       "sunderland": false
@@ -165,8 +165,8 @@
       "won": 5,
       "draw": 5,
       "lost": 6,
-      "goalsFor": 16,
-      "goalsAgainst": 16,
+      "goalsFor": 17,
+      "goalsAgainst": 17,
       "gd": 0,
       "pts": 20,
       "sunderland": false
