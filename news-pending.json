@@ -717,10 +717,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f391bc10-fa2e-11f1-8e22-618f3669bab4.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T10:38:17.948Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2026-12-20T13:49:20.122Z",
-    "pendingAttemptedAt": "2026-12-20T09:49:20.122Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 783/10920"
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2026-12-20T19:15:51.603Z",
+    "pendingAttemptedAt": "2026-12-20T15:15:51.603Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -745,10 +745,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8c796a50-fa24-11f1-8bc5-f794a4b4d789.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T15:14:08.506Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2026-12-20T14:45:40.866Z",
-    "pendingAttemptedAt": "2026-12-20T10:45:40.866Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2026-12-20T19:15:37.518Z",
+    "pendingAttemptedAt": "2026-12-20T15:15:37.518Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 705/10920"
   },
   {
     "source": "SAFC Official",
@@ -773,10 +773,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/96491b80-fb13-11f1-b599-410845fec4c5.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T18:59:22.970Z",
-    "pendingAttempts": 13,
-    "nextAttemptAt": "2026-12-20T14:45:29.291Z",
-    "pendingAttemptedAt": "2026-12-20T10:45:29.291Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 947/10920"
+    "pendingAttempts": 14,
+    "nextAttemptAt": "2026-12-20T19:15:22.419Z",
+    "pendingAttemptedAt": "2026-12-20T15:15:22.419Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 998/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -785,10 +785,10 @@
     "publishedAt": "2026-12-19T08:00:57.000Z",
     "summary": "Jules Ahoka has been in fine form for Sunderland in recent weeks amid Granit Xhaka’s ongoing injury absence.",
     "firstSeenAt": "2026-12-19T08:33:40.026Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-20T14:45:08.927Z",
-    "pendingAttemptedAt": "2026-12-20T10:45:08.927Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-kevin-phillips-granit-xhaka-ahoka-9511116"
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-20T19:15:07.110Z",
+    "pendingAttemptedAt": "2026-12-20T15:15:07.110Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "Sunderland Echo",
@@ -853,5 +853,17 @@
     "nextAttemptAt": "2026-12-20T15:33:36.421Z",
     "pendingAttemptedAt": "2026-12-20T14:33:36.421Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/20/team-news--diarra-handed-first-start-as-le-bris-reshuffles-his-side"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "‘That’s a penalty’ - Former Sunderland striker bemoans big call in Crystal Palace clash",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/penalty-former-sunderland-striker-big-call-crystal-palace-9517922",
+    "publishedAt": "2026-12-20T15:06:58.000Z",
+    "summary": "Sunderland had a credible claim for a penalty in Sunday’s home game with Premier League rivals Crystal Palace",
+    "firstSeenAt": "2026-12-20T15:14:30.698Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-20T15:29:51.005Z",
+    "pendingAttemptedAt": "2026-12-20T15:14:51.005Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2423/2926"
   }
 ]
