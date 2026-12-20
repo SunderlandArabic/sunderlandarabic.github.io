@@ -865,5 +865,45 @@
     "nextAttemptAt": "2026-12-20T16:18:41.422Z",
     "pendingAttemptedAt": "2026-12-20T15:48:41.422Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2535/2926"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Danso: We showed our fighting spirit",
+    "url": "https://safc.com/news/2026/december/20/danso--we-showed-our-fighting-spirit",
+    "publishedAt": "2026-12-20T16:38:09.000Z",
+    "summary": "Kevin Danso praised Sunderland’s fighting spirit after his dramatic late equaliser secured a 2-2 draw against Crystal Palace at the Stadium of Light.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/ba403c40-fc93-11f1-9b39-39fc8c048037.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-20T16:38:45.912Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-20T16:54:01.974Z",
+    "pendingAttemptedAt": "2026-12-20T16:39:01.974Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1035/10920"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Sunderland fight back to earn dramatic point against Palace",
+    "url": "https://safc.com/news/2026/december/20/sunderland-fight-back-to-earn-dramatic-point-against-palace",
+    "publishedAt": "2026-12-20T16:37:57.000Z",
+    "summary": "Sunderland battled back from two goals down to claim a dramatic 2-2 draw against Crystal Palace at the Stadium of Light on Sunday, with Kevin Danso heading home deep into stoppage time to secure a vital point.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/a3da2290-fc93-11f1-9b39-39fc8c048037.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-20T16:38:45.912Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-20T16:54:18.594Z",
+    "pendingAttemptedAt": "2026-12-20T16:39:18.594Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Phil Smith’s Sunderland AFC player ratings vs Crystal Palace with two 8/10s in second-half rally",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-afc-player-ratings-crystal-palace-premier-league-9517847",
+    "publishedAt": "2026-12-20T16:22:10.000Z",
+    "summary": "Sunderland were back in Premier League action against Crystal Palace at the Stadium of Light on Sunday afternoon",
+    "firstSeenAt": "2026-12-20T16:38:45.912Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-20T16:54:42.716Z",
+    "pendingAttemptedAt": "2026-12-20T16:39:42.716Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1668/2216"
   }
 ]
