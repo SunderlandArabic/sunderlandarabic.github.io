@@ -703,10 +703,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/c53db560-fa1c-11f1-aed4-b9ccc28cf6a4.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-17T14:08:17.872Z",
-    "pendingAttempts": 17,
-    "nextAttemptAt": "2026-12-20T08:16:31.964Z",
-    "pendingAttemptedAt": "2026-12-20T04:16:31.964Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 829/10920"
+    "pendingAttempts": 18,
+    "nextAttemptAt": "2026-12-20T13:49:44.260Z",
+    "pendingAttemptedAt": "2026-12-20T09:49:44.260Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 765/10920"
   },
   {
     "source": "SAFC Official",
@@ -717,10 +717,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f391bc10-fa2e-11f1-8e22-618f3669bab4.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T10:38:17.948Z",
-    "pendingAttempts": 13,
-    "nextAttemptAt": "2026-12-20T07:36:00.955Z",
-    "pendingAttemptedAt": "2026-12-20T03:36:00.955Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 884/10920"
+    "pendingAttempts": 14,
+    "nextAttemptAt": "2026-12-20T13:49:20.122Z",
+    "pendingAttemptedAt": "2026-12-20T09:49:20.122Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 783/10920"
   },
   {
     "source": "SAFC Official",
@@ -731,10 +731,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/064c0ec0-fad2-11f1-b4e5-7bc8c715146d.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T11:19:51.276Z",
-    "pendingAttempts": 13,
-    "nextAttemptAt": "2026-12-20T07:35:50.096Z",
-    "pendingAttemptedAt": "2026-12-20T03:35:50.096Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 939/10920"
+    "pendingAttempts": 14,
+    "nextAttemptAt": "2026-12-20T13:49:07.253Z",
+    "pendingAttemptedAt": "2026-12-20T09:49:07.253Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 734/10920"
   },
   {
     "source": "SAFC Official",
@@ -759,10 +759,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/6f810550-fae4-11f1-820f-e5def4abea36.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T17:06:18.207Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-20T08:53:04.714Z",
-    "pendingAttemptedAt": "2026-12-20T04:53:04.714Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1010/10920"
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2026-12-20T13:48:25.180Z",
+    "pendingAttemptedAt": "2026-12-20T09:48:25.180Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -847,9 +847,9 @@
     "publishedAt": "2026-12-20T09:00:10.000Z",
     "summary": "The latest Sunderland transfer news and speculation as Florent Ghisolfi prepares for the January transfer window",
     "firstSeenAt": "2026-12-20T09:07:45.630Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-20T09:22:46.638Z",
-    "pendingAttemptedAt": "2026-12-20T09:07:46.638Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/florent-ghisolfi-linked-with-potential-ps97m-sunderland-transfer-reshuffle-as-fresh-january-twists-emerge-9517404"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-20T10:17:53.923Z",
+    "pendingAttemptedAt": "2026-12-20T09:47:53.923Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
