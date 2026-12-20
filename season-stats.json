@@ -194,6 +194,14 @@
       "awayScore": 2
     },
     {
+      "date": "2026-12-20T14:00:00Z",
+      "competition": "الدوري الإنجليزي الممتاز",
+      "home": "Sunderland",
+      "away": "Crystal Palace",
+      "homeScore": 2,
+      "awayScore": 2
+    },
+    {
       "date": "2027-02-27T15:00:00Z",
       "competition": "الدوري الإنجليزي الممتاز",
       "home": "Crystal Palace",
@@ -272,5 +280,5 @@
       ]
     ]
   },
-  "updatedAt": "2026-12-20T15:20:19.255Z"
+  "updatedAt": "2026-12-20T15:59:38.145Z"
 }
