@@ -797,10 +797,10 @@
     "publishedAt": "2026-12-19T09:00:53.000Z",
     "summary": "Sunderland resume their Premier League campaign when they face Crystal Palace at the Stadium of Light on Sunday afternoon",
     "firstSeenAt": "2026-12-19T09:09:08.577Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-20T17:48:39.142Z",
-    "pendingAttemptedAt": "2026-12-20T13:48:39.142Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 687/872"
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-21T03:22:33.835Z",
+    "pendingAttemptedAt": "2026-12-20T23:22:33.835Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 541/872"
   },
   {
     "source": "Sunderland Echo",
@@ -905,10 +905,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/eed68650-fc91-11f1-82a4-092de88a1016.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T17:35:04.698Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-20T22:56:42.256Z",
-    "pendingAttemptedAt": "2026-12-20T21:56:42.256Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 637/10920"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-21T01:22:19.917Z",
+    "pendingAttemptedAt": "2026-12-20T23:22:19.917Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1249/10920"
   },
   {
     "source": "SAFC Official",
@@ -919,10 +919,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f9422fa0-fc9f-11f1-8a67-29554efe7173.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T18:15:41.626Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-20T23:11:47.718Z",
-    "pendingAttemptedAt": "2026-12-20T21:11:47.718Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 813/10920"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-21T03:22:00.877Z",
+    "pendingAttemptedAt": "2026-12-20T23:22:00.877Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 808/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -931,10 +931,10 @@
     "publishedAt": "2026-12-20T20:00:05.000Z",
     "summary": "Trai Hume played a leading role in Sunderland’s dramatic comeback against Premier League rivals Crystal Palace.",
     "firstSeenAt": "2026-12-20T20:19:33.003Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-20T22:46:47.773Z",
-    "pendingAttemptedAt": "2026-12-20T21:46:47.773Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-star-moment-magic-dramatic-crystal-palace-comeback-9518005"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-21T01:21:42.312Z",
+    "pendingAttemptedAt": "2026-12-20T23:21:42.312Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1996/2785"
   },
   {
     "source": "Sunderland Echo",
@@ -955,9 +955,9 @@
     "publishedAt": "2026-12-20T21:23:51.000Z",
     "summary": "See if you can spot yourself in our latest Sunderland fan gallery from the Stadium of Light against Crystal Palace",
     "firstSeenAt": "2026-12-20T21:46:28.452Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-20T23:09:52.524Z",
-    "pendingAttemptedAt": "2026-12-20T22:39:52.524Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-fan-gallery-crystal-palace-9518127"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-21T00:21:20.747Z",
+    "pendingAttemptedAt": "2026-12-20T23:21:20.747Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1124/2397"
   }
 ]
