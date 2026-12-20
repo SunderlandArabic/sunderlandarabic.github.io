@@ -797,10 +797,10 @@
     "publishedAt": "2026-12-19T09:00:53.000Z",
     "summary": "Sunderland resume their Premier League campaign when they face Crystal Palace at the Stadium of Light on Sunday afternoon",
     "firstSeenAt": "2026-12-19T09:09:08.577Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-20T07:34:53.258Z",
-    "pendingAttemptedAt": "2026-12-20T03:34:53.258Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1109/2051"
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-20T13:07:47.587Z",
+    "pendingAttemptedAt": "2026-12-20T09:07:47.587Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-injury-news-crystal-palace-9513888"
   },
   {
     "source": "SAFC Official",
@@ -811,10 +811,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/93322fb0-fa30-11f1-9cdd-85fa9774c172.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-19T09:09:08.577Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-20T07:35:22.769Z",
-    "pendingAttemptedAt": "2026-12-20T03:35:22.769Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 738/10920"
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-20T13:07:49.054Z",
+    "pendingAttemptedAt": "2026-12-20T09:07:49.054Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/19/where-to-go-for-live-coverage-of-sunderland-vs-crystal-palace"
   },
   {
     "source": "Sunderland Echo",
@@ -823,10 +823,10 @@
     "publishedAt": "2026-12-19T17:00:07.000Z",
     "summary": "Average xG, possession & clean sheet record compared ahead of Sunderland v Palace",
     "firstSeenAt": "2026-12-19T17:15:01.779Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-20T06:53:25.789Z",
-    "pendingAttemptedAt": "2026-12-20T02:53:25.789Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3168/3171"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-20T13:07:47.288Z",
+    "pendingAttemptedAt": "2026-12-20T09:07:47.288Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-crystal-palace-xg-possession-clean-sheet-9516270"
   },
   {
     "source": "Sunderland Echo",
@@ -835,9 +835,21 @@
     "publishedAt": "2026-12-20T07:00:41.000Z",
     "summary": "Luke O’Nien has offered his assessment of Sunderland’s demanding fixture schedule and ongoing injury crisis",
     "firstSeenAt": "2026-12-20T07:36:50.182Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-20T08:56:19.405Z",
-    "pendingAttemptedAt": "2026-12-20T08:26:19.405Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2754/3227"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-20T10:07:46.932Z",
+    "pendingAttemptedAt": "2026-12-20T09:07:46.932Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/luke-onien-sunderland-injuries-fixtures-9511697"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Florent Ghisolfi linked with potential £97m Sunderland transfer reshuffle as fresh January twists emerge",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/florent-ghisolfi-linked-with-potential-ps97m-sunderland-transfer-reshuffle-as-fresh-january-twists-emerge-9517404",
+    "publishedAt": "2026-12-20T09:00:10.000Z",
+    "summary": "The latest Sunderland transfer news and speculation as Florent Ghisolfi prepares for the January transfer window",
+    "firstSeenAt": "2026-12-20T09:07:45.630Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-20T09:22:46.638Z",
+    "pendingAttemptedAt": "2026-12-20T09:07:46.638Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/florent-ghisolfi-linked-with-potential-ps97m-sunderland-transfer-reshuffle-as-fresh-january-twists-emerge-9517404"
   }
 ]
