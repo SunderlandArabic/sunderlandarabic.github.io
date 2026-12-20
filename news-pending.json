@@ -889,10 +889,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a3da2290-fc93-11f1-9b39-39fc8c048037.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T16:38:45.912Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-20T19:59:39.674Z",
-    "pendingAttemptedAt": "2026-12-20T18:59:39.674Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1353/10920"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-20T22:19:37.040Z",
+    "pendingAttemptedAt": "2026-12-20T20:19:37.040Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/20/sunderland-fight-back-to-earn-dramatic-point-against-palace"
   },
   {
     "source": "SAFC Official",
@@ -903,10 +903,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/467705f0-fc98-11f1-94b3-5163e21c9647.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T17:35:04.698Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-20T19:59:21.396Z",
-    "pendingAttemptedAt": "2026-12-20T18:59:21.396Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 682/10920"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-20T22:19:36.069Z",
+    "pendingAttemptedAt": "2026-12-20T20:19:36.069Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/20/le-bris-hails-sunderland-spirit-in-2-2-draw-vs-palace"
   },
   {
     "source": "SAFC Official",
@@ -943,9 +943,33 @@
     "publishedAt": "2026-12-20T19:00:28.000Z",
     "summary": "The stats experts at Opta predict where Sunderland will finish in this season’s final Premier League table.",
     "firstSeenAt": "2026-12-20T19:35:27.645Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-20T20:49:34.603Z",
+    "pendingAttemptedAt": "2026-12-20T20:19:34.603Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-predicted-final-premier-league-finish-9518053"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Sunderland star praised for ‘moment of magic’ in dramatic comeback against Crystal Palace",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-star-moment-magic-dramatic-crystal-palace-comeback-9518005",
+    "publishedAt": "2026-12-20T20:00:05.000Z",
+    "summary": "Trai Hume played a leading role in Sunderland’s dramatic comeback against Premier League rivals Crystal Palace.",
+    "firstSeenAt": "2026-12-20T20:19:33.003Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-20T19:50:28.501Z",
-    "pendingAttemptedAt": "2026-12-20T19:35:28.501Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-predicted-final-premier-league-finish-9518053"
+    "nextAttemptAt": "2026-12-20T20:34:33.967Z",
+    "pendingAttemptedAt": "2026-12-20T20:19:33.967Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-star-moment-magic-dramatic-crystal-palace-comeback-9518005"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Trai Hume breaks silence on Sunderland VAR controversy and reveals what he saw during Nilson Angulo penalty incident",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/trai-hume-sunderland-var-crystal-palace-9518131",
+    "publishedAt": "2026-12-20T19:50:14.000Z",
+    "summary": "Trai Hume has addressed the controversial refereeing decisions during Sunderland’s draw with Crystal Palace",
+    "firstSeenAt": "2026-12-20T20:19:33.003Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-20T20:34:34.335Z",
+    "pendingAttemptedAt": "2026-12-20T20:19:34.335Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/trai-hume-sunderland-var-crystal-palace-9518131"
   }
 ]
