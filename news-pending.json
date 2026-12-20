@@ -549,10 +549,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b54c5ac0-f7d9-11f1-b4f2-437d3bb9bf9c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T15:14:36.612Z",
-    "pendingAttempts": 22,
-    "nextAttemptAt": "2026-12-19T23:57:48.908Z",
-    "pendingAttemptedAt": "2026-12-19T19:57:48.908Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/15/is-extra-time-in-place-for-the-carabao-cup-quarter-finals-"
+    "pendingAttempts": 23,
+    "nextAttemptAt": "2026-12-20T04:40:17.455Z",
+    "pendingAttemptedAt": "2026-12-20T00:40:17.455Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 734/10920"
   },
   {
     "source": "SAFC Official",
@@ -563,10 +563,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b85a70f0-f890-11f1-95fd-2365cd2ca609.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T17:47:12.624Z",
-    "pendingAttempts": 22,
-    "nextAttemptAt": "2026-12-19T23:57:48.176Z",
-    "pendingAttemptedAt": "2026-12-19T19:57:48.176Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/15/safc-women-launch-part-wsl2-season-ticket-for-2027"
+    "pendingAttempts": 23,
+    "nextAttemptAt": "2026-12-20T04:39:44.337Z",
+    "pendingAttemptedAt": "2026-12-20T00:39:44.337Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 709/10920"
   },
   {
     "source": "SAFC Official",
@@ -577,10 +577,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8beefe60-f894-11f1-b5f9-d55a2dc1defd.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T18:56:29.509Z",
-    "pendingAttempts": 23,
-    "nextAttemptAt": "2026-12-19T23:57:47.531Z",
-    "pendingAttemptedAt": "2026-12-19T19:57:47.531Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/15/team-news--carabao-cup-quarter-final"
+    "pendingAttempts": 24,
+    "nextAttemptAt": "2026-12-20T04:39:31.893Z",
+    "pendingAttemptedAt": "2026-12-20T00:39:31.893Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 845/10920"
   },
   {
     "source": "SAFC Official",
@@ -591,10 +591,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d78531e0-d216-11f1-b2a1-e19e6534c120.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T09:24:43.112Z",
-    "pendingAttempts": 20,
-    "nextAttemptAt": "2026-12-19T23:57:46.927Z",
-    "pendingAttemptedAt": "2026-12-19T19:57:46.927Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/16/where-to-go-for-live-coverage-and-highlights-of-crystal-palace-vs-sunderland"
+    "pendingAttempts": 21,
+    "nextAttemptAt": "2026-12-20T04:39:20.314Z",
+    "pendingAttemptedAt": "2026-12-20T00:39:20.314Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 827/10920"
   },
   {
     "source": "SAFC Official",
@@ -759,10 +759,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/6f810550-fae4-11f1-820f-e5def4abea36.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T17:06:18.207Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-20T00:28:03.880Z",
-    "pendingAttemptedAt": "2026-12-19T20:28:03.880Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 890/10920"
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-20T04:39:07.569Z",
+    "pendingAttemptedAt": "2026-12-20T00:39:07.569Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 911/10920"
   },
   {
     "source": "SAFC Official",
