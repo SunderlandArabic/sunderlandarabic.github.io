@@ -809,10 +809,10 @@
     "publishedAt": "2026-12-20T07:00:41.000Z",
     "summary": "Luke O’Nien has offered his assessment of Sunderland’s demanding fixture schedule and ongoing injury crisis",
     "firstSeenAt": "2026-12-20T07:36:50.182Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-20T17:01:27.023Z",
-    "pendingAttemptedAt": "2026-12-20T13:01:27.023Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2646/3248"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-21T02:39:54.561Z",
+    "pendingAttemptedAt": "2026-12-20T22:39:54.561Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/luke-onien-sunderland-injuries-fixtures-9511697"
   },
   {
     "source": "SAFC Official",
@@ -877,9 +877,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a3da2290-fc93-11f1-9b39-39fc8c048037.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T16:38:45.912Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-20T22:19:37.040Z",
-    "pendingAttemptedAt": "2026-12-20T20:19:37.040Z",
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-21T02:39:54.299Z",
+    "pendingAttemptedAt": "2026-12-20T22:39:54.299Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/20/sunderland-fight-back-to-earn-dramatic-point-against-palace"
   },
   {
@@ -891,9 +891,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/467705f0-fc98-11f1-94b3-5163e21c9647.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T17:35:04.698Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-20T22:19:36.069Z",
-    "pendingAttemptedAt": "2026-12-20T20:19:36.069Z",
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-21T02:39:53.695Z",
+    "pendingAttemptedAt": "2026-12-20T22:39:53.695Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/20/le-bris-hails-sunderland-spirit-in-2-2-draw-vs-palace"
   },
   {
@@ -943,10 +943,10 @@
     "publishedAt": "2026-12-20T20:21:58.000Z",
     "summary": "Sunderland’s battle for Premier League survival has taken another twist following a managerial sacking",
     "firstSeenAt": "2026-12-20T21:11:10.715Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-20T22:16:47.427Z",
-    "pendingAttemptedAt": "2026-12-20T21:46:47.427Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderlands-premier-league-relegation-rivals-sack-manager-after-ps200m-summer-transfer-spend-9518145"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-20T23:39:52.880Z",
+    "pendingAttemptedAt": "2026-12-20T22:39:52.880Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderlands-premier-league-relegation-rivals-sack-manager-after-ps200m-summer-transfer-spend-9518145"
   },
   {
     "source": "Sunderland Echo",
@@ -955,9 +955,9 @@
     "publishedAt": "2026-12-20T21:23:51.000Z",
     "summary": "See if you can spot yourself in our latest Sunderland fan gallery from the Stadium of Light against Crystal Palace",
     "firstSeenAt": "2026-12-20T21:46:28.452Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-20T22:01:43.487Z",
-    "pendingAttemptedAt": "2026-12-20T21:46:43.487Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1175/2364"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-20T23:09:52.524Z",
+    "pendingAttemptedAt": "2026-12-20T22:39:52.524Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-fan-gallery-crystal-palace-9518127"
   }
 ]
