@@ -875,10 +875,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/ba403c40-fc93-11f1-9b39-39fc8c048037.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T16:38:45.912Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-20T21:35:54.387Z",
-    "pendingAttemptedAt": "2026-12-20T19:35:54.387Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 969/10920"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-21T01:47:02.839Z",
+    "pendingAttemptedAt": "2026-12-20T21:47:02.839Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 661/10920"
   },
   {
     "source": "SAFC Official",
@@ -943,10 +943,10 @@
     "publishedAt": "2026-12-20T20:00:05.000Z",
     "summary": "Trai Hume played a leading role in Sunderland’s dramatic comeback against Premier League rivals Crystal Palace.",
     "firstSeenAt": "2026-12-20T20:19:33.003Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-20T21:41:27.340Z",
-    "pendingAttemptedAt": "2026-12-20T21:11:27.340Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2010/2806"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-20T22:46:47.773Z",
+    "pendingAttemptedAt": "2026-12-20T21:46:47.773Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-star-moment-magic-dramatic-crystal-palace-comeback-9518005"
   },
   {
     "source": "Sunderland Echo",
@@ -955,9 +955,21 @@
     "publishedAt": "2026-12-20T20:21:58.000Z",
     "summary": "Sunderland’s battle for Premier League survival has taken another twist following a managerial sacking",
     "firstSeenAt": "2026-12-20T21:11:10.715Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-20T22:16:47.427Z",
+    "pendingAttemptedAt": "2026-12-20T21:46:47.427Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderlands-premier-league-relegation-rivals-sack-manager-after-ps200m-summer-transfer-spend-9518145"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "86 amazing photos of Sunderland fans as Black Cats stage dramatic comeback against Crystal Palace – gallery",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-fan-gallery-crystal-palace-9518127",
+    "publishedAt": "2026-12-20T21:23:51.000Z",
+    "summary": "See if you can spot yourself in our latest Sunderland fan gallery from the Stadium of Light against Crystal Palace",
+    "firstSeenAt": "2026-12-20T21:46:28.452Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-20T21:26:19.459Z",
-    "pendingAttemptedAt": "2026-12-20T21:11:19.459Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2103/2714"
+    "nextAttemptAt": "2026-12-20T22:01:43.487Z",
+    "pendingAttemptedAt": "2026-12-20T21:46:43.487Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1175/2364"
   }
 ]
