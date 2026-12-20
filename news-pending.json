@@ -797,36 +797,10 @@
     "publishedAt": "2026-12-19T09:00:53.000Z",
     "summary": "Sunderland resume their Premier League campaign when they face Crystal Palace at the Stadium of Light on Sunday afternoon",
     "firstSeenAt": "2026-12-19T09:09:08.577Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-20T13:07:47.587Z",
-    "pendingAttemptedAt": "2026-12-20T09:07:47.587Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-injury-news-crystal-palace-9513888"
-  },
-  {
-    "source": "SAFC Official",
-    "title": "Where to go for live coverage and highlights of Sunderland vs Crystal Palace",
-    "url": "https://safc.com/news/2026/december/19/where-to-go-for-live-coverage-of-sunderland-vs-crystal-palace",
-    "publishedAt": "2026-12-19T09:00:00.000Z",
-    "summary": "Sunderland return to Premier League action at the Stadium of Light this weekend against Crystal Palace - and you can enjoy comprehensive coverage of the game on safc.com",
-    "image": "https://images.gc.safcservices.com/fit-in/1200x675/93322fb0-fa30-11f1-9cdd-85fa9774c172.jpg",
-    "officialGamechanger": true,
-    "firstSeenAt": "2026-12-19T09:09:08.577Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-20T13:07:49.054Z",
-    "pendingAttemptedAt": "2026-12-20T09:07:49.054Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/19/where-to-go-for-live-coverage-of-sunderland-vs-crystal-palace"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Sunderland v Crystal Palace: Average xG, possession & clean sheet record compared",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-crystal-palace-xg-possession-clean-sheet-9516270",
-    "publishedAt": "2026-12-19T17:00:07.000Z",
-    "summary": "Average xG, possession & clean sheet record compared ahead of Sunderland v Palace",
-    "firstSeenAt": "2026-12-19T17:15:01.779Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-20T13:07:47.288Z",
-    "pendingAttemptedAt": "2026-12-20T09:07:47.288Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-crystal-palace-xg-possession-clean-sheet-9516270"
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2026-12-20T17:48:39.142Z",
+    "pendingAttemptedAt": "2026-12-20T13:48:39.142Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 687/872"
   },
   {
     "source": "Sunderland Echo",
@@ -861,10 +835,10 @@
     "publishedAt": "2026-12-20T12:48:38.000Z",
     "summary": "Sunderland are back in Premier League action on Sunday afternoon but have a threadbare squad",
     "firstSeenAt": "2026-12-20T13:00:22.346Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-20T13:15:37.229Z",
-    "pendingAttemptedAt": "2026-12-20T13:00:37.229Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1779/2461"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-20T14:18:04.548Z",
+    "pendingAttemptedAt": "2026-12-20T13:48:04.548Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1803/2461"
   },
   {
     "source": "SAFC Official",
@@ -875,9 +849,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/0b27d270-fc6d-11f1-a54b-27dc7ddd60c0.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T13:00:22.346Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-20T13:15:50.393Z",
-    "pendingAttemptedAt": "2026-12-20T13:00:50.393Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 901/10920"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-20T14:18:16.671Z",
+    "pendingAttemptedAt": "2026-12-20T13:48:16.671Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 845/10920"
   }
 ]
