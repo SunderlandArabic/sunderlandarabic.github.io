@@ -507,10 +507,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/39a49090-f87e-11f1-95d9-c3ddbeaef4e4.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T12:52:32.748Z",
-    "pendingAttempts": 23,
-    "nextAttemptAt": "2026-12-20T10:01:51.643Z",
-    "pendingAttemptedAt": "2026-12-20T06:01:51.643Z",
-    "lastExtractionError": "Gemini 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 1h58m8.362947429s."
+    "pendingAttempts": 24,
+    "nextAttemptAt": "2026-12-20T15:45:18.675Z",
+    "pendingAttemptedAt": "2026-12-20T11:45:18.675Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 820/10920"
   },
   {
     "source": "SAFC Official",
@@ -549,10 +549,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b54c5ac0-f7d9-11f1-b4f2-437d3bb9bf9c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T15:14:36.612Z",
-    "pendingAttempts": 24,
-    "nextAttemptAt": "2026-12-20T08:53:59.193Z",
-    "pendingAttemptedAt": "2026-12-20T04:53:59.193Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 700/10920"
+    "pendingAttempts": 25,
+    "nextAttemptAt": "2026-12-20T15:45:02.919Z",
+    "pendingAttemptedAt": "2026-12-20T11:45:02.919Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 802/10920"
   },
   {
     "source": "SAFC Official",
@@ -563,10 +563,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b85a70f0-f890-11f1-95fd-2365cd2ca609.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T17:47:12.624Z",
-    "pendingAttempts": 24,
-    "nextAttemptAt": "2026-12-20T08:53:46.757Z",
-    "pendingAttemptedAt": "2026-12-20T04:53:46.757Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 900/10920"
+    "pendingAttempts": 25,
+    "nextAttemptAt": "2026-12-20T15:44:48.737Z",
+    "pendingAttemptedAt": "2026-12-20T11:44:48.737Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 834/10920"
   },
   {
     "source": "SAFC Official",
@@ -577,10 +577,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8beefe60-f894-11f1-b5f9-d55a2dc1defd.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T18:56:29.509Z",
-    "pendingAttempts": 25,
-    "nextAttemptAt": "2026-12-20T08:53:32.123Z",
-    "pendingAttemptedAt": "2026-12-20T04:53:32.123Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 871/10920"
+    "pendingAttempts": 26,
+    "nextAttemptAt": "2026-12-20T15:44:35.542Z",
+    "pendingAttemptedAt": "2026-12-20T11:44:35.542Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1274/10920"
   },
   {
     "source": "SAFC Official",
@@ -849,9 +849,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d00dc040-fc63-11f1-a77f-8b6be33bf219.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T11:12:50.145Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-20T11:28:27.593Z",
-    "pendingAttemptedAt": "2026-12-20T11:13:27.593Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-20T12:14:19.973Z",
+    "pendingAttemptedAt": "2026-12-20T11:44:19.973Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3164/10920"
   }
 ]
