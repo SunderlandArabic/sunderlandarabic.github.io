@@ -633,10 +633,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/5ff76f80-f999-11f1-b93b-090b08187cad.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T22:12:57.866Z",
-    "pendingAttempts": 20,
-    "nextAttemptAt": "2026-12-20T08:17:36.033Z",
-    "pendingAttemptedAt": "2026-12-20T04:17:36.033Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 879/10920"
+    "pendingAttempts": 21,
+    "nextAttemptAt": "2026-12-20T14:17:05.264Z",
+    "pendingAttemptedAt": "2026-12-20T10:17:05.264Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 988/10920"
   },
   {
     "source": "SAFC Official",
@@ -661,10 +661,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/93e3f5f0-f9a0-11f1-83f5-bf37cf7b25f8.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T22:46:44.307Z",
-    "pendingAttempts": 20,
-    "nextAttemptAt": "2026-12-20T08:17:21.651Z",
-    "pendingAttemptedAt": "2026-12-20T04:17:21.651Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 722/10920"
+    "pendingAttempts": 21,
+    "nextAttemptAt": "2026-12-20T14:16:45.908Z",
+    "pendingAttemptedAt": "2026-12-20T10:16:45.908Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 897/10920"
   },
   {
     "source": "SAFC Official",
@@ -675,10 +675,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/bfee33c0-ea48-11f1-868a-ddb5d687fe48.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-17T07:36:12.440Z",
-    "pendingAttempts": 19,
-    "nextAttemptAt": "2026-12-20T10:00:22.580Z",
-    "pendingAttemptedAt": "2026-12-20T06:00:22.580Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 826/10920"
+    "pendingAttempts": 20,
+    "nextAttemptAt": "2026-12-20T14:16:24.177Z",
+    "pendingAttemptedAt": "2026-12-20T10:16:24.177Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 765/10920"
   },
   {
     "source": "SAFC Official",
@@ -689,10 +689,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9eadf120-ef14-11f1-99be-cf7e5b975abe.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-17T13:06:12.251Z",
-    "pendingAttempts": 18,
-    "nextAttemptAt": "2026-12-20T08:17:08.702Z",
-    "pendingAttemptedAt": "2026-12-20T04:17:08.702Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 629/10920"
+    "pendingAttempts": 19,
+    "nextAttemptAt": "2026-12-20T14:16:06.673Z",
+    "pendingAttemptedAt": "2026-12-20T10:16:06.673Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 669/10920"
   },
   {
     "source": "SAFC Official",
@@ -835,10 +835,10 @@
     "publishedAt": "2026-12-20T07:00:41.000Z",
     "summary": "Luke O’Nien has offered his assessment of Sunderland’s demanding fixture schedule and ongoing injury crisis",
     "firstSeenAt": "2026-12-20T07:36:50.182Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-20T10:07:46.932Z",
-    "pendingAttemptedAt": "2026-12-20T09:07:46.932Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/luke-onien-sunderland-injuries-fixtures-9511697"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-20T12:15:51.497Z",
+    "pendingAttemptedAt": "2026-12-20T10:15:51.497Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2692/3236"
   },
   {
     "source": "Sunderland Echo",
