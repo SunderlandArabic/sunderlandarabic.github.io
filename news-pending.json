@@ -535,10 +535,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/167c0f80-f874-11f1-be6d-f79334b3108b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T12:52:32.748Z",
-    "pendingAttempts": 19,
-    "nextAttemptAt": "2026-12-20T06:09:34.373Z",
-    "pendingAttemptedAt": "2026-12-20T02:09:34.373Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 924/10920"
+    "pendingAttempts": 20,
+    "nextAttemptAt": "2026-12-20T10:45:00.079Z",
+    "pendingAttemptedAt": "2026-12-20T06:45:00.079Z",
+    "lastExtractionError": "Gemini 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 1h14m59.940309165s."
   },
   {
     "source": "SAFC Official",
@@ -745,10 +745,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8c796a50-fa24-11f1-8bc5-f794a4b4d789.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T15:14:08.506Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-20T06:09:22.001Z",
-    "pendingAttemptedAt": "2026-12-20T02:09:22.001Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 619/10920"
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2026-12-20T10:44:24.480Z",
+    "pendingAttemptedAt": "2026-12-20T06:44:24.480Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 625/10920"
   },
   {
     "source": "SAFC Official",
@@ -773,10 +773,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/96491b80-fb13-11f1-b599-410845fec4c5.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T18:59:22.970Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2026-12-20T06:09:01.678Z",
-    "pendingAttemptedAt": "2026-12-20T02:09:01.678Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1053/10920"
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2026-12-20T10:43:51.747Z",
+    "pendingAttemptedAt": "2026-12-20T06:43:51.747Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 992/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -785,10 +785,10 @@
     "publishedAt": "2026-12-19T08:00:57.000Z",
     "summary": "Jules Ahoka has been in fine form for Sunderland in recent weeks amid Granit Xhaka’s ongoing injury absence.",
     "firstSeenAt": "2026-12-19T08:33:40.026Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-20T06:08:46.565Z",
-    "pendingAttemptedAt": "2026-12-20T02:08:46.565Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1809/2479"
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-20T10:43:09.504Z",
+    "pendingAttemptedAt": "2026-12-20T06:43:09.504Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-kevin-phillips-granit-xhaka-ahoka-9511116"
   },
   {
     "source": "Sunderland Echo",
@@ -827,5 +827,17 @@
     "nextAttemptAt": "2026-12-20T06:53:25.789Z",
     "pendingAttemptedAt": "2026-12-20T02:53:25.789Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3168/3171"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Régis Le Bris explains Juan Riquelme Angulo’s lack of game time at Sunderland and drops January hint",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-regis-le-bris-juan-riquelme-angulo-9513800",
+    "publishedAt": "2026-12-20T06:00:19.000Z",
+    "summary": "Sunderland are assessing their options ahead of the January transfer window",
+    "firstSeenAt": "2026-12-20T06:42:50.932Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-20T06:58:08.469Z",
+    "pendingAttemptedAt": "2026-12-20T06:43:08.469Z",
+    "lastExtractionError": "Gemini 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 1h16m51.55006882s."
   }
 ]
