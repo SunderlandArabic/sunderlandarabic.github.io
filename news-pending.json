@@ -479,10 +479,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/4af607b0-f861-11f1-91d4-db3b97ab271f.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T09:42:59.956Z",
-    "pendingAttempts": 17,
-    "nextAttemptAt": "2026-12-20T06:53:58.461Z",
-    "pendingAttemptedAt": "2026-12-20T02:53:58.461Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1045/10920"
+    "pendingAttempts": 18,
+    "nextAttemptAt": "2026-12-20T17:01:39.459Z",
+    "pendingAttemptedAt": "2026-12-20T13:01:39.459Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 975/10920"
   },
   {
     "source": "SAFC Official",
@@ -835,10 +835,10 @@
     "publishedAt": "2026-12-20T07:00:41.000Z",
     "summary": "Luke O’Nien has offered his assessment of Sunderland’s demanding fixture schedule and ongoing injury crisis",
     "firstSeenAt": "2026-12-20T07:36:50.182Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-20T12:15:51.497Z",
-    "pendingAttemptedAt": "2026-12-20T10:15:51.497Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2692/3236"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-20T17:01:27.023Z",
+    "pendingAttemptedAt": "2026-12-20T13:01:27.023Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2646/3248"
   },
   {
     "source": "SAFC Official",
@@ -849,9 +849,35 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d00dc040-fc63-11f1-a77f-8b6be33bf219.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T11:12:50.145Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-20T12:14:19.973Z",
-    "pendingAttemptedAt": "2026-12-20T11:44:19.973Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3164/10920"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-20T14:01:09.870Z",
+    "pendingAttemptedAt": "2026-12-20T13:01:09.870Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4569/10920"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Sunderland team news explained as Black Cats rocked by yet more major injury blows",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-brian-brobbey-crystal-palace-9517776",
+    "publishedAt": "2026-12-20T12:48:38.000Z",
+    "summary": "Sunderland are back in Premier League action on Sunday afternoon but have a threadbare squad",
+    "firstSeenAt": "2026-12-20T13:00:22.346Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-20T13:15:37.229Z",
+    "pendingAttemptedAt": "2026-12-20T13:00:37.229Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1779/2461"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Team news: Diarra handed first start as Le Bris reshuffles his side",
+    "url": "https://safc.com/news/2026/december/20/team-news--diarra-handed-first-start-as-le-bris-reshuffles-his-side",
+    "publishedAt": "2026-12-20T11:23:52.000Z",
+    "summary": "Régis Le Bris has named his Sunderland XI for today’s Premier League encounter with Crystal Palace, kick-off 2pm GMT.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/0b27d270-fc6d-11f1-a54b-27dc7ddd60c0.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-20T13:00:22.346Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-20T13:15:50.393Z",
+    "pendingAttemptedAt": "2026-12-20T13:00:50.393Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 901/10920"
   }
 ]
