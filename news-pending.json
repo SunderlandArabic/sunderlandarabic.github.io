@@ -647,10 +647,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/c33e47e0-f998-11f1-b93b-090b08187cad.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T22:12:57.866Z",
-    "pendingAttempts": 20,
-    "nextAttemptAt": "2026-12-20T08:18:06.161Z",
-    "pendingAttemptedAt": "2026-12-20T04:18:06.161Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 836/10920"
+    "pendingAttempts": 21,
+    "nextAttemptAt": "2026-12-20T14:46:05.130Z",
+    "pendingAttemptedAt": "2026-12-20T10:46:05.129Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 821/10920"
   },
   {
     "source": "SAFC Official",
@@ -745,10 +745,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8c796a50-fa24-11f1-8bc5-f794a4b4d789.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T15:14:08.506Z",
-    "pendingAttempts": 13,
-    "nextAttemptAt": "2026-12-20T10:44:24.480Z",
-    "pendingAttemptedAt": "2026-12-20T06:44:24.480Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 625/10920"
+    "pendingAttempts": 14,
+    "nextAttemptAt": "2026-12-20T14:45:40.866Z",
+    "pendingAttemptedAt": "2026-12-20T10:45:40.866Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -773,10 +773,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/96491b80-fb13-11f1-b599-410845fec4c5.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T18:59:22.970Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-20T10:43:51.747Z",
-    "pendingAttemptedAt": "2026-12-20T06:43:51.747Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 992/10920"
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2026-12-20T14:45:29.291Z",
+    "pendingAttemptedAt": "2026-12-20T10:45:29.291Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 947/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -785,9 +785,9 @@
     "publishedAt": "2026-12-19T08:00:57.000Z",
     "summary": "Jules Ahoka has been in fine form for Sunderland in recent weeks amid Granit Xhaka’s ongoing injury absence.",
     "firstSeenAt": "2026-12-19T08:33:40.026Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-20T10:43:09.504Z",
-    "pendingAttemptedAt": "2026-12-20T06:43:09.504Z",
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2026-12-20T14:45:08.927Z",
+    "pendingAttemptedAt": "2026-12-20T10:45:08.927Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-kevin-phillips-granit-xhaka-ahoka-9511116"
   },
   {
@@ -839,17 +839,5 @@
     "nextAttemptAt": "2026-12-20T12:15:51.497Z",
     "pendingAttemptedAt": "2026-12-20T10:15:51.497Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2692/3236"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Florent Ghisolfi linked with potential £97m Sunderland transfer reshuffle as fresh January twists emerge",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/florent-ghisolfi-linked-with-potential-ps97m-sunderland-transfer-reshuffle-as-fresh-january-twists-emerge-9517404",
-    "publishedAt": "2026-12-20T09:00:10.000Z",
-    "summary": "The latest Sunderland transfer news and speculation as Florent Ghisolfi prepares for the January transfer window",
-    "firstSeenAt": "2026-12-20T09:07:45.630Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-20T10:17:53.923Z",
-    "pendingAttemptedAt": "2026-12-20T09:47:53.923Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
