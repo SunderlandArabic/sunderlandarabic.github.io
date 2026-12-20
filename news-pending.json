@@ -875,10 +875,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/ba403c40-fc93-11f1-9b39-39fc8c048037.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T16:38:45.912Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-20T16:54:01.974Z",
-    "pendingAttemptedAt": "2026-12-20T16:39:01.974Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1035/10920"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-20T18:05:56.991Z",
+    "pendingAttemptedAt": "2026-12-20T17:35:56.991Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1404/10920"
   },
   {
     "source": "SAFC Official",
@@ -905,5 +905,31 @@
     "nextAttemptAt": "2026-12-20T16:54:42.716Z",
     "pendingAttemptedAt": "2026-12-20T16:39:42.716Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1668/2216"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Le Bris hails Sunderland Spirit in 2-2 draw vs Palace",
+    "url": "https://safc.com/news/2026/december/20/le-bris-hails-sunderland-spirit-in-2-2-draw-vs-palace",
+    "publishedAt": "2026-12-20T17:12:22.000Z",
+    "summary": "Régis Le Bris has praised his Sunderland players for their spirit shown during the 2-2 draw with Crystal Palace at the Stadium of Light.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/467705f0-fc98-11f1-94b3-5163e21c9647.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-20T17:35:04.698Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-20T17:50:21.359Z",
+    "pendingAttemptedAt": "2026-12-20T17:35:21.359Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 994/10920"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Sunderland Injury Update after Palace Draw",
+    "url": "https://safc.com/news/2026/december/20/sunderland-injury-update-after-palace-draw",
+    "publishedAt": "2026-12-20T16:26:00.000Z",
+    "summary": "Régis Le Bris has given an update on the fitness of his Sunderland squad after the dramatic game against Crystal Palace at the Stadium of Light.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/eed68650-fc91-11f1-82a4-092de88a1016.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-20T17:35:04.698Z",
+    "pendingAttempts": 0,
+    "nextAttemptAt": ""
   }
 ]
