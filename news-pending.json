@@ -423,10 +423,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/09ba25f0-f7bd-11f1-8c44-03540868868e.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T13:24:36.196Z",
-    "pendingAttempts": 17,
-    "nextAttemptAt": "2026-12-20T01:26:21.329Z",
-    "pendingAttemptedAt": "2026-12-19T21:26:21.329Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 669/10920"
+    "pendingAttempts": 18,
+    "nextAttemptAt": "2026-12-20T07:36:14.281Z",
+    "pendingAttemptedAt": "2026-12-20T03:36:14.281Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 820/10920"
   },
   {
     "source": "SAFC Official",
@@ -717,10 +717,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f391bc10-fa2e-11f1-8e22-618f3669bab4.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T10:38:17.948Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-20T02:57:52.718Z",
-    "pendingAttemptedAt": "2026-12-19T22:57:52.718Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 937/10920"
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2026-12-20T07:36:00.955Z",
+    "pendingAttemptedAt": "2026-12-20T03:36:00.955Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 884/10920"
   },
   {
     "source": "SAFC Official",
@@ -731,10 +731,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/064c0ec0-fad2-11f1-b4e5-7bc8c715146d.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T11:19:51.276Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-20T02:57:40.530Z",
-    "pendingAttemptedAt": "2026-12-19T22:57:40.530Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 767/10920"
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2026-12-20T07:35:50.096Z",
+    "pendingAttemptedAt": "2026-12-20T03:35:50.096Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 939/10920"
   },
   {
     "source": "SAFC Official",
@@ -797,10 +797,10 @@
     "publishedAt": "2026-12-19T09:00:53.000Z",
     "summary": "Sunderland resume their Premier League campaign when they face Crystal Palace at the Stadium of Light on Sunday afternoon",
     "firstSeenAt": "2026-12-19T09:09:08.577Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-20T02:57:11.080Z",
-    "pendingAttemptedAt": "2026-12-19T22:57:11.080Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1435/2057"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-20T07:34:53.258Z",
+    "pendingAttemptedAt": "2026-12-20T03:34:53.258Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1109/2051"
   },
   {
     "source": "SAFC Official",
@@ -811,10 +811,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/93322fb0-fa30-11f1-9cdd-85fa9774c172.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-19T09:09:08.577Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-20T02:57:27.556Z",
-    "pendingAttemptedAt": "2026-12-19T22:57:27.556Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2477/10920"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-20T07:35:22.769Z",
+    "pendingAttemptedAt": "2026-12-20T03:35:22.769Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 738/10920"
   },
   {
     "source": "Sunderland Echo",
