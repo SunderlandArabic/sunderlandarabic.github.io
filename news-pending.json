@@ -861,10 +861,10 @@
     "publishedAt": "2026-12-20T15:06:58.000Z",
     "summary": "Sunderland had a credible claim for a penalty in Sunday’s home game with Premier League rivals Crystal Palace",
     "firstSeenAt": "2026-12-20T15:14:30.698Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-20T16:18:41.422Z",
-    "pendingAttemptedAt": "2026-12-20T15:48:41.422Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2535/2926"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-20T20:36:06.623Z",
+    "pendingAttemptedAt": "2026-12-20T19:36:06.623Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/penalty-former-sunderland-striker-big-call-crystal-palace-9517922"
   },
   {
     "source": "SAFC Official",
@@ -875,10 +875,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/ba403c40-fc93-11f1-9b39-39fc8c048037.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T16:38:45.912Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-20T19:16:32.634Z",
-    "pendingAttemptedAt": "2026-12-20T18:16:32.634Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 910/10920"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-20T21:35:54.387Z",
+    "pendingAttemptedAt": "2026-12-20T19:35:54.387Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 969/10920"
   },
   {
     "source": "SAFC Official",
@@ -917,10 +917,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/eed68650-fc91-11f1-82a4-092de88a1016.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T17:35:04.698Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-20T19:15:04.027Z",
-    "pendingAttemptedAt": "2026-12-20T19:00:04.027Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 970/10920"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-20T20:06:05.746Z",
+    "pendingAttemptedAt": "2026-12-20T19:36:05.746Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 882/10920"
   },
   {
     "source": "SAFC Official",
@@ -931,9 +931,21 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f9422fa0-fc9f-11f1-8a67-29554efe7173.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T18:15:41.626Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-20T19:29:02.340Z",
-    "pendingAttemptedAt": "2026-12-20T18:59:02.340Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 766/10920"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-20T20:35:36.453Z",
+    "pendingAttemptedAt": "2026-12-20T19:35:36.453Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 769/10920"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Sunderland’s new predicted final Premier League finish after brave Crystal Palace fightback",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-predicted-final-premier-league-finish-9518053",
+    "publishedAt": "2026-12-20T19:00:28.000Z",
+    "summary": "The stats experts at Opta predict where Sunderland will finish in this season’s final Premier League table.",
+    "firstSeenAt": "2026-12-20T19:35:27.645Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-20T19:50:28.501Z",
+    "pendingAttemptedAt": "2026-12-20T19:35:28.501Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-predicted-final-premier-league-finish-9518053"
   }
 ]
