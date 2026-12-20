@@ -875,10 +875,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/ba403c40-fc93-11f1-9b39-39fc8c048037.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T16:38:45.912Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-20T18:05:56.991Z",
-    "pendingAttemptedAt": "2026-12-20T17:35:56.991Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1404/10920"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-20T19:16:32.634Z",
+    "pendingAttemptedAt": "2026-12-20T18:16:32.634Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 910/10920"
   },
   {
     "source": "SAFC Official",
@@ -889,10 +889,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a3da2290-fc93-11f1-9b39-39fc8c048037.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T16:38:45.912Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-20T16:54:18.594Z",
-    "pendingAttemptedAt": "2026-12-20T16:39:18.594Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-20T18:46:50.447Z",
+    "pendingAttemptedAt": "2026-12-20T18:16:50.447Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 1161/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -915,10 +915,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/467705f0-fc98-11f1-94b3-5163e21c9647.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T17:35:04.698Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-20T17:50:21.359Z",
-    "pendingAttemptedAt": "2026-12-20T17:35:21.359Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 994/10920"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-20T18:46:19.602Z",
+    "pendingAttemptedAt": "2026-12-20T18:16:19.602Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 729/10920"
   },
   {
     "source": "SAFC Official",
@@ -931,5 +931,19 @@
     "firstSeenAt": "2026-12-20T17:35:04.698Z",
     "pendingAttempts": 0,
     "nextAttemptAt": ""
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Report | SAFC Women end 2026 with Sheffield United victory",
+    "url": "https://safc.com/news/2026/december/20/report---safc-women-end-2026-with-sheffield-united-victory",
+    "publishedAt": "2026-12-20T18:06:27.000Z",
+    "summary": "",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/f9422fa0-fc9f-11f1-8a67-29554efe7173.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-20T18:15:41.626Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-20T18:30:57.086Z",
+    "pendingAttemptedAt": "2026-12-20T18:15:57.086Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 778/10920"
   }
 ]
