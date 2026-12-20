@@ -889,22 +889,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a3da2290-fc93-11f1-9b39-39fc8c048037.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T16:38:45.912Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-20T18:46:50.447Z",
-    "pendingAttemptedAt": "2026-12-20T18:16:50.447Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 1161/10920"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Phil Smith’s Sunderland AFC player ratings vs Crystal Palace with two 8/10s in second-half rally",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-afc-player-ratings-crystal-palace-premier-league-9517847",
-    "publishedAt": "2026-12-20T16:22:10.000Z",
-    "summary": "Sunderland were back in Premier League action against Crystal Palace at the Stadium of Light on Sunday afternoon",
-    "firstSeenAt": "2026-12-20T16:38:45.912Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-20T16:54:42.716Z",
-    "pendingAttemptedAt": "2026-12-20T16:39:42.716Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1668/2216"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-20T19:59:39.674Z",
+    "pendingAttemptedAt": "2026-12-20T18:59:39.674Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1353/10920"
   },
   {
     "source": "SAFC Official",
@@ -915,10 +903,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/467705f0-fc98-11f1-94b3-5163e21c9647.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T17:35:04.698Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-20T18:46:19.602Z",
-    "pendingAttemptedAt": "2026-12-20T18:16:19.602Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 729/10920"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-20T19:59:21.396Z",
+    "pendingAttemptedAt": "2026-12-20T18:59:21.396Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 682/10920"
   },
   {
     "source": "SAFC Official",
@@ -929,8 +917,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/eed68650-fc91-11f1-82a4-092de88a1016.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T17:35:04.698Z",
-    "pendingAttempts": 0,
-    "nextAttemptAt": ""
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-20T19:15:04.027Z",
+    "pendingAttemptedAt": "2026-12-20T19:00:04.027Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 970/10920"
   },
   {
     "source": "SAFC Official",
@@ -941,9 +931,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f9422fa0-fc9f-11f1-8a67-29554efe7173.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T18:15:41.626Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-20T18:30:57.086Z",
-    "pendingAttemptedAt": "2026-12-20T18:15:57.086Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 778/10920"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-20T19:29:02.340Z",
+    "pendingAttemptedAt": "2026-12-20T18:59:02.340Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 766/10920"
   }
 ]
