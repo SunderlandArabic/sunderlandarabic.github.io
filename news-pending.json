@@ -823,22 +823,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d00dc040-fc63-11f1-a77f-8b6be33bf219.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T11:12:50.145Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-20T16:33:37.005Z",
-    "pendingAttemptedAt": "2026-12-20T14:33:37.005Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/20/what-s-in-this-week-s-matchday-programme-"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Sunderland team news explained as Black Cats rocked by yet more major injury blows",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-brian-brobbey-crystal-palace-9517776",
-    "publishedAt": "2026-12-20T12:48:38.000Z",
-    "summary": "Sunderland are back in Premier League action on Sunday afternoon but have a threadbare squad",
-    "firstSeenAt": "2026-12-20T13:00:22.346Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-20T17:49:07.717Z",
-    "pendingAttemptedAt": "2026-12-20T15:49:07.717Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2321/2497"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-21T01:57:50.824Z",
+    "pendingAttemptedAt": "2026-12-20T21:57:50.824Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5470/10920"
   },
   {
     "source": "SAFC Official",
@@ -849,10 +837,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/0b27d270-fc6d-11f1-a54b-27dc7ddd60c0.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T13:00:22.346Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-20T17:49:25.672Z",
-    "pendingAttemptedAt": "2026-12-20T15:49:25.672Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 975/10920"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-21T01:57:29.211Z",
+    "pendingAttemptedAt": "2026-12-20T21:57:29.211Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1153/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -861,10 +849,10 @@
     "publishedAt": "2026-12-20T15:06:58.000Z",
     "summary": "Sunderland had a credible claim for a penalty in Sunday’s home game with Premier League rivals Crystal Palace",
     "firstSeenAt": "2026-12-20T15:14:30.698Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-20T20:36:06.623Z",
-    "pendingAttemptedAt": "2026-12-20T19:36:06.623Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/penalty-former-sunderland-striker-big-call-crystal-palace-9517922"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-20T23:57:00.874Z",
+    "pendingAttemptedAt": "2026-12-20T21:57:00.874Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2271/2929"
   },
   {
     "source": "SAFC Official",
@@ -917,10 +905,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/eed68650-fc91-11f1-82a4-092de88a1016.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T17:35:04.698Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-20T20:06:05.746Z",
-    "pendingAttemptedAt": "2026-12-20T19:36:05.746Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 882/10920"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-20T22:56:42.256Z",
+    "pendingAttemptedAt": "2026-12-20T21:56:42.256Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 637/10920"
   },
   {
     "source": "SAFC Official",
