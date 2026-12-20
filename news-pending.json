@@ -437,10 +437,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/67cb5820-7acd-11f1-b81e-65931be5c594.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T17:07:39.481Z",
-    "pendingAttempts": 17,
-    "nextAttemptAt": "2026-12-20T00:59:29.628Z",
-    "pendingAttemptedAt": "2026-12-19T20:59:29.628Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 6081/10920"
+    "pendingAttempts": 18,
+    "nextAttemptAt": "2026-12-20T06:54:16.207Z",
+    "pendingAttemptedAt": "2026-12-20T02:54:16.206Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3611/10920"
   },
   {
     "source": "SAFC Official",
@@ -451,10 +451,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9f332560-f7d5-11f1-a872-5de293d67f81.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-14T17:07:39.481Z",
-    "pendingAttempts": 17,
-    "nextAttemptAt": "2026-12-20T00:59:46.772Z",
-    "pendingAttemptedAt": "2026-12-19T20:59:46.772Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3300/10920"
+    "pendingAttempts": 18,
+    "nextAttemptAt": "2026-12-20T06:54:34.524Z",
+    "pendingAttemptedAt": "2026-12-20T02:54:34.524Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3509/10920"
   },
   {
     "source": "SAFC Official",
@@ -465,10 +465,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/42ab6f00-f866-11f1-8e97-135121e40b7c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T09:42:59.956Z",
-    "pendingAttempts": 17,
-    "nextAttemptAt": "2026-12-20T00:58:52.953Z",
-    "pendingAttemptedAt": "2026-12-19T20:58:52.953Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 799/10920"
+    "pendingAttempts": 18,
+    "nextAttemptAt": "2026-12-20T06:53:43.709Z",
+    "pendingAttemptedAt": "2026-12-20T02:53:43.709Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 834/10920"
   },
   {
     "source": "SAFC Official",
@@ -479,10 +479,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/4af607b0-f861-11f1-91d4-db3b97ab271f.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-15T09:42:59.956Z",
-    "pendingAttempts": 16,
-    "nextAttemptAt": "2026-12-20T00:59:08.847Z",
-    "pendingAttemptedAt": "2026-12-19T20:59:08.847Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 968/10920"
+    "pendingAttempts": 17,
+    "nextAttemptAt": "2026-12-20T06:53:58.461Z",
+    "pendingAttemptedAt": "2026-12-20T02:53:58.461Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1045/10920"
   },
   {
     "source": "SAFC Official",
@@ -823,9 +823,9 @@
     "publishedAt": "2026-12-19T17:00:07.000Z",
     "summary": "Average xG, possession & clean sheet record compared ahead of Sunderland v Palace",
     "firstSeenAt": "2026-12-19T17:15:01.779Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-20T02:25:27.813Z",
-    "pendingAttemptedAt": "2026-12-19T22:25:27.813Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2901/3178"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-20T06:53:25.789Z",
+    "pendingAttemptedAt": "2026-12-20T02:53:25.789Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3168/3171"
   }
 ]
