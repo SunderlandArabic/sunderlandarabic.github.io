@@ -919,10 +919,10 @@
     "publishedAt": "2026-12-21T09:32:27.000Z",
     "summary": "Sunderland’s majority shareholder has taken to social media following the Black Cats’ dramatic comeback",
     "firstSeenAt": "2026-12-21T09:52:27.066Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-21T16:07:56.401Z",
-    "pendingAttemptedAt": "2026-12-21T15:07:56.401Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-22T00:52:57.341Z",
+    "pendingAttemptedAt": "2026-12-21T22:52:57.341Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3176/3364"
   },
   {
     "source": "SAFC Official",
@@ -933,10 +933,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/21f0e3b0-fd1d-11f1-9b09-71c78395dae7.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T10:46:34.450Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-21T18:31:13.548Z",
-    "pendingAttemptedAt": "2026-12-21T16:31:13.548Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-22T02:52:34.723Z",
+    "pendingAttemptedAt": "2026-12-21T22:52:34.723Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 651/10920"
   },
   {
     "source": "SAFC Official",
@@ -947,10 +947,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/426181a0-fd30-11f1-8894-f7fbe14bf728.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T11:30:47.580Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-21T17:07:01.366Z",
-    "pendingAttemptedAt": "2026-12-21T15:07:01.366Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 855/10920"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-22T02:51:40.633Z",
+    "pendingAttemptedAt": "2026-12-21T22:51:40.633Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -961,10 +961,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/26715fa0-97e3-11f0-aac9-9f3cd42eca60.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T11:30:47.580Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-21T17:51:16.188Z",
-    "pendingAttemptedAt": "2026-12-21T15:51:16.188Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 938/10920"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-22T02:52:04.975Z",
+    "pendingAttemptedAt": "2026-12-21T22:52:04.975Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1150/10920"
   },
   {
     "source": "SAFC Official",
@@ -975,9 +975,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/11c760e0-fd31-11f1-b7a5-1b3f7b58c840.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T11:30:47.580Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-21T17:51:52.271Z",
-    "pendingAttemptedAt": "2026-12-21T15:51:52.271Z",
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-22T02:52:20.651Z",
+    "pendingAttemptedAt": "2026-12-21T22:52:20.651Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
