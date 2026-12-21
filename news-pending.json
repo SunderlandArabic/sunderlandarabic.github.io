@@ -1003,10 +1003,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/1a8d78e0-fd31-11f1-b7a5-1b3f7b58c840.png",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T13:17:21.152Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-21T18:30:52.433Z",
-    "pendingAttemptedAt": "2026-12-21T16:30:52.433Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-21T23:30:03.597Z",
+    "pendingAttemptedAt": "2026-12-21T19:30:03.597Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 502/10920"
   },
   {
     "source": "SAFC Official",
@@ -1031,10 +1031,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/24df2830-fd58-11f1-b228-c11152122e3b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T16:29:35.164Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-21T18:53:38.751Z",
-    "pendingAttemptedAt": "2026-12-21T17:53:38.751Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2599/10920"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-21T21:29:33.049Z",
+    "pendingAttemptedAt": "2026-12-21T19:29:33.049Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 498/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -1043,9 +1043,9 @@
     "publishedAt": "2026-12-21T16:00:41.000Z",
     "summary": "There was an error by the officials ahead of Sunderland’s first goal in Sunday’s draw with Crystal Palace - according to a former Premier League referee",
     "firstSeenAt": "2026-12-21T16:29:35.164Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-21T18:53:39.462Z",
-    "pendingAttemptedAt": "2026-12-21T17:53:39.462Z",
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-21T21:29:34.133Z",
+    "pendingAttemptedAt": "2026-12-21T19:29:34.133Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/referee-error-spotted-sunderland-crystal-palace-9519451"
   },
   {
@@ -1091,9 +1091,21 @@
     "publishedAt": "2026-12-21T18:00:16.000Z",
     "summary": "Sunderland battled back from two goals down to earn a point in their home game with Premier League rivals Crystal Palace",
     "firstSeenAt": "2026-12-21T18:39:49.696Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-21T18:54:50.584Z",
-    "pendingAttemptedAt": "2026-12-21T18:39:50.584Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-21T19:58:55.516Z",
+    "pendingAttemptedAt": "2026-12-21T19:28:55.516Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/gary-bennett-message-sunderland-fans-crystal-palace-draw-9519567"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Ex-Sunderland, Blackpool and Doncaster Rovers man details coaching venture and emotional Stadium of Light return",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sean-thornton-sunderland-coaching-stadium-of-light-9517826",
+    "publishedAt": "2026-12-21T19:00:18.000Z",
+    "summary": "Former Sunderland midfielder Sean Thornton has opened up about his coaching venture, his time on Wearside and his emotional return to the Stadium of Light",
+    "firstSeenAt": "2026-12-21T19:28:53.673Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-21T19:43:54.858Z",
+    "pendingAttemptedAt": "2026-12-21T19:28:54.858Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sean-thornton-sunderland-coaching-stadium-of-light-9517826"
   }
 ]
