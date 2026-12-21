@@ -959,10 +959,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/426181a0-fd30-11f1-8894-f7fbe14bf728.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T11:30:47.580Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-21T12:45:13.952Z",
-    "pendingAttemptedAt": "2026-12-21T12:15:13.952Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 553/10920"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-21T14:18:19.918Z",
+    "pendingAttemptedAt": "2026-12-21T13:18:19.918Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 890/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -971,10 +971,10 @@
     "publishedAt": "2026-12-21T11:00:38.000Z",
     "summary": "Kevin Danso has lifted the lid on Sunderland’s dressing room mentality and praised the influence of two long-serving players",
     "firstSeenAt": "2026-12-21T11:30:47.580Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-21T12:45:15.079Z",
-    "pendingAttemptedAt": "2026-12-21T12:15:15.079Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/kevin-danso-reveals-luke-onien-and-trai-humes-behind-the-scenes-influence-and-makes-sunderland-relegation-admission-9518088"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-21T14:18:53.634Z",
+    "pendingAttemptedAt": "2026-12-21T13:18:53.634Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2973/3163"
   },
   {
     "source": "SAFC Official",
@@ -1013,9 +1013,23 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9011ea30-fd20-11f1-92d8-77571195311f.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T12:14:54.525Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-21T13:47:58.644Z",
+    "pendingAttemptedAt": "2026-12-21T13:17:58.644Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3349/10920"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Young artists put their stamp on Foundation’s Christmas",
+    "url": "https://safc.com/news/2026/december/21/young-artists-put-their-stamp-on-foundation-s-christmas",
+    "publishedAt": "2026-12-21T13:00:00.000Z",
+    "summary": "Foundation of Light has taken a traditional approach to spreading festive cheer this Christmas, putting the creativity of local school children at the heart of its celebrations.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/1a8d78e0-fd31-11f1-b7a5-1b3f7b58c840.png",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-21T13:17:21.152Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-21T12:30:08.363Z",
-    "pendingAttemptedAt": "2026-12-21T12:15:08.363Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 773/10920"
+    "nextAttemptAt": "2026-12-21T13:32:36.272Z",
+    "pendingAttemptedAt": "2026-12-21T13:17:36.272Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 603/10920"
   }
 ]
