@@ -717,10 +717,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f391bc10-fa2e-11f1-8e22-618f3669bab4.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T10:38:17.948Z",
-    "pendingAttempts": 15,
-    "nextAttemptAt": "2026-12-20T19:15:51.603Z",
-    "pendingAttemptedAt": "2026-12-20T15:15:51.603Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 16,
+    "nextAttemptAt": "2026-12-21T07:36:47.807Z",
+    "pendingAttemptedAt": "2026-12-21T03:36:47.807Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 749/10920"
   },
   {
     "source": "SAFC Official",
@@ -797,22 +797,10 @@
     "publishedAt": "2026-12-19T09:00:53.000Z",
     "summary": "Sunderland resume their Premier League campaign when they face Crystal Palace at the Stadium of Light on Sunday afternoon",
     "firstSeenAt": "2026-12-19T09:09:08.577Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2026-12-21T03:22:33.835Z",
-    "pendingAttemptedAt": "2026-12-20T23:22:33.835Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 541/872"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Luke O’Nien gives telling response to Sunderland fixture congestion question & addresses mounting injury problems",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/luke-onien-sunderland-injuries-fixtures-9511697",
-    "publishedAt": "2026-12-20T07:00:41.000Z",
-    "summary": "Luke O’Nien has offered his assessment of Sunderland’s demanding fixture schedule and ongoing injury crisis",
-    "firstSeenAt": "2026-12-20T07:36:50.182Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-21T02:39:54.561Z",
-    "pendingAttemptedAt": "2026-12-20T22:39:54.561Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/luke-onien-sunderland-injuries-fixtures-9511697"
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2026-12-21T07:36:36.946Z",
+    "pendingAttemptedAt": "2026-12-21T03:36:36.946Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 462/872"
   },
   {
     "source": "SAFC Official",
@@ -823,10 +811,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d00dc040-fc63-11f1-a77f-8b6be33bf219.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T11:12:50.145Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-21T01:57:50.824Z",
-    "pendingAttemptedAt": "2026-12-20T21:57:50.824Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5470/10920"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-21T07:36:14.721Z",
+    "pendingAttemptedAt": "2026-12-21T03:36:14.721Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 821/10920"
   },
   {
     "source": "SAFC Official",
@@ -919,9 +907,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f9422fa0-fc9f-11f1-8a67-29554efe7173.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T18:15:41.626Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-21T03:22:00.877Z",
-    "pendingAttemptedAt": "2026-12-20T23:22:00.877Z",
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-21T07:36:01.492Z",
+    "pendingAttemptedAt": "2026-12-21T03:36:01.492Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 808/10920"
   },
   {
