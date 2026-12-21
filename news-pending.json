@@ -759,9 +759,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/6f810550-fae4-11f1-820f-e5def4abea36.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T17:06:18.207Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2026-12-20T18:33:37.516Z",
-    "pendingAttemptedAt": "2026-12-20T14:33:37.516Z",
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2026-12-21T04:08:42.125Z",
+    "pendingAttemptedAt": "2026-12-21T00:08:42.125Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/18/preview---safc-women-face-final-2026-clash-at-bramall-lane"
   },
   {
@@ -773,10 +773,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/96491b80-fb13-11f1-b599-410845fec4c5.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T18:59:22.970Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2026-12-20T19:15:22.419Z",
-    "pendingAttemptedAt": "2026-12-20T15:15:22.419Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 998/10920"
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2026-12-21T04:08:41.423Z",
+    "pendingAttemptedAt": "2026-12-21T00:08:41.423Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/18/under-18s-narrowly-lose-a"
   },
   {
     "source": "Sunderland Echo",
@@ -785,10 +785,10 @@
     "publishedAt": "2026-12-19T08:00:57.000Z",
     "summary": "Jules Ahoka has been in fine form for Sunderland in recent weeks amid Granit Xhaka’s ongoing injury absence.",
     "firstSeenAt": "2026-12-19T08:33:40.026Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2026-12-20T19:15:07.110Z",
-    "pendingAttemptedAt": "2026-12-20T15:15:07.110Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2026-12-21T04:08:39.891Z",
+    "pendingAttemptedAt": "2026-12-21T00:08:39.891Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-kevin-phillips-granit-xhaka-ahoka-9511116"
   },
   {
     "source": "Sunderland Echo",
@@ -849,10 +849,10 @@
     "publishedAt": "2026-12-20T15:06:58.000Z",
     "summary": "Sunderland had a credible claim for a penalty in Sunday’s home game with Premier League rivals Crystal Palace",
     "firstSeenAt": "2026-12-20T15:14:30.698Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-20T23:57:00.874Z",
-    "pendingAttemptedAt": "2026-12-20T21:57:00.874Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2271/2929"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-21T04:08:39.577Z",
+    "pendingAttemptedAt": "2026-12-21T00:08:39.577Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/penalty-former-sunderland-striker-big-call-crystal-palace-9517922"
   },
   {
     "source": "SAFC Official",
@@ -943,9 +943,9 @@
     "publishedAt": "2026-12-20T20:21:58.000Z",
     "summary": "Sunderland’s battle for Premier League survival has taken another twist following a managerial sacking",
     "firstSeenAt": "2026-12-20T21:11:10.715Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-20T23:39:52.880Z",
-    "pendingAttemptedAt": "2026-12-20T22:39:52.880Z",
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-21T02:08:39.249Z",
+    "pendingAttemptedAt": "2026-12-21T00:08:39.249Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderlands-premier-league-relegation-rivals-sack-manager-after-ps200m-summer-transfer-spend-9518145"
   },
   {
