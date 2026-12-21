@@ -914,18 +914,6 @@
   },
   {
     "source": "Sunderland Echo",
-    "title": "Sunderland star praised for ‘moment of magic’ in dramatic comeback against Crystal Palace",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-star-moment-magic-dramatic-crystal-palace-comeback-9518005",
-    "publishedAt": "2026-12-20T20:00:05.000Z",
-    "summary": "Trai Hume played a leading role in Sunderland’s dramatic comeback against Premier League rivals Crystal Palace.",
-    "firstSeenAt": "2026-12-20T20:19:33.003Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-21T13:52:28.978Z",
-    "pendingAttemptedAt": "2026-12-21T09:52:28.978Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-star-moment-magic-dramatic-crystal-palace-comeback-9518005"
-  },
-  {
-    "source": "Sunderland Echo",
     "title": "Kyril Louis-Dreyfus sends Instagram message to Sunderland fans after Crystal Palace draw amid sale rumours",
     "url": "https://sunderlandecho.com/sport/football/sunderland-afc/kyril-louis-dreyfus-sends-instagram-message-to-sunderland-fans-after-crystal-palace-draw-amid-sale-rumours-9518474",
     "publishedAt": "2026-12-21T09:32:27.000Z",
@@ -973,10 +961,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/26715fa0-97e3-11f0-aac9-9f3cd42eca60.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T11:30:47.580Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-21T15:18:11.455Z",
-    "pendingAttemptedAt": "2026-12-21T14:18:11.455Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-21T17:51:16.188Z",
+    "pendingAttemptedAt": "2026-12-21T15:51:16.188Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 938/10920"
   },
   {
     "source": "SAFC Official",
@@ -987,9 +975,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/11c760e0-fd31-11f1-b7a5-1b3f7b58c840.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T11:30:47.580Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-21T15:18:23.770Z",
-    "pendingAttemptedAt": "2026-12-21T14:18:23.770Z",
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-21T17:51:52.271Z",
+    "pendingAttemptedAt": "2026-12-21T15:51:52.271Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -1001,10 +989,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9011ea30-fd20-11f1-92d8-77571195311f.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T12:14:54.525Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-21T15:17:42.352Z",
-    "pendingAttemptedAt": "2026-12-21T14:17:42.352Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 840/10920"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-21T17:50:39.063Z",
+    "pendingAttemptedAt": "2026-12-21T15:50:39.063Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1056/10920"
   },
   {
     "source": "SAFC Official",
@@ -1019,5 +1007,19 @@
     "nextAttemptAt": "2026-12-21T16:06:14.410Z",
     "pendingAttemptedAt": "2026-12-21T15:06:14.410Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 553/10920"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "What's in this week's Membership Monday?",
+    "url": "https://safc.com/news/2026/december/21/what-s-in-this-week-s-membership-monday-",
+    "publishedAt": "2026-12-21T15:30:25.000Z",
+    "summary": "",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/67cb5820-7acd-11f1-b81e-65931be5c594.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-21T15:49:50.798Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-21T16:05:10.878Z",
+    "pendingAttemptedAt": "2026-12-21T15:50:10.878Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
