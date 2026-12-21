@@ -879,10 +879,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/467705f0-fc98-11f1-94b3-5163e21c9647.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T17:35:04.698Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-21T06:41:32.320Z",
-    "pendingAttemptedAt": "2026-12-21T02:41:32.320Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 880/10920"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-21T13:53:28.692Z",
+    "pendingAttemptedAt": "2026-12-21T09:53:28.692Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -907,10 +907,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f9422fa0-fc9f-11f1-8a67-29554efe7173.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T18:15:41.626Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-21T07:36:01.492Z",
-    "pendingAttemptedAt": "2026-12-21T03:36:01.492Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 808/10920"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-21T13:53:05.415Z",
+    "pendingAttemptedAt": "2026-12-21T09:53:05.415Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "Sunderland Echo",
@@ -919,9 +919,33 @@
     "publishedAt": "2026-12-20T20:00:05.000Z",
     "summary": "Trai Hume played a leading role in Sunderland’s dramatic comeback against Premier League rivals Crystal Palace.",
     "firstSeenAt": "2026-12-20T20:19:33.003Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-21T09:41:47.503Z",
-    "pendingAttemptedAt": "2026-12-21T05:41:47.503Z",
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-21T13:52:28.978Z",
+    "pendingAttemptedAt": "2026-12-21T09:52:28.978Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-star-moment-magic-dramatic-crystal-palace-comeback-9518005"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Kyril Louis-Dreyfus sends Instagram message to Sunderland fans after Crystal Palace draw amid sale rumours",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/kyril-louis-dreyfus-sends-instagram-message-to-sunderland-fans-after-crystal-palace-draw-amid-sale-rumours-9518474",
+    "publishedAt": "2026-12-21T09:32:27.000Z",
+    "summary": "Sunderland’s majority shareholder has taken to social media following the Black Cats’ dramatic comeback",
+    "firstSeenAt": "2026-12-21T09:52:27.066Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-21T10:07:28.115Z",
+    "pendingAttemptedAt": "2026-12-21T09:52:28.115Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/kyril-louis-dreyfus-sends-instagram-message-to-sunderland-fans-after-crystal-palace-draw-amid-sale-rumours-9518474"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Nordi Mukiele makes bold Sunderland relegation prediction and sends heartfelt message to Black Cats fans",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/nordi-mukiele-sunderland-premier-league-fans-relegation-9517811",
+    "publishedAt": "2026-12-21T09:00:11.000Z",
+    "summary": "Nordi Mukiele has issued a message of reassurance to Sunderland supporters amid the club’s difficult Premier League campaign",
+    "firstSeenAt": "2026-12-21T09:52:27.066Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-21T10:07:28.536Z",
+    "pendingAttemptedAt": "2026-12-21T09:52:28.536Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/nordi-mukiele-sunderland-premier-league-fans-relegation-9517811"
   }
 ]
