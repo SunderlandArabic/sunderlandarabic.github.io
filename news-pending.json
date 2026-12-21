@@ -989,10 +989,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9011ea30-fd20-11f1-92d8-77571195311f.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T12:14:54.525Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-21T17:50:39.063Z",
-    "pendingAttemptedAt": "2026-12-21T15:50:39.063Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1056/10920"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-22T00:56:19.824Z",
+    "pendingAttemptedAt": "2026-12-21T20:56:19.824Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 773/10920"
   },
   {
     "source": "SAFC Official",
@@ -1013,14 +1013,14 @@
     "title": "What's in this week's Membership Monday?",
     "url": "https://safc.com/news/2026/december/21/what-s-in-this-week-s-membership-monday-",
     "publishedAt": "2026-12-21T15:30:25.000Z",
-    "summary": "",
+    "summary": "Secure a premium seat for less, enter two away ticket ballots, get creative with our Christmas card design competition, and be in with a chance of winning a shirt signed by Trai Hume.",
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/67cb5820-7acd-11f1-b81e-65931be5c594.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T15:49:50.798Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-21T19:40:17.955Z",
-    "pendingAttemptedAt": "2026-12-21T18:40:17.955Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4418/10920"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-21T22:55:54.901Z",
+    "pendingAttemptedAt": "2026-12-21T20:55:54.901Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 773/10920"
   },
   {
     "source": "SAFC Official",
@@ -1097,15 +1097,29 @@
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/gary-bennett-message-sunderland-fans-crystal-palace-draw-9519567"
   },
   {
+    "source": "SAFC Official",
+    "title": "Ticket website login issue now fixed",
+    "url": "https://safc.com/news/2026/december/21/ticket-website-login-issue-fixed",
+    "publishedAt": "2026-12-21T20:15:43.000Z",
+    "summary": "",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/7e953730-d697-11f1-937a-038937195b54.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-21T20:54:11.586Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-21T21:09:36.393Z",
+    "pendingAttemptedAt": "2026-12-21T20:54:36.393Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  },
+  {
     "source": "Sunderland Echo",
-    "title": "Ex-Sunderland, Blackpool and Doncaster Rovers man details coaching venture and emotional Stadium of Light return",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sean-thornton-sunderland-coaching-stadium-of-light-9517826",
-    "publishedAt": "2026-12-21T19:00:18.000Z",
-    "summary": "Former Sunderland midfielder Sean Thornton has opened up about his coaching venture, his time on Wearside and his emotional return to the Stadium of Light",
-    "firstSeenAt": "2026-12-21T19:28:53.673Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-21T20:38:07.352Z",
-    "pendingAttemptedAt": "2026-12-21T20:08:07.352Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sean-thornton-sunderland-coaching-stadium-of-light-9517826"
+    "title": "David Moyes addresses Everton form ahead of Sunderland Boxing Day test",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/david-moyes-everton-form-sunderland-boxing-day-test-9519132",
+    "publishedAt": "2026-12-21T20:00:48.000Z",
+    "summary": "Sunderland will hope to increase the pressure on former manager David Moyes when they visit Everton on Boxing Day",
+    "firstSeenAt": "2026-12-21T20:54:11.586Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-21T21:10:01.651Z",
+    "pendingAttemptedAt": "2026-12-21T20:55:01.651Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
