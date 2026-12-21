@@ -759,10 +759,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/6f810550-fae4-11f1-820f-e5def4abea36.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T17:06:18.207Z",
-    "pendingAttempts": 15,
-    "nextAttemptAt": "2026-12-21T04:08:42.125Z",
-    "pendingAttemptedAt": "2026-12-21T00:08:42.125Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/18/preview---safc-women-face-final-2026-clash-at-bramall-lane"
+    "pendingAttempts": 16,
+    "nextAttemptAt": "2026-12-21T08:43:31.029Z",
+    "pendingAttemptedAt": "2026-12-21T04:43:31.029Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1007/10920"
   },
   {
     "source": "SAFC Official",
@@ -773,10 +773,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/96491b80-fb13-11f1-b599-410845fec4c5.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T18:59:22.970Z",
-    "pendingAttempts": 15,
-    "nextAttemptAt": "2026-12-21T04:08:41.423Z",
-    "pendingAttemptedAt": "2026-12-21T00:08:41.423Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/18/under-18s-narrowly-lose-a"
+    "pendingAttempts": 16,
+    "nextAttemptAt": "2026-12-21T08:43:15.945Z",
+    "pendingAttemptedAt": "2026-12-21T04:43:15.945Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 944/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -785,10 +785,10 @@
     "publishedAt": "2026-12-19T08:00:57.000Z",
     "summary": "Jules Ahoka has been in fine form for Sunderland in recent weeks amid Granit Xhaka’s ongoing injury absence.",
     "firstSeenAt": "2026-12-19T08:33:40.026Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-21T04:08:39.891Z",
-    "pendingAttemptedAt": "2026-12-21T00:08:39.891Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-kevin-phillips-granit-xhaka-ahoka-9511116"
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2026-12-21T08:43:04.358Z",
+    "pendingAttemptedAt": "2026-12-21T04:43:04.358Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-kevin-phillips-granit-xhaka-ahoka-9511116"
   },
   {
     "source": "Sunderland Echo",
@@ -837,10 +837,10 @@
     "publishedAt": "2026-12-20T15:06:58.000Z",
     "summary": "Sunderland had a credible claim for a penalty in Sunday’s home game with Premier League rivals Crystal Palace",
     "firstSeenAt": "2026-12-20T15:14:30.698Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-21T04:08:39.577Z",
-    "pendingAttemptedAt": "2026-12-21T00:08:39.577Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/penalty-former-sunderland-striker-big-call-crystal-palace-9517922"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-21T08:43:03.922Z",
+    "pendingAttemptedAt": "2026-12-21T04:43:03.922Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/penalty-former-sunderland-striker-big-call-crystal-palace-9517922"
   },
   {
     "source": "SAFC Official",
@@ -943,9 +943,9 @@
     "publishedAt": "2026-12-20T21:23:51.000Z",
     "summary": "See if you can spot yourself in our latest Sunderland fan gallery from the Stadium of Light against Crystal Palace",
     "firstSeenAt": "2026-12-20T21:46:28.452Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-21T03:41:27.004Z",
-    "pendingAttemptedAt": "2026-12-21T01:41:27.004Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1134/2344"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-21T08:43:03.148Z",
+    "pendingAttemptedAt": "2026-12-21T04:43:03.148Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-fan-gallery-crystal-palace-9518127"
   }
 ]
