@@ -937,18 +937,6 @@
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2845/3347"
   },
   {
-    "source": "Sunderland Echo",
-    "title": "Middlesbrough boss Kim Hellberg spotted at Sunderland vs Crystal Palace and Thomas Sørensen’s half-time jibe at Newcastle United jibe",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/moments-missed-sunderland-crystal-palace-kim-hellberg-middlesbrough-9517381",
-    "publishedAt": "2026-12-21T10:00:31.000Z",
-    "summary": "The moments you might have missed as Sunderland fought back to earn a 2-2 draw against Crystal Palace in the Premier League",
-    "firstSeenAt": "2026-12-21T10:46:34.450Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-21T11:01:41.306Z",
-    "pendingAttemptedAt": "2026-12-21T10:46:41.306Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1147/1676"
-  },
-  {
     "source": "SAFC Official",
     "title": "What Luke O'Nien said at half-time of Crystal Palace Draw",
     "url": "https://safc.com/news/2026/december/21/hume-shares-what-o-nien-said-at-half-time-of-palace-draw",
@@ -961,5 +949,59 @@
     "nextAttemptAt": "2026-12-21T11:02:03.202Z",
     "pendingAttemptedAt": "2026-12-21T10:47:03.202Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 595/10920"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Sunderland's Player of the Match vs Crystal Palace",
+    "url": "https://safc.com/news/2026/december/21/sunderland-s-player-of-the-match-vs-crystal-palace",
+    "publishedAt": "2026-12-21T11:20:49.000Z",
+    "summary": "",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/426181a0-fd30-11f1-8894-f7fbe14bf728.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-21T11:30:47.580Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-21T11:46:28.545Z",
+    "pendingAttemptedAt": "2026-12-21T11:31:28.545Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 520/10920"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Kevin Danso addresses Sunderland relegation fears, opens up on difficult spell and hails Luke O’Nien and Trai Hume’s influence",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/kevin-danso-reveals-luke-onien-and-trai-humes-behind-the-scenes-influence-and-makes-sunderland-relegation-admission-9518088",
+    "publishedAt": "2026-12-21T11:00:38.000Z",
+    "summary": "Kevin Danso has lifted the lid on Sunderland’s dressing room mentality and praised the influence of two long-serving players",
+    "firstSeenAt": "2026-12-21T11:30:47.580Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-21T11:46:53.642Z",
+    "pendingAttemptedAt": "2026-12-21T11:31:53.642Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Chelsea (A): Tickets on sale 22 November",
+    "url": "https://safc.com/news/2026/december/21/chelsea--a---tickets-on-sale-22-november",
+    "publishedAt": "2026-12-21T10:36:06.000Z",
+    "summary": "",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/26715fa0-97e3-11f0-aac9-9f3cd42eca60.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-21T11:30:47.580Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-21T11:47:21.413Z",
+    "pendingAttemptedAt": "2026-12-21T11:32:21.413Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 6804/10920"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "RSC Anderlecht (A): Tickets on sale Tuesday 22 November",
+    "url": "https://safc.com/news/2026/december/21/rsc-anderlecht--a---tickets-on-sale-tuesday-22-november",
+    "publishedAt": "2026-12-21T10:00:38.000Z",
+    "summary": "",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/11c760e0-fd31-11f1-b7a5-1b3f7b58c840.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-21T11:30:47.580Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-21T11:47:43.145Z",
+    "pendingAttemptedAt": "2026-12-21T11:32:43.145Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 800/10920"
   }
 ]
