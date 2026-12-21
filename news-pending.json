@@ -933,10 +933,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/21f0e3b0-fd1d-11f1-9b09-71c78395dae7.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T10:46:34.450Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-21T16:07:27.666Z",
-    "pendingAttemptedAt": "2026-12-21T15:07:27.666Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 630/10920"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-21T18:31:13.548Z",
+    "pendingAttemptedAt": "2026-12-21T16:31:13.548Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -1003,10 +1003,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/1a8d78e0-fd31-11f1-b7a5-1b3f7b58c840.png",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T13:17:21.152Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-21T16:06:14.410Z",
-    "pendingAttemptedAt": "2026-12-21T15:06:14.410Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 553/10920"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-21T18:30:52.433Z",
+    "pendingAttemptedAt": "2026-12-21T16:30:52.433Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -1017,9 +1017,35 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/67cb5820-7acd-11f1-b81e-65931be5c594.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T15:49:50.798Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-21T17:00:30.681Z",
+    "pendingAttemptedAt": "2026-12-21T16:30:30.681Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Sunderland Under-21 fixture postponed",
+    "url": "https://safc.com/news/2026/december/21/sunderland-under-21-fixture-postponed",
+    "publishedAt": "2026-12-21T16:05:26.000Z",
+    "summary": "Sunderland Under-21 vs Fulham in Premier League 2 at Eppleton has been postponed due to adverse weather conditions.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/24df2830-fd58-11f1-b228-c11152122e3b.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-21T16:29:35.164Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-21T16:05:10.878Z",
-    "pendingAttemptedAt": "2026-12-21T15:50:10.878Z",
+    "nextAttemptAt": "2026-12-21T16:44:51.403Z",
+    "pendingAttemptedAt": "2026-12-21T16:29:51.403Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 549/10920"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "‘Ones like that are easy’ - Referee error spotted in Sunderland draw with Crystal Palace",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/referee-error-spotted-sunderland-crystal-palace-9519451",
+    "publishedAt": "2026-12-21T16:00:41.000Z",
+    "summary": "There was an error by the officials ahead of Sunderland’s first goal in Sunday’s draw with Crystal Palace - according to a former Premier League referee",
+    "firstSeenAt": "2026-12-21T16:29:35.164Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-21T16:45:00.771Z",
+    "pendingAttemptedAt": "2026-12-21T16:30:00.771Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
