@@ -1055,9 +1055,9 @@
     "publishedAt": "2026-12-21T17:00:20.000Z",
     "summary": "Trai Hume has offered his theory on Sunderland’s mounting injury problems amid growing fan concern",
     "firstSeenAt": "2026-12-21T17:14:48.704Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-21T19:39:51.010Z",
-    "pendingAttemptedAt": "2026-12-21T18:39:51.010Z",
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-21T22:08:08.276Z",
+    "pendingAttemptedAt": "2026-12-21T20:08:08.276Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/trai-hume-sunderland-injury-scrutiny-9518113"
   },
   {
@@ -1067,9 +1067,9 @@
     "publishedAt": "2026-12-21T16:59:05.000Z",
     "summary": "Tonight’s Sunderland Under-21 fixture against Fulham in Premier League 2 has been postponed",
     "firstSeenAt": "2026-12-21T17:14:48.704Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-21T19:39:51.377Z",
-    "pendingAttemptedAt": "2026-12-21T18:39:51.377Z",
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-21T22:08:08.665Z",
+    "pendingAttemptedAt": "2026-12-21T20:08:08.665Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-fulham-premier-league-2-postponed-9520458"
   },
   {
@@ -1079,9 +1079,9 @@
     "publishedAt": "2026-12-21T16:30:44.000Z",
     "summary": "The latest transfer talk from Sunderland as a reported Black Cats target is set for a move to Turkey",
     "firstSeenAt": "2026-12-21T17:14:48.704Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-21T19:39:51.820Z",
-    "pendingAttemptedAt": "2026-12-21T18:39:51.820Z",
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-21T22:08:09.063Z",
+    "pendingAttemptedAt": "2026-12-21T20:08:09.063Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-striker-target-turkey-move-brobbey-isidor-9520027"
   },
   {
@@ -1091,9 +1091,9 @@
     "publishedAt": "2026-12-21T18:00:16.000Z",
     "summary": "Sunderland battled back from two goals down to earn a point in their home game with Premier League rivals Crystal Palace",
     "firstSeenAt": "2026-12-21T18:39:49.696Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-21T19:58:55.516Z",
-    "pendingAttemptedAt": "2026-12-21T19:28:55.516Z",
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-21T21:08:07.830Z",
+    "pendingAttemptedAt": "2026-12-21T20:08:07.830Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/gary-bennett-message-sunderland-fans-crystal-palace-draw-9519567"
   },
   {
@@ -1103,9 +1103,9 @@
     "publishedAt": "2026-12-21T19:00:18.000Z",
     "summary": "Former Sunderland midfielder Sean Thornton has opened up about his coaching venture, his time on Wearside and his emotional return to the Stadium of Light",
     "firstSeenAt": "2026-12-21T19:28:53.673Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-21T19:43:54.858Z",
-    "pendingAttemptedAt": "2026-12-21T19:28:54.858Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-21T20:38:07.352Z",
+    "pendingAttemptedAt": "2026-12-21T20:08:07.352Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sean-thornton-sunderland-coaching-stadium-of-light-9517826"
   }
 ]
