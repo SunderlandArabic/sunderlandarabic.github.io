@@ -879,9 +879,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/467705f0-fc98-11f1-94b3-5163e21c9647.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T17:35:04.698Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-21T13:53:28.692Z",
-    "pendingAttemptedAt": "2026-12-21T09:53:28.692Z",
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-22T03:31:26.387Z",
+    "pendingAttemptedAt": "2026-12-21T23:31:26.387Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -907,10 +907,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f9422fa0-fc9f-11f1-8a67-29554efe7173.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T18:15:41.626Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-21T13:53:05.415Z",
-    "pendingAttemptedAt": "2026-12-21T09:53:05.415Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-22T03:30:59.182Z",
+    "pendingAttemptedAt": "2026-12-21T23:30:59.182Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 772/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -1017,10 +1017,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/67cb5820-7acd-11f1-b81e-65931be5c594.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T15:49:50.798Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-21T22:55:54.901Z",
-    "pendingAttemptedAt": "2026-12-21T20:55:54.901Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 773/10920"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-22T03:30:39.851Z",
+    "pendingAttemptedAt": "2026-12-21T23:30:39.851Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 930/10920"
   },
   {
     "source": "SAFC Official",
@@ -1045,10 +1045,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/7e953730-d697-11f1-937a-038937195b54.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T20:54:11.586Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-21T23:15:35.349Z",
-    "pendingAttemptedAt": "2026-12-21T22:15:35.349Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5977/10787"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-22T01:30:07.274Z",
+    "pendingAttemptedAt": "2026-12-21T23:30:07.274Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4126/10787"
   },
   {
     "source": "Sunderland Echo",
@@ -1057,9 +1057,9 @@
     "publishedAt": "2026-12-21T20:00:48.000Z",
     "summary": "Sunderland will hope to increase the pressure on former manager David Moyes when they visit Everton on Boxing Day",
     "firstSeenAt": "2026-12-21T20:54:11.586Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-21T23:15:54.319Z",
-    "pendingAttemptedAt": "2026-12-21T22:15:54.319Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2041/2769"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-22T01:30:08.026Z",
+    "pendingAttemptedAt": "2026-12-21T23:30:08.026Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/david-moyes-everton-form-sunderland-boxing-day-test-9519132"
   }
 ]
