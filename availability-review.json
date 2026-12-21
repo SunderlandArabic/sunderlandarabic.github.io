@@ -1,26 +1,8 @@
 {
-  "updatedAt": "2026-12-20T16:50:29.948Z",
-  "updatedLabel": "٢٠ ديسمبر ٢٠٢٦",
+  "updatedAt": "2026-12-21T01:11:41.260Z",
+  "updatedLabel": "٢١ ديسمبر ٢٠٢٦",
   "note": "هذه مرشحات من مصادر صحفية وليست حالات معتمدة. راجع الرابط قبل إضافتها إلى مركز الغيابات.",
   "candidates": [
-    {
-      "name": "كريس ريغ",
-      "type": "injury",
-      "source": "Sunderland Echo",
-      "title": "Régis Le Bris reveals Chemsdine Talbi’s injury timeframe, issues Chris Rigg update and makes Sunderland shot-blocking admission",
-      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/regis-le-bris-reveals-chemsdine-talbis-injury-timeframe-issues-chris-rigg-update-and-makes-sunderland-shot-blocking-admission-9511583",
-      "sourceDate": "2026-12-16T22:15:41.000Z",
-      "excerpt": "Régis Le Bris reveals Chemsdine Talbi’s injury timeframe, issues Chris Rigg update and makes Sunderland shot-blocking admission ريجيس لي بريس يكشف مدة غياب شمس الدين طالبي، ويقدم مستجدات حول كريس ريج، ويعترف بقصور دفاعي في سندرلاند Régis Le Bris has issued injury updates on several Sunderland players following the Carabao Cup loss to"
-    },
-    {
-      "name": "شمس الدين طالبي",
-      "type": "injury",
-      "source": "Sunderland Echo",
-      "title": "Régis Le Bris reveals Chemsdine Talbi’s injury timeframe, issues Chris Rigg update and makes Sunderland shot-blocking admission",
-      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/regis-le-bris-reveals-chemsdine-talbis-injury-timeframe-issues-chris-rigg-update-and-makes-sunderland-shot-blocking-admission-9511583",
-      "sourceDate": "2026-12-16T22:15:41.000Z",
-      "excerpt": "Régis Le Bris reveals Chemsdine Talbi’s injury timeframe, issues Chris Rigg update and makes Sunderland shot-blocking admission ريجيس لي بريس يكشف مدة غياب شمس الدين طالبي، ويقدم مستجدات حول كريس ريج، ويعترف بقصور دفاعي في سندرلاند Régis Le Bris has issued injury updates on several Sunderland pla"
-    },
     {
       "name": "تراي هيوم",
       "type": "injury",
@@ -56,6 +38,33 @@
       "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-latest-ballard-talbi-le-fee-9517384",
       "sourceDate": "2026-12-20T08:00:04.000Z",
       "excerpt": "Sunderland injury latest: Dan Ballard, Granit Xhaka, Enzo Le Fée and Chemsdine Talbi predicted return dates آخر تطورات إصابات سندرلاند: مواعيد العودة المتوقعة لكل من دان بالارد، وجرانيت تشاكا، وأنزو لي فيه، وشمس الدين طالبي The latest Sunderland injury news and expected return dates ahead of Sunday’s Premier League clash w"
+    },
+    {
+      "name": "شمس الدين طالبي",
+      "type": "injury",
+      "source": "Sunderland Echo",
+      "title": "Sunderland injury latest: Dan Ballard, Granit Xhaka, Enzo Le Fée and Chemsdine Talbi predicted return dates",
+      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-latest-ballard-talbi-le-fee-9517384",
+      "sourceDate": "2026-12-20T08:00:04.000Z",
+      "excerpt": "Sunderland injury latest: Dan Ballard, Granit Xhaka, Enzo Le Fée and Chemsdine Talbi predicted return dates آخر تطورات إصابات سندرلاند: مواعيد العودة المتوقعة لكل من دان بالارد، وجرانيت تشاكا، وأنزو لي فيه، وشمس الدين طالبي The latest Sunderland injury news and expected return dates ahead of Sunday’s Premier League clash with Crystal Palace ي"
+    },
+    {
+      "name": "برايان بروبي",
+      "type": "injury",
+      "source": "Sunderland Echo",
+      "title": "Régis Le Bris issues early Brian Brobbey and Chris Rigg updates and explains key to Sunderland comeback",
+      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-news-brian-brobbey-regis-le-bris-9518036",
+      "sourceDate": "2026-12-20T16:58:35.000Z",
+      "excerpt": "Régis Le Bris issues early Brian Brobbey and Chris Rigg updates and explains key to Sunderland comeback ريجيس لي بريس يكشف تطورات إصابات بريان بروبي وكريس ريج ويشرح سر عودة سندرلاند المثيرة أمام كريستال بالاس Sunderland battled back to draw with Crystal Palace at the Stadium of Light قدم ريجيس لي بر"
+    },
+    {
+      "name": "كريس ريغ",
+      "type": "injury",
+      "source": "Sunderland Echo",
+      "title": "Régis Le Bris issues early Brian Brobbey and Chris Rigg updates and explains key to Sunderland comeback",
+      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-news-brian-brobbey-regis-le-bris-9518036",
+      "sourceDate": "2026-12-20T16:58:35.000Z",
+      "excerpt": "Régis Le Bris issues early Brian Brobbey and Chris Rigg updates and explains key to Sunderland comeback ريجيس لي بريس يكشف تطورات إصابات بريان بروبي وكريس ريج ويشرح سر عودة سندرلاند المثيرة أمام كريستال بالاس Sunderland battled back to draw with Crystal Palace at the Stadium of Light قدم ريجيس لي بريس مدرب نادي سن"
     }
   ]
 }
