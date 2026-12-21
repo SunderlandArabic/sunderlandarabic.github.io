@@ -675,10 +675,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/bfee33c0-ea48-11f1-868a-ddb5d687fe48.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-17T07:36:12.440Z",
-    "pendingAttempts": 20,
-    "nextAttemptAt": "2026-12-20T14:16:24.177Z",
-    "pendingAttemptedAt": "2026-12-20T10:16:24.177Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 765/10920"
+    "pendingAttempts": 21,
+    "nextAttemptAt": "2026-12-21T09:43:13.432Z",
+    "pendingAttemptedAt": "2026-12-21T05:43:13.432Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 833/10920"
   },
   {
     "source": "SAFC Official",
@@ -689,10 +689,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9eadf120-ef14-11f1-99be-cf7e5b975abe.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-17T13:06:12.251Z",
-    "pendingAttempts": 20,
-    "nextAttemptAt": "2026-12-20T19:50:10.183Z",
-    "pendingAttemptedAt": "2026-12-20T15:50:10.183Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 819/10920"
+    "pendingAttempts": 21,
+    "nextAttemptAt": "2026-12-21T09:42:58.438Z",
+    "pendingAttemptedAt": "2026-12-21T05:42:58.438Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1080/10920"
   },
   {
     "source": "SAFC Official",
@@ -703,10 +703,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/c53db560-fa1c-11f1-aed4-b9ccc28cf6a4.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-17T14:08:17.872Z",
-    "pendingAttempts": 19,
-    "nextAttemptAt": "2026-12-20T19:49:56.651Z",
-    "pendingAttemptedAt": "2026-12-20T15:49:56.651Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 702/10920"
+    "pendingAttempts": 20,
+    "nextAttemptAt": "2026-12-21T09:42:41.101Z",
+    "pendingAttemptedAt": "2026-12-21T05:42:41.101Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 922/10920"
   },
   {
     "source": "SAFC Official",
@@ -893,10 +893,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/eed68650-fc91-11f1-82a4-092de88a1016.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T17:35:04.698Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-21T05:41:44.132Z",
-    "pendingAttemptedAt": "2026-12-21T01:41:44.132Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 876/10920"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-21T09:42:22.828Z",
+    "pendingAttemptedAt": "2026-12-21T05:42:22.828Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1004/10920"
   },
   {
     "source": "SAFC Official",
@@ -919,9 +919,9 @@
     "publishedAt": "2026-12-20T20:00:05.000Z",
     "summary": "Trai Hume played a leading role in Sunderland’s dramatic comeback against Premier League rivals Crystal Palace.",
     "firstSeenAt": "2026-12-20T20:19:33.003Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-21T05:41:28.105Z",
-    "pendingAttemptedAt": "2026-12-21T01:41:28.105Z",
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-21T09:41:47.503Z",
+    "pendingAttemptedAt": "2026-12-21T05:41:47.503Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-star-moment-magic-dramatic-crystal-palace-comeback-9518005"
   },
   {
