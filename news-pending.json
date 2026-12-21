@@ -923,53 +923,5 @@
     "nextAttemptAt": "2026-12-21T09:41:47.503Z",
     "pendingAttemptedAt": "2026-12-21T05:41:47.503Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-star-moment-magic-dramatic-crystal-palace-comeback-9518005"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "86 amazing photos of Sunderland fans as Black Cats stage dramatic comeback against Crystal Palace – gallery",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-fan-gallery-crystal-palace-9518127",
-    "publishedAt": "2026-12-20T21:23:51.000Z",
-    "summary": "See if you can spot yourself in our latest Sunderland fan gallery from the Stadium of Light against Crystal Palace",
-    "firstSeenAt": "2026-12-20T21:46:28.452Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-21T08:43:03.148Z",
-    "pendingAttemptedAt": "2026-12-21T04:43:03.148Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-fan-gallery-crystal-palace-9518127"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Régis Le Bris answers Sunderland January transfer window question as injury crisis deepens",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-transfer-news-regis-le-bris-brian-brobbey-9518198",
-    "publishedAt": "2026-12-21T06:00:22.000Z",
-    "summary": "Sunderland battled back to secure a crucial point against Crystal Palace at the Stadium of Light on Sunday",
-    "firstSeenAt": "2026-12-21T06:41:16.235Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-21T08:34:07.960Z",
-    "pendingAttemptedAt": "2026-12-21T08:04:07.960Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-transfer-news-regis-le-bris-brian-brobbey-9518198"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Trai Hume reveals what Régis Le Bris and Luke O’Nien said at half-time to inspire Sunderland comeback against Crystal Palace",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/trai-hume-regis-le-bris-sunderland-crystal-palaxe-9518103",
-    "publishedAt": "2026-12-21T08:00:12.000Z",
-    "summary": "Trai Hume lifts the lid on Sunderland’s half-time dressing room discussions against Crystal Palace at the Stadium of Light",
-    "firstSeenAt": "2026-12-21T08:03:44.174Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-21T08:18:49.740Z",
-    "pendingAttemptedAt": "2026-12-21T08:03:49.740Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/trai-hume-regis-le-bris-sunderland-crystal-palaxe-9518103"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Thomas Frank delivered this honest verdict on Sunderland fightback and draw in crucial Premier League game",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-crystal-palace-news-premier-league-9518202",
-    "publishedAt": "2026-12-21T07:00:18.000Z",
-    "summary": "Sunderland battled back to earn a crucial draw against Crystal Palace in stoppage on Sunday afternoon",
-    "firstSeenAt": "2026-12-21T08:03:44.174Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-21T08:19:05.902Z",
-    "pendingAttemptedAt": "2026-12-21T08:04:05.902Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2380/2881"
   }
 ]
