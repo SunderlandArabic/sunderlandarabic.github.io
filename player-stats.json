@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-20T06:43:58.351Z",
+  "updatedAt": "2026-12-21T07:10:54.444Z",
   "source": "Fantasy Premier League API",
   "season": "2026/2027",
   "players": {
     "Robin Roefs": {
       "currentSeason": {
-        "appearances": 15,
-        "starts": 15,
-        "minutes": 1350,
+        "appearances": 16,
+        "starts": 16,
+        "minutes": 1440,
         "goals": 0,
         "assists": 0,
         "cleanSheets": 5,
-        "goalsConceded": 23,
-        "saves": 39
+        "goalsConceded": 25,
+        "saves": 41
       }
     },
     "Melker Ellborg": {
@@ -29,13 +29,13 @@
     },
     "Kevin Danso": {
       "currentSeason": {
-        "appearances": 8,
-        "starts": 8,
-        "minutes": 646,
-        "goals": 0,
+        "appearances": 9,
+        "starts": 9,
+        "minutes": 736,
+        "goals": 1,
         "assists": 0,
         "cleanSheets": 1,
-        "goalsConceded": 16,
+        "goalsConceded": 18,
         "saves": 0
       }
     },
@@ -53,25 +53,25 @@
     },
     "Thomas Meunier": {
       "currentSeason": {
-        "appearances": 10,
-        "starts": 9,
-        "minutes": 635,
+        "appearances": 11,
+        "starts": 10,
+        "minutes": 724,
         "goals": 0,
         "assists": 1,
         "cleanSheets": 3,
-        "goalsConceded": 10,
+        "goalsConceded": 12,
         "saves": 0
       }
     },
     "Luke O'Nien": {
       "currentSeason": {
-        "appearances": 10,
-        "starts": 9,
-        "minutes": 817,
+        "appearances": 11,
+        "starts": 10,
+        "minutes": 907,
         "goals": 1,
         "assists": 1,
         "cleanSheets": 4,
-        "goalsConceded": 10,
+        "goalsConceded": 12,
         "saves": 0
       }
     },
@@ -89,37 +89,37 @@
     },
     "Reinildo Mandava": {
       "currentSeason": {
-        "appearances": 14,
-        "starts": 14,
-        "minutes": 1242,
+        "appearances": 15,
+        "starts": 15,
+        "minutes": 1332,
         "goals": 0,
         "assists": 0,
         "cleanSheets": 5,
-        "goalsConceded": 17,
+        "goalsConceded": 19,
         "saves": 0
       }
     },
     "Nordi Mukiele": {
       "currentSeason": {
-        "appearances": 13,
-        "starts": 13,
-        "minutes": 1130,
-        "goals": 0,
+        "appearances": 14,
+        "starts": 14,
+        "minutes": 1220,
+        "goals": 1,
         "assists": 1,
         "cleanSheets": 4,
-        "goalsConceded": 17,
+        "goalsConceded": 19,
         "saves": 0
       }
     },
     "Trai Hume": {
       "currentSeason": {
-        "appearances": 14,
-        "starts": 12,
-        "minutes": 1090,
+        "appearances": 15,
+        "starts": 13,
+        "minutes": 1180,
         "goals": 1,
-        "assists": 2,
+        "assists": 4,
         "cleanSheets": 5,
-        "goalsConceded": 15,
+        "goalsConceded": 17,
         "saves": 0
       }
     },
@@ -149,21 +149,21 @@
     },
     "Habib Diarra": {
       "currentSeason": {
-        "appearances": 5,
-        "starts": 0,
-        "minutes": 83,
+        "appearances": 6,
+        "starts": 1,
+        "minutes": 159,
         "goals": 0,
         "assists": 1,
         "cleanSheets": 0,
-        "goalsConceded": 1,
+        "goalsConceded": 3,
         "saves": 0
       }
     },
     "Noah Sadiki": {
       "currentSeason": {
-        "appearances": 14,
+        "appearances": 15,
         "starts": 14,
-        "minutes": 1195,
+        "minutes": 1222,
         "goals": 0,
         "assists": 0,
         "cleanSheets": 5,
@@ -185,13 +185,13 @@
     },
     "Jules Ahoka": {
       "currentSeason": {
-        "appearances": 7,
-        "starts": 5,
-        "minutes": 561,
+        "appearances": 8,
+        "starts": 6,
+        "minutes": 651,
         "goals": 0,
         "assists": 0,
         "cleanSheets": 3,
-        "goalsConceded": 6,
+        "goalsConceded": 8,
         "saves": 0
       }
     },
@@ -233,13 +233,13 @@
     },
     "Nilson Angulo": {
       "currentSeason": {
-        "appearances": 14,
-        "starts": 9,
-        "minutes": 667,
+        "appearances": 15,
+        "starts": 10,
+        "minutes": 757,
         "goals": 1,
         "assists": 1,
         "cleanSheets": 2,
-        "goalsConceded": 14,
+        "goalsConceded": 16,
         "saves": 0
       }
     },
