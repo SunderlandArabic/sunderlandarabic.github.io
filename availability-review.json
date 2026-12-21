@@ -1,26 +1,8 @@
 {
-  "updatedAt": "2026-12-21T08:54:57.632Z",
+  "updatedAt": "2026-12-21T16:42:38.538Z",
   "updatedLabel": "٢١ ديسمبر ٢٠٢٦",
   "note": "هذه مرشحات من مصادر صحفية وليست حالات معتمدة. راجع الرابط قبل إضافتها إلى مركز الغيابات.",
   "candidates": [
-    {
-      "name": "تراي هيوم",
-      "type": "injury",
-      "source": "Sunderland Echo",
-      "title": "Crystal Palace announcer trolls Sunderland as Trai Hume vents at teammate and fresh injury fears emerge – moments missed",
-      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-moments-missed-carabao-cup-crystal-palace-9508723",
-      "sourceDate": "2026-12-17T10:00:47.000Z",
-      "excerpt": "Crystal Palace announcer trolls Sunderland as Trai Hume vents at teammate and fresh injury fears emerge – moments missed مشجعو كريستال بالاس يسخرون من سندرلاند، وثورة تراي هيوم ومخاوف الإصابات الجديدة - لقطات خفية من المباراة The moments you might have missed during Sunderland’s Carabao Cup quarter-final against C"
-    },
-    {
-      "name": "غرانيت تشاكا",
-      "type": "injury",
-      "source": "Sunderland Echo",
-      "title": "Régis Le Bris issues comprehensive Sunderland team news update with Granit Xhaka latest",
-      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-regis-le-bris-crystal-palace-premier-league-9512805",
-      "sourceDate": "2026-12-17T13:18:39.000Z",
-      "excerpt": "Régis Le Bris issues comprehensive Sunderland team news update with Granit Xhaka latest رئيس إستراتيجية سندرلاند ريجيس لي بري يصدر تحديثاً شاملاً عن الفريق وموقف غرانيت تشاكا Sunderland are back in Premier League action against Crystal Palace on Sunday afternoon أصدر المدير الفني لنادي سندرلاند ريجيس لي بري تحديثاً شاملاً بشأن إصابات الفر"
-    },
     {
       "name": "دان بالارد",
       "type": "injury",
@@ -38,6 +20,15 @@
       "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-latest-ballard-talbi-le-fee-9517384",
       "sourceDate": "2026-12-20T08:00:04.000Z",
       "excerpt": "Sunderland injury latest: Dan Ballard, Granit Xhaka, Enzo Le Fée and Chemsdine Talbi predicted return dates آخر تطورات إصابات سندرلاند: مواعيد العودة المتوقعة لكل من دان بالارد، وجرانيت تشاكا، وأنزو لي فيه، وشمس الدين طالبي The latest Sunderland injury news and expected return dates ahead of Sunday’s Premier League clash w"
+    },
+    {
+      "name": "غرانيت تشاكا",
+      "type": "injury",
+      "source": "Sunderland Echo",
+      "title": "Sunderland injury latest: Dan Ballard, Granit Xhaka, Enzo Le Fée and Chemsdine Talbi predicted return dates",
+      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-latest-ballard-talbi-le-fee-9517384",
+      "sourceDate": "2026-12-20T08:00:04.000Z",
+      "excerpt": "Sunderland injury latest: Dan Ballard, Granit Xhaka, Enzo Le Fée and Chemsdine Talbi predicted return dates آخر تطورات إصابات سندرلاند: مواعيد العودة المتوقعة لكل من دان بالارد، وجرانيت تشاكا، وأنزو لي فيه، وشمس الدين طالبي The latest Sunderland injury news and expected return dates ahead of Sunday’s Premier L"
     },
     {
       "name": "شمس الدين طالبي",
