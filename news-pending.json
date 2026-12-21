@@ -731,10 +731,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/064c0ec0-fad2-11f1-b4e5-7bc8c715146d.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T11:19:51.276Z",
-    "pendingAttempts": 15,
-    "nextAttemptAt": "2026-12-20T18:33:38.115Z",
-    "pendingAttemptedAt": "2026-12-20T14:33:38.115Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/18/thomas-s-rensen-to-be-inducted-into-sunderland-afc-hall-of-fame"
+    "pendingAttempts": 16,
+    "nextAttemptAt": "2026-12-21T05:42:51.781Z",
+    "pendingAttemptedAt": "2026-12-21T01:42:51.781Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 851/10920"
   },
   {
     "source": "SAFC Official",
@@ -745,10 +745,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8c796a50-fa24-11f1-8bc5-f794a4b4d789.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T15:14:08.506Z",
-    "pendingAttempts": 15,
-    "nextAttemptAt": "2026-12-20T19:15:37.518Z",
-    "pendingAttemptedAt": "2026-12-20T15:15:37.518Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 705/10920"
+    "pendingAttempts": 16,
+    "nextAttemptAt": "2026-12-21T05:42:20.543Z",
+    "pendingAttemptedAt": "2026-12-21T01:42:20.543Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 739/10920"
   },
   {
     "source": "SAFC Official",
@@ -905,10 +905,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/eed68650-fc91-11f1-82a4-092de88a1016.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T17:35:04.698Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-21T01:22:19.917Z",
-    "pendingAttemptedAt": "2026-12-20T23:22:19.917Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1249/10920"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-21T05:41:44.132Z",
+    "pendingAttemptedAt": "2026-12-21T01:41:44.132Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 876/10920"
   },
   {
     "source": "SAFC Official",
@@ -931,10 +931,10 @@
     "publishedAt": "2026-12-20T20:00:05.000Z",
     "summary": "Trai Hume played a leading role in Sunderland’s dramatic comeback against Premier League rivals Crystal Palace.",
     "firstSeenAt": "2026-12-20T20:19:33.003Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-21T01:21:42.312Z",
-    "pendingAttemptedAt": "2026-12-20T23:21:42.312Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1996/2785"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-21T05:41:28.105Z",
+    "pendingAttemptedAt": "2026-12-21T01:41:28.105Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-star-moment-magic-dramatic-crystal-palace-comeback-9518005"
   },
   {
     "source": "Sunderland Echo",
@@ -955,9 +955,9 @@
     "publishedAt": "2026-12-20T21:23:51.000Z",
     "summary": "See if you can spot yourself in our latest Sunderland fan gallery from the Stadium of Light against Crystal Palace",
     "firstSeenAt": "2026-12-20T21:46:28.452Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-21T00:21:20.747Z",
-    "pendingAttemptedAt": "2026-12-20T23:21:20.747Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1124/2397"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-21T03:41:27.004Z",
+    "pendingAttemptedAt": "2026-12-21T01:41:27.004Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1134/2344"
   }
 ]
