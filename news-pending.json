@@ -851,10 +851,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/ba403c40-fc93-11f1-9b39-39fc8c048037.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T16:38:45.912Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-21T06:41:47.296Z",
-    "pendingAttemptedAt": "2026-12-21T02:41:47.296Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1013/10920"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-21T14:48:01.408Z",
+    "pendingAttemptedAt": "2026-12-21T10:48:01.408Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -931,21 +931,35 @@
     "publishedAt": "2026-12-21T09:32:27.000Z",
     "summary": "Sunderland’s majority shareholder has taken to social media following the Black Cats’ dramatic comeback",
     "firstSeenAt": "2026-12-21T09:52:27.066Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-21T10:07:28.115Z",
-    "pendingAttemptedAt": "2026-12-21T09:52:28.115Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/kyril-louis-dreyfus-sends-instagram-message-to-sunderland-fans-after-crystal-palace-draw-amid-sale-rumours-9518474"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-21T11:17:24.165Z",
+    "pendingAttemptedAt": "2026-12-21T10:47:24.165Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2845/3347"
   },
   {
     "source": "Sunderland Echo",
-    "title": "Nordi Mukiele makes bold Sunderland relegation prediction and sends heartfelt message to Black Cats fans",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/nordi-mukiele-sunderland-premier-league-fans-relegation-9517811",
-    "publishedAt": "2026-12-21T09:00:11.000Z",
-    "summary": "Nordi Mukiele has issued a message of reassurance to Sunderland supporters amid the club’s difficult Premier League campaign",
-    "firstSeenAt": "2026-12-21T09:52:27.066Z",
+    "title": "Middlesbrough boss Kim Hellberg spotted at Sunderland vs Crystal Palace and Thomas Sørensen’s half-time jibe at Newcastle United jibe",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/moments-missed-sunderland-crystal-palace-kim-hellberg-middlesbrough-9517381",
+    "publishedAt": "2026-12-21T10:00:31.000Z",
+    "summary": "The moments you might have missed as Sunderland fought back to earn a 2-2 draw against Crystal Palace in the Premier League",
+    "firstSeenAt": "2026-12-21T10:46:34.450Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-21T10:07:28.536Z",
-    "pendingAttemptedAt": "2026-12-21T09:52:28.536Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/nordi-mukiele-sunderland-premier-league-fans-relegation-9517811"
+    "nextAttemptAt": "2026-12-21T11:01:41.306Z",
+    "pendingAttemptedAt": "2026-12-21T10:46:41.306Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1147/1676"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "What Luke O'Nien said at half-time of Crystal Palace Draw",
+    "url": "https://safc.com/news/2026/december/21/hume-shares-what-o-nien-said-at-half-time-of-palace-draw",
+    "publishedAt": "2026-12-21T10:00:00.000Z",
+    "summary": "Sunderland captain Luke O'Nien led a spirited half-time team talk during the draw against Crystal Palace, according to teammate Trai Hume.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/21f0e3b0-fd1d-11f1-9b09-71c78395dae7.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-21T10:46:34.450Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-21T11:02:03.202Z",
+    "pendingAttemptedAt": "2026-12-21T10:47:03.202Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 595/10920"
   }
 ]
