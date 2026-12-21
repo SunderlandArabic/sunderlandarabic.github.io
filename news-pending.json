@@ -931,10 +931,10 @@
     "publishedAt": "2026-12-21T09:32:27.000Z",
     "summary": "Sunderland’s majority shareholder has taken to social media following the Black Cats’ dramatic comeback",
     "firstSeenAt": "2026-12-21T09:52:27.066Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-21T11:17:24.165Z",
-    "pendingAttemptedAt": "2026-12-21T10:47:24.165Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2845/3347"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-21T16:07:56.401Z",
+    "pendingAttemptedAt": "2026-12-21T15:07:56.401Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -945,10 +945,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/21f0e3b0-fd1d-11f1-9b09-71c78395dae7.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T10:46:34.450Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-21T14:48:33.784Z",
-    "pendingAttemptedAt": "2026-12-21T14:18:33.784Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-21T16:07:27.666Z",
+    "pendingAttemptedAt": "2026-12-21T15:07:27.666Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 630/10920"
   },
   {
     "source": "SAFC Official",
@@ -959,22 +959,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/426181a0-fd30-11f1-8894-f7fbe14bf728.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T11:30:47.580Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-21T14:18:19.918Z",
-    "pendingAttemptedAt": "2026-12-21T13:18:19.918Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 890/10920"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Kevin Danso addresses Sunderland relegation fears, opens up on difficult spell and hails Luke O’Nien and Trai Hume’s influence",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/kevin-danso-reveals-luke-onien-and-trai-humes-behind-the-scenes-influence-and-makes-sunderland-relegation-admission-9518088",
-    "publishedAt": "2026-12-21T11:00:38.000Z",
-    "summary": "Kevin Danso has lifted the lid on Sunderland’s dressing room mentality and praised the influence of two long-serving players",
-    "firstSeenAt": "2026-12-21T11:30:47.580Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-21T14:18:53.634Z",
-    "pendingAttemptedAt": "2026-12-21T13:18:53.634Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2973/3163"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-21T17:07:01.366Z",
+    "pendingAttemptedAt": "2026-12-21T15:07:01.366Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 855/10920"
   },
   {
     "source": "SAFC Official",
@@ -1027,9 +1015,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/1a8d78e0-fd31-11f1-b7a5-1b3f7b58c840.png",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T13:17:21.152Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-21T14:47:28.439Z",
-    "pendingAttemptedAt": "2026-12-21T14:17:28.439Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 750/10920"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-21T16:06:14.410Z",
+    "pendingAttemptedAt": "2026-12-21T15:06:14.410Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 553/10920"
   }
 ]
