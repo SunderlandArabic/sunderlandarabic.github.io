@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T18:55:34.748Z",
+  "updatedAt": "2026-12-22T01:06:23.818Z",
   "competition": "Premier League",
   "season": "2026-08-21",
   "table": [
@@ -89,6 +89,20 @@
     },
     {
       "pos": 7,
+      "team": "Aston Villa FC",
+      "crest": "https://crests.football-data.org/58.png",
+      "played": 16,
+      "won": 6,
+      "draw": 7,
+      "lost": 3,
+      "goalsFor": 29,
+      "goalsAgainst": 23,
+      "gd": 6,
+      "pts": 25,
+      "sunderland": false
+    },
+    {
+      "pos": 8,
       "team": "Newcastle United FC",
       "crest": "https://crests.football-data.org/67.png",
       "played": 16,
@@ -102,7 +116,7 @@
       "sunderland": false
     },
     {
-      "pos": 8,
+      "pos": 9,
       "team": "Hull City AFC",
       "crest": "https://crests.football-data.org/322.png",
       "played": 16,
@@ -116,21 +130,21 @@
       "sunderland": false
     },
     {
-      "pos": 9,
+      "pos": 10,
       "team": "Chelsea FC",
       "crest": "https://crests.football-data.org/61.png",
-      "played": 15,
+      "played": 16,
       "won": 7,
       "draw": 2,
-      "lost": 6,
+      "lost": 7,
       "goalsFor": 30,
-      "goalsAgainst": 27,
-      "gd": 3,
+      "goalsAgainst": 29,
+      "gd": 1,
       "pts": 23,
       "sunderland": false
     },
     {
-      "pos": 10,
+      "pos": 11,
       "team": "AFC Bournemouth",
       "crest": "https://crests.football-data.org/bournemouth.png",
       "played": 16,
@@ -141,20 +155,6 @@
       "goalsAgainst": 22,
       "gd": 0,
       "pts": 23,
-      "sunderland": false
-    },
-    {
-      "pos": 11,
-      "team": "Aston Villa FC",
-      "crest": "https://crests.football-data.org/58.png",
-      "played": 15,
-      "won": 5,
-      "draw": 7,
-      "lost": 3,
-      "goalsFor": 27,
-      "goalsAgainst": 23,
-      "gd": 4,
-      "pts": 22,
       "sunderland": false
     },
     {
