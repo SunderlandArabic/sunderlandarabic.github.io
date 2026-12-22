@@ -901,18 +901,6 @@
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 772/10920"
   },
   {
-    "source": "Sunderland Echo",
-    "title": "Kyril Louis-Dreyfus sends Instagram message to Sunderland fans after Crystal Palace draw amid sale rumours",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/kyril-louis-dreyfus-sends-instagram-message-to-sunderland-fans-after-crystal-palace-draw-amid-sale-rumours-9518474",
-    "publishedAt": "2026-12-21T09:32:27.000Z",
-    "summary": "Sunderland’s majority shareholder has taken to social media following the Black Cats’ dramatic comeback",
-    "firstSeenAt": "2026-12-21T09:52:27.066Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-22T00:52:57.341Z",
-    "pendingAttemptedAt": "2026-12-21T22:52:57.341Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3176/3364"
-  },
-  {
     "source": "SAFC Official",
     "title": "What Luke O'Nien said at half-time of Crystal Palace Draw",
     "url": "https://safc.com/news/2026/december/21/hume-shares-what-o-nien-said-at-half-time-of-palace-draw",
@@ -977,10 +965,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9011ea30-fd20-11f1-92d8-77571195311f.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T12:14:54.525Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-22T00:56:19.824Z",
-    "pendingAttemptedAt": "2026-12-21T20:56:19.824Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 773/10920"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-22T05:51:01.246Z",
+    "pendingAttemptedAt": "2026-12-22T01:51:01.246Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 813/10920"
   },
   {
     "source": "SAFC Official",
@@ -1019,10 +1007,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/24df2830-fd58-11f1-b228-c11152122e3b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T16:29:35.164Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-22T01:35:53.933Z",
-    "pendingAttemptedAt": "2026-12-21T21:35:53.933Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 410/10920"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-22T05:50:38.858Z",
+    "pendingAttemptedAt": "2026-12-22T01:50:38.858Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 481/10920"
   },
   {
     "source": "SAFC Official",
@@ -1033,10 +1021,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/7e953730-d697-11f1-937a-038937195b54.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T20:54:11.586Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-22T01:30:07.274Z",
-    "pendingAttemptedAt": "2026-12-21T23:30:07.274Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4126/10787"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-22T05:50:10.592Z",
+    "pendingAttemptedAt": "2026-12-22T01:50:10.592Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 334/10787"
   },
   {
     "source": "Sunderland Echo",
@@ -1045,9 +1033,9 @@
     "publishedAt": "2026-12-21T20:00:48.000Z",
     "summary": "Sunderland will hope to increase the pressure on former manager David Moyes when they visit Everton on Boxing Day",
     "firstSeenAt": "2026-12-21T20:54:11.586Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-22T01:30:08.026Z",
-    "pendingAttemptedAt": "2026-12-21T23:30:08.026Z",
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-22T05:50:13.732Z",
+    "pendingAttemptedAt": "2026-12-22T01:50:13.732Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/david-moyes-everton-form-sunderland-boxing-day-test-9519132"
   }
 ]
