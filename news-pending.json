@@ -780,18 +780,6 @@
   },
   {
     "source": "Sunderland Echo",
-    "title": "Kevin Phillips issues verdict on ‘big debate’ surrounding ‘outstanding’ Sunderland star",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-kevin-phillips-granit-xhaka-ahoka-9511116",
-    "publishedAt": "2026-12-19T08:00:57.000Z",
-    "summary": "Jules Ahoka has been in fine form for Sunderland in recent weeks amid Granit Xhaka’s ongoing injury absence.",
-    "firstSeenAt": "2026-12-19T08:33:40.026Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2026-12-22T04:49:44.337Z",
-    "pendingAttemptedAt": "2026-12-22T00:49:44.337Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-kevin-phillips-granit-xhaka-ahoka-9511116"
-  },
-  {
-    "source": "Sunderland Echo",
     "title": "The Sunderland and Crystal Palace team and injury news with nine ruled out and seven doubts",
     "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-injury-news-crystal-palace-9513888",
     "publishedAt": "2026-12-19T09:00:53.000Z",
@@ -965,10 +953,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9011ea30-fd20-11f1-92d8-77571195311f.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T12:14:54.525Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-22T05:51:01.246Z",
-    "pendingAttemptedAt": "2026-12-22T01:51:01.246Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 813/10920"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-22T10:00:40.831Z",
+    "pendingAttemptedAt": "2026-12-22T06:00:40.831Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 857/10920"
   },
   {
     "source": "SAFC Official",
@@ -1007,10 +995,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/24df2830-fd58-11f1-b228-c11152122e3b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T16:29:35.164Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-22T05:50:38.858Z",
-    "pendingAttemptedAt": "2026-12-22T01:50:38.858Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 481/10920"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-22T10:00:04.786Z",
+    "pendingAttemptedAt": "2026-12-22T06:00:04.786Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 524/10920"
   },
   {
     "source": "SAFC Official",
@@ -1021,10 +1009,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/7e953730-d697-11f1-937a-038937195b54.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T20:54:11.586Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-22T05:50:10.592Z",
-    "pendingAttemptedAt": "2026-12-22T01:50:10.592Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 334/10787"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-22T09:59:10.506Z",
+    "pendingAttemptedAt": "2026-12-22T05:59:10.506Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5244/10787"
   },
   {
     "source": "Sunderland Echo",
@@ -1033,9 +1021,9 @@
     "publishedAt": "2026-12-21T20:00:48.000Z",
     "summary": "Sunderland will hope to increase the pressure on former manager David Moyes when they visit Everton on Boxing Day",
     "firstSeenAt": "2026-12-21T20:54:11.586Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-22T05:50:13.732Z",
-    "pendingAttemptedAt": "2026-12-22T01:50:13.732Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/david-moyes-everton-form-sunderland-boxing-day-test-9519132"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-22T09:59:43.330Z",
+    "pendingAttemptedAt": "2026-12-22T05:59:43.330Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2069/2772"
   }
 ]
