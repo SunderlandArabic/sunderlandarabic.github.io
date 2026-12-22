@@ -797,9 +797,9 @@
     "publishedAt": "2026-12-19T09:00:53.000Z",
     "summary": "Sunderland resume their Premier League campaign when they face Crystal Palace at the Stadium of Light on Sunday afternoon",
     "firstSeenAt": "2026-12-19T09:09:08.577Z",
-    "pendingAttempts": 13,
-    "nextAttemptAt": "2026-12-22T04:49:42.196Z",
-    "pendingAttemptedAt": "2026-12-22T00:49:42.196Z",
+    "pendingAttempts": 14,
+    "nextAttemptAt": "2026-12-22T09:12:52.121Z",
+    "pendingAttemptedAt": "2026-12-22T05:12:52.121Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-injury-news-crystal-palace-9513888"
   },
   {
@@ -811,10 +811,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d00dc040-fc63-11f1-a77f-8b6be33bf219.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T11:12:50.145Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-22T04:49:38.998Z",
-    "pendingAttemptedAt": "2026-12-22T00:49:38.998Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 648/10920"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-22T09:12:49.894Z",
+    "pendingAttemptedAt": "2026-12-22T05:12:49.894Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -825,10 +825,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/0b27d270-fc6d-11f1-a54b-27dc7ddd60c0.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T13:00:22.346Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-22T04:48:55.955Z",
-    "pendingAttemptedAt": "2026-12-22T00:48:55.955Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 883/10920"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-22T09:12:22.451Z",
+    "pendingAttemptedAt": "2026-12-22T05:12:22.451Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 916/10920"
   },
   {
     "source": "SAFC Official",
@@ -853,10 +853,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a3da2290-fc93-11f1-9b39-39fc8c048037.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T16:38:45.912Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-22T04:01:45.746Z",
-    "pendingAttemptedAt": "2026-12-22T00:01:45.746Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 841/10920"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-22T09:11:34.591Z",
+    "pendingAttemptedAt": "2026-12-22T05:11:34.591Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 1024/10920"
   },
   {
     "source": "SAFC Official",
@@ -881,10 +881,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/eed68650-fc91-11f1-82a4-092de88a1016.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T17:35:04.698Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-22T04:02:22.818Z",
-    "pendingAttemptedAt": "2026-12-22T00:02:22.818Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 941/10920"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-22T09:11:55.662Z",
+    "pendingAttemptedAt": "2026-12-22T05:11:55.662Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
