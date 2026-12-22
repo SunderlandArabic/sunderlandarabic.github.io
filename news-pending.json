@@ -897,10 +897,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/21f0e3b0-fd1d-11f1-9b09-71c78395dae7.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T10:46:34.450Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-22T07:24:41.873Z",
-    "pendingAttemptedAt": "2026-12-22T03:24:41.873Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 599/10920"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-22T12:01:47.954Z",
+    "pendingAttemptedAt": "2026-12-22T08:01:47.954Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 744/10920"
   },
   {
     "source": "SAFC Official",
@@ -911,10 +911,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/426181a0-fd30-11f1-8894-f7fbe14bf728.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T11:30:47.580Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-22T07:23:11.936Z",
-    "pendingAttemptedAt": "2026-12-22T03:23:11.936Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-22T12:00:49.097Z",
+    "pendingAttemptedAt": "2026-12-22T08:00:49.097Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 949/10920"
   },
   {
     "source": "SAFC Official",
@@ -925,9 +925,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/26715fa0-97e3-11f0-aac9-9f3cd42eca60.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T11:30:47.580Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-22T07:23:25.629Z",
-    "pendingAttemptedAt": "2026-12-22T03:23:25.629Z",
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-22T12:01:04.771Z",
+    "pendingAttemptedAt": "2026-12-22T08:01:04.771Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -939,10 +939,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/11c760e0-fd31-11f1-b7a5-1b3f7b58c840.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T11:30:47.580Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-22T07:24:03.747Z",
-    "pendingAttemptedAt": "2026-12-22T03:24:03.747Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 843/10920"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-22T12:01:28.115Z",
+    "pendingAttemptedAt": "2026-12-22T08:01:28.115Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 978/10920"
   },
   {
     "source": "SAFC Official",
@@ -1033,9 +1033,9 @@
     "publishedAt": "2026-12-22T06:00:57.000Z",
     "summary": "Sunderland stalwarts Luke O’Nien and Trai Hume have been praised",
     "firstSeenAt": "2026-12-22T06:53:33.897Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-22T07:08:35.020Z",
-    "pendingAttemptedAt": "2026-12-22T06:53:35.020Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-regis-le-bris-luke-onien-trai-hume-talent-9520371"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-22T08:30:17.684Z",
+    "pendingAttemptedAt": "2026-12-22T08:00:17.684Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2210/2993"
   }
 ]
