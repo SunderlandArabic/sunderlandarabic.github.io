@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T16:42:38.538Z",
-  "updatedLabel": "٢١ ديسمبر ٢٠٢٦",
+  "updatedAt": "2026-12-22T00:49:34.413Z",
+  "updatedLabel": "٢٢ ديسمبر ٢٠٢٦",
   "note": "هذه مرشحات من مصادر صحفية وليست حالات معتمدة. راجع الرابط قبل إضافتها إلى مركز الغيابات.",
   "candidates": [
     {
@@ -56,6 +56,15 @@
       "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-news-brian-brobbey-regis-le-bris-9518036",
       "sourceDate": "2026-12-20T16:58:35.000Z",
       "excerpt": "Régis Le Bris issues early Brian Brobbey and Chris Rigg updates and explains key to Sunderland comeback ريجيس لي بريس يكشف تطورات إصابات بريان بروبي وكريس ريج ويشرح سر عودة سندرلاند المثيرة أمام كريستال بالاس Sunderland battled back to draw with Crystal Palace at the Stadium of Light قدم ريجيس لي بريس مدرب نادي سن"
+    },
+    {
+      "name": "تراي هيوم",
+      "type": "injury",
+      "source": "Sunderland Echo",
+      "title": "Trai Hume breaks silence on Sunderland injury crisis amid growing fan scrutiny",
+      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/trai-hume-sunderland-injury-scrutiny-9518113",
+      "sourceDate": "2026-12-21T17:00:20.000Z",
+      "excerpt": "Trai Hume breaks silence on Sunderland injury crisis amid growing fan scrutiny تراي هيوم يكسر صمته بشأن أزمة الإصابات في سندرلاند وسط تدقيق متزايد من الجماهير Trai Hume has offered his theory on Sunderland’s mounting injury problems amid growing fan concern تحدث مدافع"
     }
   ]
 }
