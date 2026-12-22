@@ -981,10 +981,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/67cb5820-7acd-11f1-b81e-65931be5c594.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T15:49:50.798Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-22T13:34:54.426Z",
-    "pendingAttemptedAt": "2026-12-22T09:34:54.426Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 805/10920"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-22T17:47:17.086Z",
+    "pendingAttemptedAt": "2026-12-22T13:47:17.086Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1143/10920"
   },
   {
     "source": "SAFC Official",
@@ -1033,9 +1033,9 @@
     "publishedAt": "2026-12-22T06:00:57.000Z",
     "summary": "Sunderland stalwarts Luke O’Nien and Trai Hume have been praised",
     "firstSeenAt": "2026-12-22T06:53:33.897Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-22T12:22:17.096Z",
-    "pendingAttemptedAt": "2026-12-22T10:22:17.096Z",
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-22T17:46:32.728Z",
+    "pendingAttemptedAt": "2026-12-22T13:46:32.728Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-regis-le-bris-luke-onien-trai-hume-talent-9520371"
   },
   {
@@ -1073,9 +1073,9 @@
     "publishedAt": "2026-12-22T11:33:25.000Z",
     "summary": "Regis Le Bris’ Premier League win percentage compared to other top flight bosses",
     "firstSeenAt": "2026-12-22T11:54:43.311Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-22T13:18:25.441Z",
-    "pendingAttemptedAt": "2026-12-22T12:48:25.441Z",
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-22T14:46:32.312Z",
+    "pendingAttemptedAt": "2026-12-22T13:46:32.312Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/regis-le-bris-win-rate-sunderland-premier-league-9520404"
   },
   {
@@ -1085,10 +1085,10 @@
     "publishedAt": "2026-12-22T12:16:13.000Z",
     "summary": "Sunderland midfielder Jules Ahoka has attracted interest from top clubs in England and across Europe",
     "firstSeenAt": "2026-12-22T12:47:39.610Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-22T13:03:03.806Z",
-    "pendingAttemptedAt": "2026-12-22T12:48:03.806Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2245/2852"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-22T14:15:54.459Z",
+    "pendingAttemptedAt": "2026-12-22T13:45:54.459Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-very-important-offers-top-clubs-ahoka-9521788"
   },
   {
     "source": "SAFC Official",
@@ -1099,9 +1099,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8a5499c0-fdee-11f1-b9b4-f385df2a186c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T12:47:39.610Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-22T13:03:24.481Z",
-    "pendingAttemptedAt": "2026-12-22T12:48:24.481Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-22T14:16:31.462Z",
+    "pendingAttemptedAt": "2026-12-22T13:46:31.462Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 737/10920"
   }
 ]
