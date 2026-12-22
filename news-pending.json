@@ -855,10 +855,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/467705f0-fc98-11f1-94b3-5163e21c9647.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T17:35:04.698Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-22T13:36:14.981Z",
-    "pendingAttemptedAt": "2026-12-22T09:36:14.981Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 685/10920"
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-22T23:07:51.723Z",
+    "pendingAttemptedAt": "2026-12-22T19:07:51.723Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 522/10644"
   },
   {
     "source": "SAFC Official",
@@ -981,10 +981,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/67cb5820-7acd-11f1-b81e-65931be5c594.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T15:49:50.798Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-22T17:47:17.086Z",
-    "pendingAttemptedAt": "2026-12-22T13:47:17.086Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1143/10920"
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-22T23:07:28.009Z",
+    "pendingAttemptedAt": "2026-12-22T19:07:28.009Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5230/10644"
   },
   {
     "source": "SAFC Official",
@@ -1009,9 +1009,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/7e953730-d697-11f1-937a-038937195b54.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T20:54:11.586Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-22T18:33:11.602Z",
-    "pendingAttemptedAt": "2026-12-22T14:33:11.602Z",
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-22T23:06:38.189Z",
+    "pendingAttemptedAt": "2026-12-22T19:06:38.189Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -1113,10 +1113,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/af4db4f0-fe20-11f1-af88-0dc28b0177d9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T16:02:14.236Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-22T18:29:21.724Z",
-    "pendingAttemptedAt": "2026-12-22T17:29:21.724Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1543/10644"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-22T21:06:12.068Z",
+    "pendingAttemptedAt": "2026-12-22T19:06:12.068Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "Sunderland Echo",
@@ -1137,9 +1137,9 @@
     "publishedAt": "2026-12-22T17:31:21.000Z",
     "summary": "Reports Sunderland ‘enquire’ about former loanee and Manchester United ace",
     "firstSeenAt": "2026-12-22T18:09:10.293Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-22T18:24:11.525Z",
-    "pendingAttemptedAt": "2026-12-22T18:09:11.525Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-22T19:35:34.664Z",
+    "pendingAttemptedAt": "2026-12-22T19:05:34.664Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-manchester-united-transfer-news-hull-city-9523094"
   }
 ]
