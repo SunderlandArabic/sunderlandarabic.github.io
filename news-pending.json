@@ -939,10 +939,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/11c760e0-fd31-11f1-b7a5-1b3f7b58c840.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T11:30:47.580Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-22T12:01:28.115Z",
-    "pendingAttemptedAt": "2026-12-22T08:01:28.115Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 978/10920"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-22T20:49:48.911Z",
+    "pendingAttemptedAt": "2026-12-22T16:49:48.911Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -1047,10 +1047,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/75ac0440-fd4e-11f1-ba80-8dc2d793f255.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T11:12:38.424Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-22T16:32:07.523Z",
-    "pendingAttemptedAt": "2026-12-22T14:32:07.523Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 647/10920"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-22T20:48:26.959Z",
+    "pendingAttemptedAt": "2026-12-22T16:48:26.959Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 383/10644"
   },
   {
     "source": "SAFC Official",
@@ -1061,9 +1061,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/1e3af7d0-fdf2-11f1-afb3-05bd517fa2d0.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T11:12:38.424Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-22T16:32:43.641Z",
-    "pendingAttemptedAt": "2026-12-22T14:32:43.641Z",
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-22T20:49:05.237Z",
+    "pendingAttemptedAt": "2026-12-22T16:49:05.237Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -1113,9 +1113,21 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/af4db4f0-fe20-11f1-af88-0dc28b0177d9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T16:02:14.236Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-22T17:17:43.469Z",
+    "pendingAttemptedAt": "2026-12-22T16:47:43.469Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 892/10920"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "January transfer window: When Sunderland can conduct business and transfer priorities",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-january-transfer-window-priorities-9522343",
+    "publishedAt": "2026-12-22T16:30:14.000Z",
+    "summary": "Sunderland will hope to boost their squad during the January transfer window",
+    "firstSeenAt": "2026-12-22T16:46:43.843Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-22T16:17:54.479Z",
-    "pendingAttemptedAt": "2026-12-22T16:02:54.479Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1043/10920"
+    "nextAttemptAt": "2026-12-22T17:02:25.532Z",
+    "pendingAttemptedAt": "2026-12-22T16:47:25.532Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2478/3088"
   }
 ]
