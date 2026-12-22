@@ -1,8 +1,26 @@
 {
-  "updatedAt": "2026-12-22T00:49:34.413Z",
+  "updatedAt": "2026-12-22T08:50:07.651Z",
   "updatedLabel": "٢٢ ديسمبر ٢٠٢٦",
   "note": "هذه مرشحات من مصادر صحفية وليست حالات معتمدة. راجع الرابط قبل إضافتها إلى مركز الغيابات.",
   "candidates": [
+    {
+      "name": "غرانيت تشاكا",
+      "type": "injury",
+      "source": "Sunderland Echo",
+      "title": "Kevin Phillips issues verdict on ‘big debate’ surrounding ‘outstanding’ Sunderland star",
+      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-kevin-phillips-granit-xhaka-ahoka-9511116",
+      "sourceDate": "2026-12-19T08:00:57.000Z",
+      "excerpt": "surrounding ‘outstanding’ Sunderland star كيفين فيليبس يعلق على الجدل الدائر حول مشاركة نجم سندرلاند الأساسي Jules Ahoka has been in fine form for Sunderland in recent weeks amid Granit Xhaka’s ongoing injury absence. أكد النجم السابق كيفين فيليبس وجود نقاش واسع حول ما إذا كان القائد جرانيت تشاكا سيعود مباشرة إلى التشكيلة الأساسية لسندرلاند عند تعافيه من الإصابة، أم أن الشاب المتألق جول أهوكا سيحافظ على مكانه. اعترف "
+    },
+    {
+      "name": "Jules Ahoka",
+      "type": "injury",
+      "source": "Sunderland Echo",
+      "title": "Kevin Phillips issues verdict on ‘big debate’ surrounding ‘outstanding’ Sunderland star",
+      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-kevin-phillips-granit-xhaka-ahoka-9511116",
+      "sourceDate": "2026-12-19T08:00:57.000Z",
+      "excerpt": "Kevin Phillips issues verdict on ‘big debate’ surrounding ‘outstanding’ Sunderland star كيفين فيليبس يعلق على الجدل الدائر حول مشاركة نجم سندرلاند الأساسي Jules Ahoka has been in fine form for Sunderland in recent weeks amid Granit Xhaka’s ongoing injury absence. أكد النجم السابق كيفين فيليبس وجود نقاش واسع حول ما إذا كان القائد جرانيت تشاكا سيعود مباشرة إلى التشكيلة الأساسية لسندرلاند عند تعافيه من الإصابة، أم أن ال"
+    },
     {
       "name": "دان بالارد",
       "type": "injury",
@@ -20,15 +38,6 @@
       "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-latest-ballard-talbi-le-fee-9517384",
       "sourceDate": "2026-12-20T08:00:04.000Z",
       "excerpt": "Sunderland injury latest: Dan Ballard, Granit Xhaka, Enzo Le Fée and Chemsdine Talbi predicted return dates آخر تطورات إصابات سندرلاند: مواعيد العودة المتوقعة لكل من دان بالارد، وجرانيت تشاكا، وأنزو لي فيه، وشمس الدين طالبي The latest Sunderland injury news and expected return dates ahead of Sunday’s Premier League clash w"
-    },
-    {
-      "name": "غرانيت تشاكا",
-      "type": "injury",
-      "source": "Sunderland Echo",
-      "title": "Sunderland injury latest: Dan Ballard, Granit Xhaka, Enzo Le Fée and Chemsdine Talbi predicted return dates",
-      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-latest-ballard-talbi-le-fee-9517384",
-      "sourceDate": "2026-12-20T08:00:04.000Z",
-      "excerpt": "Sunderland injury latest: Dan Ballard, Granit Xhaka, Enzo Le Fée and Chemsdine Talbi predicted return dates آخر تطورات إصابات سندرلاند: مواعيد العودة المتوقعة لكل من دان بالارد، وجرانيت تشاكا، وأنزو لي فيه، وشمس الدين طالبي The latest Sunderland injury news and expected return dates ahead of Sunday’s Premier L"
     },
     {
       "name": "شمس الدين طالبي",
