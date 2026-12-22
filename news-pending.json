@@ -773,10 +773,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/96491b80-fb13-11f1-b599-410845fec4c5.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T18:59:22.970Z",
-    "pendingAttempts": 16,
-    "nextAttemptAt": "2026-12-21T08:43:15.945Z",
-    "pendingAttemptedAt": "2026-12-21T04:43:15.945Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 944/10920"
+    "pendingAttempts": 17,
+    "nextAttemptAt": "2026-12-22T04:50:06.297Z",
+    "pendingAttemptedAt": "2026-12-22T00:50:06.297Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1181/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -785,9 +785,9 @@
     "publishedAt": "2026-12-19T08:00:57.000Z",
     "summary": "Jules Ahoka has been in fine form for Sunderland in recent weeks amid Granit Xhaka’s ongoing injury absence.",
     "firstSeenAt": "2026-12-19T08:33:40.026Z",
-    "pendingAttempts": 13,
-    "nextAttemptAt": "2026-12-21T08:43:04.358Z",
-    "pendingAttemptedAt": "2026-12-21T04:43:04.358Z",
+    "pendingAttempts": 14,
+    "nextAttemptAt": "2026-12-22T04:49:44.337Z",
+    "pendingAttemptedAt": "2026-12-22T00:49:44.337Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-kevin-phillips-granit-xhaka-ahoka-9511116"
   },
   {
@@ -797,10 +797,10 @@
     "publishedAt": "2026-12-19T09:00:53.000Z",
     "summary": "Sunderland resume their Premier League campaign when they face Crystal Palace at the Stadium of Light on Sunday afternoon",
     "firstSeenAt": "2026-12-19T09:09:08.577Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-21T07:36:36.946Z",
-    "pendingAttemptedAt": "2026-12-21T03:36:36.946Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 462/872"
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2026-12-22T04:49:42.196Z",
+    "pendingAttemptedAt": "2026-12-22T00:49:42.196Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-injury-news-crystal-palace-9513888"
   },
   {
     "source": "SAFC Official",
@@ -811,10 +811,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d00dc040-fc63-11f1-a77f-8b6be33bf219.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T11:12:50.145Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-21T07:36:14.721Z",
-    "pendingAttemptedAt": "2026-12-21T03:36:14.721Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 821/10920"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-22T04:49:38.998Z",
+    "pendingAttemptedAt": "2026-12-22T00:49:38.998Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 648/10920"
   },
   {
     "source": "SAFC Official",
@@ -825,10 +825,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/0b27d270-fc6d-11f1-a54b-27dc7ddd60c0.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T13:00:22.346Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-21T06:42:19.980Z",
-    "pendingAttemptedAt": "2026-12-21T02:42:19.980Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 852/10920"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-22T04:48:55.955Z",
+    "pendingAttemptedAt": "2026-12-22T00:48:55.955Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 883/10920"
   },
   {
     "source": "SAFC Official",
