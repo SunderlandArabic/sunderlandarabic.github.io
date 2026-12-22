@@ -883,9 +883,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f9422fa0-fc9f-11f1-8a67-29554efe7173.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T18:15:41.626Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-22T13:35:52.813Z",
-    "pendingAttemptedAt": "2026-12-22T09:35:52.813Z",
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-22T21:31:04.847Z",
+    "pendingAttemptedAt": "2026-12-22T17:31:04.847Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -897,10 +897,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/21f0e3b0-fd1d-11f1-9b09-71c78395dae7.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T10:46:34.450Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-22T12:01:47.954Z",
-    "pendingAttemptedAt": "2026-12-22T08:01:47.954Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 744/10920"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-22T21:30:36.052Z",
+    "pendingAttemptedAt": "2026-12-22T17:30:36.052Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -1073,10 +1073,10 @@
     "publishedAt": "2026-12-22T11:33:25.000Z",
     "summary": "Regis Le Bris’ Premier League win percentage compared to other top flight bosses",
     "firstSeenAt": "2026-12-22T11:54:43.311Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-22T17:18:06.488Z",
-    "pendingAttemptedAt": "2026-12-22T15:18:06.488Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/regis-le-bris-win-rate-sunderland-premier-league-9520404"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-22T21:29:58.186Z",
+    "pendingAttemptedAt": "2026-12-22T17:29:58.186Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "Sunderland Echo",
@@ -1113,10 +1113,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/af4db4f0-fe20-11f1-af88-0dc28b0177d9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T16:02:14.236Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-22T17:17:43.469Z",
-    "pendingAttemptedAt": "2026-12-22T16:47:43.469Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 892/10920"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-22T18:29:21.724Z",
+    "pendingAttemptedAt": "2026-12-22T17:29:21.724Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1543/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1125,9 +1125,9 @@
     "publishedAt": "2026-12-22T16:30:14.000Z",
     "summary": "Sunderland will hope to boost their squad during the January transfer window",
     "firstSeenAt": "2026-12-22T16:46:43.843Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-22T17:02:25.532Z",
-    "pendingAttemptedAt": "2026-12-22T16:47:25.532Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2478/3088"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-22T17:58:40.289Z",
+    "pendingAttemptedAt": "2026-12-22T17:28:40.289Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
