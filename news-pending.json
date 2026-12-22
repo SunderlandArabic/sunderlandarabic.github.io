@@ -827,10 +827,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/ba403c40-fc93-11f1-9b39-39fc8c048037.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T16:38:45.912Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-22T08:21:58.905Z",
-    "pendingAttemptedAt": "2026-12-22T04:21:58.905Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 690/10920"
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2026-12-22T15:14:03.514Z",
+    "pendingAttemptedAt": "2026-12-22T11:14:03.514Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 767/10920"
   },
   {
     "source": "SAFC Official",
@@ -841,10 +841,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a3da2290-fc93-11f1-9b39-39fc8c048037.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T16:38:45.912Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-22T09:11:34.591Z",
-    "pendingAttemptedAt": "2026-12-22T05:11:34.591Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 1024/10920"
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-22T15:14:32.048Z",
+    "pendingAttemptedAt": "2026-12-22T11:14:32.048Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 675/10920"
   },
   {
     "source": "SAFC Official",
@@ -869,9 +869,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/eed68650-fc91-11f1-82a4-092de88a1016.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T17:35:04.698Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-22T09:11:55.662Z",
-    "pendingAttemptedAt": "2026-12-22T05:11:55.662Z",
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-22T15:14:43.961Z",
+    "pendingAttemptedAt": "2026-12-22T11:14:43.961Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -1037,5 +1037,33 @@
     "nextAttemptAt": "2026-12-22T12:22:17.096Z",
     "pendingAttemptedAt": "2026-12-22T10:22:17.096Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-regis-le-bris-luke-onien-trai-hume-talent-9520371"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Kevin Ball brings festive cheer to Sunderland Royal Hospital",
+    "url": "https://safc.com/news/2026/december/22/kevin-ball-brings-festive-cheer-to-sunderland-royal-hospital",
+    "publishedAt": "2026-12-22T11:00:00.000Z",
+    "summary": "Sunderland AFC legend Kevin Ball brought some festive cheer to young patients, families and hospital staff as he paid a special visit to Sunderland Royal Hospital last week.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/75ac0440-fd4e-11f1-ba80-8dc2d793f255.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-22T11:12:38.424Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-22T11:28:07.023Z",
+    "pendingAttemptedAt": "2026-12-22T11:13:07.023Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 620/10920"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "What kit will Sunderland be wearing against Everton?",
+    "url": "https://safc.com/news/2026/december/22/what-kit-will-sunderland-be-wearing-against-everton-",
+    "publishedAt": "2026-12-22T10:40:02.000Z",
+    "summary": "Sunderland are looking to maintain their unbeaten run in the Premier League when they take on Everton at the Hill Dickinson Stadium on Boxing Day.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/1e3af7d0-fdf2-11f1-afb3-05bd517fa2d0.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-22T11:12:38.424Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-22T11:28:28.993Z",
+    "pendingAttemptedAt": "2026-12-22T11:13:28.993Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 911/10920"
   }
 ]
