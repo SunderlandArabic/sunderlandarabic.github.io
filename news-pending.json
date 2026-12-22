@@ -967,10 +967,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/1a8d78e0-fd31-11f1-b7a5-1b3f7b58c840.png",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T13:17:21.152Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-22T19:18:50.041Z",
-    "pendingAttemptedAt": "2026-12-22T15:18:50.041Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 601/10920"
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2026-12-22T23:59:03.514Z",
+    "pendingAttemptedAt": "2026-12-22T19:59:03.514Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -995,10 +995,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/24df2830-fd58-11f1-b228-c11152122e3b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T16:29:35.164Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-22T19:18:24.368Z",
-    "pendingAttemptedAt": "2026-12-22T15:18:24.368Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2026-12-22T23:58:40.231Z",
+    "pendingAttemptedAt": "2026-12-22T19:58:40.230Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3428/10644"
   },
   {
     "source": "SAFC Official",
@@ -1021,9 +1021,9 @@
     "publishedAt": "2026-12-21T20:00:48.000Z",
     "summary": "Sunderland will hope to increase the pressure on former manager David Moyes when they visit Everton on Boxing Day",
     "firstSeenAt": "2026-12-21T20:54:11.586Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-22T19:18:08.919Z",
-    "pendingAttemptedAt": "2026-12-22T15:18:08.919Z",
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-22T23:58:04.930Z",
+    "pendingAttemptedAt": "2026-12-22T19:58:04.930Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/david-moyes-everton-form-sunderland-boxing-day-test-9519132"
   },
   {
@@ -1125,9 +1125,9 @@
     "publishedAt": "2026-12-22T16:30:14.000Z",
     "summary": "Sunderland will hope to boost their squad during the January transfer window",
     "firstSeenAt": "2026-12-22T16:46:43.843Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-22T19:09:12.468Z",
-    "pendingAttemptedAt": "2026-12-22T18:09:12.468Z",
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-22T21:58:02.584Z",
+    "pendingAttemptedAt": "2026-12-22T19:58:02.584Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-january-transfer-window-priorities-9522343"
   },
   {
@@ -1137,9 +1137,9 @@
     "publishedAt": "2026-12-22T17:31:21.000Z",
     "summary": "Reports Sunderland ‘enquire’ about former loanee and Manchester United ace",
     "firstSeenAt": "2026-12-22T18:09:10.293Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-22T19:35:34.664Z",
-    "pendingAttemptedAt": "2026-12-22T19:05:34.664Z",
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-22T20:58:00.174Z",
+    "pendingAttemptedAt": "2026-12-22T19:58:00.174Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-manchester-united-transfer-news-hull-city-9523094"
   }
 ]
