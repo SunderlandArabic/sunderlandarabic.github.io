@@ -1047,10 +1047,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/75ac0440-fd4e-11f1-ba80-8dc2d793f255.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T11:12:38.424Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-22T12:24:57.911Z",
-    "pendingAttemptedAt": "2026-12-22T11:54:57.911Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 660/10920"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-22T13:48:40.576Z",
+    "pendingAttemptedAt": "2026-12-22T12:48:40.576Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 591/10920"
   },
   {
     "source": "SAFC Official",
@@ -1061,9 +1061,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/1e3af7d0-fdf2-11f1-afb3-05bd517fa2d0.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T11:12:38.424Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-22T12:25:18.163Z",
-    "pendingAttemptedAt": "2026-12-22T11:55:18.163Z",
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-22T13:49:18.312Z",
+    "pendingAttemptedAt": "2026-12-22T12:49:18.312Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -1073,9 +1073,35 @@
     "publishedAt": "2026-12-22T11:33:25.000Z",
     "summary": "Regis Le Bris’ Premier League win percentage compared to other top flight bosses",
     "firstSeenAt": "2026-12-22T11:54:43.311Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-22T12:09:45.582Z",
-    "pendingAttemptedAt": "2026-12-22T11:54:45.582Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-22T13:18:25.441Z",
+    "pendingAttemptedAt": "2026-12-22T12:48:25.441Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/regis-le-bris-win-rate-sunderland-premier-league-9520404"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Sunderland set to receive ‘important offers’ from top clubs in England and Europe for Jules Ahoka - reports",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-very-important-offers-top-clubs-ahoka-9521788",
+    "publishedAt": "2026-12-22T12:16:13.000Z",
+    "summary": "Sunderland midfielder Jules Ahoka has attracted interest from top clubs in England and across Europe",
+    "firstSeenAt": "2026-12-22T12:47:39.610Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-22T13:03:03.806Z",
+    "pendingAttemptedAt": "2026-12-22T12:48:03.806Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2245/2852"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Thomas Sørensen inducted into SAFC Hall of Fame",
+    "url": "https://safc.com/news/2026/december/22/thomas-s-rensen-inducted-into-safc-hall-of-fame",
+    "publishedAt": "2026-12-22T12:00:00.000Z",
+    "summary": "Sunderland Association Football Club were delighted to induct legendary goalkeeper Thomas Sørensen into the Hall of Fame ahead of our 2-2 draw with Crystal Palace.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/8a5499c0-fdee-11f1-b9b4-f385df2a186c.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-22T12:47:39.610Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-22T13:03:24.481Z",
+    "pendingAttemptedAt": "2026-12-22T12:48:24.481Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
