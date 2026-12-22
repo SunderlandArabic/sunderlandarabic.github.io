@@ -831,18 +831,6 @@
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 852/10920"
   },
   {
-    "source": "Sunderland Echo",
-    "title": "‘That’s a penalty’ - Former Sunderland striker bemoans big call in Crystal Palace clash",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/penalty-former-sunderland-striker-big-call-crystal-palace-9517922",
-    "publishedAt": "2026-12-20T15:06:58.000Z",
-    "summary": "Sunderland had a credible claim for a penalty in Sunday’s home game with Premier League rivals Crystal Palace",
-    "firstSeenAt": "2026-12-20T15:14:30.698Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-21T08:43:03.922Z",
-    "pendingAttemptedAt": "2026-12-21T04:43:03.922Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/penalty-former-sunderland-striker-big-call-crystal-palace-9517922"
-  },
-  {
     "source": "SAFC Official",
     "title": "Danso: We showed our fighting spirit",
     "url": "https://safc.com/news/2026/december/20/danso--we-showed-our-fighting-spirit",
@@ -851,10 +839,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/ba403c40-fc93-11f1-9b39-39fc8c048037.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T16:38:45.912Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-21T14:48:01.408Z",
-    "pendingAttemptedAt": "2026-12-21T10:48:01.408Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-22T04:01:13.668Z",
+    "pendingAttemptedAt": "2026-12-22T00:01:13.668Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 870/10920"
   },
   {
     "source": "SAFC Official",
@@ -865,10 +853,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a3da2290-fc93-11f1-9b39-39fc8c048037.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T16:38:45.912Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-21T06:42:01.323Z",
-    "pendingAttemptedAt": "2026-12-21T02:42:01.323Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1203/10920"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-22T04:01:45.746Z",
+    "pendingAttemptedAt": "2026-12-22T00:01:45.746Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 841/10920"
   },
   {
     "source": "SAFC Official",
@@ -893,10 +881,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/eed68650-fc91-11f1-82a4-092de88a1016.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T17:35:04.698Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-21T09:42:22.828Z",
-    "pendingAttemptedAt": "2026-12-21T05:42:22.828Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1004/10920"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-22T04:02:22.818Z",
+    "pendingAttemptedAt": "2026-12-22T00:02:22.818Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 941/10920"
   },
   {
     "source": "SAFC Official",
@@ -1003,10 +991,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/1a8d78e0-fd31-11f1-b7a5-1b3f7b58c840.png",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T13:17:21.152Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-21T23:30:03.597Z",
-    "pendingAttemptedAt": "2026-12-21T19:30:03.597Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 502/10920"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-22T04:00:53.422Z",
+    "pendingAttemptedAt": "2026-12-22T00:00:53.422Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 566/10920"
   },
   {
     "source": "SAFC Official",
