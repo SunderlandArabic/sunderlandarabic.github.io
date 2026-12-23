@@ -745,10 +745,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8c796a50-fa24-11f1-8bc5-f794a4b4d789.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T15:14:08.506Z",
-    "pendingAttempts": 19,
-    "nextAttemptAt": "2026-12-23T03:51:42.989Z",
-    "pendingAttemptedAt": "2026-12-22T23:51:42.989Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2270/10644"
+    "pendingAttempts": 20,
+    "nextAttemptAt": "2026-12-23T09:49:35.667Z",
+    "pendingAttemptedAt": "2026-12-23T05:49:35.667Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4480/10644"
   },
   {
     "source": "SAFC Official",
@@ -759,10 +759,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/6f810550-fae4-11f1-820f-e5def4abea36.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T17:06:18.207Z",
-    "pendingAttempts": 19,
-    "nextAttemptAt": "2026-12-23T03:51:11.563Z",
-    "pendingAttemptedAt": "2026-12-22T23:51:11.563Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 648/10644"
+    "pendingAttempts": 20,
+    "nextAttemptAt": "2026-12-23T09:49:06.588Z",
+    "pendingAttemptedAt": "2026-12-23T05:49:06.588Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 511/10644"
   },
   {
     "source": "SAFC Official",
@@ -773,22 +773,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/96491b80-fb13-11f1-b599-410845fec4c5.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T18:59:22.970Z",
-    "pendingAttempts": 19,
-    "nextAttemptAt": "2026-12-23T03:19:30.404Z",
-    "pendingAttemptedAt": "2026-12-22T23:19:30.404Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 307/10644"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "The Sunderland and Crystal Palace team and injury news with nine ruled out and seven doubts",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-injury-news-crystal-palace-9513888",
-    "publishedAt": "2026-12-19T09:00:53.000Z",
-    "summary": "Sunderland resume their Premier League campaign when they face Crystal Palace at the Stadium of Light on Sunday afternoon",
-    "firstSeenAt": "2026-12-19T09:09:08.577Z",
-    "pendingAttempts": 15,
-    "nextAttemptAt": "2026-12-23T03:18:55.098Z",
-    "pendingAttemptedAt": "2026-12-22T23:18:55.098Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-injury-news-crystal-palace-9513888"
+    "pendingAttempts": 20,
+    "nextAttemptAt": "2026-12-23T09:48:28.981Z",
+    "pendingAttemptedAt": "2026-12-23T05:48:28.981Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 591/10644"
   },
   {
     "source": "SAFC Official",
@@ -799,10 +787,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d00dc040-fc63-11f1-a77f-8b6be33bf219.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T11:12:50.145Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-23T02:36:50.560Z",
-    "pendingAttemptedAt": "2026-12-22T22:36:50.560Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-23T09:47:52.354Z",
+    "pendingAttemptedAt": "2026-12-23T05:47:52.354Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3893/10644"
   },
   {
     "source": "SAFC Official",
