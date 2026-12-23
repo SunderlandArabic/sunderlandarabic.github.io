@@ -997,10 +997,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/7e953730-d697-11f1-937a-038937195b54.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T20:54:11.586Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-23T14:23:02.952Z",
-    "pendingAttemptedAt": "2026-12-23T10:23:02.952Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2026-12-23T23:34:24.297Z",
+    "pendingAttemptedAt": "2026-12-23T19:34:24.297Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3205/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1037,10 +1037,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/1e3af7d0-fdf2-11f1-afb3-05bd517fa2d0.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T11:12:38.424Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-23T14:22:29.231Z",
-    "pendingAttemptedAt": "2026-12-23T10:22:29.231Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2318/10644"
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-23T23:33:49.631Z",
+    "pendingAttemptedAt": "2026-12-23T19:33:49.631Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -1117,10 +1117,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/fe0b5240-fed5-11f1-9352-9b513920f809.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T13:44:54.296Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-23T19:07:34.593Z",
-    "pendingAttemptedAt": "2026-12-23T17:07:34.593Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 599/10644"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-23T23:32:39.457Z",
+    "pendingAttemptedAt": "2026-12-23T19:32:39.457Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4343/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1129,10 +1129,10 @@
     "publishedAt": "2026-12-23T13:00:58.000Z",
     "summary": "Omar Alderete’s agent has been discussing the Sunderland defender’s recent fitness problems.",
     "firstSeenAt": "2026-12-23T13:44:54.296Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-23T19:07:53.585Z",
-    "pendingAttemptedAt": "2026-12-23T17:07:53.585Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-23T23:32:42.614Z",
+    "pendingAttemptedAt": "2026-12-23T19:32:42.614Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-omar-alderete-9524217"
   },
   {
     "source": "SAFC Official",
@@ -1143,10 +1143,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/c5a3e980-feb7-11f1-94d7-396460a5dfdb.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T13:44:54.296Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-23T19:08:18.999Z",
-    "pendingAttemptedAt": "2026-12-23T17:08:18.999Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 433/10644"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-23T23:33:16.017Z",
+    "pendingAttemptedAt": "2026-12-23T19:33:16.017Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 459/10644"
   },
   {
     "source": "Sunderland Echo",
