@@ -1129,10 +1129,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/fe0b5240-fed5-11f1-9352-9b513920f809.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T13:44:54.296Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-23T16:23:03.871Z",
-    "pendingAttemptedAt": "2026-12-23T15:23:03.871Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-23T19:07:34.593Z",
+    "pendingAttemptedAt": "2026-12-23T17:07:34.593Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 599/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1141,10 +1141,10 @@
     "publishedAt": "2026-12-23T13:00:58.000Z",
     "summary": "Omar Alderete’s agent has been discussing the Sunderland defender’s recent fitness problems.",
     "firstSeenAt": "2026-12-23T13:44:54.296Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-23T16:23:06.777Z",
-    "pendingAttemptedAt": "2026-12-23T15:23:06.777Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-omar-alderete-9524217"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-23T19:07:53.585Z",
+    "pendingAttemptedAt": "2026-12-23T17:07:53.585Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -1155,10 +1155,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/c5a3e980-feb7-11f1-94d7-396460a5dfdb.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T13:44:54.296Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-23T16:23:43.207Z",
-    "pendingAttemptedAt": "2026-12-23T15:23:43.207Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 541/10644"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-23T19:08:18.999Z",
+    "pendingAttemptedAt": "2026-12-23T17:08:18.999Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 433/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1185,5 +1185,31 @@
     "nextAttemptAt": "2026-12-23T17:19:19.376Z",
     "pendingAttemptedAt": "2026-12-23T16:19:19.376Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 589/10644"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Régis Le Bris drops exciting Dan Ballard update and explains Romaine Mundle injury latest at Sunderland",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-news-dan-ballard-romaine-mundle-9524936",
+    "publishedAt": "2026-12-23T16:30:06.000Z",
+    "summary": "Sunderland could welcome a key figure back to their squad at Everton on Boxing Day",
+    "firstSeenAt": "2026-12-23T17:05:20.221Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-23T17:20:58.240Z",
+    "pendingAttemptedAt": "2026-12-23T17:05:58.240Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1530/2560"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "SAFC TO CELEBRATE ELVIS PARTNERSHIP WITH SPECIAL ‘CAN’T HELP FALLING IN LOVE’ MATCHDAY",
+    "url": "https://safc.com/news/2026/december/23/safc-to-celebrate-elvis-partnership-with-special---can-t-help-falling-in-love--matchday",
+    "publishedAt": "2026-12-23T16:19:00.000Z",
+    "summary": "Sunderland AFC will celebrate its unique connection with Elvis Presley when the Black Cats host Hull City at the Stadium of Light in early January, with a special ‘Can’t Help Falling In Love’ Matchday.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/d08768a0-feca-11f1-a85f-473f87078e4e.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-23T17:05:20.221Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-23T17:21:41.544Z",
+    "pendingAttemptedAt": "2026-12-23T17:06:41.544Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 606/10644"
   }
 ]
