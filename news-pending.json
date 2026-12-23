@@ -813,10 +813,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/0b27d270-fc6d-11f1-a54b-27dc7ddd60c0.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T13:00:22.346Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-23T01:57:57.151Z",
-    "pendingAttemptedAt": "2026-12-22T21:57:57.151Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 487/10644"
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-23T08:13:02.842Z",
+    "pendingAttemptedAt": "2026-12-23T04:13:02.842Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 496/10644"
   },
   {
     "source": "SAFC Official",
@@ -855,10 +855,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/467705f0-fc98-11f1-94b3-5163e21c9647.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T17:35:04.698Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-23T03:18:51.001Z",
-    "pendingAttemptedAt": "2026-12-22T23:18:51.001Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 600/10644"
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2026-12-23T08:12:11.540Z",
+    "pendingAttemptedAt": "2026-12-23T04:12:11.540Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 688/10644"
   },
   {
     "source": "SAFC Official",
@@ -869,10 +869,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/eed68650-fc91-11f1-82a4-092de88a1016.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T17:35:04.698Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-23T01:57:27.347Z",
-    "pendingAttemptedAt": "2026-12-22T21:57:27.347Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4455/10644"
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-23T08:12:40.743Z",
+    "pendingAttemptedAt": "2026-12-23T04:12:40.743Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 6598/10644"
   },
   {
     "source": "SAFC Official",
@@ -981,10 +981,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/67cb5820-7acd-11f1-b81e-65931be5c594.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T15:49:50.798Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-23T03:18:14.726Z",
-    "pendingAttemptedAt": "2026-12-22T23:18:14.726Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5621/10644"
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-23T08:11:50.029Z",
+    "pendingAttemptedAt": "2026-12-23T04:11:50.029Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4798/10644"
   },
   {
     "source": "SAFC Official",
@@ -1125,9 +1125,9 @@
     "publishedAt": "2026-12-22T17:31:21.000Z",
     "summary": "Reports Sunderland ‘enquire’ about former loanee and Manchester United ace",
     "firstSeenAt": "2026-12-22T18:09:10.293Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-23T03:50:45.616Z",
-    "pendingAttemptedAt": "2026-12-22T23:50:45.616Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2943/3124"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-23T08:11:21.463Z",
+    "pendingAttemptedAt": "2026-12-23T04:11:21.463Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2538/3115"
   }
 ]
