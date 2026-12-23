@@ -955,10 +955,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/1a8d78e0-fd31-11f1-b7a5-1b3f7b58c840.png",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T13:17:21.152Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-23T09:03:41.480Z",
-    "pendingAttemptedAt": "2026-12-23T05:03:41.480Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3841/10644"
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2026-12-23T15:16:11.533Z",
+    "pendingAttemptedAt": "2026-12-23T11:16:11.533Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 515/10644"
   },
   {
     "source": "SAFC Official",
@@ -969,10 +969,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/67cb5820-7acd-11f1-b81e-65931be5c594.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T15:49:50.798Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2026-12-23T08:11:50.029Z",
-    "pendingAttemptedAt": "2026-12-23T04:11:50.029Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4798/10644"
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2026-12-23T15:15:46.724Z",
+    "pendingAttemptedAt": "2026-12-23T11:15:46.724Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2800/10644"
   },
   {
     "source": "SAFC Official",
@@ -983,10 +983,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/24df2830-fd58-11f1-b228-c11152122e3b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T16:29:35.164Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-23T09:03:13.250Z",
-    "pendingAttemptedAt": "2026-12-23T05:03:13.250Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3040/10644"
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2026-12-23T15:15:04.857Z",
+    "pendingAttemptedAt": "2026-12-23T11:15:04.857Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -1009,10 +1009,10 @@
     "publishedAt": "2026-12-21T20:00:48.000Z",
     "summary": "Sunderland will hope to increase the pressure on former manager David Moyes when they visit Everton on Boxing Day",
     "firstSeenAt": "2026-12-21T20:54:11.586Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2026-12-23T09:02:44.912Z",
-    "pendingAttemptedAt": "2026-12-23T05:02:44.912Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1874/2699"
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2026-12-23T15:14:40.915Z",
+    "pendingAttemptedAt": "2026-12-23T11:14:40.915Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -1115,9 +1115,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/1e4355d0-feae-11f1-b1bd-a7db12a7a5d8.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T09:32:10.732Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-23T10:50:47.314Z",
-    "pendingAttemptedAt": "2026-12-23T10:20:47.314Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 595/10644"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-23T12:14:04.868Z",
+    "pendingAttemptedAt": "2026-12-23T11:14:04.868Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
