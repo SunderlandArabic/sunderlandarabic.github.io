@@ -1051,10 +1051,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8a5499c0-fdee-11f1-b9b4-f385df2a186c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T12:47:39.610Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-23T17:46:52.364Z",
-    "pendingAttemptedAt": "2026-12-23T13:46:52.364Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 575/10644"
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2026-12-23T22:44:38.332Z",
+    "pendingAttemptedAt": "2026-12-23T18:44:38.332Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 689/10644"
   },
   {
     "source": "SAFC Official",
@@ -1065,10 +1065,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/af4db4f0-fe20-11f1-af88-0dc28b0177d9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T16:02:14.236Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-23T16:50:20.867Z",
-    "pendingAttemptedAt": "2026-12-23T12:50:20.866Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 389/10644"
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-23T22:43:47.389Z",
+    "pendingAttemptedAt": "2026-12-23T18:43:47.389Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 321/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1089,9 +1089,9 @@
     "publishedAt": "2026-12-22T17:31:21.000Z",
     "summary": "Reports Sunderland ‘enquire’ about former loanee and Manchester United ace",
     "firstSeenAt": "2026-12-22T18:09:10.293Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-23T16:49:51.821Z",
-    "pendingAttemptedAt": "2026-12-23T12:49:51.821Z",
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-23T22:43:03.380Z",
+    "pendingAttemptedAt": "2026-12-23T18:43:03.380Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-manchester-united-transfer-news-hull-city-9523094"
   },
   {
@@ -1181,9 +1181,9 @@
     "publishedAt": "2026-12-23T16:30:06.000Z",
     "summary": "Sunderland could welcome a key figure back to their squad at Everton on Boxing Day",
     "firstSeenAt": "2026-12-23T17:05:20.221Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-23T18:25:29.953Z",
-    "pendingAttemptedAt": "2026-12-23T17:55:29.953Z",
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-23T19:42:14.172Z",
+    "pendingAttemptedAt": "2026-12-23T18:42:14.172Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-news-dan-ballard-romaine-mundle-9524936"
   },
   {
@@ -1195,9 +1195,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d08768a0-feca-11f1-a85f-473f87078e4e.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T17:05:20.221Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-23T18:25:58.831Z",
-    "pendingAttemptedAt": "2026-12-23T17:55:58.831Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-23T19:42:59.526Z",
+    "pendingAttemptedAt": "2026-12-23T18:42:59.526Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 303/10644"
   }
 ]
