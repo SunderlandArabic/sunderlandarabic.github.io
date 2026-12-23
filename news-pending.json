@@ -899,10 +899,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/426181a0-fd30-11f1-8894-f7fbe14bf728.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T11:30:47.580Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2026-12-23T09:04:38.502Z",
-    "pendingAttemptedAt": "2026-12-23T05:04:38.502Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 6816/10644"
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2026-12-23T15:55:16.478Z",
+    "pendingAttemptedAt": "2026-12-23T11:55:16.478Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 470/10644"
   },
   {
     "source": "SAFC Official",
@@ -913,10 +913,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/26715fa0-97e3-11f0-aac9-9f3cd42eca60.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T11:30:47.580Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-23T05:49:52.723Z",
-    "pendingAttemptedAt": "2026-12-23T01:49:52.723Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 9011/10644"
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-23T15:55:50.120Z",
+    "pendingAttemptedAt": "2026-12-23T11:55:50.120Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 545/10644"
   },
   {
     "source": "SAFC Official",
@@ -927,10 +927,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/11c760e0-fd31-11f1-b7a5-1b3f7b58c840.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T11:30:47.580Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-23T05:50:21.232Z",
-    "pendingAttemptedAt": "2026-12-23T01:50:21.232Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3598/10644"
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-23T15:56:27.603Z",
+    "pendingAttemptedAt": "2026-12-23T11:56:27.603Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 537/10644"
   },
   {
     "source": "SAFC Official",
@@ -941,10 +941,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9011ea30-fd20-11f1-92d8-77571195311f.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T12:14:54.525Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-23T09:04:08.822Z",
-    "pendingAttemptedAt": "2026-12-23T05:04:08.822Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3543/10644"
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2026-12-23T15:54:44.403Z",
+    "pendingAttemptedAt": "2026-12-23T11:54:44.403Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4148/10644"
   },
   {
     "source": "SAFC Official",
@@ -1077,10 +1077,10 @@
     "publishedAt": "2026-12-22T16:30:14.000Z",
     "summary": "Sunderland will hope to boost their squad during the January transfer window",
     "firstSeenAt": "2026-12-22T16:46:43.843Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-23T11:44:18.004Z",
-    "pendingAttemptedAt": "2026-12-23T07:44:18.004Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-january-transfer-window-priorities-9522343"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-23T15:54:16.285Z",
+    "pendingAttemptedAt": "2026-12-23T11:54:16.285Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2502/3084"
   },
   {
     "source": "Sunderland Echo",
