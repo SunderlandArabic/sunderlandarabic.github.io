@@ -1043,30 +1043,6 @@
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
-    "source": "Sunderland Echo",
-    "title": "Regis Le Bris’ Sunderland win rate compared to nine other Premier League head coaches",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/regis-le-bris-win-rate-sunderland-premier-league-9520404",
-    "publishedAt": "2026-12-22T11:33:25.000Z",
-    "summary": "Regis Le Bris’ Premier League win percentage compared to other top flight bosses",
-    "firstSeenAt": "2026-12-22T11:54:43.311Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-23T06:32:20.701Z",
-    "pendingAttemptedAt": "2026-12-23T02:32:20.701Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2444/2757"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Sunderland set to receive ‘important offers’ from top clubs in England and Europe for Jules Ahoka - reports",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-very-important-offers-top-clubs-ahoka-9521788",
-    "publishedAt": "2026-12-22T12:16:13.000Z",
-    "summary": "Sunderland midfielder Jules Ahoka has attracted interest from top clubs in England and across Europe",
-    "firstSeenAt": "2026-12-22T12:47:39.610Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-23T07:19:57.410Z",
-    "pendingAttemptedAt": "2026-12-23T03:19:57.410Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2150/2833"
-  },
-  {
     "source": "SAFC Official",
     "title": "Thomas Sørensen inducted into SAFC Hall of Fame",
     "url": "https://safc.com/news/2026/december/22/thomas-s-rensen-inducted-into-safc-hall-of-fame",
@@ -1075,10 +1051,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8a5499c0-fdee-11f1-b9b4-f385df2a186c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T12:47:39.610Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-23T07:20:20.039Z",
-    "pendingAttemptedAt": "2026-12-23T03:20:20.039Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 548/10644"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-23T13:34:21.390Z",
+    "pendingAttemptedAt": "2026-12-23T09:34:21.390Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 696/10644"
   },
   {
     "source": "SAFC Official",
@@ -1131,15 +1107,17 @@
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/danso-equaliser-reward-sunderland-star-le-bris-9521673"
   },
   {
-    "source": "Sunderland Echo",
-    "title": "Trai Hume makes frank Sunderland relegation admission and explains what needs to change as players urged to step up",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/trai-hume-sunderland-relegation-admission-9518114",
-    "publishedAt": "2026-12-23T07:00:00.000Z",
-    "summary": "Trai Hume discusses Sunderland’s Premier League survival battle and the need for greater responsibility",
-    "firstSeenAt": "2026-12-23T07:43:45.795Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-23T09:05:53.358Z",
-    "pendingAttemptedAt": "2026-12-23T08:35:53.358Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/trai-hume-sunderland-relegation-admission-9518114"
+    "source": "SAFC Official",
+    "title": "When is Régis Le Bris speaking ahead of Everton?",
+    "url": "https://safc.com/news/2026/december/23/when-is-r-gis-le-bris-speaking-ahead-of-everton",
+    "publishedAt": "2026-12-23T08:53:18.000Z",
+    "summary": "Régis Le Bris' last press conference before Christmas is set to take place on Wednesday 23 December at 1:30 GMT, with the boss previewing the Boxing Day clash with Everton.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/1e4355d0-feae-11f1-b1bd-a7db12a7a5d8.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-23T09:32:10.732Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-23T09:47:42.390Z",
+    "pendingAttemptedAt": "2026-12-23T09:32:42.390Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 536/10644"
   }
 ]
