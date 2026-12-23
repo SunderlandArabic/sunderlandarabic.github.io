@@ -1003,18 +1003,6 @@
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3205/10644"
   },
   {
-    "source": "Sunderland Echo",
-    "title": "David Moyes addresses Everton form ahead of Sunderland Boxing Day test",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/david-moyes-everton-form-sunderland-boxing-day-test-9519132",
-    "publishedAt": "2026-12-21T20:00:48.000Z",
-    "summary": "Sunderland will hope to increase the pressure on former manager David Moyes when they visit Everton on Boxing Day",
-    "firstSeenAt": "2026-12-21T20:54:11.586Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-23T15:14:40.915Z",
-    "pendingAttemptedAt": "2026-12-23T11:14:40.915Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
-  },
-  {
     "source": "SAFC Official",
     "title": "Kevin Ball brings festive cheer to Sunderland Royal Hospital",
     "url": "https://safc.com/news/2026/december/22/kevin-ball-brings-festive-cheer-to-sunderland-royal-hospital",
@@ -1155,9 +1143,9 @@
     "publishedAt": "2026-12-23T14:11:24.000Z",
     "summary": "Sunderland are back in Premier League action when they face Everton on Boxing Day",
     "firstSeenAt": "2026-12-23T14:33:09.015Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-23T19:55:59.828Z",
-    "pendingAttemptedAt": "2026-12-23T17:55:59.828Z",
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-24T00:10:56.562Z",
+    "pendingAttemptedAt": "2026-12-23T20:10:56.562Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-regis-le-bris-everton-9524703"
   },
   {
@@ -1169,10 +1157,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8f776180-fed9-11f1-a5d4-a9b83af7c71f.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T14:33:09.015Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-23T19:56:44.048Z",
-    "pendingAttemptedAt": "2026-12-23T17:56:44.048Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 605/10644"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-24T00:11:36.766Z",
+    "pendingAttemptedAt": "2026-12-23T20:11:36.766Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 664/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1181,9 +1169,9 @@
     "publishedAt": "2026-12-23T16:30:06.000Z",
     "summary": "Sunderland could welcome a key figure back to their squad at Everton on Boxing Day",
     "firstSeenAt": "2026-12-23T17:05:20.221Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-23T19:42:14.172Z",
-    "pendingAttemptedAt": "2026-12-23T18:42:14.172Z",
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-23T22:10:10.238Z",
+    "pendingAttemptedAt": "2026-12-23T20:10:10.238Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-news-dan-ballard-romaine-mundle-9524936"
   },
   {
@@ -1195,9 +1183,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d08768a0-feca-11f1-a85f-473f87078e4e.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T17:05:20.221Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-23T19:42:59.526Z",
-    "pendingAttemptedAt": "2026-12-23T18:42:59.526Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 303/10644"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-23T22:10:53.520Z",
+    "pendingAttemptedAt": "2026-12-23T20:10:53.520Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
