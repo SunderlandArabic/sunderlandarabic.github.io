@@ -911,10 +911,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/426181a0-fd30-11f1-8894-f7fbe14bf728.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T11:30:47.580Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-23T00:39:06.573Z",
-    "pendingAttemptedAt": "2026-12-22T20:39:06.573Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 634/10644"
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2026-12-23T04:49:48.046Z",
+    "pendingAttemptedAt": "2026-12-23T00:49:48.046Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3357/10644"
   },
   {
     "source": "SAFC Official",
@@ -953,10 +953,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9011ea30-fd20-11f1-92d8-77571195311f.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T12:14:54.525Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-23T00:38:19.904Z",
-    "pendingAttemptedAt": "2026-12-22T20:38:19.904Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 478/10644"
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-23T04:49:20.606Z",
+    "pendingAttemptedAt": "2026-12-23T00:49:20.606Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -967,9 +967,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/1a8d78e0-fd31-11f1-b7a5-1b3f7b58c840.png",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T13:17:21.152Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-22T23:59:03.514Z",
-    "pendingAttemptedAt": "2026-12-22T19:59:03.514Z",
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-23T04:48:52.986Z",
+    "pendingAttemptedAt": "2026-12-23T00:48:52.986Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -995,10 +995,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/24df2830-fd58-11f1-b228-c11152122e3b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T16:29:35.164Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-22T23:58:40.231Z",
-    "pendingAttemptedAt": "2026-12-22T19:58:40.230Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3428/10644"
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-23T04:48:31.026Z",
+    "pendingAttemptedAt": "2026-12-23T00:48:31.026Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3472/10644"
   },
   {
     "source": "SAFC Official",
@@ -1021,10 +1021,10 @@
     "publishedAt": "2026-12-21T20:00:48.000Z",
     "summary": "Sunderland will hope to increase the pressure on former manager David Moyes when they visit Everton on Boxing Day",
     "firstSeenAt": "2026-12-21T20:54:11.586Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-22T23:58:04.930Z",
-    "pendingAttemptedAt": "2026-12-22T19:58:04.930Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/david-moyes-everton-form-sunderland-boxing-day-test-9519132"
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2026-12-23T04:48:00.281Z",
+    "pendingAttemptedAt": "2026-12-23T00:48:00.281Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1978/2725"
   },
   {
     "source": "Sunderland Echo",
