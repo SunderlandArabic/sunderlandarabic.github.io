@@ -1065,10 +1065,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/af4db4f0-fe20-11f1-af88-0dc28b0177d9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T16:02:14.236Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-23T12:36:39.963Z",
-    "pendingAttemptedAt": "2026-12-23T08:36:39.963Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-23T16:50:20.867Z",
+    "pendingAttemptedAt": "2026-12-23T12:50:20.866Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 389/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1089,9 +1089,9 @@
     "publishedAt": "2026-12-22T17:31:21.000Z",
     "summary": "Reports Sunderland ‘enquire’ about former loanee and Manchester United ace",
     "firstSeenAt": "2026-12-22T18:09:10.293Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-23T12:36:09.001Z",
-    "pendingAttemptedAt": "2026-12-23T08:36:09.001Z",
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-23T16:49:51.821Z",
+    "pendingAttemptedAt": "2026-12-23T12:49:51.821Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-manchester-united-transfer-news-hull-city-9523094"
   },
   {
@@ -1101,10 +1101,10 @@
     "publishedAt": "2026-12-23T06:00:51.000Z",
     "summary": "Sunderland head coach Regis Le Bris discusses Kevin Danso’s equaliser in Sunday’s draw with Premier League rivals Crystal Palace",
     "firstSeenAt": "2026-12-23T06:34:27.988Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-23T12:21:33.823Z",
-    "pendingAttemptedAt": "2026-12-23T10:21:33.823Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1952/2822"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-23T16:49:51.491Z",
+    "pendingAttemptedAt": "2026-12-23T12:49:51.491Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/danso-equaliser-reward-sunderland-star-le-bris-9521673"
   },
   {
     "source": "SAFC Official",
@@ -1115,9 +1115,21 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/1e4355d0-feae-11f1-b1bd-a7db12a7a5d8.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T09:32:10.732Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-23T12:14:04.868Z",
-    "pendingAttemptedAt": "2026-12-23T11:14:04.868Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-23T14:49:50.457Z",
+    "pendingAttemptedAt": "2026-12-23T12:49:50.457Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 247/10644"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Phil Smith: Sunderland’s latest injury frustration highlights what they now have to do in January transfer window",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-transfer-news-analysis-brian-brobbey-9524042",
+    "publishedAt": "2026-12-23T12:00:13.000Z",
+    "summary": "Sunderland are stepping up their preparations for what could be a crucial January transfer window",
+    "firstSeenAt": "2026-12-23T12:48:39.241Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-23T13:03:40.518Z",
+    "pendingAttemptedAt": "2026-12-23T12:48:40.518Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-transfer-news-analysis-brian-brobbey-9524042"
   }
 ]
