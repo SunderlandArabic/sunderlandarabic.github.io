@@ -1089,10 +1089,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/af4db4f0-fe20-11f1-af88-0dc28b0177d9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T16:02:14.236Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-23T05:48:31.206Z",
-    "pendingAttemptedAt": "2026-12-23T01:48:31.206Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 288/10644"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-23T12:36:39.963Z",
+    "pendingAttemptedAt": "2026-12-23T08:36:39.963Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "Sunderland Echo",
@@ -1113,10 +1113,10 @@
     "publishedAt": "2026-12-22T17:31:21.000Z",
     "summary": "Reports Sunderland ‘enquire’ about former loanee and Manchester United ace",
     "firstSeenAt": "2026-12-22T18:09:10.293Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-23T08:11:21.463Z",
-    "pendingAttemptedAt": "2026-12-23T04:11:21.463Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2538/3115"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-23T12:36:09.001Z",
+    "pendingAttemptedAt": "2026-12-23T08:36:09.001Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-manchester-united-transfer-news-hull-city-9523094"
   },
   {
     "source": "Sunderland Echo",
@@ -1125,23 +1125,10 @@
     "publishedAt": "2026-12-23T06:00:51.000Z",
     "summary": "Sunderland head coach Regis Le Bris discusses Kevin Danso’s equaliser in Sunday’s draw with Premier League rivals Crystal Palace",
     "firstSeenAt": "2026-12-23T06:34:27.988Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-23T08:13:49.606Z",
-    "pendingAttemptedAt": "2026-12-23T07:43:49.606Z",
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-23T09:35:55.776Z",
+    "pendingAttemptedAt": "2026-12-23T08:35:55.776Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/danso-equaliser-reward-sunderland-star-le-bris-9521673"
-  },
-  {
-    "source": "Roker Report",
-    "title": "Bantams Double Up as Sunderland’s Survival Hopes Suffer",
-    "url": "https://rokerreport.sbnation.com/features/163223/bantams-double-up-as-sunderlands-survival-hopes-suffer",
-    "publishedAt": "2026-12-23T06:00:00.000Z",
-    "feedText": "It was late April 1987, and we once again faced a rather familiar scenario: a battle to preserve our status. This time, courtesy of a second successive Second Division struggle.\n\nOur 1986-87 Second Division campaign, apart perhaps from an embarrassing 1-6 hammering at Blackburn in early September, hadn’t begun too badly. Thus, by the end of October, and following a 2-0 home win against Birmingham, we stood in fifth place in the table – which possibly prompted thoughts of a potential return to the top flight.\n\nHowever, this proved to be a false dawn, as our subsequent league form was truly abysmal, with just five of the next twenty-five league games being won. This terrible and indeed worrying period also included an eight-game winless run, all of which plunged us rather alarmingly down the Second Division table. So, by the time the crucial Easter weekend arrived, so too did the very real and chilling possibility of Third Division football on Wearside in the 1987-88 campaign.\n\nPerhaps not surprisingly, there came another managerial change, as Lawrie McMenemy departed Roker (perhaps not a moment too soon) in the wake of a rather forgettable 1-2 home reverse against Sheffield United, a game which attracted a gate of just over 8,000. A sign of the times, maybe. It was left to Bob Stokoe, who returned on a caretaker basis, to try and repeat a similar sort of miracle to the one he’d inspired in 1973. Only this time, the task was to try and stave off the seemingly unthinkable: a drop into England’s third tier for the first time ever.\n\nUnfortunately, “The Messiah’s” first game in charge, a crucial relegation six-pointer at one of our fellow strugglers, Bradford City, on Easter Saturday, ended in a 2-3 defeat. This was in spite of us having led twice. However, four points from the next two games, at home against promotion-seeking Leeds and away at fellow strugglers Shrewsbury, offered fresh hope and set us up nicely for our next engagement: a crucial “re-match” against Bradford City at Roker Park.\n\nThe home fixture against The Bantams had originally been scheduled to take place on New Year’s Day, but had been cancelled after a chest virus had struck Roker Park. Our visitors had since propped up the table, though their subsequent form had improved considerably. At the start of play, we stood in eighteenth place, just a point clear of the drop zone, while Bradford were two places and one point better off than ourselves. So it was clearly a crucial clash for both clubs, with Second Division survival at stake.\n\nIn front of the second-highest home crowd of the season so far, 16,545, and playing towards The Fulwell End, we began brightly and might well have grabbed an early lead. An inswinging corner from Mark Proctor completely deceived Bradford keeper Peter Litchfield before striking the angle of crossbar and post. Eric Gates then had an effort blocked, though we maintained the pressure and were duly rewarded after eighteen minutes. Keith Bertschin and Eric Gates were the architects, combining well to set up the chance for Mark Proctor to beat Peter Litchfield with a well-placed shot.\n\nBoosted by this vital breakthrough, we continued to press, and Mark Proctor almost doubled his own goal tally with a fierce thirty-yard effort which flew narrowly wide. But then, in the thirty-eighth minute, and very much against the run of play, Bradford drew level – though their equaliser was something of a gift. Uncertainty in our defence (not for the first time in the 1986-87 campaign) presented a rather simple chance for Mark Ellis to beat Iain Hesford from close range.\n\nThe visitors seemed to take heart from this, and Hesford then had to be alert to foil Leigh Palin on a couple of occasions, the second in rather spectacular fashion at the start of the second period.\n\nIndeed, after a bright first half, the “fizz” seemed to have disappeared from our play. Something perhaps confirmed in the fifty-fifth minute, when Bradford went ahead for the first time in the game. Once again, it was due to slack defending, which this time presented the chance for Stuart McCall to drive the ball home from the edge of the penalty area.\n\nTo our credit, we responded positively, and Mark Proctor forced a fine save from Peter Litchfield. But then, fifteen minutes from time, disaster struck when Bradford edged further ahead. John Hendrie, later of course to appear for both Newcastle and Middlesbrough, set up the chance with a cross that picked out Leigh Palin, who headed home his side’s third of the night.\n\nRon Futcher then almost put the issue beyond doubt after more defensive uncertainty on our part. But, with seven minutes remaining, we gave ourselves a lifeline. Greg Abbott was adjudged to have fouled Eric Gates in the box, and Mark Proctor duly converted the spot-kick.\n\nHowever, it ultimately proved to be a case of too little, too late, as Bradford held on for a crucial win and indeed a league “double”, which would help them eventually secure safety. Well, they actually completed “a treble”, as The Yorkshiremen had also beaten us at The Odsal Stadium in The Full Members Cup earlier in the season, ironically also by 3-2.\n\nAs for us, we were left contemplating a sixth home league defeat of the season. To compound matters, Hull’s 1-0 home win against bottom club Brighton in another crucial relegation clash on the same evening pushed us down to fourth-bottom spot. Still only a point clear of the drop zone, and with just three games left to play, the pressure was on, with time fast running out and the prospect of Third Division football now a real threat.\n\nHowever, we responded positively again to this latest Bradford setback by defeating another promotion-seeking side, this time Crystal Palace, 1-0 in our next home fixture. This was followed by a point from our final away engagement of the season at Millwall, which meant that victory in the final game – at home against another Yorkshire side, this time Barnsley – would guarantee survival. So matters were very much in our own hands.\n\nUnfortunately, despite having created enough chances to have won comfortably, we somehow contrived to throw away a 2-0 lead and end up on the wrong end of another 2-3 scoreline. Just one of many occasions during the 1986-87 league campaign, including the games against Bradford, when we’d surrendered a potential winning advantage, only to eventually end up pointless.\n\nBut this time it really did prove costly, as other results relating to the relegation issue conspired against us and meant participation in the newly introduced Second/Third Division relegation and promotion play-offs. And perhaps the less said about the outcome of our two-legged semi-final meeting against Gillingham, the better….",
-    "summary": "",
-    "firstSeenAt": "2026-12-23T06:34:27.988Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-23T08:14:16.912Z",
-    "pendingAttemptedAt": "2026-12-23T07:44:16.912Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "Sunderland Echo",
@@ -1150,9 +1137,9 @@
     "publishedAt": "2026-12-23T07:00:00.000Z",
     "summary": "Trai Hume discusses Sunderland’s Premier League survival battle and the need for greater responsibility",
     "firstSeenAt": "2026-12-23T07:43:45.795Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-23T07:58:49.153Z",
-    "pendingAttemptedAt": "2026-12-23T07:43:49.153Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-23T09:05:53.358Z",
+    "pendingAttemptedAt": "2026-12-23T08:35:53.358Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/trai-hume-sunderland-relegation-admission-9518114"
   }
 ]
