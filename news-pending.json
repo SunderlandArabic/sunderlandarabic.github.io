@@ -1051,10 +1051,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8a5499c0-fdee-11f1-b9b4-f385df2a186c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T12:47:39.610Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-23T13:34:21.390Z",
-    "pendingAttemptedAt": "2026-12-23T09:34:21.390Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 696/10644"
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-23T17:46:52.364Z",
+    "pendingAttemptedAt": "2026-12-23T13:46:52.364Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 575/10644"
   },
   {
     "source": "SAFC Official",
@@ -1121,15 +1121,43 @@
     "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 247/10644"
   },
   {
-    "source": "Sunderland Echo",
-    "title": "Phil Smith: Sunderland’s latest injury frustration highlights what they now have to do in January transfer window",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-transfer-news-analysis-brian-brobbey-9524042",
-    "publishedAt": "2026-12-23T12:00:13.000Z",
-    "summary": "Sunderland are stepping up their preparations for what could be a crucial January transfer window",
-    "firstSeenAt": "2026-12-23T12:48:39.241Z",
+    "source": "SAFC Official",
+    "title": "RLB’s Sunderland vs Everton fitness update",
+    "url": "https://safc.com/news/2026/december/23/rlb-s-sunderland-vs-everton-fitness-update",
+    "publishedAt": "2026-12-23T13:35:00.000Z",
+    "summary": "Sunderland Head Coach Régis Le Bris has offered an update on the fitness of his squad going into the Boxing Day clash with Everton.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/fe0b5240-fed5-11f1-9352-9b513920f809.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-23T13:44:54.296Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-23T13:03:40.518Z",
-    "pendingAttemptedAt": "2026-12-23T12:48:40.518Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-transfer-news-analysis-brian-brobbey-9524042"
+    "nextAttemptAt": "2026-12-23T14:00:25.182Z",
+    "pendingAttemptedAt": "2026-12-23T13:45:25.182Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Agent outlines cause of Sunderland star’s injury woes amid ‘back soon’ claim",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-omar-alderete-9524217",
+    "publishedAt": "2026-12-23T13:00:58.000Z",
+    "summary": "Omar Alderete’s agent has been discussing the Sunderland defender’s recent fitness problems.",
+    "firstSeenAt": "2026-12-23T13:44:54.296Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-23T14:00:44.224Z",
+    "pendingAttemptedAt": "2026-12-23T13:45:44.224Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1903/2843"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "10-year-old inspiration Abbie to lead out Sunderland vs Everton",
+    "url": "https://safc.com/news/2026/december/23/10-year-old-inspiration-abbie-to-",
+    "publishedAt": "2026-12-23T13:00:00.000Z",
+    "summary": "10-year-old Sunderland fan Abbie will walk out with the Lads for their Premier League game against Everton on Boxing Day, as the two clubs come together to show support for the Bradley Lowery Foundation's Cancer Has No Colours campaign.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/c5a3e980-feb7-11f1-94d7-396460a5dfdb.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-23T13:44:54.296Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-23T14:01:05.223Z",
+    "pendingAttemptedAt": "2026-12-23T13:46:05.223Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
