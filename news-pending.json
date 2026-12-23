@@ -1129,9 +1129,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/fe0b5240-fed5-11f1-9352-9b513920f809.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T13:44:54.296Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-23T14:00:25.182Z",
-    "pendingAttemptedAt": "2026-12-23T13:45:25.182Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-23T15:04:12.042Z",
+    "pendingAttemptedAt": "2026-12-23T14:34:12.042Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -1141,10 +1141,10 @@
     "publishedAt": "2026-12-23T13:00:58.000Z",
     "summary": "Omar Alderete’s agent has been discussing the Sunderland defender’s recent fitness problems.",
     "firstSeenAt": "2026-12-23T13:44:54.296Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-23T14:00:44.224Z",
-    "pendingAttemptedAt": "2026-12-23T13:45:44.224Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1903/2843"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-23T15:04:13.052Z",
+    "pendingAttemptedAt": "2026-12-23T14:34:13.052Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-omar-alderete-9524217"
   },
   {
     "source": "SAFC Official",
@@ -1155,9 +1155,35 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/c5a3e980-feb7-11f1-94d7-396460a5dfdb.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T13:44:54.296Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-23T15:04:51.809Z",
+    "pendingAttemptedAt": "2026-12-23T14:34:51.809Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 503/10644"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Régis Le Bris issues Sunderland team news update ahead of Everton clash and confirms Brian Brobbey blow",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-regis-le-bris-everton-9524703",
+    "publishedAt": "2026-12-23T14:11:24.000Z",
+    "summary": "Sunderland are back in Premier League action when they face Everton on Boxing Day",
+    "firstSeenAt": "2026-12-23T14:33:09.015Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-23T14:01:05.223Z",
-    "pendingAttemptedAt": "2026-12-23T13:46:05.223Z",
+    "nextAttemptAt": "2026-12-23T14:48:10.185Z",
+    "pendingAttemptedAt": "2026-12-23T14:33:10.185Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-regis-le-bris-everton-9524703"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Le Bris: Hume is perfect example",
+    "url": "https://safc.com/news/2026/december/23/le-bris--hume-is-",
+    "publishedAt": "2026-12-23T14:03:58.000Z",
+    "summary": "Régis Le Bris was full of praise for Trai Hume as he described the Northern Ireland international as the 'perfect example for the identity of Sunderland'.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/8f776180-fed9-11f1-a5d4-a9b83af7c71f.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-23T14:33:09.015Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-23T14:48:47.410Z",
+    "pendingAttemptedAt": "2026-12-23T14:33:47.410Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
