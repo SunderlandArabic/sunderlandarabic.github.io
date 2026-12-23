@@ -1129,9 +1129,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/fe0b5240-fed5-11f1-9352-9b513920f809.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T13:44:54.296Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-23T15:04:12.042Z",
-    "pendingAttemptedAt": "2026-12-23T14:34:12.042Z",
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-23T16:23:03.871Z",
+    "pendingAttemptedAt": "2026-12-23T15:23:03.871Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -1141,9 +1141,9 @@
     "publishedAt": "2026-12-23T13:00:58.000Z",
     "summary": "Omar Alderete’s agent has been discussing the Sunderland defender’s recent fitness problems.",
     "firstSeenAt": "2026-12-23T13:44:54.296Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-23T15:04:13.052Z",
-    "pendingAttemptedAt": "2026-12-23T14:34:13.052Z",
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-23T16:23:06.777Z",
+    "pendingAttemptedAt": "2026-12-23T15:23:06.777Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-omar-alderete-9524217"
   },
   {
@@ -1155,10 +1155,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/c5a3e980-feb7-11f1-94d7-396460a5dfdb.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T13:44:54.296Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-23T15:04:51.809Z",
-    "pendingAttemptedAt": "2026-12-23T14:34:51.809Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 503/10644"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-23T16:23:43.207Z",
+    "pendingAttemptedAt": "2026-12-23T15:23:43.207Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 541/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1167,9 +1167,9 @@
     "publishedAt": "2026-12-23T14:11:24.000Z",
     "summary": "Sunderland are back in Premier League action when they face Everton on Boxing Day",
     "firstSeenAt": "2026-12-23T14:33:09.015Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-23T14:48:10.185Z",
-    "pendingAttemptedAt": "2026-12-23T14:33:10.185Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-23T15:51:47.281Z",
+    "pendingAttemptedAt": "2026-12-23T15:21:47.281Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-regis-le-bris-everton-9524703"
   },
   {
@@ -1181,9 +1181,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8f776180-fed9-11f1-a5d4-a9b83af7c71f.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T14:33:09.015Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-23T14:48:47.410Z",
-    "pendingAttemptedAt": "2026-12-23T14:33:47.410Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-23T15:52:29.354Z",
+    "pendingAttemptedAt": "2026-12-23T15:22:29.354Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
