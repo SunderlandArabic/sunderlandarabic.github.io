@@ -1095,18 +1095,6 @@
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-manchester-united-transfer-news-hull-city-9523094"
   },
   {
-    "source": "Sunderland Echo",
-    "title": "Dramatic Kevin Danso equaliser was ‘a reward’ for Sunderland star’s hard work and desire - Regis Le Bris",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/danso-equaliser-reward-sunderland-star-le-bris-9521673",
-    "publishedAt": "2026-12-23T06:00:51.000Z",
-    "summary": "Sunderland head coach Regis Le Bris discusses Kevin Danso’s equaliser in Sunday’s draw with Premier League rivals Crystal Palace",
-    "firstSeenAt": "2026-12-23T06:34:27.988Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-23T16:49:51.491Z",
-    "pendingAttemptedAt": "2026-12-23T12:49:51.491Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/danso-equaliser-reward-sunderland-star-le-bris-9521673"
-  },
-  {
     "source": "SAFC Official",
     "title": "When is Régis Le Bris speaking ahead of Everton?",
     "url": "https://safc.com/news/2026/december/23/when-is-r-gis-le-bris-speaking-ahead-of-everton",
@@ -1167,9 +1155,9 @@
     "publishedAt": "2026-12-23T14:11:24.000Z",
     "summary": "Sunderland are back in Premier League action when they face Everton on Boxing Day",
     "firstSeenAt": "2026-12-23T14:33:09.015Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-23T17:18:43.099Z",
-    "pendingAttemptedAt": "2026-12-23T16:18:43.099Z",
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-23T19:55:59.828Z",
+    "pendingAttemptedAt": "2026-12-23T17:55:59.828Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-regis-le-bris-everton-9524703"
   },
   {
@@ -1181,10 +1169,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8f776180-fed9-11f1-a5d4-a9b83af7c71f.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T14:33:09.015Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-23T17:19:19.376Z",
-    "pendingAttemptedAt": "2026-12-23T16:19:19.376Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 589/10644"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-23T19:56:44.048Z",
+    "pendingAttemptedAt": "2026-12-23T17:56:44.048Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 605/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1193,10 +1181,10 @@
     "publishedAt": "2026-12-23T16:30:06.000Z",
     "summary": "Sunderland could welcome a key figure back to their squad at Everton on Boxing Day",
     "firstSeenAt": "2026-12-23T17:05:20.221Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-23T17:20:58.240Z",
-    "pendingAttemptedAt": "2026-12-23T17:05:58.240Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1530/2560"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-23T18:25:29.953Z",
+    "pendingAttemptedAt": "2026-12-23T17:55:29.953Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-news-dan-ballard-romaine-mundle-9524936"
   },
   {
     "source": "SAFC Official",
@@ -1207,9 +1195,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d08768a0-feca-11f1-a85f-473f87078e4e.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T17:05:20.221Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-23T17:21:41.544Z",
-    "pendingAttemptedAt": "2026-12-23T17:06:41.544Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 606/10644"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-23T18:25:58.831Z",
+    "pendingAttemptedAt": "2026-12-23T17:55:58.831Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
