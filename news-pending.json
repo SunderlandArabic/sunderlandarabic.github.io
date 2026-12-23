@@ -1009,10 +1009,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/7e953730-d697-11f1-937a-038937195b54.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T20:54:11.586Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-23T03:17:39.392Z",
-    "pendingAttemptedAt": "2026-12-22T23:17:39.392Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4031/10644"
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-23T07:20:52.267Z",
+    "pendingAttemptedAt": "2026-12-23T03:20:52.267Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4425/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1025,18 +1025,6 @@
     "nextAttemptAt": "2026-12-23T04:48:00.281Z",
     "pendingAttemptedAt": "2026-12-23T00:48:00.281Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1978/2725"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Regis Le Bris hails key Sunderland duo for their ‘consistency, discipline, talent’ after dramatic Crystal Palace draw",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-regis-le-bris-luke-onien-trai-hume-talent-9520371",
-    "publishedAt": "2026-12-22T06:00:57.000Z",
-    "summary": "Sunderland stalwarts Luke O’Nien and Trai Hume have been praised",
-    "firstSeenAt": "2026-12-22T06:53:33.897Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-23T02:36:05.841Z",
-    "pendingAttemptedAt": "2026-12-22T22:36:05.841Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-regis-le-bris-luke-onien-trai-hume-talent-9520371"
   },
   {
     "source": "SAFC Official",
@@ -1085,10 +1073,10 @@
     "publishedAt": "2026-12-22T12:16:13.000Z",
     "summary": "Sunderland midfielder Jules Ahoka has attracted interest from top clubs in England and across Europe",
     "firstSeenAt": "2026-12-22T12:47:39.610Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-23T02:35:40.571Z",
-    "pendingAttemptedAt": "2026-12-22T22:35:40.571Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-23T07:19:57.410Z",
+    "pendingAttemptedAt": "2026-12-23T03:19:57.410Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2150/2833"
   },
   {
     "source": "SAFC Official",
@@ -1099,10 +1087,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8a5499c0-fdee-11f1-b9b4-f385df2a186c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T12:47:39.610Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-23T02:36:02.606Z",
-    "pendingAttemptedAt": "2026-12-22T22:36:02.606Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-23T07:20:20.039Z",
+    "pendingAttemptedAt": "2026-12-23T03:20:20.039Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 548/10644"
   },
   {
     "source": "SAFC Official",
@@ -1125,10 +1113,10 @@
     "publishedAt": "2026-12-22T16:30:14.000Z",
     "summary": "Sunderland will hope to boost their squad during the January transfer window",
     "firstSeenAt": "2026-12-22T16:46:43.843Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-23T02:35:26.537Z",
-    "pendingAttemptedAt": "2026-12-22T22:35:26.537Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-january-transfer-window-priorities-9522343"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-23T07:19:40.459Z",
+    "pendingAttemptedAt": "2026-12-23T03:19:40.459Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2720/3095"
   },
   {
     "source": "Sunderland Echo",
