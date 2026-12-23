@@ -827,10 +827,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/ba403c40-fc93-11f1-9b39-39fc8c048037.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T16:38:45.912Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2026-12-23T00:40:05.981Z",
-    "pendingAttemptedAt": "2026-12-22T20:40:05.981Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 460/10644"
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2026-12-23T06:33:46.623Z",
+    "pendingAttemptedAt": "2026-12-23T02:33:46.623Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 507/10644"
   },
   {
     "source": "SAFC Official",
@@ -841,10 +841,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a3da2290-fc93-11f1-9b39-39fc8c048037.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T16:38:45.912Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-23T00:40:38.456Z",
-    "pendingAttemptedAt": "2026-12-22T20:40:38.456Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 620/10644"
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-23T06:34:19.773Z",
+    "pendingAttemptedAt": "2026-12-23T02:34:19.773Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 562/10644"
   },
   {
     "source": "SAFC Official",
@@ -883,10 +883,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f9422fa0-fc9f-11f1-8a67-29554efe7173.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T18:15:41.626Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-23T01:56:48.849Z",
-    "pendingAttemptedAt": "2026-12-22T21:56:48.849Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 469/10644"
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2026-12-23T06:33:08.488Z",
+    "pendingAttemptedAt": "2026-12-23T02:33:08.488Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 903/10644"
   },
   {
     "source": "SAFC Official",
@@ -897,10 +897,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/21f0e3b0-fd1d-11f1-9b09-71c78395dae7.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T10:46:34.450Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-23T01:56:15.478Z",
-    "pendingAttemptedAt": "2026-12-22T21:56:15.478Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2026-12-23T06:32:44.272Z",
+    "pendingAttemptedAt": "2026-12-23T02:32:44.272Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 525/10644"
   },
   {
     "source": "SAFC Official",
@@ -1073,10 +1073,10 @@
     "publishedAt": "2026-12-22T11:33:25.000Z",
     "summary": "Regis Le Bris’ Premier League win percentage compared to other top flight bosses",
     "firstSeenAt": "2026-12-22T11:54:43.311Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-23T01:55:24.388Z",
-    "pendingAttemptedAt": "2026-12-22T21:55:24.388Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2031/2777"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-23T06:32:20.701Z",
+    "pendingAttemptedAt": "2026-12-23T02:32:20.701Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2444/2757"
   },
   {
     "source": "Sunderland Echo",
