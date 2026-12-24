@@ -1197,9 +1197,9 @@
     "publishedAt": "2026-12-24T11:31:18.000Z",
     "summary": "Sunderland are back in Premier League action when they travel to face Everton on Boxing Day",
     "firstSeenAt": "2026-12-24T11:41:36.299Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-24T14:31:55.325Z",
-    "pendingAttemptedAt": "2026-12-24T13:31:55.325Z",
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-24T17:19:17.925Z",
+    "pendingAttemptedAt": "2026-12-24T15:19:17.925Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/david-moyes-everton-team-news-sunderland-9526323"
   },
   {
@@ -1211,10 +1211,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/04028ea0-fedd-11f1-8a01-bb4440eca899.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-24T11:41:36.299Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-24T14:32:19.757Z",
-    "pendingAttemptedAt": "2026-12-24T13:32:19.757Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-24T17:19:54.944Z",
+    "pendingAttemptedAt": "2026-12-24T15:19:54.944Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1327/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1223,10 +1223,10 @@
     "publishedAt": "2026-12-24T14:04:20.000Z",
     "summary": "Sunderland will face local rivals Middlesbrough in the FA Cup next month",
     "firstSeenAt": "2026-12-24T14:22:22.598Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-24T14:37:39.365Z",
-    "pendingAttemptedAt": "2026-12-24T14:22:39.365Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-24T15:48:32.190Z",
+    "pendingAttemptedAt": "2026-12-24T15:18:32.190Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/middlesbroughs-away-allocation-and-sunderland-ticket-details-revealed-9526661"
   },
   {
     "source": "SAFC Official",
@@ -1237,10 +1237,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a07f2ef0-0b68-11f1-89f7-fbd817790ce9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-24T14:22:22.598Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-24T14:38:09.745Z",
-    "pendingAttemptedAt": "2026-12-24T14:23:09.745Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 519/10644"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-24T15:49:16.457Z",
+    "pendingAttemptedAt": "2026-12-24T15:19:16.457Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 273/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1249,9 +1249,9 @@
     "publishedAt": "2026-12-24T13:47:05.000Z",
     "summary": "Sunderland’s relegation rivals Ipswich still looking for new boss after Anthony Barry blow",
     "firstSeenAt": "2026-12-24T14:22:22.598Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-24T14:38:28.977Z",
-    "pendingAttemptedAt": "2026-12-24T14:23:28.977Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-24T15:49:17.500Z",
+    "pendingAttemptedAt": "2026-12-24T15:19:17.500Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-ipswich-town-new-manager-blow-9526620"
   }
 ]
