@@ -1039,10 +1039,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8a5499c0-fdee-11f1-b9b4-f385df2a186c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T12:47:39.610Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-24T07:34:00.451Z",
-    "pendingAttemptedAt": "2026-12-24T03:34:00.451Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 797/10644"
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2026-12-24T13:20:03.953Z",
+    "pendingAttemptedAt": "2026-12-24T09:20:03.953Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 560/10644"
   },
   {
     "source": "SAFC Official",
@@ -1053,10 +1053,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/af4db4f0-fe20-11f1-af88-0dc28b0177d9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T16:02:14.236Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2026-12-24T07:33:29.208Z",
-    "pendingAttemptedAt": "2026-12-24T03:33:29.208Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 222/10644"
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2026-12-24T13:19:21.799Z",
+    "pendingAttemptedAt": "2026-12-24T09:19:21.799Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 480/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1069,18 +1069,6 @@
     "nextAttemptAt": "2026-12-24T09:23:26.370Z",
     "pendingAttemptedAt": "2026-12-24T05:23:26.370Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-january-transfer-window-priorities-9522343"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Sunderland ‘enquire’ about former loanee and Manchester United ace as Hull City away game gets new date",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-manchester-united-transfer-news-hull-city-9523094",
-    "publishedAt": "2026-12-22T17:31:21.000Z",
-    "summary": "Reports Sunderland ‘enquire’ about former loanee and Manchester United ace",
-    "firstSeenAt": "2026-12-22T18:09:10.293Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2026-12-24T07:33:06.351Z",
-    "pendingAttemptedAt": "2026-12-24T03:33:06.351Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2739/3112"
   },
   {
     "source": "SAFC Official",
@@ -1119,10 +1107,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/c5a3e980-feb7-11f1-94d7-396460a5dfdb.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T13:44:54.296Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-24T08:27:16.419Z",
-    "pendingAttemptedAt": "2026-12-24T04:27:16.419Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-24T13:18:36.445Z",
+    "pendingAttemptedAt": "2026-12-24T09:18:36.445Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 629/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1186,6 +1174,18 @@
     "pendingAttempts": 3,
     "nextAttemptAt": "2026-12-24T09:30:47.748Z",
     "pendingAttemptedAt": "2026-12-24T08:30:47.748Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Premier League Key Match Incident panel delivers verdict on controversial goal in Sunderland v Nottingham Forest",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/premier-league-var-nottingham-forest-sunderland-9525883",
+    "publishedAt": "2026-12-24T08:54:45.000Z",
+    "summary": "Sunderland were recently held to a 2-2 draw by Nottingham Forest in the Premier League",
+    "firstSeenAt": "2026-12-24T09:17:41.852Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-24T09:33:06.381Z",
+    "pendingAttemptedAt": "2026-12-24T09:18:06.381Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
