@@ -1011,10 +1011,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/75ac0440-fd4e-11f1-ba80-8dc2d793f255.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T11:12:38.424Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-24T09:23:50.240Z",
-    "pendingAttemptedAt": "2026-12-24T05:23:50.240Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 658/10644"
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2026-12-24T14:54:38.277Z",
+    "pendingAttemptedAt": "2026-12-24T10:54:38.277Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 515/10644"
   },
   {
     "source": "SAFC Official",
@@ -1025,10 +1025,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/1e3af7d0-fdf2-11f1-afb3-05bd517fa2d0.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T11:12:38.424Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2026-12-24T08:27:50.492Z",
-    "pendingAttemptedAt": "2026-12-24T04:27:50.492Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4893/10644"
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2026-12-24T14:55:06.602Z",
+    "pendingAttemptedAt": "2026-12-24T10:55:06.602Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4004/10644"
   },
   {
     "source": "SAFC Official",
@@ -1065,9 +1065,9 @@
     "publishedAt": "2026-12-22T16:30:14.000Z",
     "summary": "Sunderland will hope to boost their squad during the January transfer window",
     "firstSeenAt": "2026-12-22T16:46:43.843Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-24T09:23:26.370Z",
-    "pendingAttemptedAt": "2026-12-24T05:23:26.370Z",
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2026-12-24T14:53:49.806Z",
+    "pendingAttemptedAt": "2026-12-24T10:53:49.806Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-january-transfer-window-priorities-9522343"
   },
   {
@@ -1171,9 +1171,23 @@
     "publishedAt": "2026-12-24T08:54:45.000Z",
     "summary": "Sunderland were recently held to a 2-2 draw by Nottingham Forest in the Premier League",
     "firstSeenAt": "2026-12-24T09:17:41.852Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-24T10:34:00.504Z",
-    "pendingAttemptedAt": "2026-12-24T10:04:00.504Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-24T11:53:46.463Z",
+    "pendingAttemptedAt": "2026-12-24T10:53:46.463Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/premier-league-var-nottingham-forest-sunderland-9525883"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Where to go for live coverage and highlights of Everton vs Sunderland",
+    "url": "https://safc.com/news/2026/december/24/where-to-go-for-live-coverage-and-highlights-of-everton-vs-sunderland",
+    "publishedAt": "2026-12-24T10:00:00.000Z",
+    "summary": "Sunderland travel to the Hill Dickinson Stadium to face Everton on Boxing Day - and you can enjoy comprehensive coverage of the game on safc.com",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/9a519a30-fede-11f1-9fdb-8b58e81983bf.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-24T10:53:07.815Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-24T11:08:43.485Z",
+    "pendingAttemptedAt": "2026-12-24T10:53:43.485Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3666/10644"
   }
 ]
