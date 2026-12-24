@@ -1011,10 +1011,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/75ac0440-fd4e-11f1-ba80-8dc2d793f255.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T11:12:38.424Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2026-12-24T04:57:04.563Z",
-    "pendingAttemptedAt": "2026-12-24T00:57:04.563Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 640/10644"
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2026-12-24T09:23:50.240Z",
+    "pendingAttemptedAt": "2026-12-24T05:23:50.240Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 658/10644"
   },
   {
     "source": "SAFC Official",
@@ -1065,9 +1065,9 @@
     "publishedAt": "2026-12-22T16:30:14.000Z",
     "summary": "Sunderland will hope to boost their squad during the January transfer window",
     "firstSeenAt": "2026-12-22T16:46:43.843Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2026-12-24T04:56:24.989Z",
-    "pendingAttemptedAt": "2026-12-24T00:56:24.989Z",
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2026-12-24T09:23:26.370Z",
+    "pendingAttemptedAt": "2026-12-24T05:23:26.370Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-january-transfer-window-priorities-9522343"
   },
   {
@@ -1091,10 +1091,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/1e4355d0-feae-11f1-b1bd-a7db12a7a5d8.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T09:32:10.732Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-24T04:56:21.987Z",
-    "pendingAttemptedAt": "2026-12-24T00:56:21.987Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4335/10644"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-24T09:23:23.414Z",
+    "pendingAttemptedAt": "2026-12-24T05:23:23.414Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3791/10644"
   },
   {
     "source": "SAFC Official",
@@ -1131,9 +1131,9 @@
     "publishedAt": "2026-12-23T14:11:24.000Z",
     "summary": "Sunderland are back in Premier League action when they face Everton on Boxing Day",
     "firstSeenAt": "2026-12-23T14:33:09.015Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-24T04:55:25.573Z",
-    "pendingAttemptedAt": "2026-12-24T00:55:25.573Z",
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-24T09:22:34.085Z",
+    "pendingAttemptedAt": "2026-12-24T05:22:34.085Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-regis-le-bris-everton-9524703"
   },
   {
@@ -1145,10 +1145,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8f776180-fed9-11f1-a5d4-a9b83af7c71f.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T14:33:09.015Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-24T04:55:54.015Z",
-    "pendingAttemptedAt": "2026-12-24T00:55:54.015Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 585/10644"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-24T09:22:58.021Z",
+    "pendingAttemptedAt": "2026-12-24T05:22:58.021Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 636/10644"
   },
   {
     "source": "Sunderland Echo",
