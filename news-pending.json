@@ -1218,26 +1218,40 @@
   },
   {
     "source": "Sunderland Echo",
-    "title": "‘Incredibly special’ - How Reinildo Mandava helped make a young Sunderland fan’s Christmas with classy gesture against Crystal Palace",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/reinildo-mandava-sunderland-fan-christmas-9526312",
-    "publishedAt": "2026-12-24T11:44:36.000Z",
-    "summary": "Popular defender Reinildo Mandava helped make a young Sunderland fan’s Christmas",
-    "firstSeenAt": "2026-12-24T12:25:56.965Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-24T14:01:54.988Z",
-    "pendingAttemptedAt": "2026-12-24T13:31:54.988Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/reinildo-mandava-sunderland-fan-christmas-9526312"
+    "title": "Middlesbrough’s away allocation and Sunderland FA Cup Third Round ticket details revealed",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/middlesbroughs-away-allocation-and-sunderland-ticket-details-revealed-9526661",
+    "publishedAt": "2026-12-24T14:04:20.000Z",
+    "summary": "Sunderland will face local rivals Middlesbrough in the FA Cup next month",
+    "firstSeenAt": "2026-12-24T14:22:22.598Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-24T14:37:39.365Z",
+    "pendingAttemptedAt": "2026-12-24T14:22:39.365Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Middlesbrough (H): FA Cup Tickets on sale Tuesday 29 December",
+    "url": "https://safc.com/news/2026/december/24/middlesbrough-fa-cup-tickets-on-sale-tuesday-29-december",
+    "publishedAt": "2026-12-24T14:00:00.000Z",
+    "summary": "Ticket details for Sunderland v Middlesbrough in the Emirates FA Cup on Saturday 9 January, including prices, sale dates and closed seating areas.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/a07f2ef0-0b68-11f1-89f7-fbd817790ce9.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-24T14:22:22.598Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-24T14:38:09.745Z",
+    "pendingAttemptedAt": "2026-12-24T14:23:09.745Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 519/10644"
   },
   {
     "source": "Sunderland Echo",
-    "title": "Transfer news: Sunderland linked with £52m English duo as Black Cats scouts spotted in Portugal",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-transfer-news-9526413",
-    "publishedAt": "2026-12-24T12:30:22.000Z",
-    "summary": "A round-up of the latest Sunderland-related transfer news and speculation...",
-    "firstSeenAt": "2026-12-24T13:31:53.933Z",
+    "title": "Sunderland’s relegation rivals Ipswich Town still looking for new manager after Anthony Barry blow",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-ipswich-town-new-manager-blow-9526620",
+    "publishedAt": "2026-12-24T13:47:05.000Z",
+    "summary": "Sunderland’s relegation rivals Ipswich still looking for new boss after Anthony Barry blow",
+    "firstSeenAt": "2026-12-24T14:22:22.598Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-24T13:46:54.708Z",
-    "pendingAttemptedAt": "2026-12-24T13:31:54.707Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-transfer-news-9526413"
+    "nextAttemptAt": "2026-12-24T14:38:28.977Z",
+    "pendingAttemptedAt": "2026-12-24T14:23:28.977Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
