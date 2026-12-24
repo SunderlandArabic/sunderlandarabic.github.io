@@ -1183,9 +1183,20 @@
     "publishedAt": "2026-12-24T06:00:49.000Z",
     "summary": "Sunderland are hoping to strengthen their squad next month in a bid to beat the Premier League drop",
     "firstSeenAt": "2026-12-24T06:18:18.998Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-24T06:33:38.820Z",
-    "pendingAttemptedAt": "2026-12-24T06:18:38.820Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2100/2760"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-24T07:59:51.164Z",
+    "pendingAttemptedAt": "2026-12-24T07:29:51.164Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-transfer-news-regis-le-bris-premier-league-9525506"
+  },
+  {
+    "source": "Roker Report",
+    "title": "Fan Letters: Sunderland’s Injury Woes Continue",
+    "url": "https://rokerreport.sbnation.com/fan-letters/163413/fan-letters-sunderlands-injury-woes-continue",
+    "publishedAt": "2026-12-24T06:00:00.000Z",
+    "feedText": "Brian Brobbey out for an indefinite period and Wilson Isidor out for an indefinite period. We’re looking very, very thin with our attacking options over the festive period — Régis Le Bris needs to take a bigger gamble and give Juan Riquelme Angulo and Trey Ogunsuyi a chance to play up front.\n\nTimor Tutierov has done a great job up front, but he was — and is — a winger. However, as he seems to give 110% when he plays, let him play in his natural position. Surely he can’t be any worse than those that are playing at the moment.\n\nOn a different note, last Sunday against Crystal Palace, I was suddenly taken ill in my seat, became semi-conscious and needed urgent medical assistance.\n\nMy brother-in-law, friends and the lady who sits behind me helped get the safety stewards and then the medics up to me for assessment.\n\nThey then carried me out along the row and down to the medical centre, and with further treatment, they managed to stabilise my condition before I was transferred to Sunderland Royal Hospital, where they were under severe pressure with other incoming patients. A big thanks to them.\n\nThere, I underwent further examinations, including an ECG and blood tests. Thankfully, after a number of hours and observations, I was allowed home, with some changes to my medication.\n\nSo, a massive thank you to all those around me, the safety stewards, medical staff and medical centre.\n\nWishing you all a very Merry Christmas and a Happy New Year.\n\nEd’s Note [Phil]: Hi, Paul. Thank you for your letter.\n\nFirst off, it’s great to hear that you’re on the road to recovery after falling ill at Sunday’s game, and I’m sure everyone at Roker Report sends their best wishes to you ahead of Christmas.\n\nRegarding Sunderland’s injury crisis, there was good news from Régis Le Bris’ pre-Everton news conference as it seems that Wilson Isidor may well be fit for Saturday, but Brian Brobbey’s situation seems to be more worrying and it goes without saying that a striker needs to be very, very high on the list of January purchases.\n\nI’m not convinced that Timur Tuteriov, Juan Angulo and Trey Ogunsuyi are good enough for this level, to be honest.\n\nOn reflection, I feel Sunderland have managed to keep their heads held high during the season so far.\n\nPerformances and results may say different, but our squad has been crippled with injuries in every position.\n\nAs the January transfer window approaches, we may sign a player or two. The biggest signings will be the ones already at the club returning from injury. We get our spine back, we win more games.\n\nThe squad we have has dug us out of the bottom three before Christmas, which is a bonus.\n\nIn the new year, hopefully our best starting eleven will see us over the line in avoiding the drop.\n\nEd’s Note [Phil]: Hi Mark. Thank you for getting in touch.\n\nI really hope that you’re right and that having a full squad to choose from will help Régis Le Bris oversee a stronger run of performances and results in the New Year.\n\nWe do need to strengthen the squad with some quality signings in January but the players that are already here should be good enough to help us climb the table if they can perform to the levels they’re capable of.",
+    "summary": "",
+    "firstSeenAt": "2026-12-24T07:29:41.148Z",
+    "pendingAttempts": 0,
+    "nextAttemptAt": ""
   }
 ]
