@@ -983,10 +983,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/24df2830-fd58-11f1-b228-c11152122e3b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T16:29:35.164Z",
-    "pendingAttempts": 16,
-    "nextAttemptAt": "2026-12-24T10:19:07.244Z",
-    "pendingAttemptedAt": "2026-12-24T06:19:07.244Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3215/10644"
+    "pendingAttempts": 17,
+    "nextAttemptAt": "2026-12-24T15:44:47.231Z",
+    "pendingAttemptedAt": "2026-12-24T11:44:47.231Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 931/10644"
   },
   {
     "source": "SAFC Official",
@@ -997,10 +997,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/7e953730-d697-11f1-937a-038937195b54.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T20:54:11.586Z",
-    "pendingAttempts": 15,
-    "nextAttemptAt": "2026-12-24T08:28:19.024Z",
-    "pendingAttemptedAt": "2026-12-24T04:28:19.024Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4231/10644"
+    "pendingAttempts": 16,
+    "nextAttemptAt": "2026-12-24T15:44:16.132Z",
+    "pendingAttemptedAt": "2026-12-24T11:44:16.132Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5118/10644"
   },
   {
     "source": "SAFC Official",
@@ -1185,9 +1185,35 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9a519a30-fede-11f1-9fdb-8b58e81983bf.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-24T10:53:07.815Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-24T12:13:30.826Z",
+    "pendingAttemptedAt": "2026-12-24T11:43:30.826Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4991/10644"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "David Moyes confirms Everton team news and addresses poor form ahead of Sunderland clash",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/david-moyes-everton-team-news-sunderland-9526323",
+    "publishedAt": "2026-12-24T11:31:18.000Z",
+    "summary": "Sunderland are back in Premier League action when they travel to face Everton on Boxing Day",
+    "firstSeenAt": "2026-12-24T11:41:36.299Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-24T11:08:43.485Z",
-    "pendingAttemptedAt": "2026-12-24T10:53:43.485Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3666/10644"
+    "nextAttemptAt": "2026-12-24T11:57:14.699Z",
+    "pendingAttemptedAt": "2026-12-24T11:42:14.699Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2410/2838"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Preview: Sunderland travel to Everton on Boxing Day",
+    "url": "https://safc.com/news/2026/december/24/preview--sunderland-travel-to-everton-on-boxing-day",
+    "publishedAt": "2026-12-24T11:00:00.000Z",
+    "summary": "Sunderland travel to the Hill Dickinson Stadium for this season’s Boxing Day fixture against Everton, kick-off 3pm GMT on December 26.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/04028ea0-fedd-11f1-8a01-bb4440eca899.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-24T11:41:36.299Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-24T11:57:54.937Z",
+    "pendingAttemptedAt": "2026-12-24T11:42:54.937Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 430/10644"
   }
 ]
