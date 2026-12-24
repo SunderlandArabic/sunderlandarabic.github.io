@@ -1171,9 +1171,9 @@
     "publishedAt": "2026-12-24T08:54:45.000Z",
     "summary": "Sunderland were recently held to a 2-2 draw by Nottingham Forest in the Premier League",
     "firstSeenAt": "2026-12-24T09:17:41.852Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-24T11:53:46.463Z",
-    "pendingAttemptedAt": "2026-12-24T10:53:46.463Z",
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-24T14:26:59.216Z",
+    "pendingAttemptedAt": "2026-12-24T12:26:59.216Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/premier-league-var-nottingham-forest-sunderland-9525883"
   },
   {
@@ -1185,10 +1185,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9a519a30-fede-11f1-9fdb-8b58e81983bf.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-24T10:53:07.815Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-24T12:13:30.826Z",
-    "pendingAttemptedAt": "2026-12-24T11:43:30.826Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4991/10644"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-24T13:26:58.149Z",
+    "pendingAttemptedAt": "2026-12-24T12:26:58.149Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3393/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1197,10 +1197,10 @@
     "publishedAt": "2026-12-24T11:31:18.000Z",
     "summary": "Sunderland are back in Premier League action when they travel to face Everton on Boxing Day",
     "firstSeenAt": "2026-12-24T11:41:36.299Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-24T11:57:14.699Z",
-    "pendingAttemptedAt": "2026-12-24T11:42:14.699Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2410/2838"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-24T12:55:58.559Z",
+    "pendingAttemptedAt": "2026-12-24T12:25:58.559Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/david-moyes-everton-team-news-sunderland-9526323"
   },
   {
     "source": "SAFC Official",
@@ -1211,9 +1211,21 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/04028ea0-fedd-11f1-8a01-bb4440eca899.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-24T11:41:36.299Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-24T12:56:27.031Z",
+    "pendingAttemptedAt": "2026-12-24T12:26:27.031Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 344/10644"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "‘Incredibly special’ - How Reinildo Mandava helped make a young Sunderland fan’s Christmas with classy gesture against Crystal Palace",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/reinildo-mandava-sunderland-fan-christmas-9526312",
+    "publishedAt": "2026-12-24T11:44:36.000Z",
+    "summary": "Popular defender Reinildo Mandava helped make a young Sunderland fan’s Christmas",
+    "firstSeenAt": "2026-12-24T12:25:56.965Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-24T11:57:54.937Z",
-    "pendingAttemptedAt": "2026-12-24T11:42:54.937Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 430/10644"
+    "nextAttemptAt": "2026-12-24T12:40:58.117Z",
+    "pendingAttemptedAt": "2026-12-24T12:25:58.117Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/reinildo-mandava-sunderland-fan-christmas-9526312"
   }
 ]
