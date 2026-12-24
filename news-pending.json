@@ -885,10 +885,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/21f0e3b0-fd1d-11f1-9b09-71c78395dae7.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T10:46:34.450Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2026-12-24T02:12:11.545Z",
-    "pendingAttemptedAt": "2026-12-23T22:12:11.545Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 694/10644"
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2026-12-24T06:48:15.838Z",
+    "pendingAttemptedAt": "2026-12-24T02:48:15.838Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 491/10644"
   },
   {
     "source": "SAFC Official",
@@ -913,10 +913,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/26715fa0-97e3-11f0-aac9-9f3cd42eca60.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T11:30:47.580Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-24T01:33:31.403Z",
-    "pendingAttemptedAt": "2026-12-23T21:33:31.403Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 368/10644"
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2026-12-24T06:47:13.749Z",
+    "pendingAttemptedAt": "2026-12-24T02:47:13.749Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5718/10644"
   },
   {
     "source": "SAFC Official",
@@ -927,10 +927,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/11c760e0-fd31-11f1-b7a5-1b3f7b58c840.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T11:30:47.580Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-24T01:34:09.604Z",
-    "pendingAttemptedAt": "2026-12-23T21:34:09.604Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 445/10644"
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2026-12-24T06:47:41.771Z",
+    "pendingAttemptedAt": "2026-12-24T02:47:41.771Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3454/10644"
   },
   {
     "source": "SAFC Official",
@@ -1169,10 +1169,10 @@
     "publishedAt": "2026-12-23T16:30:06.000Z",
     "summary": "Sunderland could welcome a key figure back to their squad at Everton on Boxing Day",
     "firstSeenAt": "2026-12-23T17:05:20.221Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-24T02:11:06.810Z",
-    "pendingAttemptedAt": "2026-12-23T22:11:06.810Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-news-dan-ballard-romaine-mundle-9524936"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-24T06:46:11.261Z",
+    "pendingAttemptedAt": "2026-12-24T02:46:11.261Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1842/2548"
   },
   {
     "source": "SAFC Official",
@@ -1183,9 +1183,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d08768a0-feca-11f1-a85f-473f87078e4e.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T17:05:20.221Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-24T02:11:38.273Z",
-    "pendingAttemptedAt": "2026-12-23T22:11:38.273Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2515/10644"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-24T06:46:39.518Z",
+    "pendingAttemptedAt": "2026-12-24T02:46:39.518Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1886/10644"
   }
 ]
