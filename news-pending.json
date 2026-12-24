@@ -1179,18 +1179,6 @@
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4493/10644"
   },
   {
-    "source": "Sunderland Echo",
-    "title": "David Moyes confirms Everton team news and addresses poor form ahead of Sunderland clash",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/david-moyes-everton-team-news-sunderland-9526323",
-    "publishedAt": "2026-12-24T11:31:18.000Z",
-    "summary": "Sunderland are back in Premier League action when they travel to face Everton on Boxing Day",
-    "firstSeenAt": "2026-12-24T11:41:36.299Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-24T17:19:17.925Z",
-    "pendingAttemptedAt": "2026-12-24T15:19:17.925Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/david-moyes-everton-team-news-sunderland-9526323"
-  },
-  {
     "source": "SAFC Official",
     "title": "Preview: Sunderland travel to Everton on Boxing Day",
     "url": "https://safc.com/news/2026/december/24/preview--sunderland-travel-to-everton-on-boxing-day",
@@ -1199,22 +1187,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/04028ea0-fedd-11f1-8a01-bb4440eca899.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-24T11:41:36.299Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-24T17:19:54.944Z",
-    "pendingAttemptedAt": "2026-12-24T15:19:54.944Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1327/10644"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Middlesbrough’s away allocation and Sunderland FA Cup Third Round ticket details revealed",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/middlesbroughs-away-allocation-and-sunderland-ticket-details-revealed-9526661",
-    "publishedAt": "2026-12-24T14:04:20.000Z",
-    "summary": "Sunderland will face local rivals Middlesbrough in the FA Cup next month",
-    "firstSeenAt": "2026-12-24T14:22:22.598Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-24T17:02:35.429Z",
-    "pendingAttemptedAt": "2026-12-24T16:02:35.429Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/middlesbroughs-away-allocation-and-sunderland-ticket-details-revealed-9526661"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-24T21:27:10.751Z",
+    "pendingAttemptedAt": "2026-12-24T17:27:10.751Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -1225,10 +1201,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a07f2ef0-0b68-11f1-89f7-fbd817790ce9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-24T14:22:22.598Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-24T17:03:04.252Z",
-    "pendingAttemptedAt": "2026-12-24T16:03:04.252Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3711/10644"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-24T19:26:09.523Z",
+    "pendingAttemptedAt": "2026-12-24T17:26:09.523Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3492/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1237,9 +1213,9 @@
     "publishedAt": "2026-12-24T13:47:05.000Z",
     "summary": "Sunderland’s relegation rivals Ipswich still looking for new boss after Anthony Barry blow",
     "firstSeenAt": "2026-12-24T14:22:22.598Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-24T17:03:07.347Z",
-    "pendingAttemptedAt": "2026-12-24T16:03:07.347Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-ipswich-town-new-manager-blow-9526620"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-24T19:26:39.488Z",
+    "pendingAttemptedAt": "2026-12-24T17:26:39.488Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2282/2955"
   }
 ]
