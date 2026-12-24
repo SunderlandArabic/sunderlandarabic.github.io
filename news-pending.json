@@ -1079,10 +1079,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/1e4355d0-feae-11f1-b1bd-a7db12a7a5d8.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T09:32:10.732Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-24T09:23:23.414Z",
-    "pendingAttemptedAt": "2026-12-24T05:23:23.414Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3791/10644"
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-24T14:06:11.557Z",
+    "pendingAttemptedAt": "2026-12-24T10:06:11.557Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 350/10644"
   },
   {
     "source": "SAFC Official",
@@ -1113,18 +1113,6 @@
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 629/10644"
   },
   {
-    "source": "Sunderland Echo",
-    "title": "Régis Le Bris issues Sunderland team news update ahead of Everton clash and confirms Brian Brobbey blow",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-regis-le-bris-everton-9524703",
-    "publishedAt": "2026-12-23T14:11:24.000Z",
-    "summary": "Sunderland are back in Premier League action when they face Everton on Boxing Day",
-    "firstSeenAt": "2026-12-23T14:33:09.015Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-24T09:22:34.085Z",
-    "pendingAttemptedAt": "2026-12-24T05:22:34.085Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-regis-le-bris-everton-9524703"
-  },
-  {
     "source": "SAFC Official",
     "title": "Le Bris: Hume is perfect example",
     "url": "https://safc.com/news/2026/december/23/le-bris--hume-is-",
@@ -1133,10 +1121,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8f776180-fed9-11f1-a5d4-a9b83af7c71f.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T14:33:09.015Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-24T09:22:58.021Z",
-    "pendingAttemptedAt": "2026-12-24T05:22:58.021Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 636/10644"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-24T14:05:32.076Z",
+    "pendingAttemptedAt": "2026-12-24T10:05:32.076Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 696/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1171,10 +1159,10 @@
     "publishedAt": "2026-12-24T06:00:49.000Z",
     "summary": "Sunderland are hoping to strengthen their squad next month in a bid to beat the Premier League drop",
     "firstSeenAt": "2026-12-24T06:18:18.998Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-24T09:30:47.748Z",
-    "pendingAttemptedAt": "2026-12-24T08:30:47.748Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-24T12:04:16.675Z",
+    "pendingAttemptedAt": "2026-12-24T10:04:16.675Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2375/2762"
   },
   {
     "source": "Sunderland Echo",
@@ -1183,9 +1171,9 @@
     "publishedAt": "2026-12-24T08:54:45.000Z",
     "summary": "Sunderland were recently held to a 2-2 draw by Nottingham Forest in the Premier League",
     "firstSeenAt": "2026-12-24T09:17:41.852Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-24T09:33:06.381Z",
-    "pendingAttemptedAt": "2026-12-24T09:18:06.381Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-24T10:34:00.504Z",
+    "pendingAttemptedAt": "2026-12-24T10:04:00.504Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
