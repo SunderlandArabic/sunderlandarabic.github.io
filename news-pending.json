@@ -899,10 +899,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/426181a0-fd30-11f1-8894-f7fbe14bf728.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T11:30:47.580Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2026-12-24T05:58:02.793Z",
-    "pendingAttemptedAt": "2026-12-24T01:58:02.793Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 743/10644"
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2026-12-24T23:40:52.197Z",
+    "pendingAttemptedAt": "2026-12-24T19:40:52.197Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4038/10644"
   },
   {
     "source": "SAFC Official",
@@ -941,10 +941,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9011ea30-fd20-11f1-92d8-77571195311f.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T12:14:54.525Z",
-    "pendingAttempts": 16,
-    "nextAttemptAt": "2026-12-24T10:20:32.763Z",
-    "pendingAttemptedAt": "2026-12-24T06:20:32.763Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3422/10644"
+    "pendingAttempts": 17,
+    "nextAttemptAt": "2026-12-24T23:40:26.027Z",
+    "pendingAttemptedAt": "2026-12-24T19:40:26.027Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4825/10644"
   },
   {
     "source": "SAFC Official",
@@ -955,10 +955,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/1a8d78e0-fd31-11f1-b7a5-1b3f7b58c840.png",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T13:17:21.152Z",
-    "pendingAttempts": 16,
-    "nextAttemptAt": "2026-12-24T10:20:00.185Z",
-    "pendingAttemptedAt": "2026-12-24T06:20:00.185Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 439/10644"
+    "pendingAttempts": 17,
+    "nextAttemptAt": "2026-12-24T23:39:52.721Z",
+    "pendingAttemptedAt": "2026-12-24T19:39:52.721Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 592/10644"
   },
   {
     "source": "SAFC Official",
@@ -1201,10 +1201,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a07f2ef0-0b68-11f1-89f7-fbd817790ce9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-24T14:22:22.598Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-24T19:26:09.523Z",
-    "pendingAttemptedAt": "2026-12-24T17:26:09.523Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3492/10644"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-24T23:39:26.559Z",
+    "pendingAttemptedAt": "2026-12-24T19:39:26.559Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3335/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1213,9 +1213,9 @@
     "publishedAt": "2026-12-24T13:47:05.000Z",
     "summary": "Sunderland’s relegation rivals Ipswich still looking for new boss after Anthony Barry blow",
     "firstSeenAt": "2026-12-24T14:22:22.598Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-24T19:26:39.488Z",
-    "pendingAttemptedAt": "2026-12-24T17:26:39.488Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2282/2955"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-24T23:39:29.509Z",
+    "pendingAttemptedAt": "2026-12-24T19:39:29.509Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-ipswich-town-new-manager-blow-9526620"
   }
 ]
