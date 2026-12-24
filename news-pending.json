@@ -997,10 +997,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/7e953730-d697-11f1-937a-038937195b54.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T20:54:11.586Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2026-12-24T04:04:38.671Z",
-    "pendingAttemptedAt": "2026-12-24T00:04:38.671Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3436/10644"
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2026-12-24T08:28:19.024Z",
+    "pendingAttemptedAt": "2026-12-24T04:28:19.024Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4231/10644"
   },
   {
     "source": "SAFC Official",
@@ -1025,10 +1025,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/1e3af7d0-fdf2-11f1-afb3-05bd517fa2d0.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T11:12:38.424Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-24T04:04:09.351Z",
-    "pendingAttemptedAt": "2026-12-24T00:04:09.351Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-24T08:27:50.492Z",
+    "pendingAttemptedAt": "2026-12-24T04:27:50.492Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4893/10644"
   },
   {
     "source": "SAFC Official",
@@ -1105,22 +1105,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/fe0b5240-fed5-11f1-9352-9b513920f809.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T13:44:54.296Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-24T04:02:57.100Z",
-    "pendingAttemptedAt": "2026-12-24T00:02:57.100Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3950/10644"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Agent outlines cause of Sunderland star’s injury woes amid ‘back soon’ claim",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-omar-alderete-9524217",
-    "publishedAt": "2026-12-23T13:00:58.000Z",
-    "summary": "Omar Alderete’s agent has been discussing the Sunderland defender’s recent fitness problems.",
-    "firstSeenAt": "2026-12-23T13:44:54.296Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-24T04:03:14.210Z",
-    "pendingAttemptedAt": "2026-12-24T00:03:14.210Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2372/2796"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-24T08:26:34.462Z",
+    "pendingAttemptedAt": "2026-12-24T04:26:34.462Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 412/10644"
   },
   {
     "source": "SAFC Official",
@@ -1131,10 +1119,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/c5a3e980-feb7-11f1-94d7-396460a5dfdb.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T13:44:54.296Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-24T04:03:41.678Z",
-    "pendingAttemptedAt": "2026-12-24T00:03:41.678Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 763/10644"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-24T08:27:16.419Z",
+    "pendingAttemptedAt": "2026-12-24T04:27:16.419Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "Sunderland Echo",
