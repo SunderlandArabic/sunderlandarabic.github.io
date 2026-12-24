@@ -1093,10 +1093,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/fe0b5240-fed5-11f1-9352-9b513920f809.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T13:44:54.296Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-24T20:47:40.875Z",
-    "pendingAttemptedAt": "2026-12-24T16:47:40.875Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3532/10644"
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2026-12-25T01:11:02.711Z",
+    "pendingAttemptedAt": "2026-12-24T21:11:02.711Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -1121,10 +1121,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8f776180-fed9-11f1-a5d4-a9b83af7c71f.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T14:33:09.015Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-24T20:47:06.772Z",
-    "pendingAttemptedAt": "2026-12-24T16:47:06.772Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 607/10644"
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2026-12-25T01:10:29.937Z",
+    "pendingAttemptedAt": "2026-12-24T21:10:29.937Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 645/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1133,10 +1133,10 @@
     "publishedAt": "2026-12-23T16:30:06.000Z",
     "summary": "Sunderland could welcome a key figure back to their squad at Everton on Boxing Day",
     "firstSeenAt": "2026-12-23T17:05:20.221Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-24T20:46:05.490Z",
-    "pendingAttemptedAt": "2026-12-24T16:46:05.490Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-news-dan-ballard-romaine-mundle-9524936"
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-25T01:09:41.544Z",
+    "pendingAttemptedAt": "2026-12-24T21:09:41.544Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2315/2497"
   },
   {
     "source": "SAFC Official",
@@ -1147,10 +1147,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d08768a0-feca-11f1-a85f-473f87078e4e.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T17:05:20.221Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-24T20:46:35.772Z",
-    "pendingAttemptedAt": "2026-12-24T16:46:35.772Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-25T01:10:07.989Z",
+    "pendingAttemptedAt": "2026-12-24T21:10:07.989Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2941/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1159,10 +1159,10 @@
     "publishedAt": "2026-12-24T06:00:49.000Z",
     "summary": "Sunderland are hoping to strengthen their squad next month in a bid to beat the Premier League drop",
     "firstSeenAt": "2026-12-24T06:18:18.998Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-24T20:46:03.224Z",
-    "pendingAttemptedAt": "2026-12-24T16:46:03.224Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-transfer-news-regis-le-bris-premier-league-9525506"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-25T01:09:25.973Z",
+    "pendingAttemptedAt": "2026-12-24T21:09:25.973Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2082/2727"
   },
   {
     "source": "SAFC Official",
