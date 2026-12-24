@@ -1185,10 +1185,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9a519a30-fede-11f1-9fdb-8b58e81983bf.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-24T10:53:07.815Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-24T13:26:58.149Z",
-    "pendingAttemptedAt": "2026-12-24T12:26:58.149Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3393/10644"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-24T15:32:52.224Z",
+    "pendingAttemptedAt": "2026-12-24T13:32:52.224Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "Sunderland Echo",
@@ -1197,9 +1197,9 @@
     "publishedAt": "2026-12-24T11:31:18.000Z",
     "summary": "Sunderland are back in Premier League action when they travel to face Everton on Boxing Day",
     "firstSeenAt": "2026-12-24T11:41:36.299Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-24T12:55:58.559Z",
-    "pendingAttemptedAt": "2026-12-24T12:25:58.559Z",
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-24T14:31:55.325Z",
+    "pendingAttemptedAt": "2026-12-24T13:31:55.325Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/david-moyes-everton-team-news-sunderland-9526323"
   },
   {
@@ -1211,10 +1211,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/04028ea0-fedd-11f1-8a01-bb4440eca899.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-24T11:41:36.299Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-24T12:56:27.031Z",
-    "pendingAttemptedAt": "2026-12-24T12:26:27.031Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 344/10644"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-24T14:32:19.757Z",
+    "pendingAttemptedAt": "2026-12-24T13:32:19.757Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "Sunderland Echo",
@@ -1223,9 +1223,21 @@
     "publishedAt": "2026-12-24T11:44:36.000Z",
     "summary": "Popular defender Reinildo Mandava helped make a young Sunderland fan’s Christmas",
     "firstSeenAt": "2026-12-24T12:25:56.965Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-24T12:40:58.117Z",
-    "pendingAttemptedAt": "2026-12-24T12:25:58.117Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-24T14:01:54.988Z",
+    "pendingAttemptedAt": "2026-12-24T13:31:54.988Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/reinildo-mandava-sunderland-fan-christmas-9526312"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Transfer news: Sunderland linked with £52m English duo as Black Cats scouts spotted in Portugal",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-transfer-news-9526413",
+    "publishedAt": "2026-12-24T12:30:22.000Z",
+    "summary": "A round-up of the latest Sunderland-related transfer news and speculation...",
+    "firstSeenAt": "2026-12-24T13:31:53.933Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-24T13:46:54.708Z",
+    "pendingAttemptedAt": "2026-12-24T13:31:54.707Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-transfer-news-9526413"
   }
 ]
