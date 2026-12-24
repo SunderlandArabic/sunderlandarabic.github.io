@@ -1165,18 +1165,6 @@
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2375/2762"
   },
   {
-    "source": "Sunderland Echo",
-    "title": "Premier League Key Match Incident panel delivers verdict on controversial goal in Sunderland v Nottingham Forest",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/premier-league-var-nottingham-forest-sunderland-9525883",
-    "publishedAt": "2026-12-24T08:54:45.000Z",
-    "summary": "Sunderland were recently held to a 2-2 draw by Nottingham Forest in the Premier League",
-    "firstSeenAt": "2026-12-24T09:17:41.852Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-24T14:26:59.216Z",
-    "pendingAttemptedAt": "2026-12-24T12:26:59.216Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/premier-league-var-nottingham-forest-sunderland-9525883"
-  },
-  {
     "source": "SAFC Official",
     "title": "Where to go for live coverage and highlights of Everton vs Sunderland",
     "url": "https://safc.com/news/2026/december/24/where-to-go-for-live-coverage-and-highlights-of-everton-vs-sunderland",
@@ -1185,10 +1173,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9a519a30-fede-11f1-9fdb-8b58e81983bf.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-24T10:53:07.815Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-24T15:32:52.224Z",
-    "pendingAttemptedAt": "2026-12-24T13:32:52.224Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-24T20:03:42.863Z",
+    "pendingAttemptedAt": "2026-12-24T16:03:42.863Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4493/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1223,9 +1211,9 @@
     "publishedAt": "2026-12-24T14:04:20.000Z",
     "summary": "Sunderland will face local rivals Middlesbrough in the FA Cup next month",
     "firstSeenAt": "2026-12-24T14:22:22.598Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-24T15:48:32.190Z",
-    "pendingAttemptedAt": "2026-12-24T15:18:32.190Z",
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-24T17:02:35.429Z",
+    "pendingAttemptedAt": "2026-12-24T16:02:35.429Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/middlesbroughs-away-allocation-and-sunderland-ticket-details-revealed-9526661"
   },
   {
@@ -1237,10 +1225,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a07f2ef0-0b68-11f1-89f7-fbd817790ce9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-24T14:22:22.598Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-24T15:49:16.457Z",
-    "pendingAttemptedAt": "2026-12-24T15:19:16.457Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 273/10644"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-24T17:03:04.252Z",
+    "pendingAttemptedAt": "2026-12-24T16:03:04.252Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3711/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1249,9 +1237,9 @@
     "publishedAt": "2026-12-24T13:47:05.000Z",
     "summary": "Sunderland’s relegation rivals Ipswich still looking for new boss after Anthony Barry blow",
     "firstSeenAt": "2026-12-24T14:22:22.598Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-24T15:49:17.500Z",
-    "pendingAttemptedAt": "2026-12-24T15:19:17.500Z",
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-24T17:03:07.347Z",
+    "pendingAttemptedAt": "2026-12-24T16:03:07.347Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-ipswich-town-new-manager-blow-9526620"
   }
 ]
