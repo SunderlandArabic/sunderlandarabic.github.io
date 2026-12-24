@@ -941,10 +941,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9011ea30-fd20-11f1-92d8-77571195311f.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T12:14:54.525Z",
-    "pendingAttempts": 15,
-    "nextAttemptAt": "2026-12-24T05:57:34.891Z",
-    "pendingAttemptedAt": "2026-12-24T01:57:34.891Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 16,
+    "nextAttemptAt": "2026-12-24T10:20:32.763Z",
+    "pendingAttemptedAt": "2026-12-24T06:20:32.763Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3422/10644"
   },
   {
     "source": "SAFC Official",
@@ -955,10 +955,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/1a8d78e0-fd31-11f1-b7a5-1b3f7b58c840.png",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T13:17:21.152Z",
-    "pendingAttempts": 15,
-    "nextAttemptAt": "2026-12-24T05:57:09.608Z",
-    "pendingAttemptedAt": "2026-12-24T01:57:09.608Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1493/10644"
+    "pendingAttempts": 16,
+    "nextAttemptAt": "2026-12-24T10:20:00.185Z",
+    "pendingAttemptedAt": "2026-12-24T06:20:00.185Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 439/10644"
   },
   {
     "source": "SAFC Official",
@@ -969,10 +969,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/67cb5820-7acd-11f1-b81e-65931be5c594.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T15:49:50.798Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2026-12-24T05:56:43.765Z",
-    "pendingAttemptedAt": "2026-12-24T01:56:43.765Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3308/10644"
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2026-12-24T10:19:36.987Z",
+    "pendingAttemptedAt": "2026-12-24T06:19:36.987Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5840/10644"
   },
   {
     "source": "SAFC Official",
@@ -983,10 +983,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/24df2830-fd58-11f1-b228-c11152122e3b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T16:29:35.164Z",
-    "pendingAttempts": 15,
-    "nextAttemptAt": "2026-12-24T05:55:58.627Z",
-    "pendingAttemptedAt": "2026-12-24T01:55:58.627Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2116/10644"
+    "pendingAttempts": 16,
+    "nextAttemptAt": "2026-12-24T10:19:07.244Z",
+    "pendingAttemptedAt": "2026-12-24T06:19:07.244Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3215/10644"
   },
   {
     "source": "SAFC Official",
@@ -1175,5 +1175,17 @@
     "nextAttemptAt": "2026-12-24T06:46:39.518Z",
     "pendingAttemptedAt": "2026-12-24T02:46:39.518Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1886/10644"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Régis Le Bris drops strongest hint yet on Sunderland’s plans for the January transfer window",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-transfer-news-regis-le-bris-premier-league-9525506",
+    "publishedAt": "2026-12-24T06:00:49.000Z",
+    "summary": "Sunderland are hoping to strengthen their squad next month in a bid to beat the Premier League drop",
+    "firstSeenAt": "2026-12-24T06:18:18.998Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-24T06:33:38.820Z",
+    "pendingAttemptedAt": "2026-12-24T06:18:38.820Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2100/2760"
   }
 ]
