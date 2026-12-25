@@ -815,10 +815,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/ba403c40-fc93-11f1-9b39-39fc8c048037.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T16:38:45.912Z",
-    "pendingAttempts": 15,
-    "nextAttemptAt": "2026-12-25T16:22:24.347Z",
-    "pendingAttemptedAt": "2026-12-25T12:22:24.347Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 725/10644"
+    "pendingAttempts": 16,
+    "nextAttemptAt": "2026-12-25T21:11:18.663Z",
+    "pendingAttemptedAt": "2026-12-25T17:11:18.663Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 673/10644"
   },
   {
     "source": "SAFC Official",
@@ -843,10 +843,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/467705f0-fc98-11f1-94b3-5163e21c9647.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T17:35:04.698Z",
-    "pendingAttempts": 17,
-    "nextAttemptAt": "2026-12-25T15:39:24.780Z",
-    "pendingAttemptedAt": "2026-12-25T11:39:24.780Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 858/10644"
+    "pendingAttempts": 18,
+    "nextAttemptAt": "2026-12-25T21:10:54.058Z",
+    "pendingAttemptedAt": "2026-12-25T17:10:54.058Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 720/10644"
   },
   {
     "source": "SAFC Official",
@@ -871,10 +871,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f9422fa0-fc9f-11f1-8a67-29554efe7173.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T18:15:41.626Z",
-    "pendingAttempts": 17,
-    "nextAttemptAt": "2026-12-25T14:57:24.799Z",
-    "pendingAttemptedAt": "2026-12-25T10:57:24.799Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/20/report---safc-women-end-2026-with-sheffield-united-victory"
+    "pendingAttempts": 18,
+    "nextAttemptAt": "2026-12-25T21:10:31.739Z",
+    "pendingAttemptedAt": "2026-12-25T17:10:31.739Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 653/10644"
   },
   {
     "source": "SAFC Official",
@@ -885,10 +885,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/21f0e3b0-fd1d-11f1-9b09-71c78395dae7.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T10:46:34.450Z",
-    "pendingAttempts": 15,
-    "nextAttemptAt": "2026-12-25T14:57:23.960Z",
-    "pendingAttemptedAt": "2026-12-25T10:57:23.960Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/21/hume-shares-what-o-nien-said-at-half-time-of-palace-draw"
+    "pendingAttempts": 16,
+    "nextAttemptAt": "2026-12-25T21:10:02.294Z",
+    "pendingAttemptedAt": "2026-12-25T17:10:02.294Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 728/10644"
   },
   {
     "source": "SAFC Official",
@@ -1205,5 +1205,17 @@
     "nextAttemptAt": "2026-12-25T17:37:56.235Z",
     "pendingAttemptedAt": "2026-12-25T15:37:56.235Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-average-xg-compared-everton-manchester-united-9523880"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Why Sunderland have a narrow advantage over fellow Premier League strugglers this Christmas",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-narrow-advantage-premier-league-strugglers-christmas-9523130",
+    "publishedAt": "2026-12-25T17:00:52.000Z",
+    "summary": "Sunderland will face Everton, Manchester United and Hull City over the festive period",
+    "firstSeenAt": "2026-12-25T17:09:10.466Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-25T17:24:35.236Z",
+    "pendingAttemptedAt": "2026-12-25T17:09:35.236Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1870/2754"
   }
 ]
