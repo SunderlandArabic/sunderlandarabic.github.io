@@ -969,10 +969,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/67cb5820-7acd-11f1-b81e-65931be5c594.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T15:49:50.798Z",
-    "pendingAttempts": 19,
-    "nextAttemptAt": "2026-12-25T13:34:20.701Z",
-    "pendingAttemptedAt": "2026-12-25T09:34:20.701Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 20,
+    "nextAttemptAt": "2026-12-25T18:57:48.658Z",
+    "pendingAttemptedAt": "2026-12-25T14:57:48.658Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4745/10644"
   },
   {
     "source": "SAFC Official",
@@ -1109,10 +1109,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8f776180-fed9-11f1-a5d4-a9b83af7c71f.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T14:33:09.015Z",
-    "pendingAttempts": 13,
-    "nextAttemptAt": "2026-12-25T14:19:05.099Z",
-    "pendingAttemptedAt": "2026-12-25T10:19:05.099Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 14,
+    "nextAttemptAt": "2026-12-25T18:57:19.817Z",
+    "pendingAttemptedAt": "2026-12-25T14:57:19.817Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 475/10644"
   },
   {
     "source": "SAFC Official",
@@ -1123,10 +1123,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d08768a0-feca-11f1-a85f-473f87078e4e.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T17:05:20.221Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-25T14:18:43.479Z",
-    "pendingAttemptedAt": "2026-12-25T10:18:43.479Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2026-12-25T18:56:58.408Z",
+    "pendingAttemptedAt": "2026-12-25T14:56:58.408Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 569/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1135,10 +1135,10 @@
     "publishedAt": "2026-12-24T06:00:49.000Z",
     "summary": "Sunderland are hoping to strengthen their squad next month in a bid to beat the Premier League drop",
     "firstSeenAt": "2026-12-24T06:18:18.998Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-25T14:17:59.254Z",
-    "pendingAttemptedAt": "2026-12-25T10:17:59.254Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1769/2746"
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2026-12-25T18:56:35.915Z",
+    "pendingAttemptedAt": "2026-12-25T14:56:35.915Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2170/2751"
   },
   {
     "source": "SAFC Official",
@@ -1149,10 +1149,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9a519a30-fede-11f1-9fdb-8b58e81983bf.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-24T10:53:07.815Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-25T14:17:33.648Z",
-    "pendingAttemptedAt": "2026-12-25T10:17:33.648Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5576/10644"
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2026-12-25T18:56:19.957Z",
+    "pendingAttemptedAt": "2026-12-25T14:56:19.957Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3150/10644"
   },
   {
     "source": "SAFC Official",
