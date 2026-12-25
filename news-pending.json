@@ -1121,10 +1121,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8f776180-fed9-11f1-a5d4-a9b83af7c71f.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T14:33:09.015Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2026-12-25T05:41:21.772Z",
-    "pendingAttemptedAt": "2026-12-25T01:41:21.772Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 616/10644"
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2026-12-25T10:05:05.566Z",
+    "pendingAttemptedAt": "2026-12-25T06:05:05.566Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 500/10644"
   },
   {
     "source": "SAFC Official",
@@ -1135,10 +1135,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d08768a0-feca-11f1-a85f-473f87078e4e.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T17:05:20.221Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-25T05:40:54.925Z",
-    "pendingAttemptedAt": "2026-12-25T01:40:54.925Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 866/10644"
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-25T10:03:41.801Z",
+    "pendingAttemptedAt": "2026-12-25T06:03:41.801Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 436/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1147,10 +1147,10 @@
     "publishedAt": "2026-12-24T06:00:49.000Z",
     "summary": "Sunderland are hoping to strengthen their squad next month in a bid to beat the Premier League drop",
     "firstSeenAt": "2026-12-24T06:18:18.998Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-25T05:40:21.876Z",
-    "pendingAttemptedAt": "2026-12-25T01:40:21.876Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2078/2748"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-25T10:02:54.026Z",
+    "pendingAttemptedAt": "2026-12-25T06:02:54.026Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-transfer-news-regis-le-bris-premier-league-9525506"
   },
   {
     "source": "SAFC Official",
@@ -1161,10 +1161,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9a519a30-fede-11f1-9fdb-8b58e81983bf.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-24T10:53:07.815Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-25T05:40:02.188Z",
-    "pendingAttemptedAt": "2026-12-25T01:40:02.188Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 670/10644"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-25T10:02:50.894Z",
+    "pendingAttemptedAt": "2026-12-25T06:02:50.894Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3056/10644"
   },
   {
     "source": "SAFC Official",
