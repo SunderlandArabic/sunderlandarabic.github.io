@@ -1039,10 +1039,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8a5499c0-fdee-11f1-b9b4-f385df2a186c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T12:47:39.610Z",
-    "pendingAttempts": 16,
-    "nextAttemptAt": "2026-12-25T07:20:55.199Z",
-    "pendingAttemptedAt": "2026-12-25T03:20:55.199Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 502/10644"
+    "pendingAttempts": 17,
+    "nextAttemptAt": "2026-12-25T12:49:39.436Z",
+    "pendingAttemptedAt": "2026-12-25T08:49:39.436Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -1053,10 +1053,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/af4db4f0-fe20-11f1-af88-0dc28b0177d9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T16:02:14.236Z",
-    "pendingAttempts": 15,
-    "nextAttemptAt": "2026-12-25T07:20:28.963Z",
-    "pendingAttemptedAt": "2026-12-25T03:20:28.963Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 6835/10644"
+    "pendingAttempts": 16,
+    "nextAttemptAt": "2026-12-25T12:49:09.999Z",
+    "pendingAttemptedAt": "2026-12-25T08:49:09.999Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3495/10644"
   },
   {
     "source": "SAFC Official",
@@ -1177,10 +1177,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a07f2ef0-0b68-11f1-89f7-fbd817790ce9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-24T14:22:22.598Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-25T08:12:59.561Z",
-    "pendingAttemptedAt": "2026-12-25T04:12:59.561Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3432/10644"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-25T12:48:36.637Z",
+    "pendingAttemptedAt": "2026-12-25T08:48:36.637Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "Sunderland Echo",
@@ -1189,10 +1189,10 @@
     "publishedAt": "2026-12-24T13:47:05.000Z",
     "summary": "Sunderland’s relegation rivals Ipswich still looking for new boss after Anthony Barry blow",
     "firstSeenAt": "2026-12-24T14:22:22.598Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-25T08:13:22.608Z",
-    "pendingAttemptedAt": "2026-12-25T04:13:22.608Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2285/2930"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-25T12:48:37.432Z",
+    "pendingAttemptedAt": "2026-12-25T08:48:37.432Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-ipswich-town-new-manager-blow-9526620"
   },
   {
     "source": "Sunderland Echo",
@@ -1201,9 +1201,9 @@
     "publishedAt": "2026-12-25T06:00:17.000Z",
     "summary": "Sunderland are enduring a major injury crisis as they look to navigate a path to Premier League safety",
     "firstSeenAt": "2026-12-25T06:58:50.434Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-25T08:30:58.653Z",
-    "pendingAttemptedAt": "2026-12-25T08:00:58.653Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2743/2828"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-25T09:48:11.009Z",
+    "pendingAttemptedAt": "2026-12-25T08:48:11.009Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-injury-news-regis-le-bris-9526029"
   }
 ]
