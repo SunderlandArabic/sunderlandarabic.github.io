@@ -983,10 +983,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/24df2830-fd58-11f1-b228-c11152122e3b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T16:29:35.164Z",
-    "pendingAttempts": 21,
-    "nextAttemptAt": "2026-12-25T13:33:50.675Z",
-    "pendingAttemptedAt": "2026-12-25T09:33:50.675Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 320/10644"
+    "pendingAttempts": 22,
+    "nextAttemptAt": "2026-12-25T18:18:12.855Z",
+    "pendingAttemptedAt": "2026-12-25T14:18:12.855Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3572/10644"
   },
   {
     "source": "SAFC Official",
@@ -997,10 +997,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/7e953730-d697-11f1-937a-038937195b54.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T20:54:11.586Z",
-    "pendingAttempts": 20,
-    "nextAttemptAt": "2026-12-25T13:33:25.985Z",
-    "pendingAttemptedAt": "2026-12-25T09:33:25.985Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 186/10644"
+    "pendingAttempts": 21,
+    "nextAttemptAt": "2026-12-25T18:17:44.501Z",
+    "pendingAttemptedAt": "2026-12-25T14:17:44.501Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2569/10644"
   },
   {
     "source": "SAFC Official",
@@ -1011,10 +1011,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/75ac0440-fd4e-11f1-ba80-8dc2d793f255.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T11:12:38.424Z",
-    "pendingAttempts": 17,
-    "nextAttemptAt": "2026-12-25T13:32:04.370Z",
-    "pendingAttemptedAt": "2026-12-25T09:32:04.370Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 614/10644"
+    "pendingAttempts": 18,
+    "nextAttemptAt": "2026-12-25T18:16:45.927Z",
+    "pendingAttemptedAt": "2026-12-25T14:16:45.927Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -1025,10 +1025,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/1e3af7d0-fdf2-11f1-afb3-05bd517fa2d0.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T11:12:38.424Z",
-    "pendingAttempts": 16,
-    "nextAttemptAt": "2026-12-25T13:32:43.489Z",
-    "pendingAttemptedAt": "2026-12-25T09:32:43.489Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5130/10644"
+    "pendingAttempts": 17,
+    "nextAttemptAt": "2026-12-25T18:17:13.082Z",
+    "pendingAttemptedAt": "2026-12-25T14:17:13.082Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3500/10644"
   },
   {
     "source": "SAFC Official",
@@ -1201,9 +1201,9 @@
     "publishedAt": "2026-12-25T12:00:24.000Z",
     "summary": "Sunderland have struggled to provide a consistent threat in front of goal during the first half of the season",
     "firstSeenAt": "2026-12-25T12:20:40.675Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-25T13:56:30.705Z",
-    "pendingAttemptedAt": "2026-12-25T13:26:30.704Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-average-xg-compared-everton-manchester-united-9523880"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-25T15:16:20.381Z",
+    "pendingAttemptedAt": "2026-12-25T14:16:20.381Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1838/2481"
   }
 ]
