@@ -1081,10 +1081,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/fe0b5240-fed5-11f1-9352-9b513920f809.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T13:44:54.296Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2026-12-25T19:37:58.723Z",
-    "pendingAttemptedAt": "2026-12-25T15:37:58.723Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/23/rlb-s-sunderland-vs-everton-fitness-update"
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2026-12-25T23:53:59.698Z",
+    "pendingAttemptedAt": "2026-12-25T19:53:59.698Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3425/10644"
   },
   {
     "source": "SAFC Official",
@@ -1109,10 +1109,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8f776180-fed9-11f1-a5d4-a9b83af7c71f.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T14:33:09.015Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2026-12-25T18:57:19.817Z",
-    "pendingAttemptedAt": "2026-12-25T14:57:19.817Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 475/10644"
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2026-12-25T23:53:26.728Z",
+    "pendingAttemptedAt": "2026-12-25T19:53:26.728Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 314/10644"
   },
   {
     "source": "SAFC Official",
@@ -1151,10 +1151,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/04028ea0-fedd-11f1-8a01-bb4440eca899.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-24T11:41:36.299Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-25T19:37:57.621Z",
-    "pendingAttemptedAt": "2026-12-25T15:37:57.621Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/24/preview--sunderland-travel-to-everton-on-boxing-day"
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-25T23:53:03.258Z",
+    "pendingAttemptedAt": "2026-12-25T19:53:03.258Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3542/10644"
   },
   {
     "source": "SAFC Official",
@@ -1189,10 +1189,10 @@
     "publishedAt": "2026-12-25T17:00:52.000Z",
     "summary": "Sunderland will face Everton, Manchester United and Hull City over the festive period",
     "firstSeenAt": "2026-12-25T17:09:10.466Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-25T19:23:11.970Z",
-    "pendingAttemptedAt": "2026-12-25T18:23:11.970Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2071/2743"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-25T21:52:35.469Z",
+    "pendingAttemptedAt": "2026-12-25T19:52:35.469Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-narrow-advantage-premier-league-strugglers-christmas-9523130"
   },
   {
     "source": "Sunderland Echo",
@@ -1201,9 +1201,9 @@
     "publishedAt": "2026-12-25T18:00:56.000Z",
     "summary": "Sunderland could look to add to their attacking options when the January transfer window opens for business",
     "firstSeenAt": "2026-12-25T18:22:41.420Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-25T19:47:03.897Z",
-    "pendingAttemptedAt": "2026-12-25T19:17:03.897Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2968/3308"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-25T20:52:32.460Z",
+    "pendingAttemptedAt": "2026-12-25T19:52:32.460Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2870/3308"
   }
 ]
