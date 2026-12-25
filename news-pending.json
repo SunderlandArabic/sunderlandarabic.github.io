@@ -983,10 +983,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/24df2830-fd58-11f1-b228-c11152122e3b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T16:29:35.164Z",
-    "pendingAttempts": 22,
-    "nextAttemptAt": "2026-12-25T18:18:12.855Z",
-    "pendingAttemptedAt": "2026-12-25T14:18:12.855Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3572/10644"
+    "pendingAttempts": 23,
+    "nextAttemptAt": "2026-12-26T00:34:12.868Z",
+    "pendingAttemptedAt": "2026-12-25T20:34:12.868Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -997,10 +997,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/7e953730-d697-11f1-937a-038937195b54.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T20:54:11.586Z",
-    "pendingAttempts": 21,
-    "nextAttemptAt": "2026-12-25T18:17:44.501Z",
-    "pendingAttemptedAt": "2026-12-25T14:17:44.501Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2569/10644"
+    "pendingAttempts": 22,
+    "nextAttemptAt": "2026-12-26T00:33:43.044Z",
+    "pendingAttemptedAt": "2026-12-25T20:33:43.044Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4542/10644"
   },
   {
     "source": "SAFC Official",
@@ -1067,10 +1067,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/1e4355d0-feae-11f1-b1bd-a7db12a7a5d8.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T09:32:10.732Z",
-    "pendingAttempts": 15,
-    "nextAttemptAt": "2026-12-25T20:24:53.063Z",
-    "pendingAttemptedAt": "2026-12-25T16:24:53.063Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3335/10644"
+    "pendingAttempts": 16,
+    "nextAttemptAt": "2026-12-26T00:33:07.053Z",
+    "pendingAttemptedAt": "2026-12-25T20:33:07.053Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4676/10644"
   },
   {
     "source": "SAFC Official",
@@ -1095,10 +1095,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/c5a3e980-feb7-11f1-94d7-396460a5dfdb.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T13:44:54.296Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2026-12-25T20:24:21.603Z",
-    "pendingAttemptedAt": "2026-12-25T16:24:21.603Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2026-12-26T00:32:33.427Z",
+    "pendingAttemptedAt": "2026-12-25T20:32:33.427Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 573/10644"
   },
   {
     "source": "SAFC Official",
@@ -1205,5 +1205,17 @@
     "nextAttemptAt": "2026-12-25T20:52:32.460Z",
     "pendingAttemptedAt": "2026-12-25T19:52:32.460Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2870/3308"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Kevin Phillips lavishes praise on ‘absolutely outstanding’ Sunderland star amid recent purple patch",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-kevin-phillips-trai-hume-9525289",
+    "publishedAt": "2026-12-25T20:00:15.000Z",
+    "summary": "Trai Hume has been in fine form for Sunderland of late",
+    "firstSeenAt": "2026-12-25T20:31:52.701Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-25T20:47:05.357Z",
+    "pendingAttemptedAt": "2026-12-25T20:32:05.357Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1921/2597"
   }
 ]
