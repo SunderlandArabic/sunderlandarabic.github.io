@@ -815,10 +815,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/ba403c40-fc93-11f1-9b39-39fc8c048037.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T16:38:45.912Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2026-12-25T01:51:43.000Z",
-    "pendingAttemptedAt": "2026-12-24T21:51:43.000Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 299/10644"
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2026-12-25T16:22:24.347Z",
+    "pendingAttemptedAt": "2026-12-25T12:22:24.347Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 725/10644"
   },
   {
     "source": "SAFC Official",
@@ -1067,10 +1067,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/1e4355d0-feae-11f1-b1bd-a7db12a7a5d8.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T09:32:10.732Z",
-    "pendingAttempts": 13,
-    "nextAttemptAt": "2026-12-25T12:01:53.720Z",
-    "pendingAttemptedAt": "2026-12-25T08:01:53.720Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 381/10644"
+    "pendingAttempts": 14,
+    "nextAttemptAt": "2026-12-25T16:22:00.333Z",
+    "pendingAttemptedAt": "2026-12-25T12:22:00.333Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3846/10644"
   },
   {
     "source": "SAFC Official",
@@ -1095,10 +1095,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/c5a3e980-feb7-11f1-94d7-396460a5dfdb.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T13:44:54.296Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-25T12:01:30.478Z",
-    "pendingAttemptedAt": "2026-12-25T08:01:30.478Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 439/10644"
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2026-12-25T16:21:33.792Z",
+    "pendingAttemptedAt": "2026-12-25T12:21:33.792Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 553/10644"
   },
   {
     "source": "SAFC Official",
@@ -1196,14 +1196,14 @@
   },
   {
     "source": "Sunderland Echo",
-    "title": "‘Many conversations’: Régis Le Bris explains what Sunderland are doing about their ongoing injury crisis",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-injury-news-regis-le-bris-9526029",
-    "publishedAt": "2026-12-25T06:00:17.000Z",
-    "summary": "Sunderland are enduring a major injury crisis as they look to navigate a path to Premier League safety",
-    "firstSeenAt": "2026-12-25T06:58:50.434Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-25T12:16:57.868Z",
-    "pendingAttemptedAt": "2026-12-25T10:16:57.868Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "title": "Sunderland’s average xG compared to rivals ahead of Everton and Man Utd tests amid ongoing striker woe",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-average-xg-compared-everton-manchester-united-9523880",
+    "publishedAt": "2026-12-25T12:00:24.000Z",
+    "summary": "Sunderland have struggled to provide a consistent threat in front of goal during the first half of the season",
+    "firstSeenAt": "2026-12-25T12:20:40.675Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-25T12:35:50.069Z",
+    "pendingAttemptedAt": "2026-12-25T12:20:50.069Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1754/2483"
   }
 ]
