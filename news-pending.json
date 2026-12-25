@@ -899,10 +899,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/426181a0-fd30-11f1-8894-f7fbe14bf728.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T11:30:47.580Z",
-    "pendingAttempts": 18,
-    "nextAttemptAt": "2026-12-25T14:57:23.282Z",
-    "pendingAttemptedAt": "2026-12-25T10:57:23.282Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/21/sunderland-s-player-of-the-match-vs-crystal-palace"
+    "pendingAttempts": 19,
+    "nextAttemptAt": "2026-12-25T20:25:25.277Z",
+    "pendingAttemptedAt": "2026-12-25T16:25:25.277Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5025/10644"
   },
   {
     "source": "SAFC Official",
@@ -913,10 +913,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/26715fa0-97e3-11f0-aac9-9f3cd42eca60.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T11:30:47.580Z",
-    "pendingAttempts": 17,
-    "nextAttemptAt": "2026-12-25T15:38:21.726Z",
-    "pendingAttemptedAt": "2026-12-25T11:38:21.726Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4712/10644"
+    "pendingAttempts": 18,
+    "nextAttemptAt": "2026-12-25T20:26:12.444Z",
+    "pendingAttemptedAt": "2026-12-25T16:26:12.444Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 839/10644"
   },
   {
     "source": "SAFC Official",
@@ -927,10 +927,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/11c760e0-fd31-11f1-b7a5-1b3f7b58c840.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T11:30:47.580Z",
-    "pendingAttempts": 17,
-    "nextAttemptAt": "2026-12-25T15:38:57.527Z",
-    "pendingAttemptedAt": "2026-12-25T11:38:57.527Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4748/10644"
+    "pendingAttempts": 18,
+    "nextAttemptAt": "2026-12-25T20:26:51.645Z",
+    "pendingAttemptedAt": "2026-12-25T16:26:51.645Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 593/10644"
   },
   {
     "source": "SAFC Official",
@@ -1067,10 +1067,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/1e4355d0-feae-11f1-b1bd-a7db12a7a5d8.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T09:32:10.732Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2026-12-25T16:22:00.333Z",
-    "pendingAttemptedAt": "2026-12-25T12:22:00.333Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3846/10644"
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2026-12-25T20:24:53.063Z",
+    "pendingAttemptedAt": "2026-12-25T16:24:53.063Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3335/10644"
   },
   {
     "source": "SAFC Official",
@@ -1095,10 +1095,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/c5a3e980-feb7-11f1-94d7-396460a5dfdb.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T13:44:54.296Z",
-    "pendingAttempts": 13,
-    "nextAttemptAt": "2026-12-25T16:21:33.792Z",
-    "pendingAttemptedAt": "2026-12-25T12:21:33.792Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 553/10644"
+    "pendingAttempts": 14,
+    "nextAttemptAt": "2026-12-25T20:24:21.603Z",
+    "pendingAttemptedAt": "2026-12-25T16:24:21.603Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
