@@ -1039,9 +1039,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8a5499c0-fdee-11f1-b9b4-f385df2a186c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T12:47:39.610Z",
-    "pendingAttempts": 17,
-    "nextAttemptAt": "2026-12-25T12:49:39.436Z",
-    "pendingAttemptedAt": "2026-12-25T08:49:39.436Z",
+    "pendingAttempts": 18,
+    "nextAttemptAt": "2026-12-25T17:28:11.806Z",
+    "pendingAttemptedAt": "2026-12-25T13:28:11.806Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -1053,10 +1053,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/af4db4f0-fe20-11f1-af88-0dc28b0177d9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T16:02:14.236Z",
-    "pendingAttempts": 16,
-    "nextAttemptAt": "2026-12-25T12:49:09.999Z",
-    "pendingAttemptedAt": "2026-12-25T08:49:09.999Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3495/10644"
+    "pendingAttempts": 17,
+    "nextAttemptAt": "2026-12-25T17:27:48.213Z",
+    "pendingAttemptedAt": "2026-12-25T13:27:48.213Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4940/10644"
   },
   {
     "source": "SAFC Official",
@@ -1177,10 +1177,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a07f2ef0-0b68-11f1-89f7-fbd817790ce9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-24T14:22:22.598Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-25T12:48:36.637Z",
-    "pendingAttemptedAt": "2026-12-25T08:48:36.637Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-25T17:27:13.725Z",
+    "pendingAttemptedAt": "2026-12-25T13:27:13.725Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4028/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1189,9 +1189,9 @@
     "publishedAt": "2026-12-24T13:47:05.000Z",
     "summary": "Sunderland’s relegation rivals Ipswich still looking for new boss after Anthony Barry blow",
     "firstSeenAt": "2026-12-24T14:22:22.598Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-25T12:48:37.432Z",
-    "pendingAttemptedAt": "2026-12-25T08:48:37.432Z",
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-25T17:27:18.516Z",
+    "pendingAttemptedAt": "2026-12-25T13:27:18.516Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-ipswich-town-new-manager-blow-9526620"
   },
   {
@@ -1201,9 +1201,9 @@
     "publishedAt": "2026-12-25T12:00:24.000Z",
     "summary": "Sunderland have struggled to provide a consistent threat in front of goal during the first half of the season",
     "firstSeenAt": "2026-12-25T12:20:40.675Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-25T12:35:50.069Z",
-    "pendingAttemptedAt": "2026-12-25T12:20:50.069Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1754/2483"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-25T13:56:30.705Z",
+    "pendingAttemptedAt": "2026-12-25T13:26:30.704Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-average-xg-compared-everton-manchester-united-9523880"
   }
 ]
