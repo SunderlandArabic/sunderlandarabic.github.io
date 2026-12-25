@@ -941,10 +941,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9011ea30-fd20-11f1-92d8-77571195311f.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T12:14:54.525Z",
-    "pendingAttempts": 21,
-    "nextAttemptAt": "2026-12-25T19:38:00.557Z",
-    "pendingAttemptedAt": "2026-12-25T15:38:00.557Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/21/sunderland-under-21-"
+    "pendingAttempts": 22,
+    "nextAttemptAt": "2026-12-26T01:09:51.380Z",
+    "pendingAttemptedAt": "2026-12-25T21:09:51.380Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4139/10644"
   },
   {
     "source": "SAFC Official",
@@ -955,10 +955,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/1a8d78e0-fd31-11f1-b7a5-1b3f7b58c840.png",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T13:17:21.152Z",
-    "pendingAttempts": 21,
-    "nextAttemptAt": "2026-12-25T19:37:59.794Z",
-    "pendingAttemptedAt": "2026-12-25T15:37:59.794Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/21/young-artists-put-their-stamp-on-foundation-s-christmas"
+    "pendingAttempts": 22,
+    "nextAttemptAt": "2026-12-26T01:09:23.595Z",
+    "pendingAttemptedAt": "2026-12-25T21:09:23.595Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 405/10644"
   },
   {
     "source": "SAFC Official",
@@ -969,10 +969,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/67cb5820-7acd-11f1-b81e-65931be5c594.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T15:49:50.798Z",
-    "pendingAttempts": 20,
-    "nextAttemptAt": "2026-12-25T18:57:48.658Z",
-    "pendingAttemptedAt": "2026-12-25T14:57:48.658Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4745/10644"
+    "pendingAttempts": 21,
+    "nextAttemptAt": "2026-12-26T01:09:01.891Z",
+    "pendingAttemptedAt": "2026-12-25T21:09:01.891Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5420/10644"
   },
   {
     "source": "SAFC Official",
@@ -1201,10 +1201,10 @@
     "publishedAt": "2026-12-25T18:00:56.000Z",
     "summary": "Sunderland could look to add to their attacking options when the January transfer window opens for business",
     "firstSeenAt": "2026-12-25T18:22:41.420Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-25T20:52:32.460Z",
-    "pendingAttemptedAt": "2026-12-25T19:52:32.460Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2870/3308"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-25T23:08:32.217Z",
+    "pendingAttemptedAt": "2026-12-25T21:08:32.217Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3040/3296"
   },
   {
     "source": "Sunderland Echo",
@@ -1213,9 +1213,9 @@
     "publishedAt": "2026-12-25T20:00:15.000Z",
     "summary": "Trai Hume has been in fine form for Sunderland of late",
     "firstSeenAt": "2026-12-25T20:31:52.701Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-25T20:47:05.357Z",
-    "pendingAttemptedAt": "2026-12-25T20:32:05.357Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1921/2597"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-25T21:38:11.923Z",
+    "pendingAttemptedAt": "2026-12-25T21:08:11.923Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1632/2520"
   }
 ]
