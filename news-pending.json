@@ -941,9 +941,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9011ea30-fd20-11f1-92d8-77571195311f.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T12:14:54.525Z",
-    "pendingAttempts": 20,
-    "nextAttemptAt": "2026-12-25T14:57:22.531Z",
-    "pendingAttemptedAt": "2026-12-25T10:57:22.531Z",
+    "pendingAttempts": 21,
+    "nextAttemptAt": "2026-12-25T19:38:00.557Z",
+    "pendingAttemptedAt": "2026-12-25T15:38:00.557Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/21/sunderland-under-21-"
   },
   {
@@ -955,9 +955,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/1a8d78e0-fd31-11f1-b7a5-1b3f7b58c840.png",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T13:17:21.152Z",
-    "pendingAttempts": 20,
-    "nextAttemptAt": "2026-12-25T14:57:21.715Z",
-    "pendingAttemptedAt": "2026-12-25T10:57:21.715Z",
+    "pendingAttempts": 21,
+    "nextAttemptAt": "2026-12-25T19:37:59.794Z",
+    "pendingAttemptedAt": "2026-12-25T15:37:59.794Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/21/young-artists-put-their-stamp-on-foundation-s-christmas"
   },
   {
@@ -1081,10 +1081,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/fe0b5240-fed5-11f1-9352-9b513920f809.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T13:44:54.296Z",
-    "pendingAttempts": 13,
-    "nextAttemptAt": "2026-12-25T15:37:38.578Z",
-    "pendingAttemptedAt": "2026-12-25T11:37:38.578Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4607/10644"
+    "pendingAttempts": 14,
+    "nextAttemptAt": "2026-12-25T19:37:58.723Z",
+    "pendingAttemptedAt": "2026-12-25T15:37:58.723Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/23/rlb-s-sunderland-vs-everton-fitness-update"
   },
   {
     "source": "SAFC Official",
@@ -1163,10 +1163,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/04028ea0-fedd-11f1-8a01-bb4440eca899.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-24T11:41:36.299Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-25T15:37:09.160Z",
-    "pendingAttemptedAt": "2026-12-25T11:37:09.160Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 777/10644"
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2026-12-25T19:37:57.621Z",
+    "pendingAttemptedAt": "2026-12-25T15:37:57.621Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/24/preview--sunderland-travel-to-everton-on-boxing-day"
   },
   {
     "source": "SAFC Official",
@@ -1201,9 +1201,9 @@
     "publishedAt": "2026-12-25T12:00:24.000Z",
     "summary": "Sunderland have struggled to provide a consistent threat in front of goal during the first half of the season",
     "firstSeenAt": "2026-12-25T12:20:40.675Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-25T15:16:20.381Z",
-    "pendingAttemptedAt": "2026-12-25T14:16:20.381Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1838/2481"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-25T17:37:56.235Z",
+    "pendingAttemptedAt": "2026-12-25T15:37:56.235Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-average-xg-compared-everton-manchester-united-9523880"
   }
 ]
