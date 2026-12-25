@@ -1,26 +1,8 @@
 {
-  "updatedAt": "2026-12-25T00:49:21.342Z",
+  "updatedAt": "2026-12-25T08:49:05.115Z",
   "updatedLabel": "٢٥ ديسمبر ٢٠٢٦",
   "note": "هذه مرشحات من مصادر صحفية وليست حالات معتمدة. راجع الرابط قبل إضافتها إلى مركز الغيابات.",
   "candidates": [
-    {
-      "name": "برايان بروبي",
-      "type": "injury",
-      "source": "Sunderland Echo",
-      "title": "Régis Le Bris issues early Brian Brobbey and Chris Rigg updates and explains key to Sunderland comeback",
-      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-news-brian-brobbey-regis-le-bris-9518036",
-      "sourceDate": "2026-12-20T16:58:35.000Z",
-      "excerpt": "Régis Le Bris issues early Brian Brobbey and Chris Rigg updates and explains key to Sunderland comeback ريجيس لي بريس يكشف تطورات إصابات بريان بروبي وكريس ريج ويشرح سر عودة سندرلاند المثيرة أمام كريستال بالاس Sunderland battled back to draw with Crystal Palace at the Stadium of Light قدم ريجيس لي بر"
-    },
-    {
-      "name": "كريس ريغ",
-      "type": "injury",
-      "source": "Sunderland Echo",
-      "title": "Régis Le Bris issues early Brian Brobbey and Chris Rigg updates and explains key to Sunderland comeback",
-      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-news-brian-brobbey-regis-le-bris-9518036",
-      "sourceDate": "2026-12-20T16:58:35.000Z",
-      "excerpt": "Régis Le Bris issues early Brian Brobbey and Chris Rigg updates and explains key to Sunderland comeback ريجيس لي بريس يكشف تطورات إصابات بريان بروبي وكريس ريج ويشرح سر عودة سندرلاند المثيرة أمام كريستال بالاس Sunderland battled back to draw with Crystal Palace at the Stadium of Light قدم ريجيس لي بريس مدرب نادي سن"
-    },
     {
       "name": "تراي هيوم",
       "type": "injury",
@@ -47,6 +29,33 @@
       "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-omar-alderete-9524217",
       "sourceDate": "2026-12-23T13:00:58.000Z",
       "excerpt": "Agent outlines cause of Sunderland star’s injury woes amid ‘back soon’ claim وكيل أعمال مدافع سندرلاند يكشف سبب معاناته مع الإصابات ويؤكد اقتراب عودته للملاعب Omar Alderete’s agent has been discussing the Sunderland defender’s recent fitness problems. تحدث وكيل أعمال مدافع نادي سندرلاند عمر ألديريتي عن المشاكل البدنية التي تواجه اللاعب هذا الموسم، مشيراً إلى أن مشاركته مع منتخب باراجواي في بطولة كأس العالم هي السبب ا"
+    },
+    {
+      "name": "برايان بروبي",
+      "type": "injury",
+      "source": "Sunderland Echo",
+      "title": "Régis Le Bris issues Sunderland team news update ahead of Everton clash and confirms Brian Brobbey blow",
+      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-regis-le-bris-everton-9524703",
+      "sourceDate": "2026-12-23T14:11:24.000Z",
+      "excerpt": "Régis Le Bris issues Sunderland team news update ahead of Everton clash and confirms Brian Brobbey blow ريجيس لي بريس يكشف آخر مستجدات تشكيلة سندرلاند قبل مواجهة إيفرتون ويؤكد إصابة بريان بروبي Sunderland are back in Premier League action when they face Everton on Boxing Day أعلن مدرب نادي سندرلاند، ريجيس لي بريس، عن تعرض المهاجم بريان بروبي لإصابة عضلية ج"
+    },
+    {
+      "name": "رومين ماندل",
+      "type": "injury",
+      "source": "Sunderland Echo",
+      "title": "Régis Le Bris drops exciting Dan Ballard update and explains Romaine Mundle injury latest at Sunderland",
+      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-news-dan-ballard-romaine-mundle-9524936",
+      "sourceDate": "2026-12-23T16:30:06.000Z",
+      "excerpt": "Régis Le Bris drops exciting Dan Ballard update and explains Romaine Mundle injury latest at Sunderland ريجيس لي بريس يكشف عن تطورات مشجعة بشأن دان بالارد ويشرح وضع إصابة رومين موندل في سندرلاند Sunderland could welcome a key figure back to their squad at Everton on Boxing Day أعلن مدرب نادي سندرلاند ريجيس لي بريس عن اقتراب عودة المد"
+    },
+    {
+      "name": "دان بالارد",
+      "type": "injury",
+      "source": "Sunderland Echo",
+      "title": "Régis Le Bris drops exciting Dan Ballard update and explains Romaine Mundle injury latest at Sunderland",
+      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-news-dan-ballard-romaine-mundle-9524936",
+      "sourceDate": "2026-12-23T16:30:06.000Z",
+      "excerpt": "Régis Le Bris drops exciting Dan Ballard update and explains Romaine Mundle injury latest at Sunderland ريجيس لي بريس يكشف عن تطورات مشجعة بشأن دان بالارد ويشرح وضع إصابة رومين موندل في سندرلاند Sunderland could welcome a key figure back to their squad at Everton on Boxing Day أعلن مدرب نادي سندرلان"
     }
   ]
 }
