@@ -1011,10 +1011,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/75ac0440-fd4e-11f1-ba80-8dc2d793f255.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T11:12:38.424Z",
-    "pendingAttempts": 18,
-    "nextAttemptAt": "2026-12-25T18:16:45.927Z",
-    "pendingAttemptedAt": "2026-12-25T14:16:45.927Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 19,
+    "nextAttemptAt": "2026-12-25T22:24:06.100Z",
+    "pendingAttemptedAt": "2026-12-25T18:24:06.100Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 519/10644"
   },
   {
     "source": "SAFC Official",
@@ -1025,10 +1025,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/1e3af7d0-fdf2-11f1-afb3-05bd517fa2d0.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T11:12:38.424Z",
-    "pendingAttempts": 17,
-    "nextAttemptAt": "2026-12-25T18:17:13.082Z",
-    "pendingAttemptedAt": "2026-12-25T14:17:13.082Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3500/10644"
+    "pendingAttempts": 18,
+    "nextAttemptAt": "2026-12-25T22:24:35.988Z",
+    "pendingAttemptedAt": "2026-12-25T18:24:35.988Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2923/10644"
   },
   {
     "source": "SAFC Official",
@@ -1039,10 +1039,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8a5499c0-fdee-11f1-b9b4-f385df2a186c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T12:47:39.610Z",
-    "pendingAttempts": 18,
-    "nextAttemptAt": "2026-12-25T17:28:11.806Z",
-    "pendingAttemptedAt": "2026-12-25T13:28:11.806Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 19,
+    "nextAttemptAt": "2026-12-25T22:23:35.773Z",
+    "pendingAttemptedAt": "2026-12-25T18:23:35.773Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 374/10644"
   },
   {
     "source": "SAFC Official",
@@ -1201,9 +1201,21 @@
     "publishedAt": "2026-12-25T17:00:52.000Z",
     "summary": "Sunderland will face Everton, Manchester United and Hull City over the festive period",
     "firstSeenAt": "2026-12-25T17:09:10.466Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-25T18:18:50.692Z",
-    "pendingAttemptedAt": "2026-12-25T17:48:50.692Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2544/2754"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-25T19:23:11.970Z",
+    "pendingAttemptedAt": "2026-12-25T18:23:11.970Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2071/2743"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "5 realistic attacking signings Sunderland could make in the January transfer window",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/realistic-attacking-signings-sunderland-january-transfer-9524113",
+    "publishedAt": "2026-12-25T18:00:56.000Z",
+    "summary": "Sunderland could look to add to their attacking options when the January transfer window opens for business",
+    "firstSeenAt": "2026-12-25T18:22:41.420Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-25T18:37:55.674Z",
+    "pendingAttemptedAt": "2026-12-25T18:22:55.674Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3043/3289"
   }
 ]
