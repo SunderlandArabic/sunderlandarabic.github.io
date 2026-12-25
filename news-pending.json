@@ -871,10 +871,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f9422fa0-fc9f-11f1-8a67-29554efe7173.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T18:15:41.626Z",
-    "pendingAttempts": 16,
-    "nextAttemptAt": "2026-12-25T00:25:24.591Z",
-    "pendingAttemptedAt": "2026-12-24T20:25:24.591Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 737/10644"
+    "pendingAttempts": 17,
+    "nextAttemptAt": "2026-12-25T14:57:24.799Z",
+    "pendingAttemptedAt": "2026-12-25T10:57:24.799Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/20/report---safc-women-end-2026-with-sheffield-united-victory"
   },
   {
     "source": "SAFC Official",
@@ -885,10 +885,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/21f0e3b0-fd1d-11f1-9b09-71c78395dae7.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T10:46:34.450Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2026-12-25T06:33:20.105Z",
-    "pendingAttemptedAt": "2026-12-25T02:33:20.105Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 541/10644"
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2026-12-25T14:57:23.960Z",
+    "pendingAttemptedAt": "2026-12-25T10:57:23.960Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/21/hume-shares-what-o-nien-said-at-half-time-of-palace-draw"
   },
   {
     "source": "SAFC Official",
@@ -899,10 +899,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/426181a0-fd30-11f1-8894-f7fbe14bf728.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T11:30:47.580Z",
-    "pendingAttempts": 17,
-    "nextAttemptAt": "2026-12-25T09:10:14.290Z",
-    "pendingAttemptedAt": "2026-12-25T05:10:14.290Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 378/10644"
+    "pendingAttempts": 18,
+    "nextAttemptAt": "2026-12-25T14:57:23.282Z",
+    "pendingAttemptedAt": "2026-12-25T10:57:23.282Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/21/sunderland-s-player-of-the-match-vs-crystal-palace"
   },
   {
     "source": "SAFC Official",
@@ -941,10 +941,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9011ea30-fd20-11f1-92d8-77571195311f.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T12:14:54.525Z",
-    "pendingAttempts": 19,
-    "nextAttemptAt": "2026-12-25T09:09:28.637Z",
-    "pendingAttemptedAt": "2026-12-25T05:09:28.637Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1286/10644"
+    "pendingAttempts": 20,
+    "nextAttemptAt": "2026-12-25T14:57:22.531Z",
+    "pendingAttemptedAt": "2026-12-25T10:57:22.531Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/21/sunderland-under-21-"
   },
   {
     "source": "SAFC Official",
@@ -955,10 +955,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/1a8d78e0-fd31-11f1-b7a5-1b3f7b58c840.png",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T13:17:21.152Z",
-    "pendingAttempts": 19,
-    "nextAttemptAt": "2026-12-25T09:08:53.104Z",
-    "pendingAttemptedAt": "2026-12-25T05:08:53.104Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 518/10644"
+    "pendingAttempts": 20,
+    "nextAttemptAt": "2026-12-25T14:57:21.715Z",
+    "pendingAttemptedAt": "2026-12-25T10:57:21.715Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/21/young-artists-put-their-stamp-on-foundation-s-christmas"
   },
   {
     "source": "SAFC Official",
