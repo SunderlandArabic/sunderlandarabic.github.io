@@ -815,10 +815,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/ba403c40-fc93-11f1-9b39-39fc8c048037.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T16:38:45.912Z",
-    "pendingAttempts": 16,
-    "nextAttemptAt": "2026-12-25T21:11:18.663Z",
-    "pendingAttemptedAt": "2026-12-25T17:11:18.663Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 673/10644"
+    "pendingAttempts": 17,
+    "nextAttemptAt": "2026-12-26T03:32:37.669Z",
+    "pendingAttemptedAt": "2026-12-25T23:32:37.669Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 267/10644"
   },
   {
     "source": "SAFC Official",
@@ -829,9 +829,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a3da2290-fc93-11f1-9b39-39fc8c048037.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T16:38:45.912Z",
-    "pendingAttempts": 13,
-    "nextAttemptAt": "2026-12-25T01:52:24.312Z",
-    "pendingAttemptedAt": "2026-12-24T21:52:24.312Z",
+    "pendingAttempts": 14,
+    "nextAttemptAt": "2026-12-26T03:33:06.701Z",
+    "pendingAttemptedAt": "2026-12-25T23:33:06.701Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -1123,10 +1123,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d08768a0-feca-11f1-a85f-473f87078e4e.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T17:05:20.221Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2026-12-25T23:17:56.835Z",
-    "pendingAttemptedAt": "2026-12-25T19:17:56.835Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 507/10644"
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2026-12-26T03:32:11.238Z",
+    "pendingAttemptedAt": "2026-12-25T23:32:11.238Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 712/10644"
   },
   {
     "source": "SAFC Official",
@@ -1137,10 +1137,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9a519a30-fede-11f1-9fdb-8b58e81983bf.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-24T10:53:07.815Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2026-12-25T23:17:31.865Z",
-    "pendingAttemptedAt": "2026-12-25T19:17:31.865Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3250/10644"
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2026-12-26T03:31:41.762Z",
+    "pendingAttemptedAt": "2026-12-25T23:31:41.762Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5973/10644"
   },
   {
     "source": "SAFC Official",
@@ -1201,10 +1201,10 @@
     "publishedAt": "2026-12-25T18:00:56.000Z",
     "summary": "Sunderland could look to add to their attacking options when the January transfer window opens for business",
     "firstSeenAt": "2026-12-25T18:22:41.420Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-25T23:08:32.217Z",
-    "pendingAttemptedAt": "2026-12-25T21:08:32.217Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3040/3296"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-26T03:31:05.112Z",
+    "pendingAttemptedAt": "2026-12-25T23:31:05.112Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/realistic-attacking-signings-sunderland-january-transfer-9524113"
   },
   {
     "source": "Sunderland Echo",
