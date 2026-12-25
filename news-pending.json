@@ -871,10 +871,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f9422fa0-fc9f-11f1-8a67-29554efe7173.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T18:15:41.626Z",
-    "pendingAttempts": 18,
-    "nextAttemptAt": "2026-12-25T21:10:31.739Z",
-    "pendingAttemptedAt": "2026-12-25T17:10:31.739Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 653/10644"
+    "pendingAttempts": 19,
+    "nextAttemptAt": "2026-12-26T02:24:15.287Z",
+    "pendingAttemptedAt": "2026-12-25T22:24:15.287Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 531/10644"
   },
   {
     "source": "SAFC Official",
@@ -1053,10 +1053,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/af4db4f0-fe20-11f1-af88-0dc28b0177d9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T16:02:14.236Z",
-    "pendingAttempts": 18,
-    "nextAttemptAt": "2026-12-25T21:50:19.131Z",
-    "pendingAttemptedAt": "2026-12-25T17:50:19.131Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4629/10644"
+    "pendingAttempts": 19,
+    "nextAttemptAt": "2026-12-26T02:23:43.629Z",
+    "pendingAttemptedAt": "2026-12-25T22:23:43.629Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2570/10644"
   },
   {
     "source": "SAFC Official",
@@ -1165,10 +1165,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a07f2ef0-0b68-11f1-89f7-fbd817790ce9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-24T14:22:22.598Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-25T21:49:40.900Z",
-    "pendingAttemptedAt": "2026-12-25T17:49:40.900Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 6107/10644"
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-26T02:23:16.436Z",
+    "pendingAttemptedAt": "2026-12-25T22:23:16.436Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3402/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1177,10 +1177,10 @@
     "publishedAt": "2026-12-25T12:00:24.000Z",
     "summary": "Sunderland have struggled to provide a consistent threat in front of goal during the first half of the season",
     "firstSeenAt": "2026-12-25T12:20:40.675Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-25T21:49:09.333Z",
-    "pendingAttemptedAt": "2026-12-25T17:49:09.333Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1779/2456"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-26T02:22:50.786Z",
+    "pendingAttemptedAt": "2026-12-25T22:22:50.786Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1694/2488"
   },
   {
     "source": "Sunderland Echo",
@@ -1189,10 +1189,10 @@
     "publishedAt": "2026-12-25T17:00:52.000Z",
     "summary": "Sunderland will face Everton, Manchester United and Hull City over the festive period",
     "firstSeenAt": "2026-12-25T17:09:10.466Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-25T21:52:35.469Z",
-    "pendingAttemptedAt": "2026-12-25T19:52:35.469Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-narrow-advantage-premier-league-strugglers-christmas-9523130"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-26T02:22:39.401Z",
+    "pendingAttemptedAt": "2026-12-25T22:22:39.401Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2106/2741"
   },
   {
     "source": "Sunderland Echo",
