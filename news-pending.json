@@ -997,10 +997,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/7e953730-d697-11f1-937a-038937195b54.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T20:54:11.586Z",
-    "pendingAttempts": 18,
-    "nextAttemptAt": "2026-12-25T03:16:52.802Z",
-    "pendingAttemptedAt": "2026-12-24T23:16:52.802Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3722/10644"
+    "pendingAttempts": 19,
+    "nextAttemptAt": "2026-12-25T08:14:33.710Z",
+    "pendingAttemptedAt": "2026-12-25T04:14:33.710Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2973/10644"
   },
   {
     "source": "SAFC Official",
@@ -1011,10 +1011,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/75ac0440-fd4e-11f1-ba80-8dc2d793f255.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T11:12:38.424Z",
-    "pendingAttempts": 15,
-    "nextAttemptAt": "2026-12-25T03:16:03.012Z",
-    "pendingAttemptedAt": "2026-12-24T23:16:03.012Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 632/10644"
+    "pendingAttempts": 16,
+    "nextAttemptAt": "2026-12-25T08:13:44.399Z",
+    "pendingAttemptedAt": "2026-12-25T04:13:44.399Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 495/10644"
   },
   {
     "source": "SAFC Official",
@@ -1025,10 +1025,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/1e3af7d0-fdf2-11f1-afb3-05bd517fa2d0.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T11:12:38.424Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2026-12-25T03:16:26.874Z",
-    "pendingAttemptedAt": "2026-12-24T23:16:26.874Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 1124/10644"
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2026-12-25T08:14:07.756Z",
+    "pendingAttemptedAt": "2026-12-25T04:14:07.756Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 797/10644"
   },
   {
     "source": "SAFC Official",
@@ -1189,10 +1189,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a07f2ef0-0b68-11f1-89f7-fbd817790ce9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-24T14:22:22.598Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-25T03:49:16.145Z",
-    "pendingAttemptedAt": "2026-12-24T23:49:16.145Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1722/10644"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-25T08:12:59.561Z",
+    "pendingAttemptedAt": "2026-12-25T04:12:59.561Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3432/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1201,9 +1201,9 @@
     "publishedAt": "2026-12-24T13:47:05.000Z",
     "summary": "Sunderland’s relegation rivals Ipswich still looking for new boss after Anthony Barry blow",
     "firstSeenAt": "2026-12-24T14:22:22.598Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-25T03:49:41.886Z",
-    "pendingAttemptedAt": "2026-12-24T23:49:41.886Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2191/2911"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-25T08:13:22.608Z",
+    "pendingAttemptedAt": "2026-12-25T04:13:22.608Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2285/2930"
   }
 ]
