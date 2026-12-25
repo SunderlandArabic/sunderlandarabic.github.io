@@ -1053,10 +1053,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/af4db4f0-fe20-11f1-af88-0dc28b0177d9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T16:02:14.236Z",
-    "pendingAttempts": 17,
-    "nextAttemptAt": "2026-12-25T17:27:48.213Z",
-    "pendingAttemptedAt": "2026-12-25T13:27:48.213Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4940/10644"
+    "pendingAttempts": 18,
+    "nextAttemptAt": "2026-12-25T21:50:19.131Z",
+    "pendingAttemptedAt": "2026-12-25T17:50:19.131Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4629/10644"
   },
   {
     "source": "SAFC Official",
@@ -1177,22 +1177,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a07f2ef0-0b68-11f1-89f7-fbd817790ce9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-24T14:22:22.598Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-25T17:27:13.725Z",
-    "pendingAttemptedAt": "2026-12-25T13:27:13.725Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4028/10644"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Sunderland’s relegation rivals Ipswich Town still looking for new manager after Anthony Barry blow",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-ipswich-town-new-manager-blow-9526620",
-    "publishedAt": "2026-12-24T13:47:05.000Z",
-    "summary": "Sunderland’s relegation rivals Ipswich still looking for new boss after Anthony Barry blow",
-    "firstSeenAt": "2026-12-24T14:22:22.598Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-25T17:27:18.516Z",
-    "pendingAttemptedAt": "2026-12-25T13:27:18.516Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-ipswich-town-new-manager-blow-9526620"
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2026-12-25T21:49:40.900Z",
+    "pendingAttemptedAt": "2026-12-25T17:49:40.900Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 6107/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1201,10 +1189,10 @@
     "publishedAt": "2026-12-25T12:00:24.000Z",
     "summary": "Sunderland have struggled to provide a consistent threat in front of goal during the first half of the season",
     "firstSeenAt": "2026-12-25T12:20:40.675Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-25T17:37:56.235Z",
-    "pendingAttemptedAt": "2026-12-25T15:37:56.235Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-average-xg-compared-everton-manchester-united-9523880"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-25T21:49:09.333Z",
+    "pendingAttemptedAt": "2026-12-25T17:49:09.333Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1779/2456"
   },
   {
     "source": "Sunderland Echo",
@@ -1213,9 +1201,9 @@
     "publishedAt": "2026-12-25T17:00:52.000Z",
     "summary": "Sunderland will face Everton, Manchester United and Hull City over the festive period",
     "firstSeenAt": "2026-12-25T17:09:10.466Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-25T17:24:35.236Z",
-    "pendingAttemptedAt": "2026-12-25T17:09:35.236Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1870/2754"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-25T18:18:50.692Z",
+    "pendingAttemptedAt": "2026-12-25T17:48:50.692Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2544/2754"
   }
 ]
