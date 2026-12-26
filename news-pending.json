@@ -1165,10 +1165,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a07f2ef0-0b68-11f1-89f7-fbd817790ce9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-24T14:22:22.598Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2026-12-26T17:29:10.804Z",
-    "pendingAttemptedAt": "2026-12-26T13:29:10.804Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/24/middlesbrough-fa-cup-tickets-on-sale-tuesday-29-december"
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2026-12-26T23:32:37.049Z",
+    "pendingAttemptedAt": "2026-12-26T19:32:37.049Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4894/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1195,18 +1195,6 @@
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/team-news-live-score-updates-sunderland-everton-9527137"
   },
   {
-    "source": "Sunderland Echo",
-    "title": "One change: Sunderland team news explained as Régis Le Bris names squad to face Everton",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-everton-premier-league-9527363",
-    "publishedAt": "2026-12-26T13:45:35.000Z",
-    "summary": "Sunderland face Everton at the Hill Dickinson Stadium on Boxing Day",
-    "firstSeenAt": "2026-12-26T14:04:36.080Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-26T18:37:35.662Z",
-    "pendingAttemptedAt": "2026-12-26T16:37:35.662Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-everton-premier-league-9527363"
-  },
-  {
     "source": "SAFC Official",
     "title": "Team news: Sadiki starts as Isidor and Ballard return",
     "url": "https://safc.com/news/2026/december/26/-team-news--sadiki-starts-as-isidor-and-ballard-return",
@@ -1215,10 +1203,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/796c4910-e5bf-11f1-9ff9-09810054b27b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T14:04:36.080Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-26T18:38:08.832Z",
-    "pendingAttemptedAt": "2026-12-26T16:38:08.832Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4356/10644"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-26T23:32:02.922Z",
+    "pendingAttemptedAt": "2026-12-26T19:32:02.922Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 412/10644"
   },
   {
     "source": "SAFC Official",
@@ -1269,20 +1257,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9f3dd360-014f-11f2-b291-3f652f24aea6.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T17:43:33.501Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-26T19:27:38.406Z",
-    "pendingAttemptedAt": "2026-12-26T18:57:38.406Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 619/10644"
-  },
-  {
-    "source": "Roker Report",
-    "title": "Andy’s Player Ratings: Everton 0-2 Sunderland – Merseyside Missile By Sadiki Seals Win",
-    "url": "https://rokerreport.sbnation.com/report-amp-player-ratings/163559/andys-player-ratings-everton-0-2-sunderland-merseyside-missile-by-sadiki-seals-win",
-    "publishedAt": "2026-12-26T17:09:59.000Z",
-    "feedText": "A solid game throughout by Roefs, even though he didn’t have many saves to make. Tried to be proactive from set pieces and used the ball well when we had it.\n\nDealt with Grealish down Everton’s left wing all game and comfortably saw him off.\n\nCame so close to opening the scoring with only a world class save from Pickford keeping his header out. Made good use of his head at the other end too.\n\nEverton had to rely on cross and set pieces today and that was perfect for Danso, allowing him to head away time and time again. Even burst forward near the end to win a free kick just outside the Everton box.\n\nJust like Danso, O’Nien made a number of clearances from the many crosses coming in. Played a couple of really good diagonals to our right wing and got an assist with a clever header out to Angulo from a long throw.\n\nDidn’t give any of the Everton players a sniff down his side and got forward himself from a counter attack in the second half, with a good cross just evading Isidor.\n\nMade a brilliant recovery tackle in the first half when Everton were in a dangerous position and had the centre of midfield locked down, giving the central defenders plenty of cover. Tested Pickford from distance in the first half.\n\nKept hold of the ball well and gave us some pace down the right hand side when we went forward.\n\nBack in the starting line up and made a big impact on the team, combined well when we were attacking down the left. Set up Tutierov for a chance in the first half and sent an absolute missile past Pickford for the second goal.\n\nHit a first time effort past Pickford to score the opening goal of the game. Could have given us a very early lead but didn’t hit his attempted chip properly. Worked really hard down the left to help out Reinildo.\n\nWorked his socks off up top again, had some good clearances from set pieces too but got an assist with his last kick, bursting forward and laying the ball off for Sadiki. Had a chance from a Sadiki cut back but couldn’t get enough on it and almost followed up Angulo’s early effort.\n\nAlmost got on the end of Reinildo’s cross in the second half.\n\nGood to see him back and slotted straight back into the defence.\n\nMade the game safe with a thunderbolt from 25 yards out after Tutierov laid the ball off to him. The same two combined in the first half after Sadiki burst forward and picked out the Ukrainian but he couldn’t get enough on what was a good chance. Covered so much ground all game, never gave Everton players any space and regularly got to loose balls ahead of the home side to clear.",
-    "summary": "",
-    "firstSeenAt": "2026-12-26T17:43:33.501Z",
-    "pendingAttempts": 0,
-    "nextAttemptAt": ""
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-26T20:31:14.757Z",
+    "pendingAttemptedAt": "2026-12-26T19:31:14.757Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 656/10644"
   }
 ]
