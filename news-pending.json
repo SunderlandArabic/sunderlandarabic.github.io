@@ -885,10 +885,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/21f0e3b0-fd1d-11f1-9b09-71c78395dae7.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T10:46:34.450Z",
-    "pendingAttempts": 18,
-    "nextAttemptAt": "2026-12-26T07:58:17.385Z",
-    "pendingAttemptedAt": "2026-12-26T03:58:17.385Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 729/10644"
+    "pendingAttempts": 19,
+    "nextAttemptAt": "2026-12-26T15:27:30.244Z",
+    "pendingAttemptedAt": "2026-12-26T11:27:30.244Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/21/hume-shares-what-o-nien-said-at-half-time-of-palace-draw"
   },
   {
     "source": "SAFC Official",
@@ -913,10 +913,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/26715fa0-97e3-11f0-aac9-9f3cd42eca60.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T11:30:47.580Z",
-    "pendingAttempts": 20,
-    "nextAttemptAt": "2026-12-26T07:16:07.532Z",
-    "pendingAttemptedAt": "2026-12-26T03:16:07.532Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 324/10644"
+    "pendingAttempts": 21,
+    "nextAttemptAt": "2026-12-26T15:27:28.773Z",
+    "pendingAttemptedAt": "2026-12-26T11:27:28.773Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/21/chelsea--a---tickets-on-sale-22-november"
   },
   {
     "source": "SAFC Official",
@@ -927,10 +927,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/11c760e0-fd31-11f1-b7a5-1b3f7b58c840.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T11:30:47.580Z",
-    "pendingAttempts": 20,
-    "nextAttemptAt": "2026-12-26T07:16:53.726Z",
-    "pendingAttemptedAt": "2026-12-26T03:16:53.726Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 495/10644"
+    "pendingAttempts": 21,
+    "nextAttemptAt": "2026-12-26T15:27:29.471Z",
+    "pendingAttemptedAt": "2026-12-26T11:27:29.471Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/21/rsc-anderlecht--a---tickets-on-sale-tuesday-22-november"
   },
   {
     "source": "SAFC Official",
@@ -1189,10 +1189,10 @@
     "publishedAt": "2026-12-26T06:00:45.000Z",
     "summary": "Habib Diarra looks set to be a huge player for Sunderland in the weeks ahead as they battle an ongoing injury crisis",
     "firstSeenAt": "2026-12-26T06:08:27.710Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-26T11:17:55.696Z",
-    "pendingAttemptedAt": "2026-12-26T09:17:55.695Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-regis-le-bris-habib-diarra-9526255"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-26T15:27:27.705Z",
+    "pendingAttemptedAt": "2026-12-26T11:27:27.705Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-regis-le-bris-habib-diarra-9526255"
   },
   {
     "source": "Sunderland Echo",
@@ -1205,5 +1205,17 @@
     "nextAttemptAt": "2026-12-26T11:29:20.877Z",
     "pendingAttemptedAt": "2026-12-26T10:29:20.877Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Team news and live score updates as Sunderland face Everton in Premier League clash",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/team-news-live-score-updates-sunderland-everton-9527137",
+    "publishedAt": "2026-12-26T11:00:55.000Z",
+    "summary": "Sunderland are back in Premier League action on Boxing Day against Everton",
+    "firstSeenAt": "2026-12-26T11:27:26.675Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-26T11:42:27.402Z",
+    "pendingAttemptedAt": "2026-12-26T11:27:27.402Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/team-news-live-score-updates-sunderland-everton-9527137"
   }
 ]
