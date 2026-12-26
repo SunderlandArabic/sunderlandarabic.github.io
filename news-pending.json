@@ -815,10 +815,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/ba403c40-fc93-11f1-9b39-39fc8c048037.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T16:38:45.912Z",
-    "pendingAttempts": 18,
-    "nextAttemptAt": "2026-12-26T08:43:22.833Z",
-    "pendingAttemptedAt": "2026-12-26T04:43:22.833Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 480/10644"
+    "pendingAttempts": 19,
+    "nextAttemptAt": "2026-12-26T15:59:15.205Z",
+    "pendingAttemptedAt": "2026-12-26T11:59:15.205Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/20/danso--we-showed-our-fighting-spirit"
   },
   {
     "source": "SAFC Official",
@@ -843,10 +843,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/467705f0-fc98-11f1-94b3-5163e21c9647.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T17:35:04.698Z",
-    "pendingAttempts": 20,
-    "nextAttemptAt": "2026-12-26T08:42:53.660Z",
-    "pendingAttemptedAt": "2026-12-26T04:42:53.659Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 653/10644"
+    "pendingAttempts": 21,
+    "nextAttemptAt": "2026-12-26T15:59:14.121Z",
+    "pendingAttemptedAt": "2026-12-26T11:59:14.121Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/20/le-bris-hails-sunderland-spirit-in-2-2-draw-vs-palace"
   },
   {
     "source": "SAFC Official",
@@ -871,10 +871,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f9422fa0-fc9f-11f1-8a67-29554efe7173.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T18:15:41.626Z",
-    "pendingAttempts": 20,
-    "nextAttemptAt": "2026-12-26T07:58:39.301Z",
-    "pendingAttemptedAt": "2026-12-26T03:58:39.301Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 382/10644"
+    "pendingAttempts": 21,
+    "nextAttemptAt": "2026-12-26T15:59:13.199Z",
+    "pendingAttemptedAt": "2026-12-26T11:59:13.199Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/20/report---safc-women-end-2026-with-sheffield-united-victory"
   },
   {
     "source": "SAFC Official",
@@ -1201,10 +1201,10 @@
     "publishedAt": "2026-12-26T09:00:51.000Z",
     "summary": "The latest Sunderland injury news and predicted return dates ahead of the Boxing Day clash with Everton",
     "firstSeenAt": "2026-12-26T09:17:54.247Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-26T11:29:20.877Z",
-    "pendingAttemptedAt": "2026-12-26T10:29:20.877Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-26T13:59:11.558Z",
+    "pendingAttemptedAt": "2026-12-26T11:59:11.558Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-latest-everton-predicted-return-dates-9527068"
   },
   {
     "source": "Sunderland Echo",
@@ -1213,9 +1213,9 @@
     "publishedAt": "2026-12-26T11:00:55.000Z",
     "summary": "Sunderland are back in Premier League action on Boxing Day against Everton",
     "firstSeenAt": "2026-12-26T11:27:26.675Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-26T11:42:27.402Z",
-    "pendingAttemptedAt": "2026-12-26T11:27:27.402Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-26T12:29:11.197Z",
+    "pendingAttemptedAt": "2026-12-26T11:59:11.197Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/team-news-live-score-updates-sunderland-everton-9527137"
   }
 ]
