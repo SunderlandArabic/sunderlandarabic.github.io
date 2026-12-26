@@ -1067,10 +1067,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/1e4355d0-feae-11f1-b1bd-a7db12a7a5d8.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T09:32:10.732Z",
-    "pendingAttempts": 20,
-    "nextAttemptAt": "2026-12-26T18:36:15.906Z",
-    "pendingAttemptedAt": "2026-12-26T14:36:15.906Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3996/10644"
+    "pendingAttempts": 21,
+    "nextAttemptAt": "2026-12-27T00:30:22.235Z",
+    "pendingAttemptedAt": "2026-12-26T20:30:22.235Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 550/10644"
   },
   {
     "source": "SAFC Official",
@@ -1081,10 +1081,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/fe0b5240-fed5-11f1-9352-9b513920f809.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T13:44:54.296Z",
-    "pendingAttempts": 19,
-    "nextAttemptAt": "2026-12-26T18:06:35.701Z",
-    "pendingAttemptedAt": "2026-12-26T14:06:35.701Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2760/10644"
+    "pendingAttempts": 20,
+    "nextAttemptAt": "2026-12-27T00:29:04.460Z",
+    "pendingAttemptedAt": "2026-12-26T20:29:04.460Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 741/10644"
   },
   {
     "source": "SAFC Official",
@@ -1095,10 +1095,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/c5a3e980-feb7-11f1-94d7-396460a5dfdb.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T13:44:54.296Z",
-    "pendingAttempts": 19,
-    "nextAttemptAt": "2026-12-26T18:35:46.038Z",
-    "pendingAttemptedAt": "2026-12-26T14:35:46.038Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 487/10644"
+    "pendingAttempts": 20,
+    "nextAttemptAt": "2026-12-27T00:29:37.610Z",
+    "pendingAttemptedAt": "2026-12-26T20:29:37.610Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 594/10644"
   },
   {
     "source": "SAFC Official",
@@ -1109,10 +1109,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8f776180-fed9-11f1-a5d4-a9b83af7c71f.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T14:33:09.015Z",
-    "pendingAttempts": 19,
-    "nextAttemptAt": "2026-12-26T17:29:14.591Z",
-    "pendingAttemptedAt": "2026-12-26T13:29:14.591Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/23/le-bris--hume-is-"
+    "pendingAttempts": 20,
+    "nextAttemptAt": "2026-12-27T00:28:41.593Z",
+    "pendingAttemptedAt": "2026-12-26T20:28:41.593Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 351/10644"
   },
   {
     "source": "SAFC Official",
@@ -1123,10 +1123,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d08768a0-feca-11f1-a85f-473f87078e4e.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T17:05:20.221Z",
-    "pendingAttempts": 18,
-    "nextAttemptAt": "2026-12-26T17:29:13.717Z",
-    "pendingAttemptedAt": "2026-12-26T13:29:13.717Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/23/safc-to-celebrate-elvis-partnership-with-special---can-t-help-falling-in-love--matchday"
+    "pendingAttempts": 19,
+    "nextAttemptAt": "2026-12-27T00:28:18.467Z",
+    "pendingAttemptedAt": "2026-12-26T20:28:18.467Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 645/10644"
   },
   {
     "source": "SAFC Official",
