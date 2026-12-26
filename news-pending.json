@@ -843,10 +843,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/467705f0-fc98-11f1-94b3-5163e21c9647.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T17:35:04.698Z",
-    "pendingAttempts": 21,
-    "nextAttemptAt": "2026-12-26T15:59:14.121Z",
-    "pendingAttemptedAt": "2026-12-26T11:59:14.121Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/20/le-bris-hails-sunderland-spirit-in-2-2-draw-vs-palace"
+    "pendingAttempts": 22,
+    "nextAttemptAt": "2026-12-26T20:39:03.856Z",
+    "pendingAttemptedAt": "2026-12-26T16:39:03.856Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 511/10644"
   },
   {
     "source": "SAFC Official",
@@ -871,10 +871,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f9422fa0-fc9f-11f1-8a67-29554efe7173.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T18:15:41.626Z",
-    "pendingAttempts": 21,
-    "nextAttemptAt": "2026-12-26T15:59:13.199Z",
-    "pendingAttemptedAt": "2026-12-26T11:59:13.199Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/20/report---safc-women-end-2026-with-sheffield-united-victory"
+    "pendingAttempts": 22,
+    "nextAttemptAt": "2026-12-26T20:38:36.665Z",
+    "pendingAttemptedAt": "2026-12-26T16:38:36.665Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 673/10644"
   },
   {
     "source": "SAFC Official",
@@ -1189,10 +1189,10 @@
     "publishedAt": "2026-12-26T11:00:55.000Z",
     "summary": "Sunderland are back in Premier League action on Boxing Day against Everton",
     "firstSeenAt": "2026-12-26T11:27:26.675Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-26T16:05:48.149Z",
-    "pendingAttemptedAt": "2026-12-26T14:05:48.149Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 588/1763"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-26T20:38:09.692Z",
+    "pendingAttemptedAt": "2026-12-26T16:38:09.692Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/team-news-live-score-updates-sunderland-everton-9527137"
   },
   {
     "source": "Sunderland Echo",
@@ -1201,10 +1201,10 @@
     "publishedAt": "2026-12-26T13:45:35.000Z",
     "summary": "Sunderland face Everton at the Hill Dickinson Stadium on Boxing Day",
     "firstSeenAt": "2026-12-26T14:04:36.080Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-26T16:35:37.129Z",
-    "pendingAttemptedAt": "2026-12-26T15:35:37.129Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2662/2744"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-26T18:37:35.662Z",
+    "pendingAttemptedAt": "2026-12-26T16:37:35.662Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-everton-premier-league-9527363"
   },
   {
     "source": "SAFC Official",
@@ -1215,9 +1215,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/796c4910-e5bf-11f1-9ff9-09810054b27b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T14:04:36.080Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-26T16:36:05.719Z",
-    "pendingAttemptedAt": "2026-12-26T15:36:05.719Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2891/10644"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-26T18:38:08.832Z",
+    "pendingAttemptedAt": "2026-12-26T16:38:08.832Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4356/10644"
   }
 ]
