@@ -885,10 +885,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/21f0e3b0-fd1d-11f1-9b09-71c78395dae7.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T10:46:34.450Z",
-    "pendingAttempts": 19,
-    "nextAttemptAt": "2026-12-26T15:27:30.244Z",
-    "pendingAttemptedAt": "2026-12-26T11:27:30.244Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/21/hume-shares-what-o-nien-said-at-half-time-of-palace-draw"
+    "pendingAttempts": 20,
+    "nextAttemptAt": "2026-12-26T20:07:21.987Z",
+    "pendingAttemptedAt": "2026-12-26T16:07:21.987Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 905/10644"
   },
   {
     "source": "SAFC Official",
@@ -899,10 +899,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/426181a0-fd30-11f1-8894-f7fbe14bf728.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T11:30:47.580Z",
-    "pendingAttempts": 22,
-    "nextAttemptAt": "2026-12-26T15:02:30.619Z",
-    "pendingAttemptedAt": "2026-12-26T11:02:30.619Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 6261/10644"
+    "pendingAttempts": 23,
+    "nextAttemptAt": "2026-12-26T20:05:57.852Z",
+    "pendingAttemptedAt": "2026-12-26T16:05:57.852Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3707/10644"
   },
   {
     "source": "SAFC Official",
@@ -913,10 +913,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/26715fa0-97e3-11f0-aac9-9f3cd42eca60.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T11:30:47.580Z",
-    "pendingAttempts": 21,
-    "nextAttemptAt": "2026-12-26T15:27:28.773Z",
-    "pendingAttemptedAt": "2026-12-26T11:27:28.773Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/21/chelsea--a---tickets-on-sale-22-november"
+    "pendingAttempts": 22,
+    "nextAttemptAt": "2026-12-26T20:06:29.927Z",
+    "pendingAttemptedAt": "2026-12-26T16:06:29.927Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 7378/10644"
   },
   {
     "source": "SAFC Official",
@@ -927,10 +927,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/11c760e0-fd31-11f1-b7a5-1b3f7b58c840.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T11:30:47.580Z",
-    "pendingAttempts": 21,
-    "nextAttemptAt": "2026-12-26T15:27:29.471Z",
-    "pendingAttemptedAt": "2026-12-26T11:27:29.471Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/21/rsc-anderlecht--a---tickets-on-sale-tuesday-22-november"
+    "pendingAttempts": 22,
+    "nextAttemptAt": "2026-12-26T20:06:59.468Z",
+    "pendingAttemptedAt": "2026-12-26T16:06:59.468Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4862/10644"
   },
   {
     "source": "SAFC Official",
@@ -941,10 +941,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9011ea30-fd20-11f1-92d8-77571195311f.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T12:14:54.525Z",
-    "pendingAttempts": 24,
-    "nextAttemptAt": "2026-12-26T15:01:57.763Z",
-    "pendingAttemptedAt": "2026-12-26T11:01:57.763Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5166/10644"
+    "pendingAttempts": 25,
+    "nextAttemptAt": "2026-12-26T20:05:31.156Z",
+    "pendingAttemptedAt": "2026-12-26T16:05:31.156Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 6272/10644"
   },
   {
     "source": "SAFC Official",
