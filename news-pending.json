@@ -1081,10 +1081,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/fe0b5240-fed5-11f1-9352-9b513920f809.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T13:44:54.296Z",
-    "pendingAttempts": 18,
-    "nextAttemptAt": "2026-12-26T13:18:43.673Z",
-    "pendingAttemptedAt": "2026-12-26T09:18:43.673Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3033/10644"
+    "pendingAttempts": 19,
+    "nextAttemptAt": "2026-12-26T18:06:35.701Z",
+    "pendingAttemptedAt": "2026-12-26T14:06:35.701Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2760/10644"
   },
   {
     "source": "SAFC Official",
@@ -1196,26 +1196,40 @@
   },
   {
     "source": "Sunderland Echo",
-    "title": "Sunderland injury latest: Brian Brobbey, Granit Xhaka, Dan Ballard and Wilson Isidor predicted return dates ahead of Everton clash",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-latest-everton-predicted-return-dates-9527068",
-    "publishedAt": "2026-12-26T09:00:51.000Z",
-    "summary": "The latest Sunderland injury news and predicted return dates ahead of the Boxing Day clash with Everton",
-    "firstSeenAt": "2026-12-26T09:17:54.247Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-26T13:59:11.558Z",
-    "pendingAttemptedAt": "2026-12-26T11:59:11.558Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-latest-everton-predicted-return-dates-9527068"
-  },
-  {
-    "source": "Sunderland Echo",
     "title": "Team news and live score updates as Sunderland face Everton in Premier League clash",
     "url": "https://sunderlandecho.com/sport/football/sunderland-afc/team-news-live-score-updates-sunderland-everton-9527137",
     "publishedAt": "2026-12-26T11:00:55.000Z",
     "summary": "Sunderland are back in Premier League action on Boxing Day against Everton",
     "firstSeenAt": "2026-12-26T11:27:26.675Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-26T13:38:57.841Z",
-    "pendingAttemptedAt": "2026-12-26T12:38:57.841Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/team-news-live-score-updates-sunderland-everton-9527137"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-26T16:05:48.149Z",
+    "pendingAttemptedAt": "2026-12-26T14:05:48.149Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 588/1763"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "One change: Sunderland team news explained as Régis Le Bris names squad to face Everton",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-everton-premier-league-9527363",
+    "publishedAt": "2026-12-26T13:45:35.000Z",
+    "summary": "Sunderland face Everton at the Hill Dickinson Stadium on Boxing Day",
+    "firstSeenAt": "2026-12-26T14:04:36.080Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-26T14:20:12.055Z",
+    "pendingAttemptedAt": "2026-12-26T14:05:12.055Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2345/2739"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Team news: Sadiki starts as Isidor and Ballard return",
+    "url": "https://safc.com/news/2026/december/26/-team-news--sadiki-starts-as-isidor-and-ballard-return",
+    "publishedAt": "2026-12-26T13:03:40.000Z",
+    "summary": "Régis Le Bris has made one change to his starting XI for today’s Premier League encounter with Everton, kick-off 3pm GMT.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/796c4910-e5bf-11f1-9ff9-09810054b27b.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-26T14:04:36.080Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-26T14:20:35.731Z",
+    "pendingAttemptedAt": "2026-12-26T14:05:35.731Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 563/10644"
   }
 ]
