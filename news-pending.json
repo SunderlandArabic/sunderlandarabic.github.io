@@ -1172,51 +1172,15 @@
   },
   {
     "source": "Sunderland Echo",
-    "title": "Sunderland’s average xG compared to rivals ahead of Everton and Man Utd tests amid ongoing striker woe",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-average-xg-compared-everton-manchester-united-9523880",
-    "publishedAt": "2026-12-25T12:00:24.000Z",
-    "summary": "Sunderland have struggled to provide a consistent threat in front of goal during the first half of the season",
-    "firstSeenAt": "2026-12-25T12:20:40.675Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-26T06:26:49.749Z",
-    "pendingAttemptedAt": "2026-12-26T02:26:49.749Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-average-xg-compared-everton-manchester-united-9523880"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Why Sunderland have a narrow advantage over fellow Premier League strugglers this Christmas",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-narrow-advantage-premier-league-strugglers-christmas-9523130",
-    "publishedAt": "2026-12-25T17:00:52.000Z",
-    "summary": "Sunderland will face Everton, Manchester United and Hull City over the festive period",
-    "firstSeenAt": "2026-12-25T17:09:10.466Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-26T06:26:49.393Z",
-    "pendingAttemptedAt": "2026-12-26T02:26:49.393Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-narrow-advantage-premier-league-strugglers-christmas-9523130"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "5 realistic attacking signings Sunderland could make in the January transfer window",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/realistic-attacking-signings-sunderland-january-transfer-9524113",
-    "publishedAt": "2026-12-25T18:00:56.000Z",
-    "summary": "Sunderland could look to add to their attacking options when the January transfer window opens for business",
-    "firstSeenAt": "2026-12-25T18:22:41.420Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-26T07:57:04.468Z",
-    "pendingAttemptedAt": "2026-12-26T03:57:04.468Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/realistic-attacking-signings-sunderland-january-transfer-9524113"
-  },
-  {
-    "source": "Sunderland Echo",
     "title": "Kevin Phillips lavishes praise on ‘absolutely outstanding’ Sunderland star amid recent purple patch",
     "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-kevin-phillips-trai-hume-9525289",
     "publishedAt": "2026-12-25T20:00:15.000Z",
     "summary": "Trai Hume has been in fine form for Sunderland of late",
     "firstSeenAt": "2026-12-25T20:31:52.701Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-26T05:43:30.119Z",
-    "pendingAttemptedAt": "2026-12-26T01:43:30.119Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2187/2540"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-26T12:02:58.573Z",
+    "pendingAttemptedAt": "2026-12-26T08:02:58.573Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2115/2524"
   },
   {
     "source": "Sunderland Echo",
@@ -1225,9 +1189,9 @@
     "publishedAt": "2026-12-26T06:00:45.000Z",
     "summary": "Habib Diarra looks set to be a huge player for Sunderland in the weeks ahead as they battle an ongoing injury crisis",
     "firstSeenAt": "2026-12-26T06:08:27.710Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-26T07:42:03.278Z",
-    "pendingAttemptedAt": "2026-12-26T07:12:03.278Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2331/2912"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-26T09:02:43.035Z",
+    "pendingAttemptedAt": "2026-12-26T08:02:43.035Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2429/2875"
   }
 ]
