@@ -1229,10 +1229,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b16c3a00-0153-11f2-b249-553c10eab2ba.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T17:43:33.501Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-26T18:43:27.026Z",
-    "pendingAttemptedAt": "2026-12-26T18:13:27.026Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 550/10644"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-26T19:56:02.360Z",
+    "pendingAttemptedAt": "2026-12-26T18:56:02.360Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2618/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1241,10 +1241,10 @@
     "publishedAt": "2026-12-26T17:19:55.000Z",
     "summary": "Sunderland secured a crucial win over Everton on Boxing Day but there was one negative for head coach Regis Le Bris",
     "firstSeenAt": "2026-12-26T17:43:33.501Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-26T18:43:40.325Z",
-    "pendingAttemptedAt": "2026-12-26T18:13:40.325Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1677/2593"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-26T19:56:37.050Z",
+    "pendingAttemptedAt": "2026-12-26T18:56:37.050Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2162/2567"
   },
   {
     "source": "SAFC Official",
@@ -1255,10 +1255,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a5452410-0150-11f2-bf05-2b457bfe21ec.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T17:43:33.501Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-26T18:44:27.543Z",
-    "pendingAttemptedAt": "2026-12-26T18:14:27.543Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 497/10644"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-26T19:57:03.574Z",
+    "pendingAttemptedAt": "2026-12-26T18:57:03.574Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 468/10644"
   },
   {
     "source": "SAFC Official",
@@ -1269,10 +1269,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9f3dd360-014f-11f2-b291-3f652f24aea6.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T17:43:33.501Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-26T18:00:01.977Z",
-    "pendingAttemptedAt": "2026-12-26T17:45:01.977Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4547/10644"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-26T19:27:38.406Z",
+    "pendingAttemptedAt": "2026-12-26T18:57:38.406Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 619/10644"
   },
   {
     "source": "Roker Report",
@@ -1284,17 +1284,5 @@
     "firstSeenAt": "2026-12-26T17:43:33.501Z",
     "pendingAttempts": 0,
     "nextAttemptAt": ""
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Régis Le Bris confirms new Sunderland injury blow in verdict on massive Everton win",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-regis-le-bris-everton-news-premier-league-9527669",
-    "publishedAt": "2026-12-26T17:53:04.000Z",
-    "summary": "Sunderland secured three crucial points in their battle to beat the drop with a win over Everton",
-    "firstSeenAt": "2026-12-26T18:12:29.804Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-26T18:28:02.806Z",
-    "pendingAttemptedAt": "2026-12-26T18:13:02.806Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
