@@ -1137,10 +1137,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9a519a30-fede-11f1-9fdb-8b58e81983bf.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-24T10:53:07.815Z",
-    "pendingAttempts": 15,
-    "nextAttemptAt": "2026-12-26T17:29:12.649Z",
-    "pendingAttemptedAt": "2026-12-26T13:29:12.649Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/24/where-to-go-for-live-coverage-and-highlights-of-everton-vs-sunderland"
+    "pendingAttempts": 16,
+    "nextAttemptAt": "2026-12-27T00:01:11.600Z",
+    "pendingAttemptedAt": "2026-12-26T20:01:11.600Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -1151,10 +1151,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/04028ea0-fedd-11f1-8a01-bb4440eca899.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-24T11:41:36.299Z",
-    "pendingAttempts": 15,
-    "nextAttemptAt": "2026-12-26T17:29:11.725Z",
-    "pendingAttemptedAt": "2026-12-26T13:29:11.725Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/24/preview--sunderland-travel-to-everton-on-boxing-day"
+    "pendingAttempts": 16,
+    "nextAttemptAt": "2026-12-27T00:00:33.251Z",
+    "pendingAttemptedAt": "2026-12-26T20:00:33.251Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 452/10644"
   },
   {
     "source": "SAFC Official",
@@ -1217,10 +1217,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b16c3a00-0153-11f2-b249-553c10eab2ba.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T17:43:33.501Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-26T19:56:02.360Z",
-    "pendingAttemptedAt": "2026-12-26T18:56:02.360Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2618/10644"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-26T21:59:30.629Z",
+    "pendingAttemptedAt": "2026-12-26T19:59:30.629Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 397/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1229,10 +1229,10 @@
     "publishedAt": "2026-12-26T17:19:55.000Z",
     "summary": "Sunderland secured a crucial win over Everton on Boxing Day but there was one negative for head coach Regis Le Bris",
     "firstSeenAt": "2026-12-26T17:43:33.501Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-26T19:56:37.050Z",
-    "pendingAttemptedAt": "2026-12-26T18:56:37.050Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2162/2567"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-26T21:59:47.930Z",
+    "pendingAttemptedAt": "2026-12-26T19:59:47.930Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2201/2553"
   },
   {
     "source": "SAFC Official",
@@ -1243,10 +1243,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a5452410-0150-11f2-bf05-2b457bfe21ec.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T17:43:33.501Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-26T19:57:03.574Z",
-    "pendingAttemptedAt": "2026-12-26T18:57:03.574Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 468/10644"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-26T22:00:10.008Z",
+    "pendingAttemptedAt": "2026-12-26T20:00:10.008Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 642/10644"
   },
   {
     "source": "SAFC Official",
