@@ -1053,10 +1053,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/af4db4f0-fe20-11f1-af88-0dc28b0177d9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T16:02:14.236Z",
-    "pendingAttempts": 21,
-    "nextAttemptAt": "2026-12-26T13:55:04.283Z",
-    "pendingAttemptedAt": "2026-12-26T09:55:04.283Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 413/10644"
+    "pendingAttempts": 22,
+    "nextAttemptAt": "2026-12-26T18:36:38.304Z",
+    "pendingAttemptedAt": "2026-12-26T14:36:38.304Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 386/10644"
   },
   {
     "source": "SAFC Official",
@@ -1067,10 +1067,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/1e4355d0-feae-11f1-b1bd-a7db12a7a5d8.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T09:32:10.732Z",
-    "pendingAttempts": 19,
-    "nextAttemptAt": "2026-12-26T13:54:41.703Z",
-    "pendingAttemptedAt": "2026-12-26T09:54:41.703Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 297/10644"
+    "pendingAttempts": 20,
+    "nextAttemptAt": "2026-12-26T18:36:15.906Z",
+    "pendingAttemptedAt": "2026-12-26T14:36:15.906Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3996/10644"
   },
   {
     "source": "SAFC Official",
@@ -1095,10 +1095,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/c5a3e980-feb7-11f1-94d7-396460a5dfdb.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T13:44:54.296Z",
-    "pendingAttempts": 18,
-    "nextAttemptAt": "2026-12-26T13:54:05.128Z",
-    "pendingAttemptedAt": "2026-12-26T09:54:05.128Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 19,
+    "nextAttemptAt": "2026-12-26T18:35:46.038Z",
+    "pendingAttemptedAt": "2026-12-26T14:35:46.038Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 487/10644"
   },
   {
     "source": "SAFC Official",
@@ -1213,10 +1213,10 @@
     "publishedAt": "2026-12-26T13:45:35.000Z",
     "summary": "Sunderland face Everton at the Hill Dickinson Stadium on Boxing Day",
     "firstSeenAt": "2026-12-26T14:04:36.080Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-26T14:20:12.055Z",
-    "pendingAttemptedAt": "2026-12-26T14:05:12.055Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2345/2739"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-26T15:05:00.316Z",
+    "pendingAttemptedAt": "2026-12-26T14:35:00.315Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2638/2739"
   },
   {
     "source": "SAFC Official",
@@ -1227,9 +1227,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/796c4910-e5bf-11f1-9ff9-09810054b27b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T14:04:36.080Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-26T14:20:35.731Z",
-    "pendingAttemptedAt": "2026-12-26T14:05:35.731Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 563/10644"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-26T15:05:24.236Z",
+    "pendingAttemptedAt": "2026-12-26T14:35:24.236Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2624/10644"
   }
 ]
