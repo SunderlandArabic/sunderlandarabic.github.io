@@ -955,10 +955,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/1a8d78e0-fd31-11f1-b7a5-1b3f7b58c840.png",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T13:17:21.152Z",
-    "pendingAttempts": 24,
-    "nextAttemptAt": "2026-12-26T15:01:29.120Z",
-    "pendingAttemptedAt": "2026-12-26T11:01:29.120Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 561/10644"
+    "pendingAttempts": 25,
+    "nextAttemptAt": "2026-12-26T19:37:41.690Z",
+    "pendingAttemptedAt": "2026-12-26T15:37:41.690Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 546/10644"
   },
   {
     "source": "SAFC Official",
@@ -969,10 +969,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/67cb5820-7acd-11f1-b81e-65931be5c594.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T15:49:50.798Z",
-    "pendingAttempts": 23,
-    "nextAttemptAt": "2026-12-26T15:01:06.374Z",
-    "pendingAttemptedAt": "2026-12-26T11:01:06.374Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4594/10644"
+    "pendingAttempts": 24,
+    "nextAttemptAt": "2026-12-26T19:37:02.723Z",
+    "pendingAttemptedAt": "2026-12-26T15:37:02.723Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3653/10644"
   },
   {
     "source": "SAFC Official",
@@ -1184,18 +1184,6 @@
   },
   {
     "source": "Sunderland Echo",
-    "title": "Régis Le Bris hints at interesting Habib Diarra tactical decision at Sunderland over festive fixtures",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-regis-le-bris-habib-diarra-9526255",
-    "publishedAt": "2026-12-26T06:00:45.000Z",
-    "summary": "Habib Diarra looks set to be a huge player for Sunderland in the weeks ahead as they battle an ongoing injury crisis",
-    "firstSeenAt": "2026-12-26T06:08:27.710Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-26T15:27:27.705Z",
-    "pendingAttemptedAt": "2026-12-26T11:27:27.705Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-regis-le-bris-habib-diarra-9526255"
-  },
-  {
-    "source": "Sunderland Echo",
     "title": "Team news and live score updates as Sunderland face Everton in Premier League clash",
     "url": "https://sunderlandecho.com/sport/football/sunderland-afc/team-news-live-score-updates-sunderland-everton-9527137",
     "publishedAt": "2026-12-26T11:00:55.000Z",
@@ -1213,10 +1201,10 @@
     "publishedAt": "2026-12-26T13:45:35.000Z",
     "summary": "Sunderland face Everton at the Hill Dickinson Stadium on Boxing Day",
     "firstSeenAt": "2026-12-26T14:04:36.080Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-26T15:05:00.316Z",
-    "pendingAttemptedAt": "2026-12-26T14:35:00.315Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2638/2739"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-26T16:35:37.129Z",
+    "pendingAttemptedAt": "2026-12-26T15:35:37.129Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2662/2744"
   },
   {
     "source": "SAFC Official",
@@ -1227,9 +1215,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/796c4910-e5bf-11f1-9ff9-09810054b27b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T14:04:36.080Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-26T15:05:24.236Z",
-    "pendingAttemptedAt": "2026-12-26T14:35:24.236Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2624/10644"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-26T16:36:05.719Z",
+    "pendingAttemptedAt": "2026-12-26T15:36:05.719Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2891/10644"
   }
 ]
