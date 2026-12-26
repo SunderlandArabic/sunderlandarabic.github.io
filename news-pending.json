@@ -871,10 +871,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f9422fa0-fc9f-11f1-8a67-29554efe7173.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T18:15:41.626Z",
-    "pendingAttempts": 19,
-    "nextAttemptAt": "2026-12-26T02:24:15.287Z",
-    "pendingAttemptedAt": "2026-12-25T22:24:15.287Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 531/10644"
+    "pendingAttempts": 20,
+    "nextAttemptAt": "2026-12-26T07:58:39.301Z",
+    "pendingAttemptedAt": "2026-12-26T03:58:39.301Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 382/10644"
   },
   {
     "source": "SAFC Official",
@@ -885,10 +885,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/21f0e3b0-fd1d-11f1-9b09-71c78395dae7.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T10:46:34.450Z",
-    "pendingAttempts": 17,
-    "nextAttemptAt": "2026-12-26T01:48:52.923Z",
-    "pendingAttemptedAt": "2026-12-25T21:48:52.923Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 495/10644"
+    "pendingAttempts": 18,
+    "nextAttemptAt": "2026-12-26T07:58:17.385Z",
+    "pendingAttemptedAt": "2026-12-26T03:58:17.385Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 729/10644"
   },
   {
     "source": "SAFC Official",
@@ -1123,10 +1123,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d08768a0-feca-11f1-a85f-473f87078e4e.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T17:05:20.221Z",
-    "pendingAttempts": 15,
-    "nextAttemptAt": "2026-12-26T03:32:11.238Z",
-    "pendingAttemptedAt": "2026-12-25T23:32:11.238Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 712/10644"
+    "pendingAttempts": 16,
+    "nextAttemptAt": "2026-12-26T07:57:55.621Z",
+    "pendingAttemptedAt": "2026-12-26T03:57:55.621Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1721/10644"
   },
   {
     "source": "SAFC Official",
@@ -1137,10 +1137,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9a519a30-fede-11f1-9fdb-8b58e81983bf.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-24T10:53:07.815Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-26T03:31:41.762Z",
-    "pendingAttemptedAt": "2026-12-25T23:31:41.762Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5973/10644"
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2026-12-26T07:57:31.177Z",
+    "pendingAttemptedAt": "2026-12-26T03:57:31.177Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2847/10644"
   },
   {
     "source": "SAFC Official",
@@ -1201,9 +1201,9 @@
     "publishedAt": "2026-12-25T18:00:56.000Z",
     "summary": "Sunderland could look to add to their attacking options when the January transfer window opens for business",
     "firstSeenAt": "2026-12-25T18:22:41.420Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-26T03:31:05.112Z",
-    "pendingAttemptedAt": "2026-12-25T23:31:05.112Z",
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-26T07:57:04.468Z",
+    "pendingAttemptedAt": "2026-12-26T03:57:04.468Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/realistic-attacking-signings-sunderland-january-transfer-9524113"
   },
   {
