@@ -997,10 +997,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/7e953730-d697-11f1-937a-038937195b54.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T20:54:11.586Z",
-    "pendingAttempts": 24,
-    "nextAttemptAt": "2026-12-26T09:26:01.032Z",
-    "pendingAttemptedAt": "2026-12-26T05:26:01.032Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4395/10644"
+    "pendingAttempts": 25,
+    "nextAttemptAt": "2026-12-26T14:31:56.443Z",
+    "pendingAttemptedAt": "2026-12-26T10:31:56.443Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 400/10644"
   },
   {
     "source": "SAFC Official",
@@ -1011,10 +1011,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/75ac0440-fd4e-11f1-ba80-8dc2d793f255.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T11:12:38.424Z",
-    "pendingAttempts": 21,
-    "nextAttemptAt": "2026-12-26T07:14:48.755Z",
-    "pendingAttemptedAt": "2026-12-26T03:14:48.755Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 344/10644"
+    "pendingAttempts": 22,
+    "nextAttemptAt": "2026-12-26T14:30:29.774Z",
+    "pendingAttemptedAt": "2026-12-26T10:30:29.774Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -1025,10 +1025,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/1e3af7d0-fdf2-11f1-afb3-05bd517fa2d0.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T11:12:38.424Z",
-    "pendingAttempts": 20,
-    "nextAttemptAt": "2026-12-26T07:15:18.852Z",
-    "pendingAttemptedAt": "2026-12-26T03:15:18.852Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3095/10644"
+    "pendingAttempts": 21,
+    "nextAttemptAt": "2026-12-26T14:31:17.748Z",
+    "pendingAttemptedAt": "2026-12-26T10:31:17.748Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1734/10644"
   },
   {
     "source": "SAFC Official",
@@ -1039,10 +1039,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8a5499c0-fdee-11f1-b9b4-f385df2a186c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T12:47:39.610Z",
-    "pendingAttempts": 21,
-    "nextAttemptAt": "2026-12-26T07:14:25.038Z",
-    "pendingAttemptedAt": "2026-12-26T03:14:25.038Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 639/10644"
+    "pendingAttempts": 22,
+    "nextAttemptAt": "2026-12-26T14:30:07.612Z",
+    "pendingAttemptedAt": "2026-12-26T10:30:07.612Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -1201,9 +1201,9 @@
     "publishedAt": "2026-12-26T09:00:51.000Z",
     "summary": "The latest Sunderland injury news and predicted return dates ahead of the Boxing Day clash with Everton",
     "firstSeenAt": "2026-12-26T09:17:54.247Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-26T10:23:28.067Z",
-    "pendingAttemptedAt": "2026-12-26T09:53:28.067Z",
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-26T11:29:20.877Z",
+    "pendingAttemptedAt": "2026-12-26T10:29:20.877Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
