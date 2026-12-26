@@ -801,10 +801,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/0b27d270-fc6d-11f1-a54b-27dc7ddd60c0.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T13:00:22.346Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2026-12-26T04:01:27.088Z",
-    "pendingAttemptedAt": "2026-12-26T00:01:27.088Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 698/10644"
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2026-12-26T16:40:41.146Z",
+    "pendingAttemptedAt": "2026-12-26T12:40:41.146Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 392/10644"
   },
   {
     "source": "SAFC Official",
@@ -829,10 +829,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a3da2290-fc93-11f1-9b39-39fc8c048037.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T16:38:45.912Z",
-    "pendingAttempts": 15,
-    "nextAttemptAt": "2026-12-26T09:26:50.768Z",
-    "pendingAttemptedAt": "2026-12-26T05:26:50.768Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 632/10644"
+    "pendingAttempts": 16,
+    "nextAttemptAt": "2026-12-26T16:39:32.300Z",
+    "pendingAttemptedAt": "2026-12-26T12:39:32.300Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 551/10644"
   },
   {
     "source": "SAFC Official",
@@ -857,10 +857,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/eed68650-fc91-11f1-82a4-092de88a1016.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T17:35:04.698Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2026-12-26T04:01:01.897Z",
-    "pendingAttemptedAt": "2026-12-26T00:01:01.897Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3153/10644"
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2026-12-26T16:40:07.567Z",
+    "pendingAttemptedAt": "2026-12-26T12:40:07.567Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3647/10644"
   },
   {
     "source": "SAFC Official",
@@ -1177,10 +1177,10 @@
     "publishedAt": "2026-12-25T20:00:15.000Z",
     "summary": "Trai Hume has been in fine form for Sunderland of late",
     "firstSeenAt": "2026-12-25T20:31:52.701Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-26T12:02:58.573Z",
-    "pendingAttemptedAt": "2026-12-26T08:02:58.573Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2115/2524"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-26T16:38:58.224Z",
+    "pendingAttemptedAt": "2026-12-26T12:38:58.224Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-kevin-phillips-trai-hume-9525289"
   },
   {
     "source": "Sunderland Echo",
@@ -1213,9 +1213,9 @@
     "publishedAt": "2026-12-26T11:00:55.000Z",
     "summary": "Sunderland are back in Premier League action on Boxing Day against Everton",
     "firstSeenAt": "2026-12-26T11:27:26.675Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-26T12:29:11.197Z",
-    "pendingAttemptedAt": "2026-12-26T11:59:11.197Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/team-news-live-score-updates-sunderland-everton-9527137"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-26T13:38:57.841Z",
+    "pendingAttemptedAt": "2026-12-26T12:38:57.841Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/team-news-live-score-updates-sunderland-everton-9527137"
   }
 ]
