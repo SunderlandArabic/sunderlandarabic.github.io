@@ -1123,10 +1123,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d08768a0-feca-11f1-a85f-473f87078e4e.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T17:05:20.221Z",
-    "pendingAttempts": 16,
-    "nextAttemptAt": "2026-12-26T07:57:55.621Z",
-    "pendingAttemptedAt": "2026-12-26T03:57:55.621Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1721/10644"
+    "pendingAttempts": 17,
+    "nextAttemptAt": "2026-12-26T12:44:13.852Z",
+    "pendingAttemptedAt": "2026-12-26T08:44:13.852Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1329/10644"
   },
   {
     "source": "SAFC Official",
@@ -1137,10 +1137,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9a519a30-fede-11f1-9fdb-8b58e81983bf.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-24T10:53:07.815Z",
-    "pendingAttempts": 13,
-    "nextAttemptAt": "2026-12-26T07:57:31.177Z",
-    "pendingAttemptedAt": "2026-12-26T03:57:31.177Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2847/10644"
+    "pendingAttempts": 14,
+    "nextAttemptAt": "2026-12-26T12:43:49.722Z",
+    "pendingAttemptedAt": "2026-12-26T08:43:49.722Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4758/10644"
   },
   {
     "source": "SAFC Official",
@@ -1151,10 +1151,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/04028ea0-fedd-11f1-8a01-bb4440eca899.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-24T11:41:36.299Z",
-    "pendingAttempts": 13,
-    "nextAttemptAt": "2026-12-26T08:41:16.299Z",
-    "pendingAttemptedAt": "2026-12-26T04:41:16.299Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 614/10644"
+    "pendingAttempts": 14,
+    "nextAttemptAt": "2026-12-26T12:43:20.820Z",
+    "pendingAttemptedAt": "2026-12-26T08:43:20.820Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -1165,10 +1165,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a07f2ef0-0b68-11f1-89f7-fbd817790ce9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-24T14:22:22.598Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-26T06:27:23.863Z",
-    "pendingAttemptedAt": "2026-12-26T02:27:23.863Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5961/10644"
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2026-12-26T12:42:58.509Z",
+    "pendingAttemptedAt": "2026-12-26T08:42:58.509Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 7120/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1193,5 +1193,17 @@
     "nextAttemptAt": "2026-12-26T09:02:43.035Z",
     "pendingAttemptedAt": "2026-12-26T08:02:43.035Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2429/2875"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Régis Le Bris’s Sunderland XI and bench to face Everton predicted",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-regis-le-bris-everton-predicted-xi-9526692",
+    "publishedAt": "2026-12-26T08:00:09.000Z",
+    "summary": "Sunderland are back in Premier League action at the Hill Dickinson Stadium on Boxing Day when they face Everton",
+    "firstSeenAt": "2026-12-26T08:42:11.618Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-26T08:57:20.002Z",
+    "pendingAttemptedAt": "2026-12-26T08:42:20.002Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1503/2114"
   }
 ]
