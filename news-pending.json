@@ -1081,10 +1081,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/fe0b5240-fed5-11f1-9352-9b513920f809.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T13:44:54.296Z",
-    "pendingAttempts": 17,
-    "nextAttemptAt": "2026-12-26T08:42:15.482Z",
-    "pendingAttemptedAt": "2026-12-26T04:42:15.482Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2320/10644"
+    "pendingAttempts": 18,
+    "nextAttemptAt": "2026-12-26T13:18:43.673Z",
+    "pendingAttemptedAt": "2026-12-26T09:18:43.673Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3033/10644"
   },
   {
     "source": "SAFC Official",
@@ -1109,10 +1109,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8f776180-fed9-11f1-a5d4-a9b83af7c71f.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T14:33:09.015Z",
-    "pendingAttempts": 17,
-    "nextAttemptAt": "2026-12-26T08:41:43.215Z",
-    "pendingAttemptedAt": "2026-12-26T04:41:43.215Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 18,
+    "nextAttemptAt": "2026-12-26T13:18:17.975Z",
+    "pendingAttemptedAt": "2026-12-26T09:18:17.975Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 520/10644"
   },
   {
     "source": "SAFC Official",
@@ -1189,10 +1189,10 @@
     "publishedAt": "2026-12-26T06:00:45.000Z",
     "summary": "Habib Diarra looks set to be a huge player for Sunderland in the weeks ahead as they battle an ongoing injury crisis",
     "firstSeenAt": "2026-12-26T06:08:27.710Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-26T09:02:43.035Z",
-    "pendingAttemptedAt": "2026-12-26T08:02:43.035Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2429/2875"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-26T11:17:55.696Z",
+    "pendingAttemptedAt": "2026-12-26T09:17:55.695Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-regis-le-bris-habib-diarra-9526255"
   },
   {
     "source": "Sunderland Echo",
@@ -1201,9 +1201,21 @@
     "publishedAt": "2026-12-26T08:00:09.000Z",
     "summary": "Sunderland are back in Premier League action at the Hill Dickinson Stadium on Boxing Day when they face Everton",
     "firstSeenAt": "2026-12-26T08:42:11.618Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-26T09:47:55.349Z",
+    "pendingAttemptedAt": "2026-12-26T09:17:55.349Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-regis-le-bris-everton-predicted-xi-9526692"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Sunderland injury latest: Brian Brobbey, Granit Xhaka, Dan Ballard and Wilson Isidor predicted return dates ahead of Everton clash",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-latest-everton-predicted-return-dates-9527068",
+    "publishedAt": "2026-12-26T09:00:51.000Z",
+    "summary": "The latest Sunderland injury news and predicted return dates ahead of the Boxing Day clash with Everton",
+    "firstSeenAt": "2026-12-26T09:17:54.247Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-26T08:57:20.002Z",
-    "pendingAttemptedAt": "2026-12-26T08:42:20.002Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1503/2114"
+    "nextAttemptAt": "2026-12-26T09:32:55.030Z",
+    "pendingAttemptedAt": "2026-12-26T09:17:55.030Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-latest-everton-predicted-return-dates-9527068"
   }
 ]
