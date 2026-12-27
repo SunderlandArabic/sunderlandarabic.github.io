@@ -759,10 +759,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/6f810550-fae4-11f1-820f-e5def4abea36.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T17:06:18.207Z",
-    "pendingAttempts": 23,
-    "nextAttemptAt": "2026-12-27T03:26:07.214Z",
-    "pendingAttemptedAt": "2026-12-26T23:26:07.214Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/18/preview---safc-women-face-final-2026-clash-at-bramall-lane"
+    "pendingAttempts": 24,
+    "nextAttemptAt": "2026-12-27T22:00:34.336Z",
+    "pendingAttemptedAt": "2026-12-27T18:00:34.336Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 689/10644"
   },
   {
     "source": "SAFC Official",
@@ -773,10 +773,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/96491b80-fb13-11f1-b599-410845fec4c5.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T18:59:22.970Z",
-    "pendingAttempts": 24,
-    "nextAttemptAt": "2026-12-27T03:26:06.273Z",
-    "pendingAttemptedAt": "2026-12-26T23:26:06.273Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/18/under-18s-narrowly-lose-a"
+    "pendingAttempts": 25,
+    "nextAttemptAt": "2026-12-27T22:00:08.851Z",
+    "pendingAttemptedAt": "2026-12-27T18:00:08.851Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 514/10644"
   },
   {
     "source": "SAFC Official",
@@ -787,10 +787,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d00dc040-fc63-11f1-a77f-8b6be33bf219.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T11:12:50.145Z",
-    "pendingAttempts": 15,
-    "nextAttemptAt": "2026-12-27T03:26:05.357Z",
-    "pendingAttemptedAt": "2026-12-26T23:26:05.357Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/20/what-s-in-this-week-s-matchday-programme-"
+    "pendingAttempts": 16,
+    "nextAttemptAt": "2026-12-27T21:59:47.391Z",
+    "pendingAttemptedAt": "2026-12-27T17:59:47.391Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3039/10644"
   },
   {
     "source": "SAFC Official",
@@ -801,10 +801,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/0b27d270-fc6d-11f1-a54b-27dc7ddd60c0.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T13:00:22.346Z",
-    "pendingAttempts": 16,
-    "nextAttemptAt": "2026-12-27T03:00:46.245Z",
-    "pendingAttemptedAt": "2026-12-26T23:00:46.245Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 691/10644"
+    "pendingAttempts": 17,
+    "nextAttemptAt": "2026-12-27T21:59:20.964Z",
+    "pendingAttemptedAt": "2026-12-27T17:59:20.964Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 330/10644"
   },
   {
     "source": "SAFC Official",
@@ -1165,10 +1165,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/796c4910-e5bf-11f1-9ff9-09810054b27b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T14:04:36.080Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-27T17:31:47.846Z",
-    "pendingAttemptedAt": "2026-12-27T13:31:47.846Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/26/-team-news--sadiki-starts-as-isidor-and-ballard-return"
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2026-12-27T21:58:41.179Z",
+    "pendingAttemptedAt": "2026-12-27T17:58:41.179Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 527/10644"
   },
   {
     "source": "SAFC Official",
