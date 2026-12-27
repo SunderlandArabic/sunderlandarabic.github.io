@@ -885,10 +885,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/21f0e3b0-fd1d-11f1-9b09-71c78395dae7.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T10:46:34.450Z",
-    "pendingAttempts": 24,
-    "nextAttemptAt": "2026-12-27T20:20:21.284Z",
-    "pendingAttemptedAt": "2026-12-27T16:20:21.284Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 718/10644"
+    "pendingAttempts": 25,
+    "nextAttemptAt": "2026-12-28T01:17:05.267Z",
+    "pendingAttemptedAt": "2026-12-27T21:17:05.267Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 824/10644"
   },
   {
     "source": "SAFC Official",
@@ -1193,10 +1193,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a5452410-0150-11f2-bf05-2b457bfe21ec.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T17:43:33.501Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-27T20:52:20.232Z",
-    "pendingAttemptedAt": "2026-12-27T16:52:20.232Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/26/sunderland-claim-dominant-boxing-day-win-at-everton"
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2026-12-28T01:16:14.413Z",
+    "pendingAttemptedAt": "2026-12-27T21:16:14.413Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 543/10644"
   },
   {
     "source": "SAFC Official",
@@ -1207,22 +1207,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9f3dd360-014f-11f2-b291-3f652f24aea6.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T17:43:33.501Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-27T20:52:20.899Z",
-    "pendingAttemptedAt": "2026-12-27T16:52:20.899Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/26/sadiki--everybody-stepped-up"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "67 amazing photos of passionate Sunderland fans at Everton on Boxing Day – can you spot yourself?",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-fan-photos-gallery-boxing-day-everton-9528106",
-    "publishedAt": "2026-12-27T11:29:11.000Z",
-    "summary": "Sunderland supporters travelled in their numbers to Everton on Boxing Day as the Black Cats secured an impressive 2-0 victory",
-    "firstSeenAt": "2026-12-27T12:01:31.747Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-27T20:52:06.535Z",
-    "pendingAttemptedAt": "2026-12-27T16:52:06.535Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-fan-photos-gallery-boxing-day-everton-9528106"
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2026-12-28T01:16:40.625Z",
+    "pendingAttemptedAt": "2026-12-27T21:16:40.625Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 623/10644"
   },
   {
     "source": "Roker Report",
@@ -1232,9 +1220,9 @@
     "feedText": "It’s the day after our Boxing Day win and with Chris suffering from festive heartburn and Martin smelling of BBQ, they find time to gather to enjoy Sunderland’s victory over Everton all over again!\n\n📧 Email us: ⁠ ⁠⁠ HawayThePodcastSAFC@Gmail.com ⁠⁠ ⁠\n\n📱 Social media: We’re @RokerReport on almost every platform.\n\nThis episode is brought to you in association with the fantastic team at Andy’s Man Club Sunderland.\n\nANDYSMANCLUB is a men’s suicide prevention charity offering free, peer-to-peer support groups across the UK and online, helping to end the stigma surrounding men’s mental health through the power of conversation.\n\nSunderland meetings take place every Monday at 7pm (excluding Bank Holidays). No referral or registration is needed, and there’s no pressure to speak.",
     "summary": "",
     "firstSeenAt": "2026-12-27T12:01:31.747Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-27T20:52:19.267Z",
-    "pendingAttemptedAt": "2026-12-27T16:52:19.267Z",
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-28T01:15:49.907Z",
+    "pendingAttemptedAt": "2026-12-27T21:15:49.907Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: العنوان"
   }
 ]
