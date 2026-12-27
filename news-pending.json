@@ -899,10 +899,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/426181a0-fd30-11f1-8894-f7fbe14bf728.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T11:30:47.580Z",
-    "pendingAttempts": 24,
-    "nextAttemptAt": "2026-12-27T02:02:10.919Z",
-    "pendingAttemptedAt": "2026-12-26T22:02:10.919Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 685/10644"
+    "pendingAttempts": 25,
+    "nextAttemptAt": "2026-12-27T08:09:34.260Z",
+    "pendingAttemptedAt": "2026-12-27T04:09:34.260Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3664/10644"
   },
   {
     "source": "SAFC Official",
@@ -931,20 +931,6 @@
     "nextAttemptAt": "2026-12-27T02:29:07.099Z",
     "pendingAttemptedAt": "2026-12-26T22:29:07.099Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 6438/10644"
-  },
-  {
-    "source": "SAFC Official",
-    "title": "How to watch Sunderland Under-21 vs Fulham",
-    "url": "https://safc.com/news/2026/december/21/sunderland-under-21-",
-    "publishedAt": "2026-12-21T12:00:00.000Z",
-    "summary": "Sunderland Under-21 are back in Premier League 2 action tonight at Eppleton against Fulham, with a live stream of the game available to Black Cat Members on the SAFC App.",
-    "image": "https://images.gc.safcservices.com/fit-in/1200x675/9011ea30-fd20-11f1-92d8-77571195311f.jpg",
-    "officialGamechanger": true,
-    "firstSeenAt": "2026-12-21T12:14:54.525Z",
-    "pendingAttempts": 26,
-    "nextAttemptAt": "2026-12-27T02:01:47.122Z",
-    "pendingAttemptedAt": "2026-12-26T22:01:47.122Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4040/10644"
   },
   {
     "source": "SAFC Official",
@@ -1165,10 +1151,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a07f2ef0-0b68-11f1-89f7-fbd817790ce9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-24T14:22:22.598Z",
-    "pendingAttempts": 16,
-    "nextAttemptAt": "2026-12-27T03:58:37.203Z",
-    "pendingAttemptedAt": "2026-12-26T23:58:37.203Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2754/10644"
+    "pendingAttempts": 17,
+    "nextAttemptAt": "2026-12-27T08:08:24.422Z",
+    "pendingAttemptedAt": "2026-12-27T04:08:24.422Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -1179,10 +1165,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/796c4910-e5bf-11f1-9ff9-09810054b27b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T14:04:36.080Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-27T03:58:11.774Z",
-    "pendingAttemptedAt": "2026-12-26T23:58:11.774Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3269/10644"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-27T08:08:00.110Z",
+    "pendingAttemptedAt": "2026-12-27T04:08:00.110Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4669/10644"
   },
   {
     "source": "SAFC Official",
@@ -1233,9 +1219,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9f3dd360-014f-11f2-b291-3f652f24aea6.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T17:43:33.501Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-27T03:26:04.435Z",
-    "pendingAttemptedAt": "2026-12-26T23:26:04.435Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/26/sadiki--everybody-stepped-up"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-27T08:07:33.277Z",
+    "pendingAttemptedAt": "2026-12-27T04:07:33.277Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5469/10644"
   }
 ]
