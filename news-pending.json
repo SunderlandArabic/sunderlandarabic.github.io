@@ -899,10 +899,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/426181a0-fd30-11f1-8894-f7fbe14bf728.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T11:30:47.580Z",
-    "pendingAttempts": 26,
-    "nextAttemptAt": "2026-12-27T15:23:47.272Z",
-    "pendingAttemptedAt": "2026-12-27T11:23:47.272Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/21/sunderland-s-player-of-the-match-vs-crystal-palace"
+    "pendingAttempts": 27,
+    "nextAttemptAt": "2026-12-27T19:50:03.544Z",
+    "pendingAttemptedAt": "2026-12-27T15:50:03.543Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -941,10 +941,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/1a8d78e0-fd31-11f1-b7a5-1b3f7b58c840.png",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T13:17:21.152Z",
-    "pendingAttempts": 28,
-    "nextAttemptAt": "2026-12-27T15:23:46.266Z",
-    "pendingAttemptedAt": "2026-12-27T11:23:46.266Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/21/young-artists-put-their-stamp-on-foundation-s-christmas"
+    "pendingAttempts": 29,
+    "nextAttemptAt": "2026-12-27T19:49:37.721Z",
+    "pendingAttemptedAt": "2026-12-27T15:49:37.721Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2836/10644"
   },
   {
     "source": "SAFC Official",
@@ -955,10 +955,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/67cb5820-7acd-11f1-b81e-65931be5c594.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T15:49:50.798Z",
-    "pendingAttempts": 27,
-    "nextAttemptAt": "2026-12-27T14:49:49.753Z",
-    "pendingAttemptedAt": "2026-12-27T10:49:49.753Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4012/10644"
+    "pendingAttempts": 28,
+    "nextAttemptAt": "2026-12-27T19:49:07.555Z",
+    "pendingAttemptedAt": "2026-12-27T15:49:07.555Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4949/10644"
   },
   {
     "source": "SAFC Official",
@@ -969,10 +969,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/24df2830-fd58-11f1-b228-c11152122e3b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T16:29:35.164Z",
-    "pendingAttempts": 30,
-    "nextAttemptAt": "2026-12-27T14:49:22.172Z",
-    "pendingAttemptedAt": "2026-12-27T10:49:22.172Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1868/10644"
+    "pendingAttempts": 31,
+    "nextAttemptAt": "2026-12-27T19:48:28.212Z",
+    "pendingAttemptedAt": "2026-12-27T15:48:28.212Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2680/10644"
   },
   {
     "source": "SAFC Official",
@@ -983,10 +983,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/7e953730-d697-11f1-937a-038937195b54.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T20:54:11.586Z",
-    "pendingAttempts": 29,
-    "nextAttemptAt": "2026-12-27T14:48:58.530Z",
-    "pendingAttemptedAt": "2026-12-27T10:48:58.530Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3577/10644"
+    "pendingAttempts": 30,
+    "nextAttemptAt": "2026-12-27T19:47:50.025Z",
+    "pendingAttemptedAt": "2026-12-27T15:47:50.025Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3437/10644"
   },
   {
     "source": "SAFC Official",
