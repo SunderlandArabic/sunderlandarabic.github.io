@@ -1095,10 +1095,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8f776180-fed9-11f1-a5d4-a9b83af7c71f.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T14:33:09.015Z",
-    "pendingAttempts": 22,
-    "nextAttemptAt": "2026-12-27T09:01:17.228Z",
-    "pendingAttemptedAt": "2026-12-27T05:01:17.228Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 23,
+    "nextAttemptAt": "2026-12-27T13:33:45.401Z",
+    "pendingAttemptedAt": "2026-12-27T09:33:45.401Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 373/10644"
   },
   {
     "source": "SAFC Official",
@@ -1109,10 +1109,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d08768a0-feca-11f1-a85f-473f87078e4e.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T17:05:20.221Z",
-    "pendingAttempts": 21,
-    "nextAttemptAt": "2026-12-27T09:00:56.486Z",
-    "pendingAttemptedAt": "2026-12-27T05:00:56.486Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 551/10644"
+    "pendingAttempts": 22,
+    "nextAttemptAt": "2026-12-27T13:33:22.206Z",
+    "pendingAttemptedAt": "2026-12-27T09:33:22.206Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 477/10644"
   },
   {
     "source": "SAFC Official",
@@ -1123,10 +1123,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9a519a30-fede-11f1-9fdb-8b58e81983bf.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-24T10:53:07.815Z",
-    "pendingAttempts": 18,
-    "nextAttemptAt": "2026-12-27T09:00:34.519Z",
-    "pendingAttemptedAt": "2026-12-27T05:00:34.519Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4573/10644"
+    "pendingAttempts": 19,
+    "nextAttemptAt": "2026-12-27T13:32:59.812Z",
+    "pendingAttemptedAt": "2026-12-27T09:32:59.812Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -1137,10 +1137,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/04028ea0-fedd-11f1-8a01-bb4440eca899.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-24T11:41:36.299Z",
-    "pendingAttempts": 18,
-    "nextAttemptAt": "2026-12-27T09:00:03.502Z",
-    "pendingAttemptedAt": "2026-12-27T05:00:03.502Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 774/10644"
+    "pendingAttempts": 19,
+    "nextAttemptAt": "2026-12-27T13:32:34.180Z",
+    "pendingAttemptedAt": "2026-12-27T09:32:34.180Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -1223,17 +1223,5 @@
     "nextAttemptAt": "2026-12-27T10:56:08.234Z",
     "pendingAttemptedAt": "2026-12-27T08:56:08.234Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2700/2888"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "‘It shows’: Régis Le Bris issues Sunderland message as injury-hit squad extend impressive run",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-regis-le-bris-premier-league-9527824",
-    "publishedAt": "2026-12-27T06:00:01.000Z",
-    "summary": "Sunderland boosted their hopes of Premier League survival with a massive win against Everton",
-    "firstSeenAt": "2026-12-27T06:20:53.827Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-27T09:16:17.407Z",
-    "pendingAttemptedAt": "2026-12-27T08:16:17.407Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1862/2578"
   }
 ]
