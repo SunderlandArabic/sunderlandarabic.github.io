@@ -955,10 +955,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/67cb5820-7acd-11f1-b81e-65931be5c594.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T15:49:50.798Z",
-    "pendingAttempts": 26,
-    "nextAttemptAt": "2026-12-27T07:18:20.338Z",
-    "pendingAttemptedAt": "2026-12-27T03:18:20.338Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/21/what-s-in-this-week-s-membership-monday-"
+    "pendingAttempts": 27,
+    "nextAttemptAt": "2026-12-27T14:49:49.753Z",
+    "pendingAttemptedAt": "2026-12-27T10:49:49.753Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4012/10644"
   },
   {
     "source": "SAFC Official",
@@ -969,10 +969,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/24df2830-fd58-11f1-b228-c11152122e3b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T16:29:35.164Z",
-    "pendingAttempts": 29,
-    "nextAttemptAt": "2026-12-27T07:18:19.658Z",
-    "pendingAttemptedAt": "2026-12-27T03:18:19.658Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/21/sunderland-under-21-fixture-postponed"
+    "pendingAttempts": 30,
+    "nextAttemptAt": "2026-12-27T14:49:22.172Z",
+    "pendingAttemptedAt": "2026-12-27T10:49:22.172Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1868/10644"
   },
   {
     "source": "SAFC Official",
@@ -983,10 +983,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/7e953730-d697-11f1-937a-038937195b54.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T20:54:11.586Z",
-    "pendingAttempts": 28,
-    "nextAttemptAt": "2026-12-27T07:18:18.851Z",
-    "pendingAttemptedAt": "2026-12-27T03:18:18.851Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/21/ticket-website-login-issue-fixed"
+    "pendingAttempts": 29,
+    "nextAttemptAt": "2026-12-27T14:48:58.530Z",
+    "pendingAttemptedAt": "2026-12-27T10:48:58.530Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3577/10644"
   },
   {
     "source": "SAFC Official",
@@ -1011,10 +1011,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/1e3af7d0-fdf2-11f1-afb3-05bd517fa2d0.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T11:12:38.424Z",
-    "pendingAttempts": 24,
-    "nextAttemptAt": "2026-12-27T06:29:02.402Z",
-    "pendingAttemptedAt": "2026-12-27T02:29:02.402Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 460/10644"
+    "pendingAttempts": 25,
+    "nextAttemptAt": "2026-12-27T14:48:27.759Z",
+    "pendingAttemptedAt": "2026-12-27T10:48:27.759Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 359/10644"
   },
   {
     "source": "SAFC Official",
@@ -1223,17 +1223,5 @@
     "nextAttemptAt": "2026-12-27T10:56:08.234Z",
     "pendingAttemptedAt": "2026-12-27T08:56:08.234Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2700/2888"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Sunderland fans taunt David Moyes as Everton supporters join in and Andy Burnham’s Black Cats link explained – moments missed",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-everton-moments-missed-andy-burnham-9527067",
-    "publishedAt": "2026-12-27T10:00:12.000Z",
-    "summary": "The moments you may have missed from Sunderland’s Boxing Day clash at Everton’s Hill Dickinson Stadium",
-    "firstSeenAt": "2026-12-27T10:09:08.087Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-27T10:24:18.281Z",
-    "pendingAttemptedAt": "2026-12-27T10:09:18.281Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 874/1687"
   }
 ]
