@@ -997,10 +997,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/75ac0440-fd4e-11f1-ba80-8dc2d793f255.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T11:12:38.424Z",
-    "pendingAttempts": 27,
-    "nextAttemptAt": "2026-12-27T19:17:51.769Z",
-    "pendingAttemptedAt": "2026-12-27T15:17:51.769Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 892/10644"
+    "pendingAttempts": 28,
+    "nextAttemptAt": "2026-12-27T23:49:37.429Z",
+    "pendingAttemptedAt": "2026-12-27T19:49:37.429Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 833/10644"
   },
   {
     "source": "SAFC Official",
@@ -1025,10 +1025,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8a5499c0-fdee-11f1-b9b4-f385df2a186c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T12:47:39.610Z",
-    "pendingAttempts": 27,
-    "nextAttemptAt": "2026-12-27T19:17:26.840Z",
-    "pendingAttemptedAt": "2026-12-27T15:17:26.840Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 617/10644"
+    "pendingAttempts": 28,
+    "nextAttemptAt": "2026-12-27T23:49:12.735Z",
+    "pendingAttemptedAt": "2026-12-27T19:49:12.734Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 677/10644"
   },
   {
     "source": "SAFC Official",
@@ -1039,10 +1039,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/af4db4f0-fe20-11f1-af88-0dc28b0177d9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T16:02:14.236Z",
-    "pendingAttempts": 26,
-    "nextAttemptAt": "2026-12-27T19:16:59.581Z",
-    "pendingAttemptedAt": "2026-12-27T15:16:59.581Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 379/10644"
+    "pendingAttempts": 27,
+    "nextAttemptAt": "2026-12-27T23:48:48.853Z",
+    "pendingAttemptedAt": "2026-12-27T19:48:48.853Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -1053,10 +1053,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/1e4355d0-feae-11f1-b1bd-a7db12a7a5d8.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T09:32:10.732Z",
-    "pendingAttempts": 24,
-    "nextAttemptAt": "2026-12-27T19:16:32.084Z",
-    "pendingAttemptedAt": "2026-12-27T15:16:32.084Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 25,
+    "nextAttemptAt": "2026-12-27T23:48:26.741Z",
+    "pendingAttemptedAt": "2026-12-27T19:48:26.741Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1456/10644"
   },
   {
     "source": "SAFC Official",
@@ -1236,17 +1236,5 @@
     "nextAttemptAt": "2026-12-27T20:52:19.267Z",
     "pendingAttemptedAt": "2026-12-27T16:52:19.267Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: العنوان"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "‘World of good’ - Kevin Phillips throws backing behind Sunderland talent after ‘crucial’ contribution",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-kevin-phillips-kevin-danso-9525351",
-    "publishedAt": "2026-12-27T19:00:06.000Z",
-    "summary": "Kevin Danso has endured a mixed start to his Sunderland career",
-    "firstSeenAt": "2026-12-27T19:14:57.617Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-27T19:30:17.999Z",
-    "pendingAttemptedAt": "2026-12-27T19:15:17.999Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1757/2569"
   }
 ]
