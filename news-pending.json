@@ -815,10 +815,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/ba403c40-fc93-11f1-9b39-39fc8c048037.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T16:38:45.912Z",
-    "pendingAttempts": 22,
-    "nextAttemptAt": "2026-12-27T21:28:43.439Z",
-    "pendingAttemptedAt": "2026-12-27T17:28:43.439Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 391/10644"
+    "pendingAttempts": 23,
+    "nextAttemptAt": "2026-12-28T01:45:37.609Z",
+    "pendingAttemptedAt": "2026-12-27T21:45:37.609Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/20/danso--we-showed-our-fighting-spirit"
   },
   {
     "source": "SAFC Official",
@@ -829,10 +829,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a3da2290-fc93-11f1-9b39-39fc8c048037.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T16:38:45.912Z",
-    "pendingAttempts": 19,
-    "nextAttemptAt": "2026-12-27T21:29:09.781Z",
-    "pendingAttemptedAt": "2026-12-27T17:29:09.781Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 642/10644"
+    "pendingAttempts": 20,
+    "nextAttemptAt": "2026-12-28T01:45:38.544Z",
+    "pendingAttemptedAt": "2026-12-27T21:45:38.544Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/20/sunderland-fight-back-to-earn-dramatic-point-against-palace"
   },
   {
     "source": "SAFC Official",
@@ -843,10 +843,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/467705f0-fc98-11f1-94b3-5163e21c9647.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T17:35:04.698Z",
-    "pendingAttempts": 24,
-    "nextAttemptAt": "2026-12-27T21:28:10.937Z",
-    "pendingAttemptedAt": "2026-12-27T17:28:10.937Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 673/10644"
+    "pendingAttempts": 25,
+    "nextAttemptAt": "2026-12-28T01:45:36.720Z",
+    "pendingAttemptedAt": "2026-12-27T21:45:36.720Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/20/le-bris-hails-sunderland-spirit-in-2-2-draw-vs-palace"
   },
   {
     "source": "SAFC Official",
@@ -857,10 +857,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/eed68650-fc91-11f1-82a4-092de88a1016.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T17:35:04.698Z",
-    "pendingAttempts": 18,
-    "nextAttemptAt": "2026-12-27T21:29:37.338Z",
-    "pendingAttemptedAt": "2026-12-27T17:29:37.338Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 466/10644"
+    "pendingAttempts": 19,
+    "nextAttemptAt": "2026-12-28T01:45:39.467Z",
+    "pendingAttemptedAt": "2026-12-27T21:45:39.467Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/20/sunderland-injury-update-after-palace-draw"
   },
   {
     "source": "SAFC Official",
@@ -871,10 +871,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f9422fa0-fc9f-11f1-8a67-29554efe7173.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-20T18:15:41.626Z",
-    "pendingAttempts": 24,
-    "nextAttemptAt": "2026-12-27T21:27:47.142Z",
-    "pendingAttemptedAt": "2026-12-27T17:27:47.142Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 963/10644"
+    "pendingAttempts": 25,
+    "nextAttemptAt": "2026-12-28T01:45:35.148Z",
+    "pendingAttemptedAt": "2026-12-27T21:45:35.148Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/20/report---safc-women-end-2026-with-sheffield-united-victory"
   },
   {
     "source": "SAFC Official",
