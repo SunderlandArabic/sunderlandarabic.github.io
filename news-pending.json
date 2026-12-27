@@ -899,10 +899,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/426181a0-fd30-11f1-8894-f7fbe14bf728.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T11:30:47.580Z",
-    "pendingAttempts": 25,
-    "nextAttemptAt": "2026-12-27T08:09:34.260Z",
-    "pendingAttemptedAt": "2026-12-27T04:09:34.260Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3664/10644"
+    "pendingAttempts": 26,
+    "nextAttemptAt": "2026-12-27T15:23:47.272Z",
+    "pendingAttemptedAt": "2026-12-27T11:23:47.272Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/21/sunderland-s-player-of-the-match-vs-crystal-palace"
   },
   {
     "source": "SAFC Official",
@@ -913,10 +913,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/26715fa0-97e3-11f0-aac9-9f3cd42eca60.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T11:30:47.580Z",
-    "pendingAttempts": 24,
-    "nextAttemptAt": "2026-12-27T09:39:54.411Z",
-    "pendingAttemptedAt": "2026-12-27T05:39:54.411Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3172/10644"
+    "pendingAttempts": 25,
+    "nextAttemptAt": "2026-12-27T15:23:48.184Z",
+    "pendingAttemptedAt": "2026-12-27T11:23:48.184Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/21/chelsea--a---tickets-on-sale-22-november"
   },
   {
     "source": "SAFC Official",
@@ -927,10 +927,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/11c760e0-fd31-11f1-b7a5-1b3f7b58c840.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T11:30:47.580Z",
-    "pendingAttempts": 24,
-    "nextAttemptAt": "2026-12-27T09:40:20.006Z",
-    "pendingAttemptedAt": "2026-12-27T05:40:20.006Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 25,
+    "nextAttemptAt": "2026-12-27T15:23:49.120Z",
+    "pendingAttemptedAt": "2026-12-27T11:23:49.120Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/21/rsc-anderlecht--a---tickets-on-sale-tuesday-22-november"
   },
   {
     "source": "SAFC Official",
@@ -941,9 +941,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/1a8d78e0-fd31-11f1-b7a5-1b3f7b58c840.png",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T13:17:21.152Z",
-    "pendingAttempts": 27,
-    "nextAttemptAt": "2026-12-27T07:18:20.993Z",
-    "pendingAttemptedAt": "2026-12-27T03:18:20.993Z",
+    "pendingAttempts": 28,
+    "nextAttemptAt": "2026-12-27T15:23:46.266Z",
+    "pendingAttemptedAt": "2026-12-27T11:23:46.266Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/21/young-artists-put-their-stamp-on-foundation-s-christmas"
   },
   {
@@ -1211,17 +1211,5 @@
     "nextAttemptAt": "2026-12-27T12:17:11.150Z",
     "pendingAttemptedAt": "2026-12-27T08:17:11.150Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 325/10644"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Granit Xhaka addresses Sunderland fans after injury set-back and Cristiano Ronaldo conspiracy theories",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/granit-xhaka-sunderland-cristiano-ronaldo-theories-9527433",
-    "publishedAt": "2026-12-27T05:00:28.000Z",
-    "summary": "Sunderland’s captain has reaffirmed his commitment to the club while undergoing treatment in Germany...",
-    "firstSeenAt": "2026-12-27T05:38:49.181Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-27T10:56:08.234Z",
-    "pendingAttemptedAt": "2026-12-27T08:56:08.234Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2700/2888"
   }
 ]
