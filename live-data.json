@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T12:55:34.344Z",
+  "updatedAt": "2026-12-27T18:49:47.469Z",
   "competition": "Premier League",
   "season": "2026-08-21",
   "table": [
@@ -103,6 +103,20 @@
     },
     {
       "pos": 8,
+      "team": "Chelsea FC",
+      "crest": "https://crests.football-data.org/61.png",
+      "played": 17,
+      "won": 8,
+      "draw": 2,
+      "lost": 7,
+      "goalsFor": 33,
+      "goalsAgainst": 30,
+      "gd": 3,
+      "pts": 26,
+      "sunderland": false
+    },
+    {
+      "pos": 9,
       "team": "Hull City AFC",
       "crest": "https://crests.football-data.org/322.png",
       "played": 17,
@@ -116,7 +130,7 @@
       "sunderland": false
     },
     {
-      "pos": 9,
+      "pos": 10,
       "team": "Newcastle United FC",
       "crest": "https://crests.football-data.org/67.png",
       "played": 17,
@@ -127,20 +141,6 @@
       "goalsAgainst": 23,
       "gd": 3,
       "pts": 25,
-      "sunderland": false
-    },
-    {
-      "pos": 10,
-      "team": "Chelsea FC",
-      "crest": "https://crests.football-data.org/61.png",
-      "played": 16,
-      "won": 7,
-      "draw": 2,
-      "lost": 7,
-      "goalsFor": 30,
-      "goalsAgainst": 29,
-      "gd": 1,
-      "pts": 23,
       "sunderland": false
     },
     {
@@ -175,13 +175,13 @@
       "pos": 13,
       "team": "Nottingham Forest FC",
       "crest": "https://crests.football-data.org/351.png",
-      "played": 16,
+      "played": 17,
       "won": 4,
       "draw": 6,
-      "lost": 6,
+      "lost": 7,
       "goalsFor": 17,
-      "goalsAgainst": 21,
-      "gd": -4,
+      "goalsAgainst": 23,
+      "gd": -6,
       "pts": 18,
       "sunderland": false
     },
@@ -217,18 +217,32 @@
       "pos": 16,
       "team": "Coventry City FC",
       "crest": "https://crests.football-data.org/1076.png",
-      "played": 16,
+      "played": 17,
       "won": 5,
       "draw": 1,
-      "lost": 10,
-      "goalsFor": 17,
-      "goalsAgainst": 34,
-      "gd": -17,
+      "lost": 11,
+      "goalsFor": 18,
+      "goalsAgainst": 37,
+      "gd": -19,
       "pts": 16,
       "sunderland": false
     },
     {
       "pos": 17,
+      "team": "Manchester United FC",
+      "crest": "https://crests.football-data.org/66.png",
+      "played": 17,
+      "won": 3,
+      "draw": 5,
+      "lost": 9,
+      "goalsFor": 23,
+      "goalsAgainst": 35,
+      "gd": -12,
+      "pts": 14,
+      "sunderland": false
+    },
+    {
+      "pos": 18,
       "team": "Fulham FC",
       "crest": "https://crests.football-data.org/63.png",
       "played": 17,
@@ -242,7 +256,7 @@
       "sunderland": false
     },
     {
-      "pos": 18,
+      "pos": 19,
       "team": "Ipswich Town FC",
       "crest": "https://crests.football-data.org/349.png",
       "played": 17,
@@ -256,7 +270,7 @@
       "sunderland": false
     },
     {
-      "pos": 19,
+      "pos": 20,
       "team": "Crystal Palace FC",
       "crest": "https://crests.football-data.org/354.png",
       "played": 16,
@@ -267,20 +281,6 @@
       "goalsAgainst": 38,
       "gd": -16,
       "pts": 12,
-      "sunderland": false
-    },
-    {
-      "pos": 20,
-      "team": "Manchester United FC",
-      "crest": "https://crests.football-data.org/66.png",
-      "played": 16,
-      "won": 2,
-      "draw": 5,
-      "lost": 9,
-      "goalsFor": 21,
-      "goalsAgainst": 35,
-      "gd": -14,
-      "pts": 11,
       "sunderland": false
     }
   ]
