@@ -955,10 +955,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/1a8d78e0-fd31-11f1-b7a5-1b3f7b58c840.png",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T13:17:21.152Z",
-    "pendingAttempts": 26,
-    "nextAttemptAt": "2026-12-27T02:01:17.726Z",
-    "pendingAttemptedAt": "2026-12-26T22:01:17.725Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 382/10644"
+    "pendingAttempts": 27,
+    "nextAttemptAt": "2026-12-27T07:18:20.993Z",
+    "pendingAttemptedAt": "2026-12-27T03:18:20.993Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/21/young-artists-put-their-stamp-on-foundation-s-christmas"
   },
   {
     "source": "SAFC Official",
@@ -969,10 +969,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/67cb5820-7acd-11f1-b81e-65931be5c594.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T15:49:50.798Z",
-    "pendingAttempts": 25,
-    "nextAttemptAt": "2026-12-27T01:30:04.397Z",
-    "pendingAttemptedAt": "2026-12-26T21:30:04.397Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 7346/10644"
+    "pendingAttempts": 26,
+    "nextAttemptAt": "2026-12-27T07:18:20.338Z",
+    "pendingAttemptedAt": "2026-12-27T03:18:20.338Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/21/what-s-in-this-week-s-membership-monday-"
   },
   {
     "source": "SAFC Official",
@@ -983,10 +983,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/24df2830-fd58-11f1-b228-c11152122e3b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T16:29:35.164Z",
-    "pendingAttempts": 28,
-    "nextAttemptAt": "2026-12-27T01:29:30.954Z",
-    "pendingAttemptedAt": "2026-12-26T21:29:30.954Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4104/10644"
+    "pendingAttempts": 29,
+    "nextAttemptAt": "2026-12-27T07:18:19.658Z",
+    "pendingAttemptedAt": "2026-12-27T03:18:19.658Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/21/sunderland-under-21-fixture-postponed"
   },
   {
     "source": "SAFC Official",
@@ -997,10 +997,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/7e953730-d697-11f1-937a-038937195b54.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T20:54:11.586Z",
-    "pendingAttempts": 27,
-    "nextAttemptAt": "2026-12-27T01:29:03.468Z",
-    "pendingAttemptedAt": "2026-12-26T21:29:03.468Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 28,
+    "nextAttemptAt": "2026-12-27T07:18:18.851Z",
+    "pendingAttemptedAt": "2026-12-27T03:18:18.851Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/21/ticket-website-login-issue-fixed"
   },
   {
     "source": "SAFC Official",
@@ -1219,10 +1219,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a5452410-0150-11f2-bf05-2b457bfe21ec.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T17:43:33.501Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-27T02:28:12.869Z",
-    "pendingAttemptedAt": "2026-12-26T22:28:12.869Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-27T07:18:18.207Z",
+    "pendingAttemptedAt": "2026-12-27T03:18:18.207Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/26/sunderland-claim-dominant-boxing-day-win-at-everton"
   },
   {
     "source": "SAFC Official",
