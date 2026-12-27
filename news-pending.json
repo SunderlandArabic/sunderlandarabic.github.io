@@ -1165,10 +1165,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/796c4910-e5bf-11f1-9ff9-09810054b27b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T14:04:36.080Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-27T08:08:00.110Z",
-    "pendingAttemptedAt": "2026-12-27T04:08:00.110Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4669/10644"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-27T12:17:43.843Z",
+    "pendingAttemptedAt": "2026-12-27T08:17:43.843Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4357/10644"
   },
   {
     "source": "SAFC Official",
@@ -1193,10 +1193,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a5452410-0150-11f2-bf05-2b457bfe21ec.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T17:43:33.501Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-27T07:18:18.207Z",
-    "pendingAttemptedAt": "2026-12-27T03:18:18.207Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/26/sunderland-claim-dominant-boxing-day-win-at-everton"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-27T12:16:42.413Z",
+    "pendingAttemptedAt": "2026-12-27T08:16:42.413Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 520/10644"
   },
   {
     "source": "SAFC Official",
@@ -1207,10 +1207,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9f3dd360-014f-11f2-b291-3f652f24aea6.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T17:43:33.501Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-27T08:07:33.277Z",
-    "pendingAttemptedAt": "2026-12-27T04:07:33.277Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5469/10644"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-27T12:17:11.150Z",
+    "pendingAttemptedAt": "2026-12-27T08:17:11.150Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 325/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1231,9 +1231,9 @@
     "publishedAt": "2026-12-27T06:00:01.000Z",
     "summary": "Sunderland boosted their hopes of Premier League survival with a massive win against Everton",
     "firstSeenAt": "2026-12-27T06:20:53.827Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-27T08:01:47.246Z",
-    "pendingAttemptedAt": "2026-12-27T07:31:47.246Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-regis-le-bris-premier-league-9527824"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-27T09:16:17.407Z",
+    "pendingAttemptedAt": "2026-12-27T08:16:17.407Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1862/2578"
   }
 ]
