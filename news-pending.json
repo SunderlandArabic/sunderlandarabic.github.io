@@ -745,10 +745,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8c796a50-fa24-11f1-8bc5-f794a4b4d789.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T15:14:08.506Z",
-    "pendingAttempts": 22,
-    "nextAttemptAt": "2026-12-27T03:26:08.160Z",
-    "pendingAttemptedAt": "2026-12-26T23:26:08.159Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/18/ahoka-one-to-watch-on-fpl"
+    "pendingAttempts": 23,
+    "nextAttemptAt": "2026-12-27T23:17:04.234Z",
+    "pendingAttemptedAt": "2026-12-27T19:17:04.234Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 6356/10644"
   },
   {
     "source": "SAFC Official",
@@ -1067,10 +1067,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/fe0b5240-fed5-11f1-9352-9b513920f809.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T13:44:54.296Z",
-    "pendingAttempts": 24,
-    "nextAttemptAt": "2026-12-27T18:49:05.824Z",
-    "pendingAttemptedAt": "2026-12-27T14:49:05.824Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 521/10644"
+    "pendingAttempts": 25,
+    "nextAttemptAt": "2026-12-27T23:16:05.276Z",
+    "pendingAttemptedAt": "2026-12-27T19:16:05.276Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 457/10644"
   },
   {
     "source": "SAFC Official",
@@ -1081,10 +1081,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/c5a3e980-feb7-11f1-94d7-396460a5dfdb.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T13:44:54.296Z",
-    "pendingAttempts": 23,
-    "nextAttemptAt": "2026-12-27T18:49:37.718Z",
-    "pendingAttemptedAt": "2026-12-27T14:49:37.718Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 668/10644"
+    "pendingAttempts": 24,
+    "nextAttemptAt": "2026-12-27T23:16:33.082Z",
+    "pendingAttemptedAt": "2026-12-27T19:16:33.082Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 648/10644"
   },
   {
     "source": "SAFC Official",
@@ -1095,10 +1095,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8f776180-fed9-11f1-a5d4-a9b83af7c71f.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T14:33:09.015Z",
-    "pendingAttempts": 24,
-    "nextAttemptAt": "2026-12-27T18:11:24.773Z",
-    "pendingAttemptedAt": "2026-12-27T14:11:24.773Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 512/10644"
+    "pendingAttempts": 25,
+    "nextAttemptAt": "2026-12-27T23:15:39.500Z",
+    "pendingAttemptedAt": "2026-12-27T19:15:39.500Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 504/10644"
   },
   {
     "source": "SAFC Official",
@@ -1236,5 +1236,17 @@
     "nextAttemptAt": "2026-12-27T20:52:19.267Z",
     "pendingAttemptedAt": "2026-12-27T16:52:19.267Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: العنوان"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "‘World of good’ - Kevin Phillips throws backing behind Sunderland talent after ‘crucial’ contribution",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-kevin-phillips-kevin-danso-9525351",
+    "publishedAt": "2026-12-27T19:00:06.000Z",
+    "summary": "Kevin Danso has endured a mixed start to his Sunderland career",
+    "firstSeenAt": "2026-12-27T19:14:57.617Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-27T19:30:17.999Z",
+    "pendingAttemptedAt": "2026-12-27T19:15:17.999Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1757/2569"
   }
 ]
