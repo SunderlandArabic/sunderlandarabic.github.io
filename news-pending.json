@@ -633,10 +633,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/5ff76f80-f999-11f1-b93b-090b08187cad.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-16T22:12:57.866Z",
-    "pendingAttempts": 21,
-    "nextAttemptAt": "2026-12-20T14:17:05.264Z",
-    "pendingAttemptedAt": "2026-12-20T10:17:05.264Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 988/10920"
+    "pendingAttempts": 22,
+    "nextAttemptAt": "2026-12-28T03:43:58.000Z",
+    "pendingAttemptedAt": "2026-12-27T23:43:58.000Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/16/Le-Bris--We-must-learn-and-respond"
   },
   {
     "source": "SAFC Official",
@@ -745,10 +745,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8c796a50-fa24-11f1-8bc5-f794a4b4d789.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-18T15:14:08.506Z",
-    "pendingAttempts": 23,
-    "nextAttemptAt": "2026-12-27T23:17:04.234Z",
-    "pendingAttemptedAt": "2026-12-27T19:17:04.234Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 6356/10644"
+    "pendingAttempts": 24,
+    "nextAttemptAt": "2026-12-28T03:43:57.040Z",
+    "pendingAttemptedAt": "2026-12-27T23:43:57.040Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/18/ahoka-one-to-watch-on-fpl"
   },
   {
     "source": "SAFC Official",
@@ -1067,10 +1067,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/fe0b5240-fed5-11f1-9352-9b513920f809.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T13:44:54.296Z",
-    "pendingAttempts": 25,
-    "nextAttemptAt": "2026-12-27T23:16:05.276Z",
-    "pendingAttemptedAt": "2026-12-27T19:16:05.276Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 457/10644"
+    "pendingAttempts": 26,
+    "nextAttemptAt": "2026-12-28T03:43:55.128Z",
+    "pendingAttemptedAt": "2026-12-27T23:43:55.128Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/23/rlb-s-sunderland-vs-everton-fitness-update"
   },
   {
     "source": "SAFC Official",
@@ -1081,10 +1081,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/c5a3e980-feb7-11f1-94d7-396460a5dfdb.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T13:44:54.296Z",
-    "pendingAttempts": 24,
-    "nextAttemptAt": "2026-12-27T23:16:33.082Z",
-    "pendingAttemptedAt": "2026-12-27T19:16:33.082Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 648/10644"
+    "pendingAttempts": 25,
+    "nextAttemptAt": "2026-12-28T03:43:56.137Z",
+    "pendingAttemptedAt": "2026-12-27T23:43:56.137Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/23/10-year-old-inspiration-abbie-to-"
   },
   {
     "source": "SAFC Official",
@@ -1095,10 +1095,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8f776180-fed9-11f1-a5d4-a9b83af7c71f.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T14:33:09.015Z",
-    "pendingAttempts": 25,
-    "nextAttemptAt": "2026-12-27T23:15:39.500Z",
-    "pendingAttemptedAt": "2026-12-27T19:15:39.500Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 504/10644"
+    "pendingAttempts": 26,
+    "nextAttemptAt": "2026-12-28T03:43:54.195Z",
+    "pendingAttemptedAt": "2026-12-27T23:43:54.195Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/23/le-bris--hume-is-"
   },
   {
     "source": "SAFC Official",
