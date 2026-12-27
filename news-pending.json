@@ -1011,10 +1011,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/75ac0440-fd4e-11f1-ba80-8dc2d793f255.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T11:12:38.424Z",
-    "pendingAttempts": 24,
-    "nextAttemptAt": "2026-12-27T01:02:46.042Z",
-    "pendingAttemptedAt": "2026-12-26T21:02:46.042Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 521/10644"
+    "pendingAttempts": 25,
+    "nextAttemptAt": "2026-12-27T06:28:37.517Z",
+    "pendingAttemptedAt": "2026-12-27T02:28:37.517Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 518/10644"
   },
   {
     "source": "SAFC Official",
@@ -1025,10 +1025,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/1e3af7d0-fdf2-11f1-afb3-05bd517fa2d0.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T11:12:38.424Z",
-    "pendingAttempts": 23,
-    "nextAttemptAt": "2026-12-27T01:28:33.191Z",
-    "pendingAttemptedAt": "2026-12-26T21:28:33.191Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 366/10644"
+    "pendingAttempts": 24,
+    "nextAttemptAt": "2026-12-27T06:29:02.402Z",
+    "pendingAttemptedAt": "2026-12-27T02:29:02.402Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 460/10644"
   },
   {
     "source": "SAFC Official",
@@ -1039,10 +1039,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8a5499c0-fdee-11f1-b9b4-f385df2a186c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T12:47:39.610Z",
-    "pendingAttempts": 24,
-    "nextAttemptAt": "2026-12-27T01:02:24.729Z",
-    "pendingAttemptedAt": "2026-12-26T21:02:24.729Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 544/10644"
+    "pendingAttempts": 25,
+    "nextAttemptAt": "2026-12-27T06:27:58.479Z",
+    "pendingAttemptedAt": "2026-12-27T02:27:58.479Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -1193,10 +1193,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b16c3a00-0153-11f2-b249-553c10eab2ba.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T17:43:33.501Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-27T02:00:35.400Z",
-    "pendingAttemptedAt": "2026-12-26T22:00:35.400Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 327/10644"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-27T06:27:02.224Z",
+    "pendingAttemptedAt": "2026-12-27T02:27:02.224Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4699/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1205,10 +1205,10 @@
     "publishedAt": "2026-12-26T17:19:55.000Z",
     "summary": "Sunderland secured a crucial win over Everton on Boxing Day but there was one negative for head coach Regis Le Bris",
     "firstSeenAt": "2026-12-26T17:43:33.501Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-27T02:00:38.477Z",
-    "pendingAttemptedAt": "2026-12-26T22:00:38.476Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-man-utd-news-premier-league-9527592"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-27T06:27:36.842Z",
+    "pendingAttemptedAt": "2026-12-27T02:27:36.842Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1809/2557"
   },
   {
     "source": "SAFC Official",
