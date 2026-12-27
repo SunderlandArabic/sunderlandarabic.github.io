@@ -1053,10 +1053,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/1e4355d0-feae-11f1-b1bd-a7db12a7a5d8.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T09:32:10.732Z",
-    "pendingAttempts": 22,
-    "nextAttemptAt": "2026-12-27T05:43:52.108Z",
-    "pendingAttemptedAt": "2026-12-27T01:43:52.108Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1163/10644"
+    "pendingAttempts": 23,
+    "nextAttemptAt": "2026-12-27T12:57:26.704Z",
+    "pendingAttemptedAt": "2026-12-27T08:57:26.704Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3149/10644"
   },
   {
     "source": "SAFC Official",
@@ -1081,10 +1081,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/c5a3e980-feb7-11f1-94d7-396460a5dfdb.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T13:44:54.296Z",
-    "pendingAttempts": 21,
-    "nextAttemptAt": "2026-12-27T05:43:28.093Z",
-    "pendingAttemptedAt": "2026-12-27T01:43:28.093Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 438/10644"
+    "pendingAttempts": 22,
+    "nextAttemptAt": "2026-12-27T12:56:53.404Z",
+    "pendingAttemptedAt": "2026-12-27T08:56:53.404Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 802/10644"
   },
   {
     "source": "SAFC Official",
@@ -1151,10 +1151,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a07f2ef0-0b68-11f1-89f7-fbd817790ce9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-24T14:22:22.598Z",
-    "pendingAttempts": 17,
-    "nextAttemptAt": "2026-12-27T08:08:24.422Z",
-    "pendingAttemptedAt": "2026-12-27T04:08:24.422Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 18,
+    "nextAttemptAt": "2026-12-27T12:56:29.900Z",
+    "pendingAttemptedAt": "2026-12-27T08:56:29.900Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 415/10644"
   },
   {
     "source": "SAFC Official",
@@ -1219,10 +1219,10 @@
     "publishedAt": "2026-12-27T05:00:28.000Z",
     "summary": "Sunderland’s captain has reaffirmed his commitment to the club while undergoing treatment in Germany...",
     "firstSeenAt": "2026-12-27T05:38:49.181Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-27T08:31:50.744Z",
-    "pendingAttemptedAt": "2026-12-27T07:31:50.744Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/granit-xhaka-sunderland-cristiano-ronaldo-theories-9527433"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-27T10:56:08.234Z",
+    "pendingAttemptedAt": "2026-12-27T08:56:08.234Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2700/2888"
   },
   {
     "source": "Sunderland Echo",
