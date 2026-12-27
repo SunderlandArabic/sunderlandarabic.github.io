@@ -1179,22 +1179,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b16c3a00-0153-11f2-b249-553c10eab2ba.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T17:43:33.501Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-27T06:27:02.224Z",
-    "pendingAttemptedAt": "2026-12-27T02:27:02.224Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4699/10644"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Sunderland hit with early selection blow ahead of Manchester United clash as suspension latest explained",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-man-utd-news-premier-league-9527592",
-    "publishedAt": "2026-12-26T17:19:55.000Z",
-    "summary": "Sunderland secured a crucial win over Everton on Boxing Day but there was one negative for head coach Regis Le Bris",
-    "firstSeenAt": "2026-12-26T17:43:33.501Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-27T06:27:36.842Z",
-    "pendingAttemptedAt": "2026-12-27T02:27:36.842Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1809/2557"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-27T11:32:15.968Z",
+    "pendingAttemptedAt": "2026-12-27T07:32:15.968Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2247/10644"
   },
   {
     "source": "SAFC Official",
@@ -1231,10 +1219,10 @@
     "publishedAt": "2026-12-27T05:00:28.000Z",
     "summary": "Sunderland’s captain has reaffirmed his commitment to the club while undergoing treatment in Germany...",
     "firstSeenAt": "2026-12-27T05:38:49.181Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-27T06:51:54.852Z",
-    "pendingAttemptedAt": "2026-12-27T06:21:54.852Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-27T08:31:50.744Z",
+    "pendingAttemptedAt": "2026-12-27T07:31:50.744Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/granit-xhaka-sunderland-cristiano-ronaldo-theories-9527433"
   },
   {
     "source": "Sunderland Echo",
@@ -1243,9 +1231,9 @@
     "publishedAt": "2026-12-27T06:00:01.000Z",
     "summary": "Sunderland boosted their hopes of Premier League survival with a massive win against Everton",
     "firstSeenAt": "2026-12-27T06:20:53.827Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-27T06:36:09.363Z",
-    "pendingAttemptedAt": "2026-12-27T06:21:09.363Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2307/2589"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-27T08:01:47.246Z",
+    "pendingAttemptedAt": "2026-12-27T07:31:47.246Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-regis-le-bris-premier-league-9527824"
   }
 ]
