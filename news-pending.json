@@ -885,10 +885,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/21f0e3b0-fd1d-11f1-9b09-71c78395dae7.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T10:46:34.450Z",
-    "pendingAttempts": 22,
-    "nextAttemptAt": "2026-12-27T09:40:45.341Z",
-    "pendingAttemptedAt": "2026-12-27T05:40:45.341Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 420/10644"
+    "pendingAttempts": 23,
+    "nextAttemptAt": "2026-12-27T16:03:13.382Z",
+    "pendingAttemptedAt": "2026-12-27T12:03:13.382Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 501/10644"
   },
   {
     "source": "SAFC Official",
@@ -1179,10 +1179,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b16c3a00-0153-11f2-b249-553c10eab2ba.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T17:43:33.501Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-27T11:32:15.968Z",
-    "pendingAttemptedAt": "2026-12-27T07:32:15.968Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2247/10644"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-27T16:02:50.804Z",
+    "pendingAttemptedAt": "2026-12-27T12:02:50.804Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 393/10644"
   },
   {
     "source": "SAFC Official",
@@ -1211,5 +1211,42 @@
     "nextAttemptAt": "2026-12-27T12:17:11.150Z",
     "pendingAttemptedAt": "2026-12-27T08:17:11.150Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 325/10644"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Robin Roefs makes clear Kevin Danso point and reveals what pleased him most about Sunderland’s win over Everton",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/robin-reofs-kevin-danso-sunderland-everton-9527964",
+    "publishedAt": "2026-12-27T11:30:25.000Z",
+    "summary": "Robin Roefs assesses Kevin Danso’s resurgence and reflects on Sunderland’s impressive victory over Everton",
+    "firstSeenAt": "2026-12-27T12:01:31.747Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-27T12:17:03.265Z",
+    "pendingAttemptedAt": "2026-12-27T12:02:03.265Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2116/2795"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "67 amazing photos of passionate Sunderland fans at Everton on Boxing Day – can you spot yourself?",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-fan-photos-gallery-boxing-day-everton-9528106",
+    "publishedAt": "2026-12-27T11:29:11.000Z",
+    "summary": "Sunderland supporters travelled in their numbers to Everton on Boxing Day as the Black Cats secured an impressive 2-0 victory",
+    "firstSeenAt": "2026-12-27T12:01:31.747Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-27T12:17:08.796Z",
+    "pendingAttemptedAt": "2026-12-27T12:02:08.796Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  },
+  {
+    "source": "Roker Report",
+    "title": "Haway The Podcast | HOW GOOD WERE SUNDERLAND?! | Everton 0-2 SAFC | It’s Sunday Supplement!",
+    "url": "https://rokerreport.sbnation.com/haway-the-podcast/163697/haway-the-podcast-how-good-were-sunderland-everton-0-2-safc-its-sunday-supplement",
+    "publishedAt": "2026-12-27T11:23:39.000Z",
+    "feedText": "It’s the day after our Boxing Day win and with Chris suffering from festive heartburn and Martin smelling of BBQ, they find time to gather to enjoy Sunderland’s victory over Everton all over again!\n\n📧 Email us: ⁠ ⁠⁠ HawayThePodcastSAFC@Gmail.com ⁠⁠ ⁠\n\n📱 Social media: We’re @RokerReport on almost every platform.\n\nThis episode is brought to you in association with the fantastic team at Andy’s Man Club Sunderland.\n\nANDYSMANCLUB is a men’s suicide prevention charity offering free, peer-to-peer support groups across the UK and online, helping to end the stigma surrounding men’s mental health through the power of conversation.\n\nSunderland meetings take place every Monday at 7pm (excluding Bank Holidays). No referral or registration is needed, and there’s no pressure to speak.",
+    "summary": "",
+    "firstSeenAt": "2026-12-27T12:01:31.747Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-27T12:17:29.347Z",
+    "pendingAttemptedAt": "2026-12-27T12:02:29.347Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: العنوان"
   }
 ]
