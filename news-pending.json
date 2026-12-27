@@ -955,10 +955,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/67cb5820-7acd-11f1-b81e-65931be5c594.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T15:49:50.798Z",
-    "pendingAttempts": 28,
-    "nextAttemptAt": "2026-12-27T19:49:07.555Z",
-    "pendingAttemptedAt": "2026-12-27T15:49:07.555Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4949/10644"
+    "pendingAttempts": 29,
+    "nextAttemptAt": "2026-12-28T00:16:32.474Z",
+    "pendingAttemptedAt": "2026-12-27T20:16:32.474Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3171/10644"
   },
   {
     "source": "SAFC Official",
@@ -969,10 +969,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/24df2830-fd58-11f1-b228-c11152122e3b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T16:29:35.164Z",
-    "pendingAttempts": 31,
-    "nextAttemptAt": "2026-12-27T19:48:28.212Z",
-    "pendingAttemptedAt": "2026-12-27T15:48:28.212Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2680/10644"
+    "pendingAttempts": 32,
+    "nextAttemptAt": "2026-12-28T00:15:59.416Z",
+    "pendingAttemptedAt": "2026-12-27T20:15:59.416Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -983,10 +983,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/7e953730-d697-11f1-937a-038937195b54.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T20:54:11.586Z",
-    "pendingAttempts": 30,
-    "nextAttemptAt": "2026-12-27T19:47:50.025Z",
-    "pendingAttemptedAt": "2026-12-27T15:47:50.025Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3437/10644"
+    "pendingAttempts": 31,
+    "nextAttemptAt": "2026-12-28T00:15:30.633Z",
+    "pendingAttemptedAt": "2026-12-27T20:15:30.633Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -1011,10 +1011,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/1e3af7d0-fdf2-11f1-afb3-05bd517fa2d0.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T11:12:38.424Z",
-    "pendingAttempts": 26,
-    "nextAttemptAt": "2026-12-27T19:18:37.279Z",
-    "pendingAttemptedAt": "2026-12-27T15:18:37.279Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2855/10644"
+    "pendingAttempts": 27,
+    "nextAttemptAt": "2026-12-28T00:15:02.876Z",
+    "pendingAttemptedAt": "2026-12-27T20:15:02.876Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4650/10644"
   },
   {
     "source": "SAFC Official",
