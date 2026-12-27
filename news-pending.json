@@ -885,10 +885,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/21f0e3b0-fd1d-11f1-9b09-71c78395dae7.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T10:46:34.450Z",
-    "pendingAttempts": 23,
-    "nextAttemptAt": "2026-12-27T16:03:13.382Z",
-    "pendingAttemptedAt": "2026-12-27T12:03:13.382Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 501/10644"
+    "pendingAttempts": 24,
+    "nextAttemptAt": "2026-12-27T20:20:21.284Z",
+    "pendingAttemptedAt": "2026-12-27T16:20:21.284Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 718/10644"
   },
   {
     "source": "SAFC Official",
@@ -913,10 +913,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/26715fa0-97e3-11f0-aac9-9f3cd42eca60.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T11:30:47.580Z",
-    "pendingAttempts": 25,
-    "nextAttemptAt": "2026-12-27T15:23:48.184Z",
-    "pendingAttemptedAt": "2026-12-27T11:23:48.184Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/21/chelsea--a---tickets-on-sale-22-november"
+    "pendingAttempts": 26,
+    "nextAttemptAt": "2026-12-27T20:18:59.327Z",
+    "pendingAttemptedAt": "2026-12-27T16:18:59.327Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 237/10644"
   },
   {
     "source": "SAFC Official",
@@ -927,10 +927,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/11c760e0-fd31-11f1-b7a5-1b3f7b58c840.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T11:30:47.580Z",
-    "pendingAttempts": 25,
-    "nextAttemptAt": "2026-12-27T15:23:49.120Z",
-    "pendingAttemptedAt": "2026-12-27T11:23:49.120Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/21/rsc-anderlecht--a---tickets-on-sale-tuesday-22-november"
+    "pendingAttempts": 26,
+    "nextAttemptAt": "2026-12-27T20:19:42.351Z",
+    "pendingAttemptedAt": "2026-12-27T16:19:42.351Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3023/10644"
   },
   {
     "source": "SAFC Official",
@@ -1179,10 +1179,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b16c3a00-0153-11f2-b249-553c10eab2ba.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T17:43:33.501Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-27T16:02:50.804Z",
-    "pendingAttemptedAt": "2026-12-27T12:02:50.804Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 393/10644"
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-27T20:18:20.860Z",
+    "pendingAttemptedAt": "2026-12-27T16:18:20.860Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 361/10644"
   },
   {
     "source": "SAFC Official",
