@@ -1234,22 +1234,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a8b379e0-028f-11f2-a47a-1d42899bacb6.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T07:57:08.341Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-28T13:32:43.448Z",
-    "pendingAttemptedAt": "2026-12-28T11:32:43.448Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 532/10644"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Sunderland remain in trouble but Régis Le Bris deserves immense credit - there are clear signs they are turning the tide",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-analysis-regis-le-bris-premier-league-9528651",
-    "publishedAt": "2026-12-28T09:27:45.000Z",
-    "summary": "Sunderland remain deep in relegation trouble but have demonstrated they are headed in the right direction",
-    "firstSeenAt": "2026-12-28T09:53:48.170Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-28T12:32:18.523Z",
-    "pendingAttemptedAt": "2026-12-28T11:32:18.523Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-28T18:29:04.041Z",
+    "pendingAttemptedAt": "2026-12-28T14:29:04.041Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 850/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1258,10 +1246,10 @@
     "publishedAt": "2026-12-28T12:00:36.000Z",
     "summary": "Sunderland will be on the hunt for new sponsorship deals ahead of the 2027/28 campaign",
     "firstSeenAt": "2026-12-28T12:17:24.466Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-28T13:55:17.049Z",
-    "pendingAttemptedAt": "2026-12-28T13:25:17.049Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-finances-premier-league-9528815"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-28T15:27:34.510Z",
+    "pendingAttemptedAt": "2026-12-28T14:27:34.510Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -1272,10 +1260,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f8ddca40-020a-11f2-9714-255ab8a8577b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T12:17:24.466Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-28T13:55:56.366Z",
-    "pendingAttemptedAt": "2026-12-28T13:25:56.366Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 482/10644"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-28T15:28:24.765Z",
+    "pendingAttemptedAt": "2026-12-28T14:28:24.765Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 458/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1284,9 +1272,9 @@
     "publishedAt": "2026-12-28T12:14:25.000Z",
     "summary": "Sunderland have announced a contract boost at the Academy of Light",
     "firstSeenAt": "2026-12-28T13:25:07.900Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-28T13:40:16.626Z",
-    "pendingAttemptedAt": "2026-12-28T13:25:16.626Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/florent-ghisolfi-sunderland-news-academy-of-light-9528983"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-28T14:57:07.045Z",
+    "pendingAttemptedAt": "2026-12-28T14:27:07.045Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1709/2750"
   }
 ]
