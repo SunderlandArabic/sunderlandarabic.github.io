@@ -983,10 +983,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/7e953730-d697-11f1-937a-038937195b54.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T20:54:11.586Z",
-    "pendingAttempts": 31,
-    "nextAttemptAt": "2026-12-28T00:15:30.633Z",
-    "pendingAttemptedAt": "2026-12-27T20:15:30.633Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 32,
+    "nextAttemptAt": "2026-12-28T05:28:15.802Z",
+    "pendingAttemptedAt": "2026-12-28T01:28:15.802Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 6579/10644"
   },
   {
     "source": "SAFC Official",
@@ -1179,10 +1179,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b16c3a00-0153-11f2-b249-553c10eab2ba.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T17:43:33.501Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-28T00:47:13.173Z",
-    "pendingAttemptedAt": "2026-12-27T20:47:13.173Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 665/10644"
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-28T05:26:41.959Z",
+    "pendingAttemptedAt": "2026-12-28T01:26:41.959Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 613/10644"
   },
   {
     "source": "SAFC Official",
@@ -1193,10 +1193,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a5452410-0150-11f2-bf05-2b457bfe21ec.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T17:43:33.501Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-28T01:16:14.413Z",
-    "pendingAttemptedAt": "2026-12-27T21:16:14.413Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 543/10644"
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-28T05:27:06.456Z",
+    "pendingAttemptedAt": "2026-12-28T01:27:06.456Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 647/10644"
   },
   {
     "source": "SAFC Official",
@@ -1207,10 +1207,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9f3dd360-014f-11f2-b291-3f652f24aea6.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T17:43:33.501Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-28T01:16:40.625Z",
-    "pendingAttemptedAt": "2026-12-27T21:16:40.625Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 623/10644"
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-28T05:27:38.942Z",
+    "pendingAttemptedAt": "2026-12-28T01:27:38.942Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 455/10644"
   },
   {
     "source": "Roker Report",
@@ -1220,9 +1220,9 @@
     "feedText": "It’s the day after our Boxing Day win and with Chris suffering from festive heartburn and Martin smelling of BBQ, they find time to gather to enjoy Sunderland’s victory over Everton all over again!\n\n📧 Email us: ⁠ ⁠⁠ HawayThePodcastSAFC@Gmail.com ⁠⁠ ⁠\n\n📱 Social media: We’re @RokerReport on almost every platform.\n\nThis episode is brought to you in association with the fantastic team at Andy’s Man Club Sunderland.\n\nANDYSMANCLUB is a men’s suicide prevention charity offering free, peer-to-peer support groups across the UK and online, helping to end the stigma surrounding men’s mental health through the power of conversation.\n\nSunderland meetings take place every Monday at 7pm (excluding Bank Holidays). No referral or registration is needed, and there’s no pressure to speak.",
     "summary": "",
     "firstSeenAt": "2026-12-27T12:01:31.747Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-28T01:15:49.907Z",
-    "pendingAttemptedAt": "2026-12-27T21:15:49.907Z",
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-28T05:26:14.607Z",
+    "pendingAttemptedAt": "2026-12-28T01:26:14.607Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: العنوان"
   }
 ]
