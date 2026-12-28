@@ -1137,10 +1137,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/04028ea0-fedd-11f1-8a01-bb4440eca899.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-24T11:41:36.299Z",
-    "pendingAttempts": 25,
-    "nextAttemptAt": "2026-12-28T16:19:41.103Z",
-    "pendingAttemptedAt": "2026-12-28T12:19:41.103Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 954/10644"
+    "pendingAttempts": 26,
+    "nextAttemptAt": "2026-12-29T01:10:26.797Z",
+    "pendingAttemptedAt": "2026-12-28T21:10:26.797Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1454/10644"
   },
   {
     "source": "SAFC Official",
@@ -1151,10 +1151,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a07f2ef0-0b68-11f1-89f7-fbd817790ce9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-24T14:22:22.598Z",
-    "pendingAttempts": 24,
-    "nextAttemptAt": "2026-12-28T16:19:14.804Z",
-    "pendingAttemptedAt": "2026-12-28T12:19:14.804Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4860/10644"
+    "pendingAttempts": 25,
+    "nextAttemptAt": "2026-12-29T01:10:02.816Z",
+    "pendingAttemptedAt": "2026-12-28T21:10:02.816Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -1165,10 +1165,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/796c4910-e5bf-11f1-9ff9-09810054b27b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T14:04:36.080Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2026-12-28T16:18:45.847Z",
-    "pendingAttemptedAt": "2026-12-28T12:18:45.847Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2026-12-29T01:09:37.390Z",
+    "pendingAttemptedAt": "2026-12-28T21:09:37.390Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 439/10644"
   },
   {
     "source": "SAFC Official",
