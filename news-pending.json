@@ -1272,9 +1272,37 @@
     "publishedAt": "2026-12-28T12:14:25.000Z",
     "summary": "Sunderland have announced a contract boost at the Academy of Light",
     "firstSeenAt": "2026-12-28T13:25:07.900Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-28T14:57:07.045Z",
-    "pendingAttemptedAt": "2026-12-28T14:27:07.045Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1709/2750"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-28T16:18:54.556Z",
+    "pendingAttemptedAt": "2026-12-28T15:18:54.556Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1692/2750"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Bobby Kerr obituary: Rob Mason pays tribute to Sunderland legend",
+    "url": "https://safc.com/news/2026/december/28/rob-mason-pays-tribute-to-sunderland-legend-bobby-kerr",
+    "publishedAt": "2026-12-28T14:30:00.000Z",
+    "summary": "Rest in peace, Bobby Kerr…",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/7d02a720-02c7-11f2-8aac-f5c997a00737.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-28T15:16:53.186Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-28T15:33:00.587Z",
+    "pendingAttemptedAt": "2026-12-28T15:18:00.587Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 265/10644"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Sunderland mourns the passing of former captain Bobby Kerr",
+    "url": "https://safc.com/news/2026/december/28/sunderland-mourns-the-passing-of-former-captain-bobby-kerr",
+    "publishedAt": "2026-12-28T14:27:00.000Z",
+    "summary": "Sunderland AFC is mourning the loss of former captain and Club great Bobby Kerr, who has passed away.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/a7061300-02c6-11f2-bbfc-d54094ad4daa.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-28T15:16:53.186Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-28T15:33:28.463Z",
+    "pendingAttemptedAt": "2026-12-28T15:18:28.463Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 418/10644"
   }
 ]
