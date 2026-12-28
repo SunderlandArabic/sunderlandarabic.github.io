@@ -1286,10 +1286,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/7d02a720-02c7-11f2-8aac-f5c997a00737.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T15:16:53.186Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-28T17:47:20.515Z",
-    "pendingAttemptedAt": "2026-12-28T16:47:20.515Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1302/10644"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-28T20:10:03.020Z",
+    "pendingAttemptedAt": "2026-12-28T18:10:03.020Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 680/10644"
   },
   {
     "source": "SAFC Official",
@@ -1300,33 +1300,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a7061300-02c6-11f2-bbfc-d54094ad4daa.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T15:16:53.186Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-28T17:47:48.419Z",
-    "pendingAttemptedAt": "2026-12-28T16:47:48.419Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Noah Sadiki reveals clever Jules Ahoka tactic Sunderland duo use to confuse Premier League opponents",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/noah-sadiki-jules-ahoka-clever-sunderland-tactic-9528615",
-    "publishedAt": "2026-12-28T17:00:06.000Z",
-    "summary": "Noah Sadiki lifts the lid on his growing partnership with Jules Ahoka and reflects on his first Premier League goal",
-    "firstSeenAt": "2026-12-28T17:30:01.376Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-28T17:45:15.049Z",
-    "pendingAttemptedAt": "2026-12-28T17:30:15.049Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/noah-sadiki-jules-ahoka-clever-sunderland-tactic-9528615"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Sunderland mourn legendary captain Bobby Kerr, who has died aged 79",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-mourns-little-general-bobby-kerr-who-has-died-aged-79-9529234",
-    "publishedAt": "2026-12-28T14:43:19.000Z",
-    "summary": "Sunderland are mourning the death of legendary captain Bobby Kerr",
-    "firstSeenAt": "2026-12-28T17:30:01.376Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-28T17:45:15.479Z",
-    "pendingAttemptedAt": "2026-12-28T17:30:15.479Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-mourns-little-general-bobby-kerr-who-has-died-aged-79-9529234"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-28T20:10:26.883Z",
+    "pendingAttemptedAt": "2026-12-28T18:10:26.883Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 443/10644"
   }
 ]
