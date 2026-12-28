@@ -1258,10 +1258,10 @@
     "publishedAt": "2026-12-28T12:00:36.000Z",
     "summary": "Sunderland will be on the hunt for new sponsorship deals ahead of the 2027/28 campaign",
     "firstSeenAt": "2026-12-28T12:17:24.466Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-28T12:32:49.060Z",
-    "pendingAttemptedAt": "2026-12-28T12:17:49.060Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2706/3197"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-28T13:55:17.049Z",
+    "pendingAttemptedAt": "2026-12-28T13:25:17.049Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-finances-premier-league-9528815"
   },
   {
     "source": "SAFC Official",
@@ -1272,9 +1272,21 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f8ddca40-020a-11f2-9714-255ab8a8577b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T12:17:24.466Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-28T13:55:56.366Z",
+    "pendingAttemptedAt": "2026-12-28T13:25:56.366Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 482/10644"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Florent Ghisolfi reacts as talented youngster hands Sunderland major contract boost",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/florent-ghisolfi-sunderland-news-academy-of-light-9528983",
+    "publishedAt": "2026-12-28T12:14:25.000Z",
+    "summary": "Sunderland have announced a contract boost at the Academy of Light",
+    "firstSeenAt": "2026-12-28T13:25:07.900Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-28T12:33:21.937Z",
-    "pendingAttemptedAt": "2026-12-28T12:18:21.937Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 559/10644"
+    "nextAttemptAt": "2026-12-28T13:40:16.626Z",
+    "pendingAttemptedAt": "2026-12-28T13:25:16.626Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/florent-ghisolfi-sunderland-news-academy-of-light-9528983"
   }
 ]
