@@ -1246,10 +1246,10 @@
     "publishedAt": "2026-12-28T12:00:36.000Z",
     "summary": "Sunderland will be on the hunt for new sponsorship deals ahead of the 2027/28 campaign",
     "firstSeenAt": "2026-12-28T12:17:24.466Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-28T15:27:34.510Z",
-    "pendingAttemptedAt": "2026-12-28T14:27:34.510Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-28T18:02:09.139Z",
+    "pendingAttemptedAt": "2026-12-28T16:02:09.139Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-finances-premier-league-9528815"
   },
   {
     "source": "SAFC Official",
@@ -1286,10 +1286,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/7d02a720-02c7-11f2-8aac-f5c997a00737.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T15:16:53.186Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-28T15:33:00.587Z",
-    "pendingAttemptedAt": "2026-12-28T15:18:00.587Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 265/10644"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-28T16:32:07.156Z",
+    "pendingAttemptedAt": "2026-12-28T16:02:07.156Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/28/rob-mason-pays-tribute-to-sunderland-legend-bobby-kerr"
   },
   {
     "source": "SAFC Official",
@@ -1300,9 +1300,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a7061300-02c6-11f2-bbfc-d54094ad4daa.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T15:16:53.186Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-28T15:33:28.463Z",
-    "pendingAttemptedAt": "2026-12-28T15:18:28.463Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 418/10644"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-28T16:32:08.127Z",
+    "pendingAttemptedAt": "2026-12-28T16:02:08.127Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/28/sunderland-mourns-the-passing-of-former-captain-bobby-kerr"
   }
 ]
