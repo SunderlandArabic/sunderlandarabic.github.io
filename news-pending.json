@@ -1193,10 +1193,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a5452410-0150-11f2-bf05-2b457bfe21ec.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T17:43:33.501Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2026-12-28T23:50:21.278Z",
-    "pendingAttemptedAt": "2026-12-28T19:50:21.278Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 649/10644"
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2026-12-29T03:55:59.698Z",
+    "pendingAttemptedAt": "2026-12-28T23:55:59.698Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 493/10644"
   },
   {
     "source": "SAFC Official",
@@ -1234,10 +1234,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a8b379e0-028f-11f2-a47a-1d42899bacb6.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T07:57:08.341Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-28T23:49:50.150Z",
-    "pendingAttemptedAt": "2026-12-28T19:49:50.150Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 510/10644"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-29T03:55:28.569Z",
+    "pendingAttemptedAt": "2026-12-28T23:55:28.569Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 775/10644"
   },
   {
     "source": "SAFC Official",
@@ -1248,10 +1248,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f8ddca40-020a-11f2-9714-255ab8a8577b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T12:17:24.466Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-28T23:49:08.995Z",
-    "pendingAttemptedAt": "2026-12-28T19:49:08.995Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-29T03:54:59.898Z",
+    "pendingAttemptedAt": "2026-12-28T23:54:59.898Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 595/10644"
   },
   {
     "source": "SAFC Official",
@@ -1280,5 +1280,17 @@
     "nextAttemptAt": "2026-12-29T00:23:58.145Z",
     "pendingAttemptedAt": "2026-12-28T20:23:58.145Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 495/10644"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Sunderland mourn legendary captain Bobby Kerr, who has died aged 79",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-mourns-little-general-bobby-kerr-who-has-died-aged-79-9529234",
+    "publishedAt": "2026-12-28T14:43:19.000Z",
+    "summary": "Sunderland are mourning the death of legendary captain Bobby Kerr",
+    "firstSeenAt": "2026-12-28T23:54:23.984Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-29T00:09:28.419Z",
+    "pendingAttemptedAt": "2026-12-28T23:54:28.419Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-mourns-little-general-bobby-kerr-who-has-died-aged-79-9529234"
   }
 ]
