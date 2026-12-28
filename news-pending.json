@@ -1095,10 +1095,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8f776180-fed9-11f1-a5d4-a9b83af7c71f.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T14:33:09.015Z",
-    "pendingAttempts": 27,
-    "nextAttemptAt": "2026-12-28T08:21:26.072Z",
-    "pendingAttemptedAt": "2026-12-28T04:21:26.072Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 28,
+    "nextAttemptAt": "2026-12-28T12:57:48.899Z",
+    "pendingAttemptedAt": "2026-12-28T08:57:48.898Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 513/10644"
   },
   {
     "source": "SAFC Official",
@@ -1109,10 +1109,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d08768a0-feca-11f1-a85f-473f87078e4e.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T17:05:20.221Z",
-    "pendingAttempts": 26,
-    "nextAttemptAt": "2026-12-28T07:20:40.784Z",
-    "pendingAttemptedAt": "2026-12-28T03:20:40.784Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 592/10644"
+    "pendingAttempts": 27,
+    "nextAttemptAt": "2026-12-28T12:57:26.498Z",
+    "pendingAttemptedAt": "2026-12-28T08:57:26.498Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -1123,10 +1123,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9a519a30-fede-11f1-9fdb-8b58e81983bf.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-24T10:53:07.815Z",
-    "pendingAttempts": 23,
-    "nextAttemptAt": "2026-12-28T07:20:17.114Z",
-    "pendingAttemptedAt": "2026-12-28T03:20:17.114Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5511/10644"
+    "pendingAttempts": 24,
+    "nextAttemptAt": "2026-12-28T12:56:55.489Z",
+    "pendingAttemptedAt": "2026-12-28T08:56:55.489Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4937/10644"
   },
   {
     "source": "SAFC Official",
@@ -1226,18 +1226,6 @@
     "lastExtractionError": "فشل فحص جودة الترجمة: العنوان"
   },
   {
-    "source": "Sunderland Echo",
-    "title": "Kevin Phillips outlines position Sunderland ‘certainly’ need to bolster amid fresh injury update",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-kevin-phillips-injury-update-9525149",
-    "publishedAt": "2026-12-28T07:00:37.000Z",
-    "summary": "Sunderland striker Brian Brobbey is set for another spell on the sidelines",
-    "firstSeenAt": "2026-12-28T07:57:08.339Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-28T08:12:30.011Z",
-    "pendingAttemptedAt": "2026-12-28T07:57:30.011Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2755/3134"
-  },
-  {
     "source": "SAFC Official",
     "title": "Every Angle: Noah Sadiki’s stunning strike against Everton",
     "url": "https://safc.com/news/2026/december/27/every-angle--noah-sadiki-s-stunning-strike-against-everton",
@@ -1246,9 +1234,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a8b379e0-028f-11f2-a47a-1d42899bacb6.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T07:57:08.341Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-28T08:13:05.965Z",
-    "pendingAttemptedAt": "2026-12-28T07:58:05.965Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 602/10644"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-28T09:26:27.333Z",
+    "pendingAttemptedAt": "2026-12-28T08:56:27.333Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 962/10644"
   }
 ]
