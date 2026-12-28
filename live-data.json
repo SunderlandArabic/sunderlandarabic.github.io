@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T18:49:47.469Z",
+  "updatedAt": "2026-12-28T01:14:21.104Z",
   "competition": "Premier League",
   "season": "2026-08-21",
   "table": [
@@ -7,14 +7,14 @@
       "pos": 1,
       "team": "Arsenal FC",
       "crest": "https://crests.football-data.org/57.png",
-      "played": 16,
+      "played": 17,
       "won": 11,
-      "draw": 4,
+      "draw": 5,
       "lost": 1,
-      "goalsFor": 28,
-      "goalsAgainst": 14,
+      "goalsFor": 29,
+      "goalsAgainst": 15,
       "gd": 14,
-      "pts": 37,
+      "pts": 38,
       "sunderland": false
     },
     {
@@ -257,6 +257,20 @@
     },
     {
       "pos": 19,
+      "team": "Crystal Palace FC",
+      "crest": "https://crests.football-data.org/354.png",
+      "played": 17,
+      "won": 3,
+      "draw": 4,
+      "lost": 10,
+      "goalsFor": 23,
+      "goalsAgainst": 39,
+      "gd": -16,
+      "pts": 13,
+      "sunderland": false
+    },
+    {
+      "pos": 20,
       "team": "Ipswich Town FC",
       "crest": "https://crests.football-data.org/349.png",
       "played": 17,
@@ -267,20 +281,6 @@
       "goalsAgainst": 35,
       "gd": -17,
       "pts": 13,
-      "sunderland": false
-    },
-    {
-      "pos": 20,
-      "team": "Crystal Palace FC",
-      "crest": "https://crests.football-data.org/354.png",
-      "played": 16,
-      "won": 3,
-      "draw": 3,
-      "lost": 10,
-      "goalsFor": 22,
-      "goalsAgainst": 38,
-      "gd": -16,
-      "pts": 12,
       "sunderland": false
     }
   ]
