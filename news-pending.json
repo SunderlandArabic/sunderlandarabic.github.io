@@ -1067,10 +1067,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/fe0b5240-fed5-11f1-9352-9b513920f809.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T13:44:54.296Z",
-    "pendingAttempts": 28,
-    "nextAttemptAt": "2026-12-28T14:50:09.943Z",
-    "pendingAttemptedAt": "2026-12-28T10:50:09.943Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 417/10644"
+    "pendingAttempts": 29,
+    "nextAttemptAt": "2026-12-29T02:36:01.374Z",
+    "pendingAttemptedAt": "2026-12-28T22:36:01.374Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1861/10644"
   },
   {
     "source": "SAFC Official",
@@ -1095,10 +1095,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8f776180-fed9-11f1-a5d4-a9b83af7c71f.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T14:33:09.015Z",
-    "pendingAttempts": 28,
-    "nextAttemptAt": "2026-12-28T12:57:48.899Z",
-    "pendingAttemptedAt": "2026-12-28T08:57:48.898Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 513/10644"
+    "pendingAttempts": 29,
+    "nextAttemptAt": "2026-12-29T02:35:26.843Z",
+    "pendingAttemptedAt": "2026-12-28T22:35:26.843Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1924/10644"
   },
   {
     "source": "SAFC Official",
@@ -1109,10 +1109,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d08768a0-feca-11f1-a85f-473f87078e4e.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T17:05:20.221Z",
-    "pendingAttempts": 27,
-    "nextAttemptAt": "2026-12-28T12:57:26.498Z",
-    "pendingAttemptedAt": "2026-12-28T08:57:26.498Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 28,
+    "nextAttemptAt": "2026-12-29T02:35:02.030Z",
+    "pendingAttemptedAt": "2026-12-28T22:35:02.030Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3571/10644"
   },
   {
     "source": "SAFC Official",
