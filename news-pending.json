@@ -1179,10 +1179,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b16c3a00-0153-11f2-b249-553c10eab2ba.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T17:43:33.501Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-28T09:35:40.231Z",
-    "pendingAttemptedAt": "2026-12-28T05:35:40.231Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 385/10644"
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2026-12-28T13:54:16.265Z",
+    "pendingAttemptedAt": "2026-12-28T09:54:16.265Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/26/le-bris--we-are-growing-together"
   },
   {
     "source": "SAFC Official",
@@ -1193,10 +1193,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a5452410-0150-11f2-bf05-2b457bfe21ec.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T17:43:33.501Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-28T09:36:06.084Z",
-    "pendingAttemptedAt": "2026-12-28T05:36:06.084Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 684/10644"
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2026-12-28T13:54:17.251Z",
+    "pendingAttemptedAt": "2026-12-28T09:54:17.251Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/26/sunderland-claim-dominant-boxing-day-win-at-everton"
   },
   {
     "source": "SAFC Official",
@@ -1220,10 +1220,10 @@
     "feedText": "It’s the day after our Boxing Day win and with Chris suffering from festive heartburn and Martin smelling of BBQ, they find time to gather to enjoy Sunderland’s victory over Everton all over again!\n\n📧 Email us: ⁠ ⁠⁠ HawayThePodcastSAFC@Gmail.com ⁠⁠ ⁠\n\n📱 Social media: We’re @RokerReport on almost every platform.\n\nThis episode is brought to you in association with the fantastic team at Andy’s Man Club Sunderland.\n\nANDYSMANCLUB is a men’s suicide prevention charity offering free, peer-to-peer support groups across the UK and online, helping to end the stigma surrounding men’s mental health through the power of conversation.\n\nSunderland meetings take place every Monday at 7pm (excluding Bank Holidays). No referral or registration is needed, and there’s no pressure to speak.",
     "summary": "",
     "firstSeenAt": "2026-12-27T12:01:31.747Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-28T09:35:16.146Z",
-    "pendingAttemptedAt": "2026-12-28T05:35:16.146Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: العنوان"
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-28T13:54:14.996Z",
+    "pendingAttemptedAt": "2026-12-28T09:54:14.996Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: العنوان، عدد الفقرات 1/3، طول الترجمة 237/500"
   },
   {
     "source": "SAFC Official",
@@ -1234,9 +1234,21 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a8b379e0-028f-11f2-a47a-1d42899bacb6.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T07:57:08.341Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-28T09:26:27.333Z",
-    "pendingAttemptedAt": "2026-12-28T08:56:27.333Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 962/10644"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-28T10:53:50.659Z",
+    "pendingAttemptedAt": "2026-12-28T09:53:50.659Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/27/every-angle--noah-sadiki-s-stunning-strike-against-everton"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Sunderland remain in trouble but Régis Le Bris deserves immense credit - there are clear signs they are turning the tide",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-analysis-regis-le-bris-premier-league-9528651",
+    "publishedAt": "2026-12-28T09:27:45.000Z",
+    "summary": "Sunderland remain deep in relegation trouble but have demonstrated they are headed in the right direction",
+    "firstSeenAt": "2026-12-28T09:53:48.170Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-28T10:08:49.199Z",
+    "pendingAttemptedAt": "2026-12-28T09:53:49.199Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-analysis-regis-le-bris-premier-league-9528651"
   }
 ]
