@@ -1137,10 +1137,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/04028ea0-fedd-11f1-8a01-bb4440eca899.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-24T11:41:36.299Z",
-    "pendingAttempts": 23,
-    "nextAttemptAt": "2026-12-28T07:19:37.916Z",
-    "pendingAttemptedAt": "2026-12-28T03:19:37.916Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3765/10644"
+    "pendingAttempts": 24,
+    "nextAttemptAt": "2026-12-28T11:59:16.860Z",
+    "pendingAttemptedAt": "2026-12-28T07:59:16.860Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 704/10644"
   },
   {
     "source": "SAFC Official",
@@ -1151,10 +1151,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a07f2ef0-0b68-11f1-89f7-fbd817790ce9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-24T14:22:22.598Z",
-    "pendingAttempts": 22,
-    "nextAttemptAt": "2026-12-28T07:19:07.236Z",
-    "pendingAttemptedAt": "2026-12-28T03:19:07.236Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 464/10644"
+    "pendingAttempts": 23,
+    "nextAttemptAt": "2026-12-28T11:58:49.720Z",
+    "pendingAttemptedAt": "2026-12-28T07:58:49.720Z",
+    "lastExtractionError": "تعذر استخراج نص المقال كاملًا"
   },
   {
     "source": "SAFC Official",
@@ -1165,10 +1165,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/796c4910-e5bf-11f1-9ff9-09810054b27b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T14:04:36.080Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-28T06:23:29.489Z",
-    "pendingAttemptedAt": "2026-12-28T02:23:29.489Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5351/10644"
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2026-12-28T11:58:29.546Z",
+    "pendingAttemptedAt": "2026-12-28T07:58:29.546Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 586/10644"
   },
   {
     "source": "SAFC Official",
@@ -1224,5 +1224,31 @@
     "nextAttemptAt": "2026-12-28T09:35:16.146Z",
     "pendingAttemptedAt": "2026-12-28T05:35:16.146Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: العنوان"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Kevin Phillips outlines position Sunderland ‘certainly’ need to bolster amid fresh injury update",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-kevin-phillips-injury-update-9525149",
+    "publishedAt": "2026-12-28T07:00:37.000Z",
+    "summary": "Sunderland striker Brian Brobbey is set for another spell on the sidelines",
+    "firstSeenAt": "2026-12-28T07:57:08.339Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-28T08:12:30.011Z",
+    "pendingAttemptedAt": "2026-12-28T07:57:30.011Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2755/3134"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Every Angle: Noah Sadiki’s stunning strike against Everton",
+    "url": "https://safc.com/news/2026/december/27/every-angle--noah-sadiki-s-stunning-strike-against-everton",
+    "publishedAt": "2026-12-27T17:24:00.000Z",
+    "summary": "Relive Noah Sadiki’s first Premier League goal from every angle following Sunderland’s 2-0 victory over Everton on Boxing Day.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/a8b379e0-028f-11f2-a47a-1d42899bacb6.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-28T07:57:08.341Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-28T08:13:05.965Z",
+    "pendingAttemptedAt": "2026-12-28T07:58:05.965Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 602/10644"
   }
 ]
