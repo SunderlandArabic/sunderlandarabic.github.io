@@ -1260,10 +1260,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f8ddca40-020a-11f2-9714-255ab8a8577b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T12:17:24.466Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-28T15:28:24.765Z",
-    "pendingAttemptedAt": "2026-12-28T14:28:24.765Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 458/10644"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-28T18:49:09.194Z",
+    "pendingAttemptedAt": "2026-12-28T16:49:09.194Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 432/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1272,10 +1272,10 @@
     "publishedAt": "2026-12-28T12:14:25.000Z",
     "summary": "Sunderland have announced a contract boost at the Academy of Light",
     "firstSeenAt": "2026-12-28T13:25:07.900Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-28T16:18:54.556Z",
-    "pendingAttemptedAt": "2026-12-28T15:18:54.556Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1692/2750"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-28T18:48:22.529Z",
+    "pendingAttemptedAt": "2026-12-28T16:48:22.529Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1801/2756"
   },
   {
     "source": "SAFC Official",
@@ -1286,10 +1286,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/7d02a720-02c7-11f2-8aac-f5c997a00737.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T15:16:53.186Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-28T16:32:07.156Z",
-    "pendingAttemptedAt": "2026-12-28T16:02:07.156Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/28/rob-mason-pays-tribute-to-sunderland-legend-bobby-kerr"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-28T17:47:20.515Z",
+    "pendingAttemptedAt": "2026-12-28T16:47:20.515Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1302/10644"
   },
   {
     "source": "SAFC Official",
@@ -1300,9 +1300,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a7061300-02c6-11f2-bbfc-d54094ad4daa.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T15:16:53.186Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-28T16:32:08.127Z",
-    "pendingAttemptedAt": "2026-12-28T16:02:08.127Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/28/sunderland-mourns-the-passing-of-former-captain-bobby-kerr"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-28T17:47:48.419Z",
+    "pendingAttemptedAt": "2026-12-28T16:47:48.419Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
