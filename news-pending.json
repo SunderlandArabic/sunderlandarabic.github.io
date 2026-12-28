@@ -1039,10 +1039,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/af4db4f0-fe20-11f1-af88-0dc28b0177d9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T16:02:14.236Z",
-    "pendingAttempts": 30,
-    "nextAttemptAt": "2026-12-28T15:33:12.297Z",
-    "pendingAttemptedAt": "2026-12-28T11:33:12.297Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3376/10644"
+    "pendingAttempts": 31,
+    "nextAttemptAt": "2026-12-29T03:18:32.254Z",
+    "pendingAttemptedAt": "2026-12-28T23:18:32.254Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4352/10644"
   },
   {
     "source": "SAFC Official",
@@ -1053,10 +1053,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/1e4355d0-feae-11f1-b1bd-a7db12a7a5d8.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T09:32:10.732Z",
-    "pendingAttempts": 28,
-    "nextAttemptAt": "2026-12-28T14:51:33.629Z",
-    "pendingAttemptedAt": "2026-12-28T10:51:33.629Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 389/10644"
+    "pendingAttempts": 29,
+    "nextAttemptAt": "2026-12-29T03:18:07.537Z",
+    "pendingAttemptedAt": "2026-12-28T23:18:07.537Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3003/10644"
   },
   {
     "source": "SAFC Official",
@@ -1081,10 +1081,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/c5a3e980-feb7-11f1-94d7-396460a5dfdb.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T13:44:54.296Z",
-    "pendingAttempts": 27,
-    "nextAttemptAt": "2026-12-28T14:50:55.774Z",
-    "pendingAttemptedAt": "2026-12-28T10:50:55.774Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 605/10644"
+    "pendingAttempts": 28,
+    "nextAttemptAt": "2026-12-29T03:17:43.541Z",
+    "pendingAttemptedAt": "2026-12-28T23:17:43.541Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 300/10644"
   },
   {
     "source": "SAFC Official",
