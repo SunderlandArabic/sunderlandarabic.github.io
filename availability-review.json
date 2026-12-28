@@ -1,44 +1,8 @@
 {
-  "updatedAt": "2026-12-28T00:49:58.814Z",
+  "updatedAt": "2026-12-28T08:56:45.381Z",
   "updatedLabel": "٢٨ ديسمبر ٢٠٢٦",
   "note": "هذه مرشحات من مصادر صحفية وليست حالات معتمدة. راجع الرابط قبل إضافتها إلى مركز الغيابات.",
   "candidates": [
-    {
-      "name": "عمر ألديريتي",
-      "type": "injury",
-      "source": "Sunderland Echo",
-      "title": "Agent outlines cause of Sunderland star’s injury woes amid ‘back soon’ claim",
-      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-omar-alderete-9524217",
-      "sourceDate": "2026-12-23T13:00:58.000Z",
-      "excerpt": "Agent outlines cause of Sunderland star’s injury woes amid ‘back soon’ claim وكيل أعمال مدافع سندرلاند يكشف سبب معاناته مع الإصابات ويؤكد اقتراب عودته للملاعب Omar Alderete’s agent has been discussing the Sunderland defender’s recent fitness problems. تحدث وكيل أعمال مدافع نادي سندرلاند عمر ألديريتي عن المشاكل البدنية التي تواجه اللاعب هذا الموسم، مشيراً إلى أن مشاركته مع منتخب باراجواي في بطولة كأس العالم هي السبب ا"
-    },
-    {
-      "name": "برايان بروبي",
-      "type": "injury",
-      "source": "Sunderland Echo",
-      "title": "Régis Le Bris issues Sunderland team news update ahead of Everton clash and confirms Brian Brobbey blow",
-      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-regis-le-bris-everton-9524703",
-      "sourceDate": "2026-12-23T14:11:24.000Z",
-      "excerpt": "Régis Le Bris issues Sunderland team news update ahead of Everton clash and confirms Brian Brobbey blow ريجيس لي بريس يكشف آخر مستجدات تشكيلة سندرلاند قبل مواجهة إيفرتون ويؤكد إصابة بريان بروبي Sunderland are back in Premier League action when they face Everton on Boxing Day أعلن مدرب نادي سندرلاند، ريجيس لي بريس، عن تعرض المهاجم بريان بروبي لإصابة عضلية ج"
-    },
-    {
-      "name": "رومين ماندل",
-      "type": "injury",
-      "source": "Sunderland Echo",
-      "title": "Régis Le Bris drops exciting Dan Ballard update and explains Romaine Mundle injury latest at Sunderland",
-      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-news-dan-ballard-romaine-mundle-9524936",
-      "sourceDate": "2026-12-23T16:30:06.000Z",
-      "excerpt": "Régis Le Bris drops exciting Dan Ballard update and explains Romaine Mundle injury latest at Sunderland ريجيس لي بريس يكشف عن تطورات مشجعة بشأن دان بالارد ويشرح وضع إصابة رومين موندل في سندرلاند Sunderland could welcome a key figure back to their squad at Everton on Boxing Day أعلن مدرب نادي سندرلاند ريجيس لي بريس عن اقتراب عودة المد"
-    },
-    {
-      "name": "دان بالارد",
-      "type": "injury",
-      "source": "Sunderland Echo",
-      "title": "Régis Le Bris drops exciting Dan Ballard update and explains Romaine Mundle injury latest at Sunderland",
-      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-news-dan-ballard-romaine-mundle-9524936",
-      "sourceDate": "2026-12-23T16:30:06.000Z",
-      "excerpt": "Régis Le Bris drops exciting Dan Ballard update and explains Romaine Mundle injury latest at Sunderland ريجيس لي بريس يكشف عن تطورات مشجعة بشأن دان بالارد ويشرح وضع إصابة رومين موندل في سندرلاند Sunderland could welcome a key figure back to their squad at Everton on Boxing Day أعلن مدرب نادي سندرلان"
-    },
     {
       "name": "حبيب ديارا",
       "type": "injury",
@@ -49,6 +13,15 @@
       "excerpt": "Régis Le Bris hints at interesting Habib Diarra tactical decision at Sunderland over festive fixtures ريجيس لي بريس يلمح إلى قرار تكتيكي مثير بشأن حبيب ديارا في سندرلاند خلال مباريات الأعياد Habib Diarra looks set to be a huge player for Sunderland in the weeks ahead as they battle an ongoing injury crisis"
     },
     {
+      "name": "دان بالارد",
+      "type": "injury",
+      "source": "Sunderland Echo",
+      "title": "Sunderland injury latest: Brian Brobbey, Granit Xhaka, Dan Ballard and Wilson Isidor predicted return dates ahead of Everton clash",
+      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-latest-everton-predicted-return-dates-9527068",
+      "sourceDate": "2026-12-26T09:00:51.000Z",
+      "excerpt": "Sunderland injury latest: Brian Brobbey, Granit Xhaka, Dan Ballard and Wilson Isidor predicted return dates ahead of Everton clash آخر مستجدات إصابات سندرلاند: مواعيد العودة المتوقعة لكل من بريان بروبي، غرانيت تشاكا، دان بالارد ويلسون إيزيدور قبل مواجهة إيفرتون The latest Sunderland injury news and predicted return dates ahe"
+    },
+    {
       "name": "غرانيت تشاكا",
       "type": "injury",
       "source": "Sunderland Echo",
@@ -56,6 +29,15 @@
       "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-latest-everton-predicted-return-dates-9527068",
       "sourceDate": "2026-12-26T09:00:51.000Z",
       "excerpt": "Sunderland injury latest: Brian Brobbey, Granit Xhaka, Dan Ballard and Wilson Isidor predicted return dates ahead of Everton clash آخر مستجدات إصابات سندرلاند: مواعيد العودة المتوقعة لكل من بريان بروبي، غرانيت تشاكا، دان بالارد ويلسون إيزيدور قبل مواجهة إيفرتون The latest Sunderland injury news and predicted ret"
+    },
+    {
+      "name": "برايان بروبي",
+      "type": "injury",
+      "source": "Sunderland Echo",
+      "title": "Sunderland injury latest: Brian Brobbey, Granit Xhaka, Dan Ballard and Wilson Isidor predicted return dates ahead of Everton clash",
+      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-latest-everton-predicted-return-dates-9527068",
+      "sourceDate": "2026-12-26T09:00:51.000Z",
+      "excerpt": "Sunderland injury latest: Brian Brobbey, Granit Xhaka, Dan Ballard and Wilson Isidor predicted return dates ahead of Everton clash آخر مستجدات إصابات سندرلاند: مواعيد العودة المتوقعة لكل من بريان بروبي، غرانيت تشاكا، دان بالارد ويلسون إيزيدور قبل مواجهة إيفرتون The latest Sunderland injury news and"
     },
     {
       "name": "Wilson Isidor",
