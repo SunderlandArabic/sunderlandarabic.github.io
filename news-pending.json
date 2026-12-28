@@ -1025,10 +1025,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8a5499c0-fdee-11f1-b9b4-f385df2a186c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T12:47:39.610Z",
-    "pendingAttempts": 29,
-    "nextAttemptAt": "2026-12-28T04:17:11.704Z",
-    "pendingAttemptedAt": "2026-12-28T00:17:11.704Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 361/10644"
+    "pendingAttempts": 30,
+    "nextAttemptAt": "2026-12-28T09:37:11.546Z",
+    "pendingAttemptedAt": "2026-12-28T05:37:11.546Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 574/10644"
   },
   {
     "source": "SAFC Official",
@@ -1179,10 +1179,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b16c3a00-0153-11f2-b249-553c10eab2ba.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T17:43:33.501Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2026-12-28T05:26:41.959Z",
-    "pendingAttemptedAt": "2026-12-28T01:26:41.959Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 613/10644"
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2026-12-28T09:35:40.231Z",
+    "pendingAttemptedAt": "2026-12-28T05:35:40.231Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 385/10644"
   },
   {
     "source": "SAFC Official",
@@ -1193,10 +1193,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a5452410-0150-11f2-bf05-2b457bfe21ec.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T17:43:33.501Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2026-12-28T05:27:06.456Z",
-    "pendingAttemptedAt": "2026-12-28T01:27:06.456Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 647/10644"
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2026-12-28T09:36:06.084Z",
+    "pendingAttemptedAt": "2026-12-28T05:36:06.084Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 684/10644"
   },
   {
     "source": "SAFC Official",
@@ -1207,10 +1207,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9f3dd360-014f-11f2-b291-3f652f24aea6.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T17:43:33.501Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2026-12-28T05:27:38.942Z",
-    "pendingAttemptedAt": "2026-12-28T01:27:38.942Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 455/10644"
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2026-12-28T09:36:41.148Z",
+    "pendingAttemptedAt": "2026-12-28T05:36:41.148Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4965/10644"
   },
   {
     "source": "Roker Report",
@@ -1220,9 +1220,9 @@
     "feedText": "It’s the day after our Boxing Day win and with Chris suffering from festive heartburn and Martin smelling of BBQ, they find time to gather to enjoy Sunderland’s victory over Everton all over again!\n\n📧 Email us: ⁠ ⁠⁠ HawayThePodcastSAFC@Gmail.com ⁠⁠ ⁠\n\n📱 Social media: We’re @RokerReport on almost every platform.\n\nThis episode is brought to you in association with the fantastic team at Andy’s Man Club Sunderland.\n\nANDYSMANCLUB is a men’s suicide prevention charity offering free, peer-to-peer support groups across the UK and online, helping to end the stigma surrounding men’s mental health through the power of conversation.\n\nSunderland meetings take place every Monday at 7pm (excluding Bank Holidays). No referral or registration is needed, and there’s no pressure to speak.",
     "summary": "",
     "firstSeenAt": "2026-12-27T12:01:31.747Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-28T05:26:14.607Z",
-    "pendingAttemptedAt": "2026-12-28T01:26:14.607Z",
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-28T09:35:16.146Z",
+    "pendingAttemptedAt": "2026-12-28T05:35:16.146Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: العنوان"
   }
 ]
