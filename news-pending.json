@@ -1179,10 +1179,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b16c3a00-0153-11f2-b249-553c10eab2ba.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T17:43:33.501Z",
-    "pendingAttempts": 16,
-    "nextAttemptAt": "2026-12-29T07:09:17.331Z",
-    "pendingAttemptedAt": "2026-12-29T03:09:17.331Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/26/le-bris--we-are-growing-together"
+    "pendingAttempts": 17,
+    "nextAttemptAt": "2026-12-29T14:35:12.451Z",
+    "pendingAttemptedAt": "2026-12-29T10:35:12.451Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -1193,10 +1193,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a5452410-0150-11f2-bf05-2b457bfe21ec.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T17:43:33.501Z",
-    "pendingAttempts": 16,
-    "nextAttemptAt": "2026-12-29T09:09:21.928Z",
-    "pendingAttemptedAt": "2026-12-29T05:09:21.928Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 705/10644"
+    "pendingAttempts": 17,
+    "nextAttemptAt": "2026-12-29T14:35:43.390Z",
+    "pendingAttemptedAt": "2026-12-29T10:35:43.390Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 496/10644"
   },
   {
     "source": "SAFC Official",
@@ -1294,15 +1294,17 @@
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1375/2578"
   },
   {
-    "source": "Sunderland Echo",
-    "title": "Sunderland mourn legendary captain Bobby Kerr, who has died aged 79",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-mourns-little-general-bobby-kerr-who-has-died-aged-79-9529234",
-    "publishedAt": "2026-12-28T14:43:19.000Z",
-    "summary": "Sunderland are mourning the death of legendary captain Bobby Kerr",
-    "firstSeenAt": "2026-12-29T09:47:38.025Z",
+    "source": "SAFC Official",
+    "title": "Danso: We’re going to keep pushing",
+    "url": "https://safc.com/news/2026/december/29/danso--we-re-going-to-keep-pushing",
+    "publishedAt": "2026-12-29T10:00:00.000Z",
+    "summary": "Kevin Danso has stressed the importance of maintaining focus and continuing to improve as Sunderland look to build on their recent Premier League momentum.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/677ecab0-0154-11f2-b249-553c10eab2ba.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-29T10:34:11.627Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-29T10:03:12.986Z",
-    "pendingAttemptedAt": "2026-12-29T09:48:12.986Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-mourns-little-general-bobby-kerr-who-has-died-aged-79-9529234"
+    "nextAttemptAt": "2026-12-29T10:49:34.157Z",
+    "pendingAttemptedAt": "2026-12-29T10:34:34.157Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 505/10644"
   }
 ]
