@@ -1316,9 +1316,9 @@
     "publishedAt": "2026-12-28T14:43:19.000Z",
     "summary": "Sunderland are mourning the death of legendary captain Bobby Kerr",
     "firstSeenAt": "2026-12-29T11:23:07.713Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-29T16:45:38.967Z",
-    "pendingAttemptedAt": "2026-12-29T16:30:38.967Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-29T19:14:26.323Z",
+    "pendingAttemptedAt": "2026-12-29T18:44:26.323Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-mourns-little-general-bobby-kerr-who-has-died-aged-79-9529234"
   },
   {
@@ -1356,9 +1356,9 @@
     "publishedAt": "2026-12-28T17:00:06.000Z",
     "summary": "Noah Sadiki lifts the lid on his growing partnership with Jules Ahoka and reflects on his first Premier League goal",
     "firstSeenAt": "2026-12-29T12:11:45.104Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-29T17:00:36.532Z",
-    "pendingAttemptedAt": "2026-12-29T16:30:36.532Z",
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-29T19:44:25.850Z",
+    "pendingAttemptedAt": "2026-12-29T18:44:25.850Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/noah-sadiki-jules-ahoka-clever-sunderland-tactic-9528615"
   },
   {
@@ -1384,10 +1384,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b0ae4530-0398-11f2-b774-1579c4bcef88.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T17:17:37.137Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-29T18:28:18.454Z",
-    "pendingAttemptedAt": "2026-12-29T17:58:18.454Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 422/10644"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-29T19:44:23.629Z",
+    "pendingAttemptedAt": "2026-12-29T18:44:23.629Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1780/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1396,9 +1396,9 @@
     "publishedAt": "2026-12-29T16:30:09.000Z",
     "summary": "Former Sunderland winger James McClean has brought an end to his playing career",
     "firstSeenAt": "2026-12-29T17:17:37.137Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-29T18:28:20.813Z",
-    "pendingAttemptedAt": "2026-12-29T17:58:20.813Z",
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-29T19:44:25.043Z",
+    "pendingAttemptedAt": "2026-12-29T18:44:25.043Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/former-sunderland-winger-confirms-retirement-9530873"
   }
 ]
