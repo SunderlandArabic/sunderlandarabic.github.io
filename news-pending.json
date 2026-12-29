@@ -1234,10 +1234,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a8b379e0-028f-11f2-a47a-1d42899bacb6.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T07:57:08.341Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-29T13:49:11.886Z",
-    "pendingAttemptedAt": "2026-12-29T09:49:11.886Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 750/10644"
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2026-12-29T23:37:01.142Z",
+    "pendingAttemptedAt": "2026-12-29T19:37:01.142Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 609/10644"
   },
   {
     "source": "SAFC Official",
@@ -1248,10 +1248,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f8ddca40-020a-11f2-9714-255ab8a8577b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T12:17:24.466Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-29T13:48:41.798Z",
-    "pendingAttemptedAt": "2026-12-29T09:48:41.798Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-29T23:36:27.454Z",
+    "pendingAttemptedAt": "2026-12-29T19:36:27.454Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 377/10644"
   },
   {
     "source": "SAFC Official",
@@ -1276,10 +1276,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a7061300-02c6-11f2-bbfc-d54094ad4daa.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T15:16:53.186Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-29T12:51:16.661Z",
-    "pendingAttemptedAt": "2026-12-29T08:51:16.661Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 471/10644"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-29T23:35:44.672Z",
+    "pendingAttemptedAt": "2026-12-29T19:35:44.672Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 390/10644"
   },
   {
     "source": "SAFC Official",
@@ -1308,18 +1308,6 @@
     "nextAttemptAt": "2026-12-29T21:20:00.851Z",
     "pendingAttemptedAt": "2026-12-29T17:20:00.851Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Sunderland mourn legendary captain Bobby Kerr, who has died aged 79",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-mourns-little-general-bobby-kerr-who-has-died-aged-79-9529234",
-    "publishedAt": "2026-12-28T14:43:19.000Z",
-    "summary": "Sunderland are mourning the death of legendary captain Bobby Kerr",
-    "firstSeenAt": "2026-12-29T11:23:07.713Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-29T19:14:26.323Z",
-    "pendingAttemptedAt": "2026-12-29T18:44:26.323Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-mourns-little-general-bobby-kerr-who-has-died-aged-79-9529234"
   },
   {
     "source": "SAFC Official",
@@ -1370,10 +1358,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/ea446ac0-0386-11f2-97b4-7b40463ed507.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T14:10:54.732Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-29T19:19:36.489Z",
-    "pendingAttemptedAt": "2026-12-29T17:19:36.489Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 608/10644"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-29T23:34:53.356Z",
+    "pendingAttemptedAt": "2026-12-29T19:34:53.356Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
