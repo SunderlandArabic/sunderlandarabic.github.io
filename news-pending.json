@@ -1304,9 +1304,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9007e7b0-0379-11f2-8aab-a71d25b1ec59.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T11:23:07.712Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-29T17:02:13.711Z",
-    "pendingAttemptedAt": "2026-12-29T15:02:13.711Z",
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-29T21:20:00.851Z",
+    "pendingAttemptedAt": "2026-12-29T17:20:00.851Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -1370,9 +1370,35 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/ea446ac0-0386-11f2-97b4-7b40463ed507.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T14:10:54.732Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-29T16:44:03.928Z",
-    "pendingAttemptedAt": "2026-12-29T15:44:03.928Z",
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-29T19:19:36.489Z",
+    "pendingAttemptedAt": "2026-12-29T17:19:36.489Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 608/10644"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Preview: Sunderland travel to Old Trafford",
+    "url": "https://safc.com/news/2026/december/29/preview--sunderland-travel-to-old-trafford",
+    "publishedAt": "2026-12-29T17:00:00.000Z",
+    "summary": "Sunderland’s hectic festive fixture list continues as The Lads prepare for a trip to Old Trafford to take on Manchester United.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/b0ae4530-0398-11f2-b774-1579c4bcef88.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-29T17:17:37.137Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-29T17:33:43.790Z",
+    "pendingAttemptedAt": "2026-12-29T17:18:43.790Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Former Sunderland winger confirms retirement after ‘rollercoaster of emotions’",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/former-sunderland-winger-confirms-retirement-9530873",
+    "publishedAt": "2026-12-29T16:30:09.000Z",
+    "summary": "Former Sunderland winger James McClean has brought an end to his playing career",
+    "firstSeenAt": "2026-12-29T17:17:37.137Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-29T17:33:44.887Z",
+    "pendingAttemptedAt": "2026-12-29T17:18:44.887Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/former-sunderland-winger-confirms-retirement-9530873"
   }
 ]
