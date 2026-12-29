@@ -1165,10 +1165,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/796c4910-e5bf-11f1-9ff9-09810054b27b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T14:04:36.080Z",
-    "pendingAttempts": 15,
-    "nextAttemptAt": "2026-12-29T01:09:37.390Z",
-    "pendingAttemptedAt": "2026-12-28T21:09:37.390Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 439/10644"
+    "pendingAttempts": 16,
+    "nextAttemptAt": "2026-12-29T07:09:18.267Z",
+    "pendingAttemptedAt": "2026-12-29T03:09:18.267Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/26/-team-news--sadiki-starts-as-isidor-and-ballard-return"
   },
   {
     "source": "SAFC Official",
@@ -1179,10 +1179,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b16c3a00-0153-11f2-b249-553c10eab2ba.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T17:43:33.501Z",
-    "pendingAttempts": 15,
-    "nextAttemptAt": "2026-12-29T01:52:16.754Z",
-    "pendingAttemptedAt": "2026-12-28T21:52:16.754Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 585/10644"
+    "pendingAttempts": 16,
+    "nextAttemptAt": "2026-12-29T07:09:17.331Z",
+    "pendingAttemptedAt": "2026-12-29T03:09:17.331Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/26/le-bris--we-are-growing-together"
   },
   {
     "source": "SAFC Official",
@@ -1220,10 +1220,10 @@
     "feedText": "It’s the day after our Boxing Day win and with Chris suffering from festive heartburn and Martin smelling of BBQ, they find time to gather to enjoy Sunderland’s victory over Everton all over again!\n\n📧 Email us: ⁠ ⁠⁠ HawayThePodcastSAFC@Gmail.com ⁠⁠ ⁠\n\n📱 Social media: We’re @RokerReport on almost every platform.\n\nThis episode is brought to you in association with the fantastic team at Andy’s Man Club Sunderland.\n\nANDYSMANCLUB is a men’s suicide prevention charity offering free, peer-to-peer support groups across the UK and online, helping to end the stigma surrounding men’s mental health through the power of conversation.\n\nSunderland meetings take place every Monday at 7pm (excluding Bank Holidays). No referral or registration is needed, and there’s no pressure to speak.",
     "summary": "",
     "firstSeenAt": "2026-12-27T12:01:31.747Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2026-12-29T01:51:53.678Z",
-    "pendingAttemptedAt": "2026-12-28T21:51:53.678Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2026-12-29T07:09:15.683Z",
+    "pendingAttemptedAt": "2026-12-29T03:09:15.683Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: العنوان"
   },
   {
     "source": "SAFC Official",
@@ -1280,5 +1280,29 @@
     "nextAttemptAt": "2026-12-29T05:15:14.355Z",
     "pendingAttemptedAt": "2026-12-29T01:15:14.355Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 707/10644"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Noah Sadiki reveals clever Jules Ahoka tactic Sunderland duo use to confuse Premier League opponents",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/noah-sadiki-jules-ahoka-clever-sunderland-tactic-9528615",
+    "publishedAt": "2026-12-28T17:00:06.000Z",
+    "summary": "Noah Sadiki lifts the lid on his growing partnership with Jules Ahoka and reflects on his first Premier League goal",
+    "firstSeenAt": "2026-12-29T03:09:09.738Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-29T03:24:10.839Z",
+    "pendingAttemptedAt": "2026-12-29T03:09:10.839Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/noah-sadiki-jules-ahoka-clever-sunderland-tactic-9528615"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Sunderland mourn legendary captain Bobby Kerr, who has died aged 79",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-mourns-little-general-bobby-kerr-who-has-died-aged-79-9529234",
+    "publishedAt": "2026-12-28T14:43:19.000Z",
+    "summary": "Sunderland are mourning the death of legendary captain Bobby Kerr",
+    "firstSeenAt": "2026-12-29T03:09:09.738Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-29T03:24:11.257Z",
+    "pendingAttemptedAt": "2026-12-29T03:09:11.257Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-mourns-little-general-bobby-kerr-who-has-died-aged-79-9529234"
   }
 ]
