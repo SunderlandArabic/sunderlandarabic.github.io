@@ -1290,10 +1290,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/677ecab0-0154-11f2-b249-553c10eab2ba.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T10:34:11.627Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-29T13:14:23.189Z",
-    "pendingAttemptedAt": "2026-12-29T12:14:23.189Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-29T17:46:07.826Z",
+    "pendingAttemptedAt": "2026-12-29T15:46:07.826Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 302/10644"
   },
   {
     "source": "SAFC Official",
@@ -1328,10 +1328,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f12c94a0-037e-11f2-8674-87b7553e8a41.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T12:11:45.102Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-29T15:12:23.983Z",
-    "pendingAttemptedAt": "2026-12-29T14:12:23.983Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 430/10644"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-29T17:44:43.012Z",
+    "pendingAttemptedAt": "2026-12-29T15:44:43.012Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 426/10644"
   },
   {
     "source": "SAFC Official",
@@ -1342,10 +1342,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/42c41200-a2f1-11f1-8e1a-c77912ccefc5.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T12:11:45.102Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-29T15:12:53.471Z",
-    "pendingAttemptedAt": "2026-12-29T14:12:53.471Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 941/10644"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-29T17:45:21.833Z",
+    "pendingAttemptedAt": "2026-12-29T15:45:21.833Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "Sunderland Echo",
@@ -1354,8 +1354,10 @@
     "publishedAt": "2026-12-28T17:00:06.000Z",
     "summary": "Noah Sadiki lifts the lid on his growing partnership with Jules Ahoka and reflects on his first Premier League goal",
     "firstSeenAt": "2026-12-29T12:11:45.104Z",
-    "pendingAttempts": 0,
-    "nextAttemptAt": ""
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-29T16:01:09.037Z",
+    "pendingAttemptedAt": "2026-12-29T15:46:09.037Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/noah-sadiki-jules-ahoka-clever-sunderland-tactic-9528615"
   },
   {
     "source": "Sunderland Echo",
@@ -1378,9 +1380,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/ea446ac0-0386-11f2-97b4-7b40463ed507.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T14:10:54.732Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-29T15:31:25.074Z",
-    "pendingAttemptedAt": "2026-12-29T15:01:25.074Z",
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-29T16:44:03.928Z",
+    "pendingAttemptedAt": "2026-12-29T15:44:03.928Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
