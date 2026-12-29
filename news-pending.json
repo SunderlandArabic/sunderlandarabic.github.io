@@ -1220,9 +1220,9 @@
     "feedText": "It’s the day after our Boxing Day win and with Chris suffering from festive heartburn and Martin smelling of BBQ, they find time to gather to enjoy Sunderland’s victory over Everton all over again!\n\n📧 Email us: ⁠ ⁠⁠ HawayThePodcastSAFC@Gmail.com ⁠⁠ ⁠\n\n📱 Social media: We’re @RokerReport on almost every platform.\n\nThis episode is brought to you in association with the fantastic team at Andy’s Man Club Sunderland.\n\nANDYSMANCLUB is a men’s suicide prevention charity offering free, peer-to-peer support groups across the UK and online, helping to end the stigma surrounding men’s mental health through the power of conversation.\n\nSunderland meetings take place every Monday at 7pm (excluding Bank Holidays). No referral or registration is needed, and there’s no pressure to speak.",
     "summary": "",
     "firstSeenAt": "2026-12-27T12:01:31.747Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-29T07:09:15.683Z",
-    "pendingAttemptedAt": "2026-12-29T03:09:15.683Z",
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2026-12-29T12:51:28.372Z",
+    "pendingAttemptedAt": "2026-12-29T08:51:28.372Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: العنوان"
   },
   {
@@ -1276,10 +1276,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a7061300-02c6-11f2-bbfc-d54094ad4daa.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T15:16:53.186Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-29T05:15:14.355Z",
-    "pendingAttemptedAt": "2026-12-29T01:15:14.355Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 707/10644"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-29T12:51:16.661Z",
+    "pendingAttemptedAt": "2026-12-29T08:51:16.661Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 471/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1288,9 +1288,9 @@
     "publishedAt": "2026-12-29T07:00:59.000Z",
     "summary": "Robin Roefs praises Sunderland’s travelling supporters and looks ahead to the trip to Old Trafford",
     "firstSeenAt": "2026-12-29T07:57:26.348Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-29T08:12:37.916Z",
-    "pendingAttemptedAt": "2026-12-29T07:57:37.915Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2534/2591"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-29T09:20:49.708Z",
+    "pendingAttemptedAt": "2026-12-29T08:50:49.708Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2066/2578"
   }
 ]
