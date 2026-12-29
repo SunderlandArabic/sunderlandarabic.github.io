@@ -1193,10 +1193,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a5452410-0150-11f2-bf05-2b457bfe21ec.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T17:43:33.501Z",
-    "pendingAttempts": 15,
-    "nextAttemptAt": "2026-12-29T03:55:59.698Z",
-    "pendingAttemptedAt": "2026-12-28T23:55:59.698Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 493/10644"
+    "pendingAttempts": 16,
+    "nextAttemptAt": "2026-12-29T09:09:21.928Z",
+    "pendingAttemptedAt": "2026-12-29T05:09:21.928Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 705/10644"
   },
   {
     "source": "SAFC Official",
@@ -1234,10 +1234,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a8b379e0-028f-11f2-a47a-1d42899bacb6.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T07:57:08.341Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-29T03:55:28.569Z",
-    "pendingAttemptedAt": "2026-12-28T23:55:28.569Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 775/10644"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-29T09:08:35.698Z",
+    "pendingAttemptedAt": "2026-12-29T05:08:35.698Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1352/10644"
   },
   {
     "source": "SAFC Official",
@@ -1248,10 +1248,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f8ddca40-020a-11f2-9714-255ab8a8577b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T12:17:24.466Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-29T03:54:59.898Z",
-    "pendingAttemptedAt": "2026-12-28T23:54:59.898Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 595/10644"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-29T09:08:11.184Z",
+    "pendingAttemptedAt": "2026-12-29T05:08:11.184Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 444/10644"
   },
   {
     "source": "SAFC Official",
@@ -1280,29 +1280,5 @@
     "nextAttemptAt": "2026-12-29T05:15:14.355Z",
     "pendingAttemptedAt": "2026-12-29T01:15:14.355Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 707/10644"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Noah Sadiki reveals clever Jules Ahoka tactic Sunderland duo use to confuse Premier League opponents",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/noah-sadiki-jules-ahoka-clever-sunderland-tactic-9528615",
-    "publishedAt": "2026-12-28T17:00:06.000Z",
-    "summary": "Noah Sadiki lifts the lid on his growing partnership with Jules Ahoka and reflects on his first Premier League goal",
-    "firstSeenAt": "2026-12-29T03:09:09.738Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-29T03:24:10.839Z",
-    "pendingAttemptedAt": "2026-12-29T03:09:10.839Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/noah-sadiki-jules-ahoka-clever-sunderland-tactic-9528615"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Sunderland mourn legendary captain Bobby Kerr, who has died aged 79",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-mourns-little-general-bobby-kerr-who-has-died-aged-79-9529234",
-    "publishedAt": "2026-12-28T14:43:19.000Z",
-    "summary": "Sunderland are mourning the death of legendary captain Bobby Kerr",
-    "firstSeenAt": "2026-12-29T03:09:09.738Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-29T03:24:11.257Z",
-    "pendingAttemptedAt": "2026-12-29T03:09:11.257Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-mourns-little-general-bobby-kerr-who-has-died-aged-79-9529234"
   }
 ]
