@@ -1207,10 +1207,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9f3dd360-014f-11f2-b291-3f652f24aea6.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T17:43:33.501Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2026-12-29T00:24:23.196Z",
-    "pendingAttemptedAt": "2026-12-28T20:24:23.196Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 624/10644"
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2026-12-29T05:15:39.533Z",
+    "pendingAttemptedAt": "2026-12-29T01:15:39.533Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 393/10644"
   },
   {
     "source": "Roker Report",
@@ -1262,10 +1262,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/7d02a720-02c7-11f2-8aac-f5c997a00737.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T15:16:53.186Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-29T00:23:31.358Z",
-    "pendingAttemptedAt": "2026-12-28T20:23:31.358Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 339/10644"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-29T05:14:43.425Z",
+    "pendingAttemptedAt": "2026-12-29T01:14:43.425Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 529/10644"
   },
   {
     "source": "SAFC Official",
@@ -1276,21 +1276,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a7061300-02c6-11f2-bbfc-d54094ad4daa.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T15:16:53.186Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-29T00:23:58.145Z",
-    "pendingAttemptedAt": "2026-12-28T20:23:58.145Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 495/10644"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Sunderland mourn legendary captain Bobby Kerr, who has died aged 79",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-mourns-little-general-bobby-kerr-who-has-died-aged-79-9529234",
-    "publishedAt": "2026-12-28T14:43:19.000Z",
-    "summary": "Sunderland are mourning the death of legendary captain Bobby Kerr",
-    "firstSeenAt": "2026-12-28T23:54:23.984Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-29T00:09:28.419Z",
-    "pendingAttemptedAt": "2026-12-28T23:54:28.419Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-mourns-little-general-bobby-kerr-who-has-died-aged-79-9529234"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-29T05:15:14.355Z",
+    "pendingAttemptedAt": "2026-12-29T01:15:14.355Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 707/10644"
   }
 ]
