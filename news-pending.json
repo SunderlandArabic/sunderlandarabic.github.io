@@ -1282,18 +1282,6 @@
     "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 471/10644"
   },
   {
-    "source": "Sunderland Echo",
-    "title": "Robin Roefs makes telling Sunderland fans admission and looks ahead to Manchester United clash",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/robin-roefs-makes-telling-sunderland-fans-admission-and-looks-ahead-to-manchester-united-clash-9527970",
-    "publishedAt": "2026-12-29T07:00:59.000Z",
-    "summary": "Robin Roefs praises Sunderland’s travelling supporters and looks ahead to the trip to Old Trafford",
-    "firstSeenAt": "2026-12-29T07:57:26.348Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-29T10:48:10.408Z",
-    "pendingAttemptedAt": "2026-12-29T09:48:10.408Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1375/2578"
-  },
-  {
     "source": "SAFC Official",
     "title": "Danso: We’re going to keep pushing",
     "url": "https://safc.com/news/2026/december/29/danso--we-re-going-to-keep-pushing",
@@ -1302,9 +1290,45 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/677ecab0-0154-11f2-b249-553c10eab2ba.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T10:34:11.627Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-29T11:54:44.390Z",
+    "pendingAttemptedAt": "2026-12-29T11:24:44.390Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 349/10644"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Hume the one to go for in FPL",
+    "url": "https://safc.com/news/2026/december/29/hume-the-one-to-go-for-in-fpl",
+    "publishedAt": "2026-12-29T11:19:33.000Z",
+    "summary": "Sunderland have teamed up with Fantasy Football Scout to help bring you hints, tips and advice during the 2026-27 Fantasy Premier League (FPL) season.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/9007e7b0-0379-11f2-8aab-a71d25b1ec59.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-29T11:23:07.712Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-29T10:49:34.157Z",
-    "pendingAttemptedAt": "2026-12-29T10:34:34.157Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 505/10644"
+    "nextAttemptAt": "2026-12-29T11:38:54.451Z",
+    "pendingAttemptedAt": "2026-12-29T11:23:54.451Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Régis Le Bris issues early team news update for Man Utd and drops encouraging Wilson Isidor hint",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-injury-news-wilson-isidor-9530027",
+    "publishedAt": "2026-12-29T11:00:04.000Z",
+    "summary": "Sunderland are quickly back in Premier League action as they face Manchester United on Wednesday evening",
+    "firstSeenAt": "2026-12-29T11:23:07.712Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-29T11:39:05.634Z",
+    "pendingAttemptedAt": "2026-12-29T11:24:05.634Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Sunderland mourn legendary captain Bobby Kerr, who has died aged 79",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-mourns-little-general-bobby-kerr-who-has-died-aged-79-9529234",
+    "publishedAt": "2026-12-28T14:43:19.000Z",
+    "summary": "Sunderland are mourning the death of legendary captain Bobby Kerr",
+    "firstSeenAt": "2026-12-29T11:23:07.713Z",
+    "pendingAttempts": 0,
+    "nextAttemptAt": ""
   }
 ]
