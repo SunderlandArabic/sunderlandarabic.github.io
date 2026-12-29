@@ -1262,10 +1262,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/7d02a720-02c7-11f2-8aac-f5c997a00737.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T15:16:53.186Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-29T11:58:10.916Z",
-    "pendingAttemptedAt": "2026-12-29T07:58:10.916Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 434/10644"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-29T20:31:25.940Z",
+    "pendingAttemptedAt": "2026-12-29T16:31:25.940Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 576/10644"
   },
   {
     "source": "SAFC Official",
@@ -1316,8 +1316,10 @@
     "publishedAt": "2026-12-28T14:43:19.000Z",
     "summary": "Sunderland are mourning the death of legendary captain Bobby Kerr",
     "firstSeenAt": "2026-12-29T11:23:07.713Z",
-    "pendingAttempts": 0,
-    "nextAttemptAt": ""
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-29T16:45:38.967Z",
+    "pendingAttemptedAt": "2026-12-29T16:30:38.967Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-mourns-little-general-bobby-kerr-who-has-died-aged-79-9529234"
   },
   {
     "source": "SAFC Official",
@@ -1354,22 +1356,10 @@
     "publishedAt": "2026-12-28T17:00:06.000Z",
     "summary": "Noah Sadiki lifts the lid on his growing partnership with Jules Ahoka and reflects on his first Premier League goal",
     "firstSeenAt": "2026-12-29T12:11:45.104Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-29T16:01:09.037Z",
-    "pendingAttemptedAt": "2026-12-29T15:46:09.037Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-29T17:00:36.532Z",
+    "pendingAttemptedAt": "2026-12-29T16:30:36.532Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/noah-sadiki-jules-ahoka-clever-sunderland-tactic-9528615"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "The tricky Sunderland call Régis Le Bris faces at Man Utd and his three potential options explained",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-man-utd-premier-league-news-9529717",
-    "publishedAt": "2026-12-29T12:30:07.000Z",
-    "summary": "Sunderland are back in Premier League action at Old Trafford on Wednesday night",
-    "firstSeenAt": "2026-12-29T13:12:05.450Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-29T16:01:27.796Z",
-    "pendingAttemptedAt": "2026-12-29T15:01:27.796Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-man-utd-premier-league-news-9529717"
   },
   {
     "source": "SAFC Official",
