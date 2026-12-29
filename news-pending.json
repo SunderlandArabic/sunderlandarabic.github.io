@@ -1304,10 +1304,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9007e7b0-0379-11f2-8aab-a71d25b1ec59.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T11:23:07.712Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-29T12:43:26.896Z",
-    "pendingAttemptedAt": "2026-12-29T12:13:26.896Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-29T14:14:29.056Z",
+    "pendingAttemptedAt": "2026-12-29T13:14:29.056Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4276/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1316,10 +1316,10 @@
     "publishedAt": "2026-12-29T11:00:04.000Z",
     "summary": "Sunderland are quickly back in Premier League action as they face Manchester United on Wednesday evening",
     "firstSeenAt": "2026-12-29T11:23:07.712Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-29T12:43:54.555Z",
-    "pendingAttemptedAt": "2026-12-29T12:13:54.555Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-29T14:14:52.103Z",
+    "pendingAttemptedAt": "2026-12-29T13:14:52.103Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1986/2778"
   },
   {
     "source": "Sunderland Echo",
@@ -1340,10 +1340,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f12c94a0-037e-11f2-8674-87b7553e8a41.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T12:11:45.102Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-29T12:27:24.831Z",
-    "pendingAttemptedAt": "2026-12-29T12:12:24.831Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 597/10644"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-29T13:43:06.842Z",
+    "pendingAttemptedAt": "2026-12-29T13:13:06.842Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 984/10644"
   },
   {
     "source": "SAFC Official",
@@ -1354,10 +1354,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/42c41200-a2f1-11f1-8e1a-c77912ccefc5.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T12:11:45.102Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-29T12:27:49.643Z",
-    "pendingAttemptedAt": "2026-12-29T12:12:49.643Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1588/10644"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-29T13:43:53.741Z",
+    "pendingAttemptedAt": "2026-12-29T13:13:53.741Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2667/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1368,5 +1368,17 @@
     "firstSeenAt": "2026-12-29T12:11:45.104Z",
     "pendingAttempts": 0,
     "nextAttemptAt": ""
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "The tricky Sunderland call Régis Le Bris faces at Man Utd and his three potential options explained",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-man-utd-premier-league-news-9529717",
+    "publishedAt": "2026-12-29T12:30:07.000Z",
+    "summary": "Sunderland are back in Premier League action at Old Trafford on Wednesday night",
+    "firstSeenAt": "2026-12-29T13:12:05.450Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-29T13:27:37.867Z",
+    "pendingAttemptedAt": "2026-12-29T13:12:37.867Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
