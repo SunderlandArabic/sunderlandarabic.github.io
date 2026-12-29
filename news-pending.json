@@ -1280,5 +1280,37 @@
     "nextAttemptAt": "2026-12-29T05:15:14.355Z",
     "pendingAttemptedAt": "2026-12-29T01:15:14.355Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 707/10644"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "‘Looking forward’: Régis Le Bris issues clear Romaine Mundle message as Sunderland winger nears return",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-romaine-mundle-regis-le-bris-9528914",
+    "publishedAt": "2026-12-29T06:00:27.000Z",
+    "summary": "Romaine Mundle is edging closer to a returning from a serious knee injury at Sunderland",
+    "firstSeenAt": "2026-12-29T06:37:27.156Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-29T06:52:28.360Z",
+    "pendingAttemptedAt": "2026-12-29T06:37:28.360Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-romaine-mundle-regis-le-bris-9528914"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Noah Sadiki reveals clever Jules Ahoka tactic Sunderland duo use to confuse Premier League opponents",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/noah-sadiki-jules-ahoka-clever-sunderland-tactic-9528615",
+    "publishedAt": "2026-12-28T17:00:06.000Z",
+    "summary": "Noah Sadiki lifts the lid on his growing partnership with Jules Ahoka and reflects on his first Premier League goal",
+    "firstSeenAt": "2026-12-29T06:37:27.156Z",
+    "pendingAttempts": 0,
+    "nextAttemptAt": ""
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Sunderland mourn legendary captain Bobby Kerr, who has died aged 79",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-mourns-little-general-bobby-kerr-who-has-died-aged-79-9529234",
+    "publishedAt": "2026-12-28T14:43:19.000Z",
+    "summary": "Sunderland are mourning the death of legendary captain Bobby Kerr",
+    "firstSeenAt": "2026-12-29T06:37:27.156Z",
+    "pendingAttempts": 0,
+    "nextAttemptAt": ""
   }
 ]
