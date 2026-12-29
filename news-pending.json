@@ -1290,10 +1290,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/677ecab0-0154-11f2-b249-553c10eab2ba.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T10:34:11.627Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-29T11:54:44.390Z",
-    "pendingAttemptedAt": "2026-12-29T11:24:44.390Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 349/10644"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-29T13:14:23.189Z",
+    "pendingAttemptedAt": "2026-12-29T12:14:23.189Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -1304,9 +1304,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9007e7b0-0379-11f2-8aab-a71d25b1ec59.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T11:23:07.712Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-29T11:38:54.451Z",
-    "pendingAttemptedAt": "2026-12-29T11:23:54.451Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-29T12:43:26.896Z",
+    "pendingAttemptedAt": "2026-12-29T12:13:26.896Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -1316,9 +1316,9 @@
     "publishedAt": "2026-12-29T11:00:04.000Z",
     "summary": "Sunderland are quickly back in Premier League action as they face Manchester United on Wednesday evening",
     "firstSeenAt": "2026-12-29T11:23:07.712Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-29T11:39:05.634Z",
-    "pendingAttemptedAt": "2026-12-29T11:24:05.634Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-29T12:43:54.555Z",
+    "pendingAttemptedAt": "2026-12-29T12:13:54.555Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -1328,6 +1328,44 @@
     "publishedAt": "2026-12-28T14:43:19.000Z",
     "summary": "Sunderland are mourning the death of legendary captain Bobby Kerr",
     "firstSeenAt": "2026-12-29T11:23:07.713Z",
+    "pendingAttempts": 0,
+    "nextAttemptAt": ""
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Sunderland to wear black armbands in memory of Bobby Kerr",
+    "url": "https://safc.com/news/2026/december/29/sunderland-to-wear-black-armbands-in-memory-of-bobby-kerr",
+    "publishedAt": "2026-12-29T12:00:00.000Z",
+    "summary": "Sunderland players and staff will wear black armbands during Wednesday night’s Premier League fixture at Manchester United in memory of former captain Bobby Kerr.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/f12c94a0-037e-11f2-8674-87b7553e8a41.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-29T12:11:45.102Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-29T12:27:24.831Z",
+    "pendingAttemptedAt": "2026-12-29T12:12:24.831Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 597/10644"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Levski Sofia (H): Europa League Cup Scheme payments start at 3pm today",
+    "url": "https://safc.com/news/2026/december/29/cup-scheme--check-your-payment-details-before-3pm-today",
+    "publishedAt": "2026-12-29T11:37:17.000Z",
+    "summary": "Cup Scheme payments for Sunderland v Levski Sofia start at 3pm on Tuesday 29 December. Check your card details and see what to do if your payment fails.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/42c41200-a2f1-11f1-8e1a-c77912ccefc5.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-29T12:11:45.102Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-29T12:27:49.643Z",
+    "pendingAttemptedAt": "2026-12-29T12:12:49.643Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1588/10644"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Noah Sadiki reveals clever Jules Ahoka tactic Sunderland duo use to confuse Premier League opponents",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/noah-sadiki-jules-ahoka-clever-sunderland-tactic-9528615",
+    "publishedAt": "2026-12-28T17:00:06.000Z",
+    "summary": "Noah Sadiki lifts the lid on his growing partnership with Jules Ahoka and reflects on his first Premier League goal",
+    "firstSeenAt": "2026-12-29T12:11:45.104Z",
     "pendingAttempts": 0,
     "nextAttemptAt": ""
   }
