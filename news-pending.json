@@ -1262,10 +1262,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/7d02a720-02c7-11f2-8aac-f5c997a00737.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T15:16:53.186Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-29T05:14:43.425Z",
-    "pendingAttemptedAt": "2026-12-29T01:14:43.425Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 529/10644"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-29T11:58:10.916Z",
+    "pendingAttemptedAt": "2026-12-29T07:58:10.916Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 434/10644"
   },
   {
     "source": "SAFC Official",
@@ -1283,34 +1283,14 @@
   },
   {
     "source": "Sunderland Echo",
-    "title": "‘Looking forward’: Régis Le Bris issues clear Romaine Mundle message as Sunderland winger nears return",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-romaine-mundle-regis-le-bris-9528914",
-    "publishedAt": "2026-12-29T06:00:27.000Z",
-    "summary": "Romaine Mundle is edging closer to a returning from a serious knee injury at Sunderland",
-    "firstSeenAt": "2026-12-29T06:37:27.156Z",
+    "title": "Robin Roefs makes telling Sunderland fans admission and looks ahead to Manchester United clash",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/robin-roefs-makes-telling-sunderland-fans-admission-and-looks-ahead-to-manchester-united-clash-9527970",
+    "publishedAt": "2026-12-29T07:00:59.000Z",
+    "summary": "Robin Roefs praises Sunderland’s travelling supporters and looks ahead to the trip to Old Trafford",
+    "firstSeenAt": "2026-12-29T07:57:26.348Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-29T06:52:28.360Z",
-    "pendingAttemptedAt": "2026-12-29T06:37:28.360Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-romaine-mundle-regis-le-bris-9528914"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Noah Sadiki reveals clever Jules Ahoka tactic Sunderland duo use to confuse Premier League opponents",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/noah-sadiki-jules-ahoka-clever-sunderland-tactic-9528615",
-    "publishedAt": "2026-12-28T17:00:06.000Z",
-    "summary": "Noah Sadiki lifts the lid on his growing partnership with Jules Ahoka and reflects on his first Premier League goal",
-    "firstSeenAt": "2026-12-29T06:37:27.156Z",
-    "pendingAttempts": 0,
-    "nextAttemptAt": ""
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Sunderland mourn legendary captain Bobby Kerr, who has died aged 79",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-mourns-little-general-bobby-kerr-who-has-died-aged-79-9529234",
-    "publishedAt": "2026-12-28T14:43:19.000Z",
-    "summary": "Sunderland are mourning the death of legendary captain Bobby Kerr",
-    "firstSeenAt": "2026-12-29T06:37:27.156Z",
-    "pendingAttempts": 0,
-    "nextAttemptAt": ""
+    "nextAttemptAt": "2026-12-29T08:12:37.916Z",
+    "pendingAttemptedAt": "2026-12-29T07:57:37.915Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2534/2591"
   }
 ]
