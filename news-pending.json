@@ -1025,10 +1025,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8a5499c0-fdee-11f1-b9b4-f385df2a186c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T12:47:39.610Z",
-    "pendingAttempts": 31,
-    "nextAttemptAt": "2026-12-28T15:33:39.649Z",
-    "pendingAttemptedAt": "2026-12-28T11:33:39.649Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 810/10644"
+    "pendingAttempts": 32,
+    "nextAttemptAt": "2026-12-30T02:51:34.027Z",
+    "pendingAttemptedAt": "2026-12-29T22:51:34.027Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 240/10644"
   },
   {
     "source": "SAFC Official",
@@ -1039,10 +1039,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/af4db4f0-fe20-11f1-af88-0dc28b0177d9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-22T16:02:14.236Z",
-    "pendingAttempts": 31,
-    "nextAttemptAt": "2026-12-29T03:18:32.254Z",
-    "pendingAttemptedAt": "2026-12-28T23:18:32.254Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4352/10644"
+    "pendingAttempts": 32,
+    "nextAttemptAt": "2026-12-30T02:51:11.605Z",
+    "pendingAttemptedAt": "2026-12-29T22:51:11.605Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2411/10644"
   },
   {
     "source": "SAFC Official",
@@ -1053,10 +1053,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/1e4355d0-feae-11f1-b1bd-a7db12a7a5d8.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T09:32:10.732Z",
-    "pendingAttempts": 29,
-    "nextAttemptAt": "2026-12-29T03:18:07.537Z",
-    "pendingAttemptedAt": "2026-12-28T23:18:07.537Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3003/10644"
+    "pendingAttempts": 30,
+    "nextAttemptAt": "2026-12-30T02:50:43.749Z",
+    "pendingAttemptedAt": "2026-12-29T22:50:43.749Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 666/10644"
   },
   {
     "source": "SAFC Official",
@@ -1360,10 +1360,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b0ae4530-0398-11f2-b774-1579c4bcef88.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T17:17:37.137Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-29T22:18:49.081Z",
-    "pendingAttemptedAt": "2026-12-29T20:18:49.081Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 638/10644"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-30T02:50:00.609Z",
+    "pendingAttemptedAt": "2026-12-29T22:50:00.609Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "Sunderland Echo",
@@ -1372,9 +1372,9 @@
     "publishedAt": "2026-12-29T16:30:09.000Z",
     "summary": "Former Sunderland winger James McClean has brought an end to his playing career",
     "firstSeenAt": "2026-12-29T17:17:37.137Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-29T22:19:07.554Z",
-    "pendingAttemptedAt": "2026-12-29T20:19:07.554Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2209/2690"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-30T02:50:21.727Z",
+    "pendingAttemptedAt": "2026-12-29T22:50:21.727Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2101/2702"
   }
 ]
