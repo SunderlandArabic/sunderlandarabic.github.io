@@ -1179,10 +1179,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b16c3a00-0153-11f2-b249-553c10eab2ba.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T17:43:33.501Z",
-    "pendingAttempts": 17,
-    "nextAttemptAt": "2026-12-29T14:35:12.451Z",
-    "pendingAttemptedAt": "2026-12-29T10:35:12.451Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 18,
+    "nextAttemptAt": "2026-12-30T00:19:44.397Z",
+    "pendingAttemptedAt": "2026-12-29T20:19:44.397Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2778/10644"
   },
   {
     "source": "SAFC Official",
@@ -1220,9 +1220,9 @@
     "feedText": "It’s the day after our Boxing Day win and with Chris suffering from festive heartburn and Martin smelling of BBQ, they find time to gather to enjoy Sunderland’s victory over Everton all over again!\n\n📧 Email us: ⁠ ⁠⁠ HawayThePodcastSAFC@Gmail.com ⁠⁠ ⁠\n\n📱 Social media: We’re @RokerReport on almost every platform.\n\nThis episode is brought to you in association with the fantastic team at Andy’s Man Club Sunderland.\n\nANDYSMANCLUB is a men’s suicide prevention charity offering free, peer-to-peer support groups across the UK and online, helping to end the stigma surrounding men’s mental health through the power of conversation.\n\nSunderland meetings take place every Monday at 7pm (excluding Bank Holidays). No referral or registration is needed, and there’s no pressure to speak.",
     "summary": "",
     "firstSeenAt": "2026-12-27T12:01:31.747Z",
-    "pendingAttempts": 13,
-    "nextAttemptAt": "2026-12-29T12:51:28.372Z",
-    "pendingAttemptedAt": "2026-12-29T08:51:28.372Z",
+    "pendingAttempts": 14,
+    "nextAttemptAt": "2026-12-30T00:19:17.457Z",
+    "pendingAttemptedAt": "2026-12-29T20:19:17.457Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: العنوان"
   },
   {
@@ -1338,18 +1338,6 @@
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1726/10644"
   },
   {
-    "source": "Sunderland Echo",
-    "title": "Noah Sadiki reveals clever Jules Ahoka tactic Sunderland duo use to confuse Premier League opponents",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/noah-sadiki-jules-ahoka-clever-sunderland-tactic-9528615",
-    "publishedAt": "2026-12-28T17:00:06.000Z",
-    "summary": "Noah Sadiki lifts the lid on his growing partnership with Jules Ahoka and reflects on his first Premier League goal",
-    "firstSeenAt": "2026-12-29T12:11:45.104Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-29T19:44:25.850Z",
-    "pendingAttemptedAt": "2026-12-29T18:44:25.850Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/noah-sadiki-jules-ahoka-clever-sunderland-tactic-9528615"
-  },
-  {
     "source": "SAFC Official",
     "title": "Le Bris previews Sunderland vs Man United",
     "url": "https://safc.com/news/2026/december/29/le-bris-previews-sunderland-vs-man-united",
@@ -1372,10 +1360,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b0ae4530-0398-11f2-b774-1579c4bcef88.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T17:17:37.137Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-29T19:44:23.629Z",
-    "pendingAttemptedAt": "2026-12-29T18:44:23.629Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1780/10644"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-29T22:18:49.081Z",
+    "pendingAttemptedAt": "2026-12-29T20:18:49.081Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 638/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1384,9 +1372,9 @@
     "publishedAt": "2026-12-29T16:30:09.000Z",
     "summary": "Former Sunderland winger James McClean has brought an end to his playing career",
     "firstSeenAt": "2026-12-29T17:17:37.137Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-29T19:44:25.043Z",
-    "pendingAttemptedAt": "2026-12-29T18:44:25.043Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/former-sunderland-winger-confirms-retirement-9530873"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-29T22:19:07.554Z",
+    "pendingAttemptedAt": "2026-12-29T20:19:07.554Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2209/2690"
   }
 ]
