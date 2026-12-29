@@ -1340,10 +1340,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f12c94a0-037e-11f2-8674-87b7553e8a41.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T12:11:45.102Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-29T13:43:06.842Z",
-    "pendingAttemptedAt": "2026-12-29T13:13:06.842Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 984/10644"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-29T15:12:23.983Z",
+    "pendingAttemptedAt": "2026-12-29T14:12:23.983Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 430/10644"
   },
   {
     "source": "SAFC Official",
@@ -1354,10 +1354,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/42c41200-a2f1-11f1-8e1a-c77912ccefc5.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T12:11:45.102Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-29T13:43:53.741Z",
-    "pendingAttemptedAt": "2026-12-29T13:13:53.741Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2667/10644"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-29T15:12:53.471Z",
+    "pendingAttemptedAt": "2026-12-29T14:12:53.471Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 941/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1376,9 +1376,23 @@
     "publishedAt": "2026-12-29T12:30:07.000Z",
     "summary": "Sunderland are back in Premier League action at Old Trafford on Wednesday night",
     "firstSeenAt": "2026-12-29T13:12:05.450Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-29T14:41:34.482Z",
+    "pendingAttemptedAt": "2026-12-29T14:11:34.481Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-man-utd-premier-league-news-9529717"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Le Bris previews Sunderland vs Man United",
+    "url": "https://safc.com/news/2026/december/29/le-bris-previews-sunderland-vs-man-united",
+    "publishedAt": "2026-12-29T13:30:00.000Z",
+    "summary": "Sunderland Head Coach Régis Le Bris believes Sunderland have shown the ‘clarity and personality’ required in recent weeks as they prepare to take on Manchester United at Old Trafford.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/ea446ac0-0386-11f2-97b4-7b40463ed507.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-29T14:10:54.732Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-29T13:27:37.867Z",
-    "pendingAttemptedAt": "2026-12-29T13:12:37.867Z",
+    "nextAttemptAt": "2026-12-29T14:26:32.033Z",
+    "pendingAttemptedAt": "2026-12-29T14:11:32.033Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
