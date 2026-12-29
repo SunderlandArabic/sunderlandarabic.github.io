@@ -1304,22 +1304,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9007e7b0-0379-11f2-8aab-a71d25b1ec59.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T11:23:07.712Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-29T14:14:29.056Z",
-    "pendingAttemptedAt": "2026-12-29T13:14:29.056Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4276/10644"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Régis Le Bris issues early team news update for Man Utd and drops encouraging Wilson Isidor hint",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-injury-news-wilson-isidor-9530027",
-    "publishedAt": "2026-12-29T11:00:04.000Z",
-    "summary": "Sunderland are quickly back in Premier League action as they face Manchester United on Wednesday evening",
-    "firstSeenAt": "2026-12-29T11:23:07.712Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-29T14:14:52.103Z",
-    "pendingAttemptedAt": "2026-12-29T13:14:52.103Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1986/2778"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-29T17:02:13.711Z",
+    "pendingAttemptedAt": "2026-12-29T15:02:13.711Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "Sunderland Echo",
@@ -1376,9 +1364,9 @@
     "publishedAt": "2026-12-29T12:30:07.000Z",
     "summary": "Sunderland are back in Premier League action at Old Trafford on Wednesday night",
     "firstSeenAt": "2026-12-29T13:12:05.450Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-29T14:41:34.482Z",
-    "pendingAttemptedAt": "2026-12-29T14:11:34.481Z",
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-29T16:01:27.796Z",
+    "pendingAttemptedAt": "2026-12-29T15:01:27.796Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-man-utd-premier-league-news-9529717"
   },
   {
@@ -1390,9 +1378,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/ea446ac0-0386-11f2-97b4-7b40463ed507.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T14:10:54.732Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-29T14:26:32.033Z",
-    "pendingAttemptedAt": "2026-12-29T14:11:32.033Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-29T15:31:25.074Z",
+    "pendingAttemptedAt": "2026-12-29T15:01:25.074Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
