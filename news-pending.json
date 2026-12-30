@@ -1347,10 +1347,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b0ae4530-0398-11f2-b774-1579c4bcef88.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T17:17:37.137Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-30T18:12:40.285Z",
-    "pendingAttemptedAt": "2026-12-30T14:12:40.285Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 442/10644"
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-30T22:45:00.551Z",
+    "pendingAttemptedAt": "2026-12-30T18:45:00.551Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2808/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1373,10 +1373,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b5dfbd60-039b-11f2-8eab-291b771cc792.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-30T09:16:37.291Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-30T18:11:54.892Z",
-    "pendingAttemptedAt": "2026-12-30T14:11:54.892Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-30T22:44:28.301Z",
+    "pendingAttemptedAt": "2026-12-30T18:44:28.301Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3107/10644"
   },
   {
     "source": "SAFC Official",
@@ -1399,10 +1399,10 @@
     "publishedAt": "2026-12-30T15:30:08.000Z",
     "summary": "Sunderland are set to face Hull City in the Premier League on Saturday afternoon.",
     "firstSeenAt": "2026-12-30T15:43:20.759Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-30T18:16:03.693Z",
-    "pendingAttemptedAt": "2026-12-30T17:16:03.693Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1777/2494"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-30T20:43:56.472Z",
+    "pendingAttemptedAt": "2026-12-30T18:43:56.472Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2368/2500"
   },
   {
     "source": "Sunderland Echo",
@@ -1415,5 +1415,19 @@
     "nextAttemptAt": "2026-12-30T18:54:04.446Z",
     "pendingAttemptedAt": "2026-12-30T17:54:04.446Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Le Bris makes two changes for Manchester United challenge",
+    "url": "https://safc.com/news/2026/december/30/le-bris-makes-two-changes-for-manchester-united-challenge",
+    "publishedAt": "2026-12-30T17:56:34.000Z",
+    "summary": "Régis Le Bris has made two changes to his starting XI for tonight’s Premier League encounter against Manchester United, kick-off 7.30pm GMT.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/1e02fb20-ee8c-11f1-9680-59ac1b861441.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-30T18:42:38.753Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-30T18:58:14.130Z",
+    "pendingAttemptedAt": "2026-12-30T18:43:14.130Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 228/10644"
   }
 ]
