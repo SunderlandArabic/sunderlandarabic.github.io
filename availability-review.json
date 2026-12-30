@@ -1,17 +1,8 @@
 {
-  "updatedAt": "2026-12-30T08:49:49.610Z",
+  "updatedAt": "2026-12-30T16:41:38.117Z",
   "updatedLabel": "٣٠ ديسمبر ٢٠٢٦",
   "note": "هذه مرشحات من مصادر صحفية وليست حالات معتمدة. راجع الرابط قبل إضافتها إلى مركز الغيابات.",
   "candidates": [
-    {
-      "name": "غرانيت تشاكا",
-      "type": "injury",
-      "source": "Sunderland Echo",
-      "title": "Granit Xhaka addresses Sunderland fans after injury set-back and Cristiano Ronaldo conspiracy theories",
-      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/granit-xhaka-sunderland-cristiano-ronaldo-theories-9527433",
-      "sourceDate": "2026-12-27T05:00:28.000Z",
-      "excerpt": "Granit Xhaka addresses Sunderland fans after injury set-back and Cristiano Ronaldo conspiracy theories غرانيت تشاكا يوجه رسالة لجماهير سندرلاند بعد انتكاسة الإصابة ونظريات المؤامرة بشأن كريستيانو رونالدو Sunderland’s captain has reaffirmed his commitment to the club while"
-    },
     {
       "name": "برايان بروبي",
       "type": "injury",
@@ -29,6 +20,24 @@
       "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-romaine-mundle-regis-le-bris-9528914",
       "sourceDate": "2026-12-29T06:00:27.000Z",
       "excerpt": "‘Looking forward’: Régis Le Bris issues clear Romaine Mundle message as Sunderland winger nears return نتطلع لرؤيته في أفضل حالاته: ريجيس لي بريس يوجه رسالة واضحة بشأن رومين موندل مع اقتراب عودة الجناح Romaine Mundle is edging closer to a returning from a serious knee injury at Sunderland يؤكد مدرب سندرلاند ريجيس لي بر"
+    },
+    {
+      "name": "إنزو لو في",
+      "type": "injury",
+      "source": "Sunderland Echo",
+      "title": "Sunderland injury latest: Enzo Le Fée, Granit Xhaka and Brian Brobbey predicted return dates ahead of Manchester United",
+      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-latest-enzo-le-fee-brian-brobbey-9531709",
+      "sourceDate": "2026-12-30T10:00:48.000Z",
+      "excerpt": "Sunderland injury latest: Enzo Le Fée, Granit Xhaka and Brian Brobbey predicted return dates ahead of Manchester United آخر مستجدات إصابات سندرلاند: موعد عودة إنزو لي في، وجرانيت تشاكا، وبريان بروبي قبل مواجهة مانشستر يونايتد The latest Sunderland injury news and predicted return dates ahead of t"
+    },
+    {
+      "name": "غرانيت تشاكا",
+      "type": "injury",
+      "source": "Sunderland Echo",
+      "title": "Sunderland injury latest: Enzo Le Fée, Granit Xhaka and Brian Brobbey predicted return dates ahead of Manchester United",
+      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-latest-enzo-le-fee-brian-brobbey-9531709",
+      "sourceDate": "2026-12-30T10:00:48.000Z",
+      "excerpt": "Sunderland injury latest: Enzo Le Fée, Granit Xhaka and Brian Brobbey predicted return dates ahead of Manchester United آخر مستجدات إصابات سندرلاند: موعد عودة إنزو لي في، وجرانيت تشاكا، وبريان بروبي قبل مواجهة مانشستر يونايتد The latest Sunderland injury news and predicted return dates ahead of the Premier Lea"
     }
   ]
 }
