@@ -1249,10 +1249,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/7d02a720-02c7-11f2-8aac-f5c997a00737.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T15:16:53.186Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-30T14:44:13.137Z",
-    "pendingAttemptedAt": "2026-12-30T10:44:13.137Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 334/10644"
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2026-12-30T19:46:00.688Z",
+    "pendingAttemptedAt": "2026-12-30T15:46:00.688Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 302/10644"
   },
   {
     "source": "SAFC Official",
@@ -1277,10 +1277,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/677ecab0-0154-11f2-b249-553c10eab2ba.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T10:34:11.627Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-30T14:43:51.001Z",
-    "pendingAttemptedAt": "2026-12-30T10:43:51.001Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 488/10644"
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-30T19:45:33.141Z",
+    "pendingAttemptedAt": "2026-12-30T15:45:33.141Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 194/10644"
   },
   {
     "source": "SAFC Official",
@@ -1387,9 +1387,33 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/ae2be6d0-5904-11f1-8252-2f1250e82c51.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-30T12:08:00.107Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-30T15:11:19.054Z",
-    "pendingAttemptedAt": "2026-12-30T14:11:19.054Z",
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-30T17:44:47.927Z",
+    "pendingAttemptedAt": "2026-12-30T15:44:47.927Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 736/10644"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "‘Big blow’ - Hull City boss Sergej Jakirovic admits he is short on ‘options’ ahead of Sunderland clash",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-hull-city-team-news-9532836",
+    "publishedAt": "2026-12-30T15:30:08.000Z",
+    "summary": "Sunderland are set to face Hull City in the Premier League on Saturday afternoon.",
+    "firstSeenAt": "2026-12-30T15:43:20.759Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-30T15:58:43.777Z",
+    "pendingAttemptedAt": "2026-12-30T15:43:43.777Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Transfer news: Man Utd reportedly name Amad Diallo asking price as Sunderland eye Aston Villa alternative",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-transfer-news-amad-diallo-9532710",
+    "publishedAt": "2026-12-30T15:00:31.000Z",
+    "summary": "A round-up of the latest Sunderland-related transfer news and speculation...",
+    "firstSeenAt": "2026-12-30T15:43:20.759Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-30T15:59:00.324Z",
+    "pendingAttemptedAt": "2026-12-30T15:44:00.324Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2081/2856"
   }
 ]
