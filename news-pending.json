@@ -1249,10 +1249,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/7d02a720-02c7-11f2-8aac-f5c997a00737.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T15:16:53.186Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2026-12-30T10:20:27.903Z",
-    "pendingAttemptedAt": "2026-12-30T06:20:27.903Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 459/10644"
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2026-12-30T14:44:13.137Z",
+    "pendingAttemptedAt": "2026-12-30T10:44:13.137Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 334/10644"
   },
   {
     "source": "SAFC Official",
@@ -1277,10 +1277,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/677ecab0-0154-11f2-b249-553c10eab2ba.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T10:34:11.627Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-30T06:33:41.801Z",
-    "pendingAttemptedAt": "2026-12-30T02:33:41.801Z",
-    "lastExtractionError": "تعذر استخراج نص المقال كاملًا"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-30T14:43:51.001Z",
+    "pendingAttemptedAt": "2026-12-30T10:43:51.001Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 488/10644"
   },
   {
     "source": "SAFC Official",
@@ -1291,10 +1291,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9007e7b0-0379-11f2-8aab-a71d25b1ec59.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T11:23:07.712Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-30T10:19:56.233Z",
-    "pendingAttemptedAt": "2026-12-30T06:19:56.233Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-30T14:43:19.080Z",
+    "pendingAttemptedAt": "2026-12-30T10:43:19.080Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5490/10644"
   },
   {
     "source": "SAFC Official",
@@ -1373,9 +1373,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b5dfbd60-039b-11f2-8eab-291b771cc792.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-30T09:16:37.291Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-30T10:29:51.158Z",
-    "pendingAttemptedAt": "2026-12-30T09:59:51.158Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/30/where-to-go-for-live-coverage-and-highlights-of-manchester-united-vs-sunderland"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-30T11:42:45.936Z",
+    "pendingAttemptedAt": "2026-12-30T10:42:45.936Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4537/10644"
   }
 ]
