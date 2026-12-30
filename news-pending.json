@@ -1291,10 +1291,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9007e7b0-0379-11f2-8aab-a71d25b1ec59.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T11:23:07.712Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-30T14:43:19.080Z",
-    "pendingAttemptedAt": "2026-12-30T10:43:19.080Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5490/10644"
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2026-12-30T19:03:32.517Z",
+    "pendingAttemptedAt": "2026-12-30T15:03:32.517Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -1305,10 +1305,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f12c94a0-037e-11f2-8674-87b7553e8a41.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T12:11:45.102Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-30T14:00:21.266Z",
-    "pendingAttemptedAt": "2026-12-30T10:00:21.266Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/29/sunderland-to-wear-black-armbands-in-memory-of-bobby-kerr"
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-30T19:02:13.230Z",
+    "pendingAttemptedAt": "2026-12-30T15:02:13.230Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 425/10644"
   },
   {
     "source": "SAFC Official",
@@ -1319,10 +1319,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/42c41200-a2f1-11f1-8e1a-c77912ccefc5.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T12:11:45.102Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-30T14:00:22.356Z",
-    "pendingAttemptedAt": "2026-12-30T10:00:22.356Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/29/cup-scheme--check-your-payment-details-before-3pm-today"
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-30T19:02:49.815Z",
+    "pendingAttemptedAt": "2026-12-30T15:02:49.815Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -1333,10 +1333,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/ea446ac0-0386-11f2-97b4-7b40463ed507.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T14:10:54.732Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-30T14:00:20.453Z",
-    "pendingAttemptedAt": "2026-12-30T10:00:20.453Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/29/le-bris-previews-sunderland-vs-man-united"
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-30T19:01:34.140Z",
+    "pendingAttemptedAt": "2026-12-30T15:01:34.140Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -1390,18 +1390,6 @@
     "pendingAttempts": 3,
     "nextAttemptAt": "2026-12-30T15:11:19.054Z",
     "pendingAttemptedAt": "2026-12-30T14:11:19.054Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Man Utd and Crystal Palace enter transfer battle for £33m Sunderland-linked defender - reports",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-man-utd-crystal-palace-lloyd-kelly-transfer-news-9532599",
-    "publishedAt": "2026-12-30T13:33:42.000Z",
-    "summary": "Sunderland have been linked with a move for Juventus talent Lloyd Kelly in recent days",
-    "firstSeenAt": "2026-12-30T14:10:13.620Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-30T14:25:39.013Z",
-    "pendingAttemptedAt": "2026-12-30T14:10:39.013Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
