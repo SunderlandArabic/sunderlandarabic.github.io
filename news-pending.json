@@ -1415,10 +1415,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/6101b740-0494-11f2-b188-7983fd5d9691.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-30T21:34:29.388Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-30T22:46:42.742Z",
-    "pendingAttemptedAt": "2026-12-30T22:16:42.742Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3748/10644"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-30T23:53:30.661Z",
+    "pendingAttemptedAt": "2026-12-30T22:53:30.661Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 904/10644"
   },
   {
     "source": "SAFC Official",
@@ -1426,13 +1426,13 @@
     "url": "https://safc.com/news/2026/december/30/rlb-s-habib-diarra-update",
     "publishedAt": "2026-12-30T22:08:03.000Z",
     "summary": "Régia Le Bris has explained why Habib Diarra and Dayann Methalie were missing from the Sunderland squad during the defeat to Manchester United.",
-    "image": "https://images.gc.safcservices.com/fit-in/1200x675/a7638aa0-049a-11f2-bb75-63820f4a6863.jpg",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/0b27d270-fc6d-11f1-a54b-27dc7ddd60c0.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-30T22:15:09.787Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-30T22:30:42.615Z",
-    "pendingAttemptedAt": "2026-12-30T22:15:42.615Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-30T23:22:48.060Z",
+    "pendingAttemptedAt": "2026-12-30T22:52:48.060Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4919/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1441,9 +1441,23 @@
     "publishedAt": "2026-12-30T21:41:29.000Z",
     "summary": "Sunderland were back in Premier League action against Manchester United at Old Trafford on Wednesday night",
     "firstSeenAt": "2026-12-30T22:15:09.787Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-30T23:23:05.028Z",
+    "pendingAttemptedAt": "2026-12-30T22:53:05.028Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 285/521"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Le Bris: We must continue to build",
+    "url": "https://safc.com/news/2026/december/30/le-bris--we-must-continue-to-build",
+    "publishedAt": "2026-12-30T22:18:30.000Z",
+    "summary": "Régis Le Bris praised the mentality of his players despite Sunderland’s 2-0 defeat to Manchester United at Old Trafford on Wednesday evening.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/8c052d00-049e-11f2-8e84-d127f1b8109c.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-30T22:51:34.233Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-30T22:31:12.427Z",
-    "pendingAttemptedAt": "2026-12-30T22:16:12.427Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1800/2050"
+    "nextAttemptAt": "2026-12-30T23:07:17.762Z",
+    "pendingAttemptedAt": "2026-12-30T22:52:17.762Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 325/10644"
   }
 ]
