@@ -899,10 +899,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/426181a0-fd30-11f1-8894-f7fbe14bf728.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T11:30:47.580Z",
-    "pendingAttempts": 29,
-    "nextAttemptAt": "2026-12-28T06:25:23.686Z",
-    "pendingAttemptedAt": "2026-12-28T02:25:23.686Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3697/10644"
+    "pendingAttempts": 30,
+    "nextAttemptAt": "2026-12-30T04:46:23.042Z",
+    "pendingAttemptedAt": "2026-12-30T00:46:23.042Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 687/10644"
   },
   {
     "source": "SAFC Official",
@@ -913,10 +913,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/26715fa0-97e3-11f0-aac9-9f3cd42eca60.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T11:30:47.580Z",
-    "pendingAttempts": 28,
-    "nextAttemptAt": "2026-12-28T07:21:12.066Z",
-    "pendingAttemptedAt": "2026-12-28T03:21:12.066Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4812/10644"
+    "pendingAttempts": 29,
+    "nextAttemptAt": "2026-12-30T04:46:50.094Z",
+    "pendingAttemptedAt": "2026-12-30T00:46:50.094Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3338/10644"
   },
   {
     "source": "SAFC Official",
@@ -927,10 +927,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/11c760e0-fd31-11f1-b7a5-1b3f7b58c840.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-21T11:30:47.580Z",
-    "pendingAttempts": 27,
-    "nextAttemptAt": "2026-12-28T00:49:11.999Z",
-    "pendingAttemptedAt": "2026-12-27T20:49:11.999Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3519/10644"
+    "pendingAttempts": 28,
+    "nextAttemptAt": "2026-12-30T04:47:13.954Z",
+    "pendingAttemptedAt": "2026-12-30T00:47:13.954Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -1179,10 +1179,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b16c3a00-0153-11f2-b249-553c10eab2ba.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T17:43:33.501Z",
-    "pendingAttempts": 18,
-    "nextAttemptAt": "2026-12-30T00:19:44.397Z",
-    "pendingAttemptedAt": "2026-12-29T20:19:44.397Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2778/10644"
+    "pendingAttempts": 19,
+    "nextAttemptAt": "2026-12-30T04:45:52.308Z",
+    "pendingAttemptedAt": "2026-12-30T00:45:52.308Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 315/10644"
   },
   {
     "source": "SAFC Official",
@@ -1211,19 +1211,6 @@
     "nextAttemptAt": "2026-12-30T01:00:43.937Z",
     "pendingAttemptedAt": "2026-12-29T21:00:43.937Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 625/10644"
-  },
-  {
-    "source": "Roker Report",
-    "title": "Haway The Podcast | HOW GOOD WERE SUNDERLAND?! | Everton 0-2 SAFC | It’s Sunday Supplement!",
-    "url": "https://rokerreport.sbnation.com/haway-the-podcast/163697/haway-the-podcast-how-good-were-sunderland-everton-0-2-safc-its-sunday-supplement",
-    "publishedAt": "2026-12-27T11:23:39.000Z",
-    "feedText": "It’s the day after our Boxing Day win and with Chris suffering from festive heartburn and Martin smelling of BBQ, they find time to gather to enjoy Sunderland’s victory over Everton all over again!\n\n📧 Email us: ⁠ ⁠⁠ HawayThePodcastSAFC@Gmail.com ⁠⁠ ⁠\n\n📱 Social media: We’re @RokerReport on almost every platform.\n\nThis episode is brought to you in association with the fantastic team at Andy’s Man Club Sunderland.\n\nANDYSMANCLUB is a men’s suicide prevention charity offering free, peer-to-peer support groups across the UK and online, helping to end the stigma surrounding men’s mental health through the power of conversation.\n\nSunderland meetings take place every Monday at 7pm (excluding Bank Holidays). No referral or registration is needed, and there’s no pressure to speak.",
-    "summary": "",
-    "firstSeenAt": "2026-12-27T12:01:31.747Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2026-12-30T00:19:17.457Z",
-    "pendingAttemptedAt": "2026-12-29T20:19:17.457Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: العنوان"
   },
   {
     "source": "SAFC Official",
