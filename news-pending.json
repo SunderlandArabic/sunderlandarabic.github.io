@@ -1305,10 +1305,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f12c94a0-037e-11f2-8674-87b7553e8a41.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T12:11:45.102Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-30T06:32:37.896Z",
-    "pendingAttemptedAt": "2026-12-30T02:32:37.896Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 501/10644"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-30T14:00:21.266Z",
+    "pendingAttemptedAt": "2026-12-30T10:00:21.266Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/29/sunderland-to-wear-black-armbands-in-memory-of-bobby-kerr"
   },
   {
     "source": "SAFC Official",
@@ -1319,10 +1319,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/42c41200-a2f1-11f1-8e1a-c77912ccefc5.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T12:11:45.102Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-30T06:33:13.668Z",
-    "pendingAttemptedAt": "2026-12-30T02:33:13.668Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-30T14:00:22.356Z",
+    "pendingAttemptedAt": "2026-12-30T10:00:22.356Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/29/cup-scheme--check-your-payment-details-before-3pm-today"
   },
   {
     "source": "SAFC Official",
@@ -1333,10 +1333,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/ea446ac0-0386-11f2-97b4-7b40463ed507.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T14:10:54.732Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-30T08:26:49.113Z",
-    "pendingAttemptedAt": "2026-12-30T04:26:49.113Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 700/10644"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-30T14:00:20.453Z",
+    "pendingAttemptedAt": "2026-12-30T10:00:20.453Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/29/le-bris-previews-sunderland-vs-man-united"
   },
   {
     "source": "SAFC Official",
@@ -1359,10 +1359,10 @@
     "publishedAt": "2026-12-29T16:30:09.000Z",
     "summary": "Former Sunderland winger James McClean has brought an end to his playing career",
     "firstSeenAt": "2026-12-29T17:17:37.137Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-30T07:23:20.918Z",
-    "pendingAttemptedAt": "2026-12-30T03:23:20.918Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/former-sunderland-winger-confirms-retirement-9530873"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-30T14:00:18.873Z",
+    "pendingAttemptedAt": "2026-12-30T10:00:18.873Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -1373,9 +1373,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b5dfbd60-039b-11f2-8eab-291b771cc792.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-30T09:16:37.291Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-30T09:32:22.002Z",
-    "pendingAttemptedAt": "2026-12-30T09:17:22.002Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2848/10644"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-30T10:29:51.158Z",
+    "pendingAttemptedAt": "2026-12-30T09:59:51.158Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/30/where-to-go-for-live-coverage-and-highlights-of-manchester-united-vs-sunderland"
   }
 ]
