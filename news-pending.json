@@ -1179,10 +1179,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b16c3a00-0153-11f2-b249-553c10eab2ba.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T17:43:33.501Z",
-    "pendingAttempts": 22,
-    "nextAttemptAt": "2026-12-30T21:17:33.949Z",
-    "pendingAttemptedAt": "2026-12-30T17:17:33.949Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 804/10644"
+    "pendingAttempts": 23,
+    "nextAttemptAt": "2026-12-31T01:36:42.382Z",
+    "pendingAttemptedAt": "2026-12-30T21:36:42.382Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 444/10644"
   },
   {
     "source": "SAFC Official",
@@ -1221,9 +1221,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a8b379e0-028f-11f2-a47a-1d42899bacb6.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T07:57:08.341Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2026-12-30T21:16:50.763Z",
-    "pendingAttemptedAt": "2026-12-30T17:16:50.763Z",
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2026-12-31T01:36:20.878Z",
+    "pendingAttemptedAt": "2026-12-30T21:36:20.878Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -1413,9 +1413,23 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/1e02fb20-ee8c-11f1-9680-59ac1b861441.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-30T18:42:38.753Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-30T21:18:46.258Z",
-    "pendingAttemptedAt": "2026-12-30T20:18:46.258Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 416/10644"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-30T23:35:51.101Z",
+    "pendingAttemptedAt": "2026-12-30T21:35:51.101Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 276/10644"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Sunderland beaten at Old Trafford",
+    "url": "https://safc.com/news/2026/december/30/sunderland-beaten-at-old-trafford",
+    "publishedAt": "2026-12-30T21:22:00.000Z",
+    "summary": "Sunderland were beaten 2-0 at Old Trafford by Manchester United in our final Premier League game of 2026.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/6101b740-0494-11f2-b188-7983fd5d9691.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-30T21:34:29.388Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-30T21:50:12.223Z",
+    "pendingAttemptedAt": "2026-12-30T21:35:12.223Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
