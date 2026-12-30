@@ -1305,10 +1305,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f12c94a0-037e-11f2-8674-87b7553e8a41.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T12:11:45.102Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-30T19:02:13.230Z",
-    "pendingAttemptedAt": "2026-12-30T15:02:13.230Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 425/10644"
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2026-12-30T23:36:31.525Z",
+    "pendingAttemptedAt": "2026-12-30T19:36:31.525Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 513/10644"
   },
   {
     "source": "SAFC Official",
@@ -1333,9 +1333,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/ea446ac0-0386-11f2-97b4-7b40463ed507.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T14:10:54.732Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-30T19:01:34.140Z",
-    "pendingAttemptedAt": "2026-12-30T15:01:34.140Z",
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2026-12-30T23:36:07.416Z",
+    "pendingAttemptedAt": "2026-12-30T19:36:07.416Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -1359,10 +1359,10 @@
     "publishedAt": "2026-12-29T16:30:09.000Z",
     "summary": "Former Sunderland winger James McClean has brought an end to his playing career",
     "firstSeenAt": "2026-12-29T17:17:37.137Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-30T18:13:17.468Z",
-    "pendingAttemptedAt": "2026-12-30T14:13:17.468Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2108/2693"
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-30T23:35:43.182Z",
+    "pendingAttemptedAt": "2026-12-30T19:35:43.182Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/former-sunderland-winger-confirms-retirement-9530873"
   },
   {
     "source": "SAFC Official",
@@ -1411,10 +1411,10 @@
     "publishedAt": "2026-12-30T16:00:28.000Z",
     "summary": "Sunderland are back in Premier League action at Old Trafford on Wednesday night",
     "firstSeenAt": "2026-12-30T16:28:38.063Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-30T18:54:04.446Z",
-    "pendingAttemptedAt": "2026-12-30T17:54:04.446Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-30T21:35:42.683Z",
+    "pendingAttemptedAt": "2026-12-30T19:35:42.683Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/man-utd-sunderland-team-news-live-score-updates-9532189"
   },
   {
     "source": "SAFC Official",
@@ -1425,9 +1425,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/1e02fb20-ee8c-11f1-9680-59ac1b861441.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-30T18:42:38.753Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-30T18:58:14.130Z",
-    "pendingAttemptedAt": "2026-12-30T18:43:14.130Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 228/10644"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-30T20:05:41.543Z",
+    "pendingAttemptedAt": "2026-12-30T19:35:41.543Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 945/10644"
   }
 ]
