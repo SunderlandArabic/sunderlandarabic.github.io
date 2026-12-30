@@ -1179,10 +1179,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b16c3a00-0153-11f2-b249-553c10eab2ba.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T17:43:33.501Z",
-    "pendingAttempts": 21,
-    "nextAttemptAt": "2026-12-30T15:27:05.764Z",
-    "pendingAttemptedAt": "2026-12-30T11:27:05.764Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 463/10644"
+    "pendingAttempts": 22,
+    "nextAttemptAt": "2026-12-30T21:17:33.949Z",
+    "pendingAttemptedAt": "2026-12-30T17:17:33.949Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 804/10644"
   },
   {
     "source": "SAFC Official",
@@ -1193,9 +1193,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a5452410-0150-11f2-bf05-2b457bfe21ec.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T17:43:33.501Z",
-    "pendingAttempts": 21,
-    "nextAttemptAt": "2026-12-30T15:27:28.136Z",
-    "pendingAttemptedAt": "2026-12-30T11:27:28.136Z",
+    "pendingAttempts": 22,
+    "nextAttemptAt": "2026-12-30T21:17:57.591Z",
+    "pendingAttemptedAt": "2026-12-30T17:17:57.591Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -1221,9 +1221,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a8b379e0-028f-11f2-a47a-1d42899bacb6.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T07:57:08.341Z",
-    "pendingAttempts": 13,
-    "nextAttemptAt": "2026-12-30T15:26:42.952Z",
-    "pendingAttemptedAt": "2026-12-30T11:26:42.952Z",
+    "pendingAttempts": 14,
+    "nextAttemptAt": "2026-12-30T21:16:50.763Z",
+    "pendingAttemptedAt": "2026-12-30T17:16:50.763Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -1399,10 +1399,10 @@
     "publishedAt": "2026-12-30T15:30:08.000Z",
     "summary": "Sunderland are set to face Hull City in the Premier League on Saturday afternoon.",
     "firstSeenAt": "2026-12-30T15:43:20.759Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-30T16:59:30.624Z",
-    "pendingAttemptedAt": "2026-12-30T16:29:30.624Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2028/2517"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-30T18:16:03.693Z",
+    "pendingAttemptedAt": "2026-12-30T17:16:03.693Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1777/2494"
   },
   {
     "source": "Sunderland Echo",
@@ -1411,9 +1411,9 @@
     "publishedAt": "2026-12-30T16:00:28.000Z",
     "summary": "Sunderland are back in Premier League action at Old Trafford on Wednesday night",
     "firstSeenAt": "2026-12-30T16:28:38.063Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-30T16:44:08.670Z",
-    "pendingAttemptedAt": "2026-12-30T16:29:08.669Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-30T17:45:15.895Z",
+    "pendingAttemptedAt": "2026-12-30T17:15:15.895Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
