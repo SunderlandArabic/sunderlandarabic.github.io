@@ -1123,10 +1123,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9a519a30-fede-11f1-9fdb-8b58e81983bf.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-24T10:53:07.815Z",
-    "pendingAttempts": 28,
-    "nextAttemptAt": "2026-12-30T17:11:16.571Z",
-    "pendingAttemptedAt": "2026-12-30T13:11:16.571Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4986/10644"
+    "pendingAttempts": 29,
+    "nextAttemptAt": "2026-12-31T01:00:55.426Z",
+    "pendingAttemptedAt": "2026-12-30T21:00:55.426Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -1137,10 +1137,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/04028ea0-fedd-11f1-8a01-bb4440eca899.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-24T11:41:36.299Z",
-    "pendingAttempts": 29,
-    "nextAttemptAt": "2026-12-30T17:10:45.129Z",
-    "pendingAttemptedAt": "2026-12-30T13:10:45.129Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 486/10644"
+    "pendingAttempts": 30,
+    "nextAttemptAt": "2026-12-31T01:00:16.638Z",
+    "pendingAttemptedAt": "2026-12-30T21:00:16.638Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -1235,10 +1235,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f8ddca40-020a-11f2-9714-255ab8a8577b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T12:17:24.466Z",
-    "pendingAttempts": 13,
-    "nextAttemptAt": "2026-12-30T20:30:42.086Z",
-    "pendingAttemptedAt": "2026-12-30T16:30:42.086Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 518/10644"
+    "pendingAttempts": 14,
+    "nextAttemptAt": "2026-12-31T00:59:28.569Z",
+    "pendingAttemptedAt": "2026-12-30T20:59:28.569Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 278/10644"
   },
   {
     "source": "SAFC Official",
@@ -1263,10 +1263,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a7061300-02c6-11f2-bbfc-d54094ad4daa.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T15:16:53.186Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-30T20:30:09.729Z",
-    "pendingAttemptedAt": "2026-12-30T16:30:09.729Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 469/10644"
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2026-12-31T00:59:06.296Z",
+    "pendingAttemptedAt": "2026-12-30T20:59:06.296Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 360/10644"
   },
   {
     "source": "SAFC Official",
@@ -1391,18 +1391,6 @@
     "nextAttemptAt": "2026-12-30T21:54:44.278Z",
     "pendingAttemptedAt": "2026-12-30T17:54:44.278Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2470/10644"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "‘Big blow’ - Hull City boss Sergej Jakirovic admits he is short on ‘options’ ahead of Sunderland clash",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-hull-city-team-news-9532836",
-    "publishedAt": "2026-12-30T15:30:08.000Z",
-    "summary": "Sunderland are set to face Hull City in the Premier League on Saturday afternoon.",
-    "firstSeenAt": "2026-12-30T15:43:20.759Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-30T20:43:56.472Z",
-    "pendingAttemptedAt": "2026-12-30T18:43:56.472Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2368/2500"
   },
   {
     "source": "Sunderland Echo",
