@@ -1095,10 +1095,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8f776180-fed9-11f1-a5d4-a9b83af7c71f.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T14:33:09.015Z",
-    "pendingAttempts": 30,
-    "nextAttemptAt": "2026-12-30T01:37:55.970Z",
-    "pendingAttemptedAt": "2026-12-29T21:37:55.970Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 812/10644"
+    "pendingAttempts": 31,
+    "nextAttemptAt": "2026-12-30T07:25:21.991Z",
+    "pendingAttemptedAt": "2026-12-30T03:25:21.991Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 576/10644"
   },
   {
     "source": "SAFC Official",
@@ -1109,10 +1109,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d08768a0-feca-11f1-a85f-473f87078e4e.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-23T17:05:20.221Z",
-    "pendingAttempts": 29,
-    "nextAttemptAt": "2026-12-30T01:37:28.791Z",
-    "pendingAttemptedAt": "2026-12-29T21:37:28.791Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 836/10644"
+    "pendingAttempts": 30,
+    "nextAttemptAt": "2026-12-30T07:24:34.277Z",
+    "pendingAttemptedAt": "2026-12-30T03:24:34.277Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 727/10644"
   },
   {
     "source": "SAFC Official",
@@ -1123,10 +1123,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9a519a30-fede-11f1-9fdb-8b58e81983bf.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-24T10:53:07.815Z",
-    "pendingAttempts": 26,
-    "nextAttemptAt": "2026-12-30T01:36:57.626Z",
-    "pendingAttemptedAt": "2026-12-29T21:36:57.626Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4553/10644"
+    "pendingAttempts": 27,
+    "nextAttemptAt": "2026-12-30T07:23:56.824Z",
+    "pendingAttemptedAt": "2026-12-30T03:23:56.824Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -1347,10 +1347,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b0ae4530-0398-11f2-b774-1579c4bcef88.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T17:17:37.137Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-30T02:50:00.609Z",
-    "pendingAttemptedAt": "2026-12-29T22:50:00.609Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-30T07:23:18.217Z",
+    "pendingAttemptedAt": "2026-12-30T03:23:18.217Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 592/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1359,9 +1359,9 @@
     "publishedAt": "2026-12-29T16:30:09.000Z",
     "summary": "Former Sunderland winger James McClean has brought an end to his playing career",
     "firstSeenAt": "2026-12-29T17:17:37.137Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-30T02:50:21.727Z",
-    "pendingAttemptedAt": "2026-12-29T22:50:21.727Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2101/2702"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-30T07:23:20.918Z",
+    "pendingAttemptedAt": "2026-12-30T03:23:20.918Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/former-sunderland-winger-confirms-retirement-9530873"
   }
 ]
