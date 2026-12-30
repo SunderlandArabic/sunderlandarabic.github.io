@@ -1347,10 +1347,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b0ae4530-0398-11f2-b774-1579c4bcef88.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T17:17:37.137Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-30T13:18:29.021Z",
-    "pendingAttemptedAt": "2026-12-30T09:18:29.021Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 677/10644"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-30T18:12:40.285Z",
+    "pendingAttemptedAt": "2026-12-30T14:12:40.285Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 442/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1359,10 +1359,10 @@
     "publishedAt": "2026-12-29T16:30:09.000Z",
     "summary": "Former Sunderland winger James McClean has brought an end to his playing career",
     "firstSeenAt": "2026-12-29T17:17:37.137Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-30T14:00:18.873Z",
-    "pendingAttemptedAt": "2026-12-30T10:00:18.873Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-30T18:13:17.468Z",
+    "pendingAttemptedAt": "2026-12-30T14:13:17.468Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2108/2693"
   },
   {
     "source": "SAFC Official",
@@ -1373,9 +1373,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b5dfbd60-039b-11f2-8eab-291b771cc792.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-30T09:16:37.291Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-30T14:08:57.894Z",
-    "pendingAttemptedAt": "2026-12-30T12:08:57.894Z",
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-30T18:11:54.892Z",
+    "pendingAttemptedAt": "2026-12-30T14:11:54.892Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -1387,9 +1387,21 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/ae2be6d0-5904-11f1-8252-2f1250e82c51.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-30T12:08:00.107Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-30T13:40:03.727Z",
-    "pendingAttemptedAt": "2026-12-30T13:10:03.727Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1742/10644"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-30T15:11:19.054Z",
+    "pendingAttemptedAt": "2026-12-30T14:11:19.054Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Man Utd and Crystal Palace enter transfer battle for £33m Sunderland-linked defender - reports",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-man-utd-crystal-palace-lloyd-kelly-transfer-news-9532599",
+    "publishedAt": "2026-12-30T13:33:42.000Z",
+    "summary": "Sunderland have been linked with a move for Juventus talent Lloyd Kelly in recent days",
+    "firstSeenAt": "2026-12-30T14:10:13.620Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-30T14:25:39.013Z",
+    "pendingAttemptedAt": "2026-12-30T14:10:39.013Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
