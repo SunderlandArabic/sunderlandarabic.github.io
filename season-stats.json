@@ -210,6 +210,14 @@
       "awayScore": 2
     },
     {
+      "date": "2026-12-30T19:30:00Z",
+      "competition": "الدوري الإنجليزي الممتاز",
+      "home": "Manchester United",
+      "away": "Sunderland",
+      "homeScore": 2,
+      "awayScore": 0
+    },
+    {
       "date": "2027-02-27T15:00:00Z",
       "competition": "الدوري الإنجليزي الممتاز",
       "home": "Crystal Palace",
@@ -288,5 +296,5 @@
       ]
     ]
   },
-  "updatedAt": "2026-12-30T21:09:14.269Z"
+  "updatedAt": "2026-12-30T21:48:09.095Z"
 }
