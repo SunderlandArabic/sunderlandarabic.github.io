@@ -1235,10 +1235,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f8ddca40-020a-11f2-9714-255ab8a8577b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T12:17:24.466Z",
-    "pendingAttempts": 16,
-    "nextAttemptAt": "2026-12-31T15:53:31.825Z",
-    "pendingAttemptedAt": "2026-12-31T11:53:31.825Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/28/tom-proctor-signs-first-professional-contract"
+    "pendingAttempts": 17,
+    "nextAttemptAt": "2027-01-01T01:13:45.004Z",
+    "pendingAttemptedAt": "2026-12-31T21:13:45.004Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 590/10644"
   },
   {
     "source": "SAFC Official",
@@ -1249,10 +1249,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/7d02a720-02c7-11f2-8aac-f5c997a00737.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T15:16:53.186Z",
-    "pendingAttempts": 16,
-    "nextAttemptAt": "2026-12-31T15:14:05.119Z",
-    "pendingAttemptedAt": "2026-12-31T11:14:05.119Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/28/rob-mason-pays-tribute-to-sunderland-legend-bobby-kerr"
+    "pendingAttempts": 17,
+    "nextAttemptAt": "2027-01-01T01:12:59.519Z",
+    "pendingAttemptedAt": "2026-12-31T21:12:59.519Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 284/10644"
   },
   {
     "source": "SAFC Official",
@@ -1263,10 +1263,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a7061300-02c6-11f2-bbfc-d54094ad4daa.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T15:16:53.186Z",
-    "pendingAttempts": 15,
-    "nextAttemptAt": "2026-12-31T15:53:30.852Z",
-    "pendingAttemptedAt": "2026-12-31T11:53:30.852Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/28/sunderland-mourns-the-passing-of-former-captain-bobby-kerr"
+    "pendingAttempts": 16,
+    "nextAttemptAt": "2027-01-01T01:13:23.639Z",
+    "pendingAttemptedAt": "2026-12-31T21:13:23.639Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 486/10644"
   },
   {
     "source": "SAFC Official",
@@ -1277,10 +1277,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/677ecab0-0154-11f2-b249-553c10eab2ba.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T10:34:11.627Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-31T15:14:04.145Z",
-    "pendingAttemptedAt": "2026-12-31T11:14:04.145Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/29/danso--we-re-going-to-keep-pushing"
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2027-01-01T01:12:31.564Z",
+    "pendingAttemptedAt": "2026-12-31T21:12:31.564Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 541/10644"
   },
   {
     "source": "SAFC Official",
@@ -1291,10 +1291,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9007e7b0-0379-11f2-8aab-a71d25b1ec59.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T11:23:07.712Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2026-12-31T15:14:03.202Z",
-    "pendingAttemptedAt": "2026-12-31T11:14:03.202Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/29/hume-the-one-to-go-for-in-fpl"
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2027-01-01T01:12:06.578Z",
+    "pendingAttemptedAt": "2026-12-31T21:12:06.578Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 473/10644"
   },
   {
     "source": "SAFC Official",
