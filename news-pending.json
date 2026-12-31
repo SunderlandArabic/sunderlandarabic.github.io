@@ -1347,10 +1347,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b0ae4530-0398-11f2-b774-1579c4bcef88.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T17:17:37.137Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-31T04:02:34.577Z",
-    "pendingAttemptedAt": "2026-12-31T00:02:34.577Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-31T08:28:06.386Z",
+    "pendingAttemptedAt": "2026-12-31T04:28:06.386Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 549/10644"
   },
   {
     "source": "SAFC Official",
@@ -1361,10 +1361,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b5dfbd60-039b-11f2-8eab-291b771cc792.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-30T09:16:37.291Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-31T04:01:59.978Z",
-    "pendingAttemptedAt": "2026-12-31T00:01:59.978Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-31T08:27:45.583Z",
+    "pendingAttemptedAt": "2026-12-31T04:27:45.583Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5446/10644"
   },
   {
     "source": "SAFC Official",
@@ -1375,10 +1375,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/ae2be6d0-5904-11f1-8252-2f1250e82c51.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-30T12:08:00.107Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-31T03:32:15.353Z",
-    "pendingAttemptedAt": "2026-12-30T23:32:15.353Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-31T08:27:17.501Z",
+    "pendingAttemptedAt": "2026-12-31T04:27:17.501Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3443/10644"
   },
   {
     "source": "SAFC Official",
@@ -1389,10 +1389,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/1e02fb20-ee8c-11f1-9680-59ac1b861441.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-30T18:42:38.753Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-31T04:01:26.181Z",
-    "pendingAttemptedAt": "2026-12-31T00:01:26.181Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 238/10644"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-31T08:26:52.872Z",
+    "pendingAttemptedAt": "2026-12-31T04:26:52.872Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 463/10644"
   },
   {
     "source": "SAFC Official",
@@ -1431,10 +1431,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8c052d00-049e-11f2-8e84-d127f1b8109c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-30T22:51:34.233Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-31T03:44:32.447Z",
-    "pendingAttemptedAt": "2026-12-31T01:44:32.447Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/30/le-bris--we-must-continue-to-build"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-31T08:26:31.641Z",
+    "pendingAttemptedAt": "2026-12-31T04:26:31.641Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 423/10644"
   },
   {
     "source": "SAFC Official",
