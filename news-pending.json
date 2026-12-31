@@ -1221,10 +1221,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a8b379e0-028f-11f2-a47a-1d42899bacb6.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T07:57:08.341Z",
-    "pendingAttempts": 17,
-    "nextAttemptAt": "2026-12-31T15:53:32.744Z",
-    "pendingAttemptedAt": "2026-12-31T11:53:32.744Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/27/every-angle--noah-sadiki-s-stunning-strike-against-everton"
+    "pendingAttempts": 18,
+    "nextAttemptAt": "2027-01-01T01:51:17.669Z",
+    "pendingAttemptedAt": "2026-12-31T21:51:17.669Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 635/10644"
   },
   {
     "source": "SAFC Official",
@@ -1417,10 +1417,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8c052d00-049e-11f2-8e84-d127f1b8109c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-30T22:51:34.233Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-31T21:46:10.898Z",
-    "pendingAttemptedAt": "2026-12-31T17:46:10.898Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 334/10644"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2027-01-01T01:50:56.422Z",
+    "pendingAttemptedAt": "2026-12-31T21:50:56.422Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 716/10644"
   },
   {
     "source": "SAFC Official",
@@ -1431,10 +1431,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f74efe00-04a9-11f2-ad2d-d96463973fff.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-30T23:59:43.370Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-31T21:45:49.499Z",
-    "pendingAttemptedAt": "2026-12-31T17:45:49.499Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3547/10644"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2027-01-01T01:50:33.522Z",
+    "pendingAttemptedAt": "2026-12-31T21:50:33.522Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1635/10644"
   },
   {
     "source": "SAFC Official",
@@ -1445,10 +1445,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/42df9bc0-0506-11f2-90e9-ddc7ee626aa0.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-31T11:13:56.679Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-31T21:45:25.116Z",
-    "pendingAttemptedAt": "2026-12-31T17:45:25.116Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 500/10644"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2027-01-01T01:50:12.174Z",
+    "pendingAttemptedAt": "2026-12-31T21:50:12.174Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 525/10644"
   },
   {
     "source": "SAFC Official",
@@ -1529,9 +1529,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/92492860-052a-11f2-ae80-8d3e3302b9b5.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-31T16:17:44.983Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-31T21:18:17.490Z",
-    "pendingAttemptedAt": "2026-12-31T19:18:17.490Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3446/10644"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2027-01-01T01:49:45.903Z",
+    "pendingAttemptedAt": "2026-12-31T21:49:45.903Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4245/10644"
   }
 ]
