@@ -1291,10 +1291,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9007e7b0-0379-11f2-8aab-a71d25b1ec59.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T11:23:07.712Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2026-12-31T00:19:41.747Z",
-    "pendingAttemptedAt": "2026-12-30T20:19:41.747Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2026-12-31T05:44:35.370Z",
+    "pendingAttemptedAt": "2026-12-31T01:44:35.370Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/29/hume-the-one-to-go-for-in-fpl"
   },
   {
     "source": "SAFC Official",
@@ -1305,10 +1305,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f12c94a0-037e-11f2-8674-87b7553e8a41.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T12:11:45.102Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-30T23:36:31.525Z",
-    "pendingAttemptedAt": "2026-12-30T19:36:31.525Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 513/10644"
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-31T05:44:33.345Z",
+    "pendingAttemptedAt": "2026-12-31T01:44:33.345Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/29/sunderland-to-wear-black-armbands-in-memory-of-bobby-kerr"
   },
   {
     "source": "SAFC Official",
@@ -1319,10 +1319,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/42c41200-a2f1-11f1-8e1a-c77912ccefc5.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T12:11:45.102Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-31T00:19:17.819Z",
-    "pendingAttemptedAt": "2026-12-30T20:19:17.819Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4140/10644"
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-31T05:44:34.412Z",
+    "pendingAttemptedAt": "2026-12-31T01:44:34.412Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/29/cup-scheme--check-your-payment-details-before-3pm-today"
   },
   {
     "source": "SAFC Official",
@@ -1431,9 +1431,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8c052d00-049e-11f2-8e84-d127f1b8109c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-30T22:51:34.233Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-31T01:43:08.738Z",
-    "pendingAttemptedAt": "2026-12-31T00:43:08.738Z",
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-31T03:44:32.447Z",
+    "pendingAttemptedAt": "2026-12-31T01:44:32.447Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/30/le-bris--we-must-continue-to-build"
   },
   {
@@ -1445,9 +1445,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f74efe00-04a9-11f2-ad2d-d96463973fff.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-30T23:59:43.370Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-31T01:13:08.084Z",
-    "pendingAttemptedAt": "2026-12-31T00:43:08.084Z",
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-31T02:44:31.559Z",
+    "pendingAttemptedAt": "2026-12-31T01:44:31.559Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/30/danso--we-need-to-stay-positive"
   }
 ]
