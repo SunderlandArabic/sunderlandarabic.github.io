@@ -1249,10 +1249,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/7d02a720-02c7-11f2-8aac-f5c997a00737.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T15:16:53.186Z",
-    "pendingAttempts": 15,
-    "nextAttemptAt": "2026-12-31T06:31:35.131Z",
-    "pendingAttemptedAt": "2026-12-31T02:31:35.131Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 16,
+    "nextAttemptAt": "2026-12-31T15:14:05.119Z",
+    "pendingAttemptedAt": "2026-12-31T11:14:05.119Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/28/rob-mason-pays-tribute-to-sunderland-legend-bobby-kerr"
   },
   {
     "source": "SAFC Official",
@@ -1277,10 +1277,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/677ecab0-0154-11f2-b249-553c10eab2ba.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T10:34:11.627Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2026-12-31T06:31:05.377Z",
-    "pendingAttemptedAt": "2026-12-31T02:31:05.377Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 284/10644"
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2026-12-31T15:14:04.145Z",
+    "pendingAttemptedAt": "2026-12-31T11:14:04.145Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/29/danso--we-re-going-to-keep-pushing"
   },
   {
     "source": "SAFC Official",
@@ -1291,10 +1291,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9007e7b0-0379-11f2-8aab-a71d25b1ec59.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T11:23:07.712Z",
-    "pendingAttempts": 13,
-    "nextAttemptAt": "2026-12-31T10:22:52.982Z",
-    "pendingAttemptedAt": "2026-12-31T06:22:52.982Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2939/10644"
+    "pendingAttempts": 14,
+    "nextAttemptAt": "2026-12-31T15:14:03.202Z",
+    "pendingAttemptedAt": "2026-12-31T11:14:03.202Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/29/hume-the-one-to-go-for-in-fpl"
   },
   {
     "source": "SAFC Official",
@@ -1435,5 +1435,19 @@
     "nextAttemptAt": "2026-12-31T13:35:30.530Z",
     "pendingAttemptedAt": "2026-12-31T09:35:30.530Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 247/10644"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "O'Nien: We'll learn from United defeat",
+    "url": "https://safc.com/news/2026/december/31/o-nien--we-ll-learn-from-united-defeat",
+    "publishedAt": "2026-12-31T11:00:00.000Z",
+    "summary": "Luke O'Nien believes Sunderland can take plenty of lessons from their defeat against Manchester United into a busy start to 2027 at the Stadium of Light.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/42df9bc0-0506-11f2-90e9-ddc7ee626aa0.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-31T11:13:56.679Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-31T11:29:02.312Z",
+    "pendingAttemptedAt": "2026-12-31T11:14:02.312Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/31/o-nien--we-ll-learn-from-united-defeat"
   }
 ]
