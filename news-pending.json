@@ -1347,10 +1347,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b0ae4530-0398-11f2-b774-1579c4bcef88.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T17:17:37.137Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2026-12-31T08:28:06.386Z",
-    "pendingAttemptedAt": "2026-12-31T04:28:06.386Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 549/10644"
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2026-12-31T13:37:09.583Z",
+    "pendingAttemptedAt": "2026-12-31T09:37:09.583Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -1361,10 +1361,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b5dfbd60-039b-11f2-8eab-291b771cc792.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-30T09:16:37.291Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-31T08:27:45.583Z",
-    "pendingAttemptedAt": "2026-12-31T04:27:45.583Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5446/10644"
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-31T13:36:29.258Z",
+    "pendingAttemptedAt": "2026-12-31T09:36:29.258Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -1445,10 +1445,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f74efe00-04a9-11f2-ad2d-d96463973fff.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-30T23:59:43.370Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2026-12-31T09:26:45.013Z",
-    "pendingAttemptedAt": "2026-12-31T05:26:45.013Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 1158/10644"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2026-12-31T13:35:30.530Z",
+    "pendingAttemptedAt": "2026-12-31T09:35:30.530Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 247/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1457,9 +1457,9 @@
     "publishedAt": "2026-12-31T08:00:25.000Z",
     "summary": "Manchester United midfielder Kobbie Mainoo has offered his assessment of Sunderland following their encounter at Old Trafford",
     "firstSeenAt": "2026-12-31T08:36:17.861Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-31T08:51:18.555Z",
-    "pendingAttemptedAt": "2026-12-31T08:36:18.555Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/kobie-mainoo-sunderland-jules-ahoka-noah-sadiki-9533522"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-31T10:05:01.640Z",
+    "pendingAttemptedAt": "2026-12-31T09:35:01.640Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/kobie-mainoo-sunderland-jules-ahoka-noah-sadiki-9533522"
   }
 ]
