@@ -1445,9 +1445,49 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/42df9bc0-0506-11f2-90e9-ddc7ee626aa0.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-31T11:13:56.679Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-31T12:23:28.899Z",
-    "pendingAttemptedAt": "2026-12-31T11:53:28.899Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/31/o-nien--we-ll-learn-from-united-defeat"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-31T13:47:32.332Z",
+    "pendingAttemptedAt": "2026-12-31T12:47:32.332Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 239/10644"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Together Against Suicide: join our first Fans' Coffee Morning on 12 January",
+    "url": "https://safc.com/news/2026/december/31/together-against-suicide--join-our-first-fans--coffee-morning-on-12-january",
+    "publishedAt": "2026-12-31T12:30:00.000Z",
+    "summary": "Join Sunderland AFC's first Together Against Suicide coffee morning in the city centre on Tuesday 12 January. Register and take our fan survey.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/35603910-0514-11f2-aaa3-73f7f8390b80.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-31T12:46:06.884Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-31T13:01:35.576Z",
+    "pendingAttemptedAt": "2026-12-31T12:46:35.576Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 566/10644"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Phil Smith: I watched Sunderland’s defeat at Old Trafford and these were my key conclusions",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-man-utd-premier-league-analysis-old-trafford-9534195",
+    "publishedAt": "2026-12-31T12:12:24.000Z",
+    "summary": "Sunderland were beaten by Manchester United in the Premier League in their final game of 2026",
+    "firstSeenAt": "2026-12-31T12:46:06.884Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-31T13:01:43.952Z",
+    "pendingAttemptedAt": "2026-12-31T12:46:43.952Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 796/1634"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Stadium of Light to remember Bobby Kerr and loved ones at memorial fixture",
+    "url": "https://safc.com/news/2026/december/31/stadium-of-light-to-remember-bobby-kerr-and-loved-ones-at-memorial-fixture",
+    "publishedAt": "2026-12-31T12:00:00.000Z",
+    "summary": "Sunderland AFC will remember Bobby Kerr and loved ones lost in 2026 with a period of silence and video tribute before Hull City on Saturday 2 January.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/24b148c0-ebf1-11f1-bac4-6fba275d41b7.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-31T12:46:06.884Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-31T13:02:09.821Z",
+    "pendingAttemptedAt": "2026-12-31T12:47:09.821Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 796/10644"
   }
 ]
