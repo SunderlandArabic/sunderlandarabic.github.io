@@ -1333,10 +1333,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/ea446ac0-0386-11f2-97b4-7b40463ed507.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T14:10:54.732Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2026-12-30T23:36:07.416Z",
-    "pendingAttemptedAt": "2026-12-30T19:36:07.416Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2026-12-31T04:43:16.428Z",
+    "pendingAttemptedAt": "2026-12-31T00:43:16.428Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/29/le-bris-previews-sunderland-vs-man-united"
   },
   {
     "source": "SAFC Official",
@@ -1351,18 +1351,6 @@
     "nextAttemptAt": "2026-12-31T04:02:34.577Z",
     "pendingAttemptedAt": "2026-12-31T00:02:34.577Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Former Sunderland winger confirms retirement after ‘rollercoaster of emotions’",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/former-sunderland-winger-confirms-retirement-9530873",
-    "publishedAt": "2026-12-29T16:30:09.000Z",
-    "summary": "Former Sunderland winger James McClean has brought an end to his playing career",
-    "firstSeenAt": "2026-12-29T17:17:37.137Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2026-12-30T23:35:43.182Z",
-    "pendingAttemptedAt": "2026-12-30T19:35:43.182Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/former-sunderland-winger-confirms-retirement-9530873"
   },
   {
     "source": "SAFC Official",
@@ -1429,10 +1417,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/0b27d270-fc6d-11f1-a54b-27dc7ddd60c0.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-30T22:15:09.787Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-31T00:31:33.061Z",
-    "pendingAttemptedAt": "2026-12-30T23:31:33.061Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3274/10644"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-31T02:43:09.679Z",
+    "pendingAttemptedAt": "2026-12-31T00:43:09.679Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/30/rlb-s-habib-diarra-update"
   },
   {
     "source": "SAFC Official",
@@ -1443,10 +1431,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8c052d00-049e-11f2-8e84-d127f1b8109c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-30T22:51:34.233Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-31T00:00:47.286Z",
-    "pendingAttemptedAt": "2026-12-30T23:30:47.286Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 588/10644"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-31T01:43:08.738Z",
+    "pendingAttemptedAt": "2026-12-31T00:43:08.738Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/30/le-bris--we-must-continue-to-build"
   },
   {
     "source": "SAFC Official",
@@ -1457,9 +1445,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f74efe00-04a9-11f2-ad2d-d96463973fff.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-30T23:59:43.370Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-31T00:15:18.633Z",
-    "pendingAttemptedAt": "2026-12-31T00:00:18.633Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2178/10644"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-31T01:13:08.084Z",
+    "pendingAttemptedAt": "2026-12-31T00:43:08.084Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/30/danso--we-need-to-stay-positive"
   }
 ]
