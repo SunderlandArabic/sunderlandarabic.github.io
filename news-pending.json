@@ -1305,24 +1305,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f12c94a0-037e-11f2-8674-87b7553e8a41.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T12:11:45.102Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-31T10:21:56.574Z",
-    "pendingAttemptedAt": "2026-12-31T06:21:56.574Z",
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2026-12-31T14:24:00.415Z",
+    "pendingAttemptedAt": "2026-12-31T10:24:00.415Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
-  },
-  {
-    "source": "SAFC Official",
-    "title": "Levski Sofia (H): Europa League Cup Scheme payments start at 3pm today",
-    "url": "https://safc.com/news/2026/december/29/cup-scheme--check-your-payment-details-before-3pm-today",
-    "publishedAt": "2026-12-29T11:37:17.000Z",
-    "summary": "Cup Scheme payments for Sunderland v Levski Sofia start at 3pm on Tuesday 29 December. Check your card details and see what to do if your payment fails.",
-    "image": "https://images.gc.safcservices.com/fit-in/1200x675/42c41200-a2f1-11f1-8e1a-c77912ccefc5.jpg",
-    "officialGamechanger": true,
-    "firstSeenAt": "2026-12-29T12:11:45.102Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-31T10:22:26.150Z",
-    "pendingAttemptedAt": "2026-12-31T06:22:26.150Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4311/10644"
   },
   {
     "source": "SAFC Official",
@@ -1333,10 +1319,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/ea446ac0-0386-11f2-97b4-7b40463ed507.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T14:10:54.732Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-31T09:27:15.171Z",
-    "pendingAttemptedAt": "2026-12-31T05:27:15.171Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 707/10644"
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2026-12-31T14:23:29.667Z",
+    "pendingAttemptedAt": "2026-12-31T10:23:29.667Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 811/10644"
   },
   {
     "source": "SAFC Official",
@@ -1449,17 +1435,5 @@
     "nextAttemptAt": "2026-12-31T13:35:30.530Z",
     "pendingAttemptedAt": "2026-12-31T09:35:30.530Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 247/10644"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Kobbie Mainoo pays compliment to Jules Ahoka and Noah Sadiki as Senne Lammens reveals Manchester United’s blueprint to beat Sunderland",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/kobie-mainoo-sunderland-jules-ahoka-noah-sadiki-9533522",
-    "publishedAt": "2026-12-31T08:00:25.000Z",
-    "summary": "Manchester United midfielder Kobbie Mainoo has offered his assessment of Sunderland following their encounter at Old Trafford",
-    "firstSeenAt": "2026-12-31T08:36:17.861Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-31T10:05:01.640Z",
-    "pendingAttemptedAt": "2026-12-31T09:35:01.640Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/kobie-mainoo-sunderland-jules-ahoka-noah-sadiki-9533522"
   }
 ]
