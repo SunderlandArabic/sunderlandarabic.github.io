@@ -1459,10 +1459,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/35603910-0514-11f2-aaa3-73f7f8390b80.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-31T12:46:06.884Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-31T13:01:35.576Z",
-    "pendingAttemptedAt": "2026-12-31T12:46:35.576Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 566/10644"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-31T14:16:05.444Z",
+    "pendingAttemptedAt": "2026-12-31T13:46:05.444Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 760/10644"
   },
   {
     "source": "Sunderland Echo",
@@ -1489,5 +1489,47 @@
     "nextAttemptAt": "2026-12-31T13:02:09.821Z",
     "pendingAttemptedAt": "2026-12-31T12:47:09.821Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 796/10644"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Sunderland's 2026 By The Numbers",
+    "url": "https://safc.com/news/2026/december/31/sunderland-s-2026-by-the-numbers",
+    "publishedAt": "2026-12-31T13:31:03.000Z",
+    "summary": "Sunderland's football in 2026 has come to an end, so let's take a look at some of the numbers which defined a memorable 12 months on Wearside.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/382d7e50-051e-11f2-9b77-2550968cb071.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-31T13:44:16.133Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-31T13:59:44.395Z",
+    "pendingAttemptedAt": "2026-12-31T13:44:44.395Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5529/10644"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "The Big Sunderland 2026 Quiz",
+    "url": "https://safc.com/news/2026/december/31/the-big-sunderland-2026-quiz",
+    "publishedAt": "2026-12-31T13:18:00.000Z",
+    "summary": "2026 has been a memorable year for Sunderland fans, but how much do you remember from the last 12 months? Put your knowledge to the test in our big quiz of the year.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/d7edcc90-038b-11f2-a9ee-bb29af2298cc.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-31T13:44:16.133Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-31T14:00:09.173Z",
+    "pendingAttemptedAt": "2026-12-31T13:45:09.173Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3793/10644"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Preview: Sunderland start 2027 against Hull",
+    "url": "https://safc.com/news/2026/december/31/preview--sunderland-start-2027-against-hull",
+    "publishedAt": "2026-12-31T13:00:00.000Z",
+    "summary": "Sunderland are back at the Stadium of Light for the first game of the new year as they host Hull City in the Premier League.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/0d455cf0-050d-11f2-a163-9135046ba5e9.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-31T13:44:16.133Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-31T14:00:41.843Z",
+    "pendingAttemptedAt": "2026-12-31T13:45:41.843Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 302/10644"
   }
 ]
