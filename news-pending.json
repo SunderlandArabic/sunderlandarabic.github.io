@@ -1137,10 +1137,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/04028ea0-fedd-11f1-8a01-bb4440eca899.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-24T11:41:36.299Z",
-    "pendingAttempts": 30,
-    "nextAttemptAt": "2026-12-31T01:00:16.638Z",
-    "pendingAttemptedAt": "2026-12-30T21:00:16.638Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 31,
+    "nextAttemptAt": "2026-12-31T10:23:19.967Z",
+    "pendingAttemptedAt": "2026-12-31T06:23:19.967Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 624/10644"
   },
   {
     "source": "SAFC Official",
@@ -1291,10 +1291,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9007e7b0-0379-11f2-8aab-a71d25b1ec59.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T11:23:07.712Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2026-12-31T05:44:35.370Z",
-    "pendingAttemptedAt": "2026-12-31T01:44:35.370Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/29/hume-the-one-to-go-for-in-fpl"
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2026-12-31T10:22:52.982Z",
+    "pendingAttemptedAt": "2026-12-31T06:22:52.982Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2939/10644"
   },
   {
     "source": "SAFC Official",
@@ -1305,10 +1305,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f12c94a0-037e-11f2-8674-87b7553e8a41.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T12:11:45.102Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2026-12-31T05:44:33.345Z",
-    "pendingAttemptedAt": "2026-12-31T01:44:33.345Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/29/sunderland-to-wear-black-armbands-in-memory-of-bobby-kerr"
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2026-12-31T10:21:56.574Z",
+    "pendingAttemptedAt": "2026-12-31T06:21:56.574Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -1319,10 +1319,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/42c41200-a2f1-11f1-8e1a-c77912ccefc5.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T12:11:45.102Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2026-12-31T05:44:34.412Z",
-    "pendingAttemptedAt": "2026-12-31T01:44:34.412Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/29/cup-scheme--check-your-payment-details-before-3pm-today"
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2026-12-31T10:22:26.150Z",
+    "pendingAttemptedAt": "2026-12-31T06:22:26.150Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4311/10644"
   },
   {
     "source": "SAFC Official",
