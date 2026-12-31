@@ -1,17 +1,8 @@
 {
-  "updatedAt": "2026-12-31T08:48:51.814Z",
+  "updatedAt": "2026-12-31T16:44:02.465Z",
   "updatedLabel": "٣١ ديسمبر ٢٠٢٦",
   "note": "هذه مرشحات من مصادر صحفية وليست حالات معتمدة. راجع الرابط قبل إضافتها إلى مركز الغيابات.",
   "candidates": [
-    {
-      "name": "برايان بروبي",
-      "type": "injury",
-      "source": "Sunderland Echo",
-      "title": "Kevin Phillips outlines position Sunderland ‘certainly’ need to bolster amid fresh injury update",
-      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-kevin-phillips-injury-update-9525149",
-      "sourceDate": "2026-12-28T07:00:37.000Z",
-      "excerpt": "lines position Sunderland ‘certainly’ need to bolster amid fresh injury update كيفين فيليبس يحدد المركز الذي يحتاج سندرلاند لتدعيمه بالتأكيد وسط تطورات الإصابات Sunderland striker Brian Brobbey is set for another spell on the sidelines أكد المهاجم السابق كيفين فيليبس أن نادي سندرلاند بحاجة ماسة للتعاقد مع مهاجم جديد في سوق الانتقالات الشتوية المقبلة، في ظل استمرار الإصابات التي تعيق جهود المهاجمين بريان بروبي وويلسون"
-    },
     {
       "name": "رومين ماندل",
       "type": "injury",
@@ -38,6 +29,15 @@
       "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-latest-enzo-le-fee-brian-brobbey-9531709",
       "sourceDate": "2026-12-30T10:00:48.000Z",
       "excerpt": "Sunderland injury latest: Enzo Le Fée, Granit Xhaka and Brian Brobbey predicted return dates ahead of Manchester United آخر مستجدات إصابات سندرلاند: موعد عودة إنزو لي في، وجرانيت تشاكا، وبريان بروبي قبل مواجهة مانشستر يونايتد The latest Sunderland injury news and predicted return dates ahead of the Premier Lea"
+    },
+    {
+      "name": "برايان بروبي",
+      "type": "injury",
+      "source": "Sunderland Echo",
+      "title": "Sunderland injury latest: Enzo Le Fée, Granit Xhaka and Brian Brobbey predicted return dates ahead of Manchester United",
+      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-latest-enzo-le-fee-brian-brobbey-9531709",
+      "sourceDate": "2026-12-30T10:00:48.000Z",
+      "excerpt": "Sunderland injury latest: Enzo Le Fée, Granit Xhaka and Brian Brobbey predicted return dates ahead of Manchester United آخر مستجدات إصابات سندرلاند: موعد عودة إنزو لي في، وجرانيت تشاكا، وبريان بروبي قبل مواجهة مانشستر يونايتد The latest Sunderland injury news and predicted return dates ahead of the Premier League clash with Man"
     },
     {
       "name": "حبيب ديارا",
