@@ -1151,10 +1151,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a07f2ef0-0b68-11f1-89f7-fbd817790ce9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-24T14:22:22.598Z",
-    "pendingAttempts": 29,
-    "nextAttemptAt": "2026-12-30T21:56:35.430Z",
-    "pendingAttemptedAt": "2026-12-30T17:56:35.430Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 472/10644"
+    "pendingAttempts": 30,
+    "nextAttemptAt": "2026-12-31T09:28:27.797Z",
+    "pendingAttemptedAt": "2026-12-31T05:28:27.797Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3520/10644"
   },
   {
     "source": "SAFC Official",
@@ -1165,10 +1165,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/796c4910-e5bf-11f1-9ff9-09810054b27b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T14:04:36.080Z",
-    "pendingAttempts": 20,
-    "nextAttemptAt": "2026-12-30T21:55:47.212Z",
-    "pendingAttemptedAt": "2026-12-30T17:55:47.212Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3949/10644"
+    "pendingAttempts": 21,
+    "nextAttemptAt": "2026-12-31T09:28:02.405Z",
+    "pendingAttemptedAt": "2026-12-31T05:28:02.405Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2748/10644"
   },
   {
     "source": "SAFC Official",
@@ -1207,9 +1207,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9f3dd360-014f-11f2-b291-3f652f24aea6.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T17:43:33.501Z",
-    "pendingAttempts": 20,
-    "nextAttemptAt": "2026-12-30T21:55:09.726Z",
-    "pendingAttemptedAt": "2026-12-30T17:55:09.726Z",
+    "pendingAttempts": 21,
+    "nextAttemptAt": "2026-12-31T09:27:36.678Z",
+    "pendingAttemptedAt": "2026-12-31T05:27:36.678Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
@@ -1333,10 +1333,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/ea446ac0-0386-11f2-97b4-7b40463ed507.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T14:10:54.732Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2026-12-31T04:43:16.428Z",
-    "pendingAttemptedAt": "2026-12-31T00:43:16.428Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/29/le-bris-previews-sunderland-vs-man-united"
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2026-12-31T09:27:15.171Z",
+    "pendingAttemptedAt": "2026-12-31T05:27:15.171Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 707/10644"
   },
   {
     "source": "SAFC Official",
@@ -1445,9 +1445,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f74efe00-04a9-11f2-ad2d-d96463973fff.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-30T23:59:43.370Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-31T05:22:02.841Z",
-    "pendingAttemptedAt": "2026-12-31T03:22:02.841Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 383/10644"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-31T09:26:45.013Z",
+    "pendingAttemptedAt": "2026-12-31T05:26:45.013Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 1158/10644"
   }
 ]
