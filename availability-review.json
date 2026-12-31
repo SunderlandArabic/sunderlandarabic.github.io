@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T16:41:38.117Z",
-  "updatedLabel": "٣٠ ديسمبر ٢٠٢٦",
+  "updatedAt": "2026-12-31T00:46:00.553Z",
+  "updatedLabel": "٣١ ديسمبر ٢٠٢٦",
   "note": "هذه مرشحات من مصادر صحفية وليست حالات معتمدة. راجع الرابط قبل إضافتها إلى مركز الغيابات.",
   "candidates": [
     {
@@ -38,6 +38,15 @@
       "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-latest-enzo-le-fee-brian-brobbey-9531709",
       "sourceDate": "2026-12-30T10:00:48.000Z",
       "excerpt": "Sunderland injury latest: Enzo Le Fée, Granit Xhaka and Brian Brobbey predicted return dates ahead of Manchester United آخر مستجدات إصابات سندرلاند: موعد عودة إنزو لي في، وجرانيت تشاكا، وبريان بروبي قبل مواجهة مانشستر يونايتد The latest Sunderland injury news and predicted return dates ahead of the Premier Lea"
+    },
+    {
+      "name": "حبيب ديارا",
+      "type": "injury",
+      "source": "Sunderland Echo",
+      "title": "Régis Le Bris issues early Habib Diarra and Dayann Methalie injury update in verdict on Sunderland defeat",
+      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-news-regis-le-bris-man-utd-9533347",
+      "sourceDate": "2026-12-30T22:22:26.000Z",
+      "excerpt": "Régis Le Bris issues early Habib Diarra and Dayann Methalie injury update in verdict on Sunderland defeat ريجيس لي بريس يكشف عن تطورات إصابة حبيب ديارا وديان ميتالي عقب هزيمة سندرلاند أمام مانشستر يونايتد Sunderland were beaten 2-0 by Manchester United at Old Trafford on Wednesday night قدم المدير"
     }
   ]
 }
