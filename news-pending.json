@@ -1361,10 +1361,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/ae2be6d0-5904-11f1-8252-2f1250e82c51.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-30T12:08:00.107Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2026-12-31T12:36:22.469Z",
-    "pendingAttemptedAt": "2026-12-31T08:36:22.469Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/30/levski-sofia--h---updated-ticket-dates"
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2026-12-31T23:57:56.568Z",
+    "pendingAttemptedAt": "2026-12-31T19:57:56.568Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2945/10644"
   },
   {
     "source": "SAFC Official",
@@ -1375,10 +1375,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/1e02fb20-ee8c-11f1-9680-59ac1b861441.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-30T18:42:38.753Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2026-12-31T12:36:21.306Z",
-    "pendingAttemptedAt": "2026-12-31T08:36:21.306Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/30/le-bris-makes-two-changes-for-manchester-united-challenge"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2026-12-31T23:57:24.350Z",
+    "pendingAttemptedAt": "2026-12-31T19:57:24.350Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 305/10644"
   },
   {
     "source": "SAFC Official",
@@ -1473,10 +1473,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/24b148c0-ebf1-11f1-bac4-6fba275d41b7.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-31T12:46:06.884Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-31T19:45:02.206Z",
-    "pendingAttemptedAt": "2026-12-31T17:45:02.206Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 504/10644"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-31T23:56:59.327Z",
+    "pendingAttemptedAt": "2026-12-31T19:56:59.327Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 854/10644"
   },
   {
     "source": "SAFC Official",
@@ -1515,10 +1515,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/0d455cf0-050d-11f2-a163-9135046ba5e9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-31T13:44:16.133Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2026-12-31T19:05:56.432Z",
-    "pendingAttemptedAt": "2026-12-31T17:05:56.432Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 522/10644"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2026-12-31T23:56:27.526Z",
+    "pendingAttemptedAt": "2026-12-31T19:56:27.526Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 630/10644"
   },
   {
     "source": "SAFC Official",
@@ -1533,17 +1533,5 @@
     "nextAttemptAt": "2026-12-31T21:18:17.490Z",
     "pendingAttemptedAt": "2026-12-31T19:18:17.490Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3446/10644"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Sunderland transfers: When the January window opens, net spend compared & what Regis Le Bris has said",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-transfer-window-opens-net-spend-9530670",
-    "publishedAt": "2026-12-31T18:00:23.000Z",
-    "summary": "Sunderland will hope to boost their squad during the January transfer window",
-    "firstSeenAt": "2026-12-31T18:23:28.257Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-31T19:47:50.799Z",
-    "pendingAttemptedAt": "2026-12-31T19:17:50.799Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-transfer-window-opens-net-spend-9530670"
   }
 ]
