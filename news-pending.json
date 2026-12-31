@@ -1459,22 +1459,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/35603910-0514-11f2-aaa3-73f7f8390b80.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-31T12:46:06.884Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-31T14:16:05.444Z",
-    "pendingAttemptedAt": "2026-12-31T13:46:05.444Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 760/10644"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Phil Smith: I watched Sunderland’s defeat at Old Trafford and these were my key conclusions",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-man-utd-premier-league-analysis-old-trafford-9534195",
-    "publishedAt": "2026-12-31T12:12:24.000Z",
-    "summary": "Sunderland were beaten by Manchester United in the Premier League in their final game of 2026",
-    "firstSeenAt": "2026-12-31T12:46:06.884Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-31T13:01:43.952Z",
-    "pendingAttemptedAt": "2026-12-31T12:46:43.952Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 796/1634"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-31T15:35:34.615Z",
+    "pendingAttemptedAt": "2026-12-31T14:35:34.615Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2937/10644"
   },
   {
     "source": "SAFC Official",
@@ -1499,10 +1487,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/382d7e50-051e-11f2-9b77-2550968cb071.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-31T13:44:16.133Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-31T13:59:44.395Z",
-    "pendingAttemptedAt": "2026-12-31T13:44:44.395Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5529/10644"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-31T15:04:17.252Z",
+    "pendingAttemptedAt": "2026-12-31T14:34:17.252Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3143/10644"
   },
   {
     "source": "SAFC Official",
@@ -1513,10 +1501,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d7edcc90-038b-11f2-a9ee-bb29af2298cc.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-31T13:44:16.133Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-31T14:00:09.173Z",
-    "pendingAttemptedAt": "2026-12-31T13:45:09.173Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3793/10644"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-31T15:04:48.759Z",
+    "pendingAttemptedAt": "2026-12-31T14:34:48.759Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5866/10644"
   },
   {
     "source": "SAFC Official",
@@ -1527,9 +1515,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/0d455cf0-050d-11f2-a163-9135046ba5e9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-31T13:44:16.133Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-31T14:00:41.843Z",
-    "pendingAttemptedAt": "2026-12-31T13:45:41.843Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 302/10644"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-31T15:05:09.826Z",
+    "pendingAttemptedAt": "2026-12-31T14:35:09.826Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 471/10644"
   }
 ]
