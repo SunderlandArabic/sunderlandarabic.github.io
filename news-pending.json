@@ -1221,10 +1221,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a8b379e0-028f-11f2-a47a-1d42899bacb6.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T07:57:08.341Z",
-    "pendingAttempts": 16,
-    "nextAttemptAt": "2026-12-31T07:23:31.144Z",
-    "pendingAttemptedAt": "2026-12-31T03:23:31.144Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 906/10644"
+    "pendingAttempts": 17,
+    "nextAttemptAt": "2026-12-31T15:53:32.744Z",
+    "pendingAttemptedAt": "2026-12-31T11:53:32.744Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/27/every-angle--noah-sadiki-s-stunning-strike-against-everton"
   },
   {
     "source": "SAFC Official",
@@ -1235,10 +1235,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f8ddca40-020a-11f2-9714-255ab8a8577b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T12:17:24.466Z",
-    "pendingAttempts": 15,
-    "nextAttemptAt": "2026-12-31T06:32:38.588Z",
-    "pendingAttemptedAt": "2026-12-31T02:32:38.588Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 16,
+    "nextAttemptAt": "2026-12-31T15:53:31.825Z",
+    "pendingAttemptedAt": "2026-12-31T11:53:31.825Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/28/tom-proctor-signs-first-professional-contract"
   },
   {
     "source": "SAFC Official",
@@ -1263,10 +1263,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a7061300-02c6-11f2-bbfc-d54094ad4daa.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T15:16:53.186Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2026-12-31T06:31:59.691Z",
-    "pendingAttemptedAt": "2026-12-31T02:31:59.691Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 659/10644"
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2026-12-31T15:53:30.852Z",
+    "pendingAttemptedAt": "2026-12-31T11:53:30.852Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/28/sunderland-mourns-the-passing-of-former-captain-bobby-kerr"
   },
   {
     "source": "SAFC Official",
@@ -1403,9 +1403,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/0b27d270-fc6d-11f1-a54b-27dc7ddd60c0.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-30T22:15:09.787Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2026-12-31T11:45:41.615Z",
-    "pendingAttemptedAt": "2026-12-31T07:45:41.615Z",
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2026-12-31T15:53:29.901Z",
+    "pendingAttemptedAt": "2026-12-31T11:53:29.901Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/30/rlb-s-habib-diarra-update"
   },
   {
@@ -1445,9 +1445,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/42df9bc0-0506-11f2-90e9-ddc7ee626aa0.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-31T11:13:56.679Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2026-12-31T11:29:02.312Z",
-    "pendingAttemptedAt": "2026-12-31T11:14:02.312Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2026-12-31T12:23:28.899Z",
+    "pendingAttemptedAt": "2026-12-31T11:53:28.899Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/31/o-nien--we-ll-learn-from-united-defeat"
   }
 ]
