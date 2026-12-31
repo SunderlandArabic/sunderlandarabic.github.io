@@ -1459,10 +1459,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/35603910-0514-11f2-aaa3-73f7f8390b80.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-31T12:46:06.884Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2026-12-31T15:35:34.615Z",
-    "pendingAttemptedAt": "2026-12-31T14:35:34.615Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2937/10644"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2026-12-31T18:19:06.195Z",
+    "pendingAttemptedAt": "2026-12-31T16:19:06.195Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -1473,10 +1473,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/24b148c0-ebf1-11f1-bac4-6fba275d41b7.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-31T12:46:06.884Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2026-12-31T15:53:15.120Z",
-    "pendingAttemptedAt": "2026-12-31T15:23:15.120Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 799/10644"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2026-12-31T17:19:28.368Z",
+    "pendingAttemptedAt": "2026-12-31T16:19:28.368Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 489/10644"
   },
   {
     "source": "SAFC Official",
@@ -1519,5 +1519,19 @@
     "nextAttemptAt": "2026-12-31T16:22:41.359Z",
     "pendingAttemptedAt": "2026-12-31T15:22:41.359Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 587/10644"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Florent Ghisolfi's New Year's Interview",
+    "url": "https://safc.com/news/2026/december/31/florent-ghisolfi-s-new-year-s-interview",
+    "publishedAt": "2026-12-31T14:42:03.000Z",
+    "summary": "In an exclusive interview with safc.com, Sunderland AFC Director of Football, Florent Ghisolfi, reflects on a history-making 2026, and looks ahead to an exciting New Year…",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/92492860-052a-11f2-ae80-8d3e3302b9b5.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2026-12-31T16:17:44.983Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2026-12-31T16:33:41.485Z",
+    "pendingAttemptedAt": "2026-12-31T16:18:41.485Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4700/10644"
   }
 ]
