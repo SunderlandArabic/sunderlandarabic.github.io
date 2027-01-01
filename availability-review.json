@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T00:50:25.131Z",
+  "updatedAt": "2027-01-01T08:47:59.942Z",
   "updatedLabel": "١ يناير ٢٠٢٧",
   "note": "هذه مرشحات من مصادر صحفية وليست حالات معتمدة. راجع الرابط قبل إضافتها إلى مركز الغيابات.",
   "candidates": [
@@ -47,6 +47,15 @@
       "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-news-regis-le-bris-man-utd-9533347",
       "sourceDate": "2026-12-30T22:22:26.000Z",
       "excerpt": "Régis Le Bris issues early Habib Diarra and Dayann Methalie injury update in verdict on Sunderland defeat ريجيس لي بريس يكشف عن تطورات إصابة حبيب ديارا وديان ميتالي عقب هزيمة سندرلاند أمام مانشستر يونايتد Sunderland were beaten 2-0 by Manchester United at Old Trafford on Wednesday night قدم المدير"
+    },
+    {
+      "name": "Kevin Danso",
+      "type": "injury",
+      "source": "Sunderland Echo",
+      "title": "‘Very challenging’ – Kevin Danso offers Sunderland injury crisis reasons and reveals message to younger teammates",
+      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/kevin-danso-sunderland-injury-crisis-message-9533537",
+      "sourceDate": "2027-01-01T06:00:42.000Z",
+      "excerpt": "‘Very challenging’ – Kevin Danso offers Sunderland injury crisis reasons and reveals message to younger teammates كيفن دانسو يعلق على أزمة الإصابات في سندرلاند ويكشف عن رسالته للاعبين الشباب Kevin Danso has addressed Sunderland's mounting injury problems as Régis Le Bris continues to contend"
     }
   ]
 }
