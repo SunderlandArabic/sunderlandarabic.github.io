@@ -1501,10 +1501,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d7edcc90-038b-11f2-a9ee-bb29af2298cc.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-31T13:44:16.133Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2027-01-01T19:44:03.440Z",
-    "pendingAttemptedAt": "2027-01-01T15:44:03.440Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4444/9927"
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2027-01-02T00:21:27.865Z",
+    "pendingAttemptedAt": "2027-01-01T20:21:27.865Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4034/9927"
   },
   {
     "source": "SAFC Official",
@@ -1529,10 +1529,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/92492860-052a-11f2-ae80-8d3e3302b9b5.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-31T16:17:44.983Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2027-01-01T19:43:37.691Z",
-    "pendingAttemptedAt": "2027-01-01T15:43:37.691Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5887/9927"
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2027-01-02T00:20:58.336Z",
+    "pendingAttemptedAt": "2027-01-01T20:20:58.336Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4077/9927"
   },
   {
     "source": "Sunderland Echo",
@@ -1595,10 +1595,10 @@
     "publishedAt": "2027-01-01T17:00:57.000Z",
     "summary": "Kevin Danso has opened up on his difficult introduction to life at Sunderland and thanked supporters for their backing",
     "firstSeenAt": "2027-01-01T17:11:48.650Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2027-01-01T19:59:32.782Z",
-    "pendingAttemptedAt": "2027-01-01T18:59:32.782Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2029/2837"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2027-01-01T22:20:28.254Z",
+    "pendingAttemptedAt": "2027-01-01T20:20:28.254Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/kevin-danso-sunderland-fans-truth-9533538"
   },
   {
     "source": "Sunderland Echo",
@@ -1607,9 +1607,21 @@
     "publishedAt": "2027-01-01T19:00:52.000Z",
     "summary": "The January transfer window is open as Sunderland look to boost their attacking ranks",
     "firstSeenAt": "2027-01-01T19:39:32.706Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2027-01-01T20:50:27.817Z",
+    "pendingAttemptedAt": "2027-01-01T20:20:27.817Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-transfers-black-cats-linked-loan-move-forward-9535512"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "How 16 players that left Sunderland last summer are faring this season",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/players-left-sunderland-summer-season-9535484",
+    "publishedAt": "2027-01-01T20:00:42.000Z",
+    "summary": "There have been some mixed fortunes for former Sunderland players this season",
+    "firstSeenAt": "2027-01-01T20:20:26.077Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2027-01-01T19:54:41.135Z",
-    "pendingAttemptedAt": "2027-01-01T19:39:41.135Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2219/2906"
+    "nextAttemptAt": "2027-01-01T20:35:27.365Z",
+    "pendingAttemptedAt": "2027-01-01T20:20:27.365Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/players-left-sunderland-summer-season-9535484"
   }
 ]
