@@ -1501,10 +1501,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d7edcc90-038b-11f2-a9ee-bb29af2298cc.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-31T13:44:16.133Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2027-01-01T08:16:38.841Z",
-    "pendingAttemptedAt": "2027-01-01T04:16:38.841Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5839/10644"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2027-01-01T13:20:04.423Z",
+    "pendingAttemptedAt": "2027-01-01T09:20:04.423Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -1541,21 +1541,35 @@
     "publishedAt": "2027-01-01T08:11:36.000Z",
     "summary": "Sunderland are looking to bolster their squad in the January transfer window",
     "firstSeenAt": "2027-01-01T08:25:55.637Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2027-01-01T08:41:04.963Z",
-    "pendingAttemptedAt": "2027-01-01T08:26:04.963Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2339/2879"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2027-01-01T09:49:23.240Z",
+    "pendingAttemptedAt": "2027-01-01T09:19:23.240Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2050/2879"
   },
   {
     "source": "Sunderland Echo",
-    "title": "Sunderland set for senior off-field departure as Kyril Louis-Dreyfus reshuffle continues",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-kyril-louis-dreyfus-staff-changes-9531304",
-    "publishedAt": "2027-01-01T07:59:13.000Z",
-    "summary": "The Echo understands another senior figure is set to leave Sunderland as changes behind the scenes continue under Kyril Louis-Dreyfus",
-    "firstSeenAt": "2027-01-01T08:25:55.637Z",
+    "title": "The inside story of Trai Hume’s bargain Sunderland transfer – internal battles and why it almost never happened",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-exclusive-trai-hume-transfer-battle-9527074",
+    "publishedAt": "2027-01-01T09:00:44.000Z",
+    "summary": "Secret scouting missions, internal battles and a bargain transfer fee – The Echo reveals the untold story of Trai Hume’s move to Sunderland move",
+    "firstSeenAt": "2027-01-01T09:18:40.551Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2027-01-01T08:41:21.471Z",
-    "pendingAttemptedAt": "2027-01-01T08:26:21.471Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2358/3020"
+    "nextAttemptAt": "2027-01-01T09:33:42.784Z",
+    "pendingAttemptedAt": "2027-01-01T09:18:42.784Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-exclusive-trai-hume-transfer-battle-9527074"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Where to go for Live Coverage and Highlights of Sunderland vs Hull City",
+    "url": "https://safc.com/news/2027/january/01/where-to-go-for-live-coverage-and-highlights-of-sunderland-vs-hull-city",
+    "publishedAt": "2027-01-01T09:00:00.000Z",
+    "summary": "Sunderland get 2027 underway with the Premier League fixture against Hull City at the Stadium of Light on Saturday at 3pm GMT, and supporters can follow every moment across safc.com and our official channels.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/be8b0c30-0521-11f2-9170-25e51d935ed1.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2027-01-01T09:18:40.551Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2027-01-01T09:34:09.892Z",
+    "pendingAttemptedAt": "2027-01-01T09:19:09.892Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
