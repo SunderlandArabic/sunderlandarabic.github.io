@@ -1347,10 +1347,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b5dfbd60-039b-11f2-8eab-291b771cc792.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-30T09:16:37.291Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2027-01-01T10:07:38.502Z",
-    "pendingAttemptedAt": "2027-01-01T06:07:38.502Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3647/10644"
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2027-01-01T23:41:16.537Z",
+    "pendingAttemptedAt": "2027-01-01T19:41:16.537Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4198/9927"
   },
   {
     "source": "SAFC Official",
@@ -1361,10 +1361,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/ae2be6d0-5904-11f1-8252-2f1250e82c51.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-30T12:08:00.107Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2027-01-01T09:13:37.067Z",
-    "pendingAttemptedAt": "2027-01-01T05:13:37.067Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3430/10644"
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2027-01-01T23:40:46.627Z",
+    "pendingAttemptedAt": "2027-01-01T19:40:46.627Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 6201/9927"
   },
   {
     "source": "SAFC Official",
@@ -1555,10 +1555,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/be8b0c30-0521-11f2-9170-25e51d935ed1.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2027-01-01T09:18:40.551Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2027-01-01T19:01:16.154Z",
-    "pendingAttemptedAt": "2027-01-01T15:01:16.154Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5220/9927"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2027-01-01T23:40:17.889Z",
+    "pendingAttemptedAt": "2027-01-01T19:40:17.889Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3775/9927"
   },
   {
     "source": "SAFC Official",
@@ -1583,10 +1583,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/fa51aab0-052d-11f2-a44d-3324ac8eed87.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2027-01-01T14:05:26.381Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2027-01-01T19:13:10.697Z",
-    "pendingAttemptedAt": "2027-01-01T17:13:10.697Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 759/9927"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2027-01-01T23:39:52.254Z",
+    "pendingAttemptedAt": "2027-01-01T19:39:52.254Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3047/10920"
   },
   {
     "source": "Sunderland Echo",
@@ -1599,5 +1599,17 @@
     "nextAttemptAt": "2027-01-01T19:59:32.782Z",
     "pendingAttemptedAt": "2027-01-01T18:59:32.782Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2029/2837"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Sunderland transfers: Black Cats linked with loan move for highly-rated Ivory Coast forward",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-transfers-black-cats-linked-loan-move-forward-9535512",
+    "publishedAt": "2027-01-01T19:00:52.000Z",
+    "summary": "The January transfer window is open as Sunderland look to boost their attacking ranks",
+    "firstSeenAt": "2027-01-01T19:39:32.706Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2027-01-01T19:54:41.135Z",
+    "pendingAttemptedAt": "2027-01-01T19:39:41.135Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2219/2906"
   }
 ]
