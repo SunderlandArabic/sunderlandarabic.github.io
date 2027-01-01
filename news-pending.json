@@ -1347,10 +1347,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b5dfbd60-039b-11f2-8eab-291b771cc792.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-30T09:16:37.291Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2027-01-01T05:22:52.694Z",
-    "pendingAttemptedAt": "2027-01-01T01:22:52.694Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/30/where-to-go-for-live-coverage-and-highlights-of-manchester-united-vs-sunderland"
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2027-01-01T10:07:38.502Z",
+    "pendingAttemptedAt": "2027-01-01T06:07:38.502Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3647/10644"
   },
   {
     "source": "SAFC Official",
@@ -1533,5 +1533,17 @@
     "nextAttemptAt": "2027-01-01T06:25:56.778Z",
     "pendingAttemptedAt": "2027-01-01T02:25:56.778Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4011/10644"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "‘Very challenging’ – Kevin Danso offers Sunderland injury crisis reasons and reveals message to younger teammates",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/kevin-danso-sunderland-injury-crisis-message-9533537",
+    "publishedAt": "2027-01-01T06:00:42.000Z",
+    "summary": "Kevin Danso has addressed Sunderland's mounting injury problems as Régis Le Bris continues to contend with a depleted squad",
+    "firstSeenAt": "2027-01-01T06:06:53.525Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2027-01-01T06:21:55.677Z",
+    "pendingAttemptedAt": "2027-01-01T06:06:55.677Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/kevin-danso-sunderland-injury-crisis-message-9533537"
   }
 ]
