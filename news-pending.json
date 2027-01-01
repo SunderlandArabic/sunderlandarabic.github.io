@@ -1487,10 +1487,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/382d7e50-051e-11f2-9b77-2550968cb071.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-31T13:44:16.133Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2027-01-01T08:16:04.595Z",
-    "pendingAttemptedAt": "2027-01-01T04:16:04.595Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 6479/10644"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2027-01-01T12:26:55.414Z",
+    "pendingAttemptedAt": "2027-01-01T08:26:55.414Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3354/10644"
   },
   {
     "source": "SAFC Official",
@@ -1536,26 +1536,26 @@
   },
   {
     "source": "Sunderland Echo",
-    "title": "‘Very challenging’ – Kevin Danso offers Sunderland injury crisis reasons and reveals message to younger teammates",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/kevin-danso-sunderland-injury-crisis-message-9533537",
-    "publishedAt": "2027-01-01T06:00:42.000Z",
-    "summary": "Kevin Danso has addressed Sunderland's mounting injury problems as Régis Le Bris continues to contend with a depleted squad",
-    "firstSeenAt": "2027-01-01T06:06:53.525Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2027-01-01T07:57:56.845Z",
-    "pendingAttemptedAt": "2027-01-01T07:27:56.845Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2975/3246"
+    "title": "Florent Ghisolfi confirms and explains Sunderland’s January transfer stance as window opens",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-transfer-news-florent-ghisolfi-premier-league-9534981",
+    "publishedAt": "2027-01-01T08:11:36.000Z",
+    "summary": "Sunderland are looking to bolster their squad in the January transfer window",
+    "firstSeenAt": "2027-01-01T08:25:55.637Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2027-01-01T08:41:04.963Z",
+    "pendingAttemptedAt": "2027-01-01T08:26:04.963Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2339/2879"
   },
   {
     "source": "Sunderland Echo",
-    "title": "‘Positive’: Régis Le Bris reflects on Sunderland’s Premier League position ahead of new year",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-man-utd-premier-league-regis-le-bris-9534311",
-    "publishedAt": "2027-01-01T07:00:00.000Z",
-    "summary": "Sunderland enter 2027 having lost at Manchester United but in decent Premier League form despite a long injury list",
-    "firstSeenAt": "2027-01-01T07:27:14.237Z",
+    "title": "Sunderland set for senior off-field departure as Kyril Louis-Dreyfus reshuffle continues",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-kyril-louis-dreyfus-staff-changes-9531304",
+    "publishedAt": "2027-01-01T07:59:13.000Z",
+    "summary": "The Echo understands another senior figure is set to leave Sunderland as changes behind the scenes continue under Kyril Louis-Dreyfus",
+    "firstSeenAt": "2027-01-01T08:25:55.637Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2027-01-01T07:42:37.576Z",
-    "pendingAttemptedAt": "2027-01-01T07:27:37.576Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1590/2572"
+    "nextAttemptAt": "2027-01-01T08:41:21.471Z",
+    "pendingAttemptedAt": "2027-01-01T08:26:21.471Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2358/3020"
   }
 ]
