@@ -1569,21 +1569,21 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/bdc0e580-05bd-11f2-9363-39c99985d21a.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2027-01-01T11:28:43.712Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2027-01-01T12:37:48.896Z",
-    "pendingAttemptedAt": "2027-01-01T12:07:48.896Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2556/9927"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2027-01-01T14:09:10.223Z",
+    "pendingAttemptedAt": "2027-01-01T13:09:10.223Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 470/9927"
   },
   {
     "source": "Sunderland Echo",
-    "title": "Ex-Sunderland and West Brom defender has contract terminated after two red cards in three games",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/ex-sunderland-west-brom-defender-has-contract-terminated-after-two-red-cards-9531702",
-    "publishedAt": "2027-01-01T11:30:58.000Z",
-    "summary": "The former Sunderland youngster has been released by National League side Aldershot Town following a second red card in three appearances",
-    "firstSeenAt": "2027-01-01T12:07:18.770Z",
+    "title": "The key areas Sunderland need to improve this January transfer window - and why",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-transfer-news-january-9530403",
+    "publishedAt": "2027-01-01T13:00:48.000Z",
+    "summary": "Sunderland will be hoping to bolster their ranks this January transfer window",
+    "firstSeenAt": "2027-01-01T13:07:33.516Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2027-01-01T12:22:25.828Z",
-    "pendingAttemptedAt": "2027-01-01T12:07:25.828Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2069/2843"
+    "nextAttemptAt": "2027-01-01T13:22:51.503Z",
+    "pendingAttemptedAt": "2027-01-01T13:07:51.503Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2604/3159"
   }
 ]
