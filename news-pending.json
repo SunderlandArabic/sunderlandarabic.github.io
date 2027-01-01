@@ -1249,10 +1249,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/7d02a720-02c7-11f2-8aac-f5c997a00737.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T15:16:53.186Z",
-    "pendingAttempts": 18,
-    "nextAttemptAt": "2027-01-01T07:20:15.767Z",
-    "pendingAttemptedAt": "2027-01-01T03:20:15.767Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 565/10644"
+    "pendingAttempts": 19,
+    "nextAttemptAt": "2027-01-02T02:54:57.314Z",
+    "pendingAttemptedAt": "2027-01-01T22:54:57.314Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 539/9927"
   },
   {
     "source": "SAFC Official",
@@ -1277,10 +1277,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/677ecab0-0154-11f2-b249-553c10eab2ba.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T10:34:11.627Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2027-01-01T07:19:54.829Z",
-    "pendingAttemptedAt": "2027-01-01T03:19:54.829Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 356/10644"
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2027-01-02T02:54:27.498Z",
+    "pendingAttemptedAt": "2027-01-01T22:54:27.498Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 583/9927"
   },
   {
     "source": "SAFC Official",
@@ -1291,10 +1291,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9007e7b0-0379-11f2-8aab-a71d25b1ec59.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T11:23:07.712Z",
-    "pendingAttempts": 16,
-    "nextAttemptAt": "2027-01-01T05:22:56.075Z",
-    "pendingAttemptedAt": "2027-01-01T01:22:56.075Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/29/hume-the-one-to-go-for-in-fpl"
+    "pendingAttempts": 17,
+    "nextAttemptAt": "2027-01-02T02:53:58.917Z",
+    "pendingAttemptedAt": "2027-01-01T22:53:58.917Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5415/9927"
   },
   {
     "source": "SAFC Official",
@@ -1305,10 +1305,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f12c94a0-037e-11f2-8674-87b7553e8a41.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T12:11:45.102Z",
-    "pendingAttempts": 15,
-    "nextAttemptAt": "2027-01-01T05:22:55.333Z",
-    "pendingAttemptedAt": "2027-01-01T01:22:55.333Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/29/sunderland-to-wear-black-armbands-in-memory-of-bobby-kerr"
+    "pendingAttempts": 16,
+    "nextAttemptAt": "2027-01-02T02:53:31.627Z",
+    "pendingAttemptedAt": "2027-01-01T22:53:31.627Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 689/9927"
   },
   {
     "source": "SAFC Official",
@@ -1595,9 +1595,9 @@
     "publishedAt": "2027-01-01T17:00:57.000Z",
     "summary": "Kevin Danso has opened up on his difficult introduction to life at Sunderland and thanked supporters for their backing",
     "firstSeenAt": "2027-01-01T17:11:48.650Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2027-01-01T22:20:28.254Z",
-    "pendingAttemptedAt": "2027-01-01T20:20:28.254Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/kevin-danso-sunderland-fans-truth-9533538"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2027-01-02T02:53:07.411Z",
+    "pendingAttemptedAt": "2027-01-01T22:53:07.411Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2046/2821"
   }
 ]
