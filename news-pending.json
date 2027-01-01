@@ -1515,10 +1515,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/0d455cf0-050d-11f2-a163-9135046ba5e9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-31T13:44:16.133Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2027-01-01T09:12:27.438Z",
-    "pendingAttemptedAt": "2027-01-01T05:12:27.438Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 686/10644"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2027-01-01T14:05:23.756Z",
+    "pendingAttemptedAt": "2027-01-01T10:05:23.756Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/31/preview--sunderland-start-2027-against-hull"
   },
   {
     "source": "SAFC Official",
@@ -1541,10 +1541,10 @@
     "publishedAt": "2027-01-01T08:11:36.000Z",
     "summary": "Sunderland are looking to bolster their squad in the January transfer window",
     "firstSeenAt": "2027-01-01T08:25:55.637Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2027-01-01T09:49:23.240Z",
-    "pendingAttemptedAt": "2027-01-01T09:19:23.240Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2050/2879"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2027-01-01T11:05:22.853Z",
+    "pendingAttemptedAt": "2027-01-01T10:05:22.853Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-transfer-news-florent-ghisolfi-premier-league-9534981"
   },
   {
     "source": "Sunderland Echo",
@@ -1553,10 +1553,10 @@
     "publishedAt": "2027-01-01T09:00:44.000Z",
     "summary": "Secret scouting missions, internal battles and a bargain transfer fee – The Echo reveals the untold story of Trai Hume’s move to Sunderland move",
     "firstSeenAt": "2027-01-01T09:18:40.551Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2027-01-01T09:33:42.784Z",
-    "pendingAttemptedAt": "2027-01-01T09:18:42.784Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-exclusive-trai-hume-transfer-battle-9527074"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2027-01-01T10:35:21.091Z",
+    "pendingAttemptedAt": "2027-01-01T10:05:21.091Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-exclusive-trai-hume-transfer-battle-9527074"
   },
   {
     "source": "SAFC Official",
@@ -1567,9 +1567,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/be8b0c30-0521-11f2-9170-25e51d935ed1.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2027-01-01T09:18:40.551Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2027-01-01T09:34:09.892Z",
-    "pendingAttemptedAt": "2027-01-01T09:19:09.892Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2027-01-01T10:35:22.472Z",
+    "pendingAttemptedAt": "2027-01-01T10:05:22.472Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2027/january/01/where-to-go-for-live-coverage-and-highlights-of-sunderland-vs-hull-city"
   }
 ]
