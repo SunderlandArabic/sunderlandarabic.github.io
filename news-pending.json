@@ -1431,10 +1431,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f74efe00-04a9-11f2-ad2d-d96463973fff.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-30T23:59:43.370Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2027-01-01T06:27:12.214Z",
-    "pendingAttemptedAt": "2027-01-01T02:27:12.214Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3458/10644"
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2027-01-01T14:50:05.073Z",
+    "pendingAttemptedAt": "2027-01-01T10:50:05.073Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3929/9927"
   },
   {
     "source": "SAFC Official",
@@ -1445,10 +1445,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/42df9bc0-0506-11f2-90e9-ddc7ee626aa0.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-31T11:13:56.679Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2027-01-01T06:26:48.263Z",
-    "pendingAttemptedAt": "2027-01-01T02:26:48.263Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 422/10644"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2027-01-01T14:49:33.160Z",
+    "pendingAttemptedAt": "2027-01-01T10:49:33.160Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 520/9927"
   },
   {
     "source": "SAFC Official",
@@ -1473,10 +1473,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/24b148c0-ebf1-11f1-bac4-6fba275d41b7.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-31T12:46:06.884Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2027-01-01T09:12:50.573Z",
-    "pendingAttemptedAt": "2027-01-01T05:12:50.573Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1013/10644"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2027-01-01T14:49:04.598Z",
+    "pendingAttemptedAt": "2027-01-01T10:49:04.598Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 490/9927"
   },
   {
     "source": "SAFC Official",
@@ -1547,18 +1547,6 @@
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-transfer-news-florent-ghisolfi-premier-league-9534981"
   },
   {
-    "source": "Sunderland Echo",
-    "title": "The inside story of Trai Hume’s bargain Sunderland transfer – internal battles and why it almost never happened",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-exclusive-trai-hume-transfer-battle-9527074",
-    "publishedAt": "2027-01-01T09:00:44.000Z",
-    "summary": "Secret scouting missions, internal battles and a bargain transfer fee – The Echo reveals the untold story of Trai Hume’s move to Sunderland move",
-    "firstSeenAt": "2027-01-01T09:18:40.551Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2027-01-01T10:35:21.091Z",
-    "pendingAttemptedAt": "2027-01-01T10:05:21.091Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-exclusive-trai-hume-transfer-battle-9527074"
-  },
-  {
     "source": "SAFC Official",
     "title": "Where to go for Live Coverage and Highlights of Sunderland vs Hull City",
     "url": "https://safc.com/news/2027/january/01/where-to-go-for-live-coverage-and-highlights-of-sunderland-vs-hull-city",
@@ -1567,9 +1555,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/be8b0c30-0521-11f2-9170-25e51d935ed1.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2027-01-01T09:18:40.551Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2027-01-01T10:35:22.472Z",
-    "pendingAttemptedAt": "2027-01-01T10:05:22.472Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2027/january/01/where-to-go-for-live-coverage-and-highlights-of-sunderland-vs-hull-city"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2027-01-01T11:48:35.396Z",
+    "pendingAttemptedAt": "2027-01-01T10:48:35.396Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4765/9927"
   }
 ]
