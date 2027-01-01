@@ -1555,10 +1555,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/be8b0c30-0521-11f2-9170-25e51d935ed1.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2027-01-01T09:18:40.551Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2027-01-01T14:08:14.653Z",
-    "pendingAttemptedAt": "2027-01-01T12:08:14.653Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4389/9927"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2027-01-01T19:01:16.154Z",
+    "pendingAttemptedAt": "2027-01-01T15:01:16.154Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5220/9927"
   },
   {
     "source": "SAFC Official",
@@ -1569,10 +1569,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/bdc0e580-05bd-11f2-9363-39c99985d21a.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2027-01-01T11:28:43.712Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2027-01-01T14:09:10.223Z",
-    "pendingAttemptedAt": "2027-01-01T13:09:10.223Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 470/9927"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2027-01-01T17:00:45.797Z",
+    "pendingAttemptedAt": "2027-01-01T15:00:45.797Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 444/9927"
   },
   {
     "source": "Sunderland Echo",
@@ -1581,10 +1581,10 @@
     "publishedAt": "2027-01-01T13:00:48.000Z",
     "summary": "Sunderland will be hoping to bolster their ranks this January transfer window",
     "firstSeenAt": "2027-01-01T13:07:33.516Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2027-01-01T14:35:53.689Z",
-    "pendingAttemptedAt": "2027-01-01T14:05:53.689Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-transfer-news-january-9530403"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2027-01-01T16:00:07.326Z",
+    "pendingAttemptedAt": "2027-01-01T15:00:07.326Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2853/3156"
   },
   {
     "source": "Sunderland Echo",
@@ -1593,10 +1593,10 @@
     "publishedAt": "2027-01-01T13:30:43.000Z",
     "summary": "Sunderland begin 2027 with a crucial Premier League game at home to Hull City",
     "firstSeenAt": "2027-01-01T14:05:26.380Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2027-01-01T14:20:28.079Z",
-    "pendingAttemptedAt": "2027-01-01T14:05:28.079Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-hull-city-premier-league-9535039"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2027-01-01T15:29:01.546Z",
+    "pendingAttemptedAt": "2027-01-01T14:59:01.546Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2640/2700"
   },
   {
     "source": "SAFC Official",
@@ -1607,9 +1607,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/fa51aab0-052d-11f2-a44d-3324ac8eed87.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2027-01-01T14:05:26.381Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2027-01-01T14:20:52.639Z",
-    "pendingAttemptedAt": "2027-01-01T14:05:52.639Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 709/9927"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2027-01-01T15:29:40.235Z",
+    "pendingAttemptedAt": "2027-01-01T14:59:40.235Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 312/9927"
   }
 ]
