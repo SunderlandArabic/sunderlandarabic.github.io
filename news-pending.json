@@ -1417,10 +1417,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8c052d00-049e-11f2-8e84-d127f1b8109c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-30T22:51:34.233Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2027-01-01T15:29:54.995Z",
-    "pendingAttemptedAt": "2027-01-01T11:29:54.995Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 534/9927"
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2027-01-01T21:47:18.978Z",
+    "pendingAttemptedAt": "2027-01-01T17:47:18.978Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 355/9927"
   },
   {
     "source": "SAFC Official",
@@ -1431,10 +1431,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f74efe00-04a9-11f2-ad2d-d96463973fff.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-30T23:59:43.370Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2027-01-01T14:50:05.073Z",
-    "pendingAttemptedAt": "2027-01-01T10:50:05.073Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3929/9927"
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2027-01-01T21:46:54.741Z",
+    "pendingAttemptedAt": "2027-01-01T17:46:54.741Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 722/9927"
   },
   {
     "source": "SAFC Official",
@@ -1569,10 +1569,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/bdc0e580-05bd-11f2-9363-39c99985d21a.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2027-01-01T11:28:43.712Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2027-01-01T17:00:45.797Z",
-    "pendingAttemptedAt": "2027-01-01T15:00:45.797Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 444/9927"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2027-01-01T21:46:31.890Z",
+    "pendingAttemptedAt": "2027-01-01T17:46:31.890Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 444/9927"
   },
   {
     "source": "Sunderland Echo",
@@ -1607,10 +1607,10 @@
     "publishedAt": "2027-01-01T16:00:07.000Z",
     "summary": "A number of Sunderland players are approaching the end of their current deals in the North East",
     "firstSeenAt": "2027-01-01T16:30:00.477Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2027-01-01T17:42:39.710Z",
-    "pendingAttemptedAt": "2027-01-01T17:12:39.710Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2531/3146"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2027-01-01T18:46:03.781Z",
+    "pendingAttemptedAt": "2027-01-01T17:46:03.781Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2501/3168"
   },
   {
     "source": "Sunderland Echo",
@@ -1619,9 +1619,9 @@
     "publishedAt": "2027-01-01T17:00:57.000Z",
     "summary": "Kevin Danso has opened up on his difficult introduction to life at Sunderland and thanked supporters for their backing",
     "firstSeenAt": "2027-01-01T17:11:48.650Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2027-01-01T17:27:12.747Z",
-    "pendingAttemptedAt": "2027-01-01T17:12:12.747Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2680/2844"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2027-01-01T18:15:39.627Z",
+    "pendingAttemptedAt": "2027-01-01T17:45:39.627Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2731/2844"
   }
 ]
