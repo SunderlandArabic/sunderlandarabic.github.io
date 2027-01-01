@@ -1319,10 +1319,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/ea446ac0-0386-11f2-97b4-7b40463ed507.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T14:10:54.732Z",
-    "pendingAttempts": 15,
-    "nextAttemptAt": "2027-01-01T05:22:54.607Z",
-    "pendingAttemptedAt": "2027-01-01T01:22:54.607Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/29/le-bris-previews-sunderland-vs-man-united"
+    "pendingAttempts": 16,
+    "nextAttemptAt": "2027-01-02T01:49:06.027Z",
+    "pendingAttemptedAt": "2027-01-01T21:49:06.027Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 697/9927"
   },
   {
     "source": "SAFC Official",
@@ -1333,10 +1333,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b0ae4530-0398-11f2-b774-1579c4bcef88.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T17:17:37.137Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2027-01-01T05:22:53.829Z",
-    "pendingAttemptedAt": "2027-01-01T01:22:53.829Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/29/preview--sunderland-travel-to-old-trafford"
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2027-01-02T01:48:45.183Z",
+    "pendingAttemptedAt": "2027-01-01T21:48:45.183Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 317/9927"
   },
   {
     "source": "SAFC Official",
@@ -1431,10 +1431,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f74efe00-04a9-11f2-ad2d-d96463973fff.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-30T23:59:43.370Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2027-01-01T21:46:54.741Z",
-    "pendingAttemptedAt": "2027-01-01T17:46:54.741Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 722/9927"
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2027-01-02T01:48:22.041Z",
+    "pendingAttemptedAt": "2027-01-01T21:48:22.041Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 643/9927"
   },
   {
     "source": "SAFC Official",
@@ -1445,10 +1445,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/42df9bc0-0506-11f2-90e9-ddc7ee626aa0.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-31T11:13:56.679Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2027-01-01T20:30:05.757Z",
-    "pendingAttemptedAt": "2027-01-01T16:30:05.757Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/31/o-nien--we-ll-learn-from-united-defeat"
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2027-01-02T01:47:49.864Z",
+    "pendingAttemptedAt": "2027-01-01T21:47:49.864Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 364/9927"
   },
   {
     "source": "SAFC Official",
@@ -1569,10 +1569,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/bdc0e580-05bd-11f2-9363-39c99985d21a.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2027-01-01T11:28:43.712Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2027-01-01T21:46:31.890Z",
-    "pendingAttemptedAt": "2027-01-01T17:46:31.890Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 444/9927"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2027-01-02T01:47:28.941Z",
+    "pendingAttemptedAt": "2027-01-01T21:47:28.941Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 429/9927"
   },
   {
     "source": "SAFC Official",
