@@ -1487,10 +1487,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/382d7e50-051e-11f2-9b77-2550968cb071.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-31T13:44:16.133Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2027-01-01T12:26:55.414Z",
-    "pendingAttemptedAt": "2027-01-01T08:26:55.414Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3354/10644"
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2027-01-01T18:06:23.189Z",
+    "pendingAttemptedAt": "2027-01-01T14:06:23.189Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4318/9927"
   },
   {
     "source": "SAFC Official",
@@ -1541,9 +1541,9 @@
     "publishedAt": "2027-01-01T08:11:36.000Z",
     "summary": "Sunderland are looking to bolster their squad in the January transfer window",
     "firstSeenAt": "2027-01-01T08:25:55.637Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2027-01-01T13:29:06.708Z",
-    "pendingAttemptedAt": "2027-01-01T11:29:06.708Z",
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2027-01-01T18:05:54.135Z",
+    "pendingAttemptedAt": "2027-01-01T14:05:54.135Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-transfer-news-florent-ghisolfi-premier-league-9534981"
   },
   {
@@ -1581,9 +1581,35 @@
     "publishedAt": "2027-01-01T13:00:48.000Z",
     "summary": "Sunderland will be hoping to bolster their ranks this January transfer window",
     "firstSeenAt": "2027-01-01T13:07:33.516Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2027-01-01T14:35:53.689Z",
+    "pendingAttemptedAt": "2027-01-01T14:05:53.689Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-transfer-news-january-9530403"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Régis Le Bris issues early team news update for Hull City and drops encouraging Enzo Le Fée hint",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-hull-city-premier-league-9535039",
+    "publishedAt": "2027-01-01T13:30:43.000Z",
+    "summary": "Sunderland begin 2027 with a crucial Premier League game at home to Hull City",
+    "firstSeenAt": "2027-01-01T14:05:26.380Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2027-01-01T13:22:51.503Z",
-    "pendingAttemptedAt": "2027-01-01T13:07:51.503Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2604/3159"
+    "nextAttemptAt": "2027-01-01T14:20:28.079Z",
+    "pendingAttemptedAt": "2027-01-01T14:05:28.079Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-hull-city-premier-league-9535039"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Le Bris gives injury update and previews Hull test",
+    "url": "https://safc.com/news/2027/january/01/le-bris-gives-injury-update-and-previews-hull-test",
+    "publishedAt": "2027-01-01T13:30:00.000Z",
+    "summary": "Régis Le Bris is hoping to welcome back a number of Sunderland players to his squad in time for Saturday's Premier League clash with Hull City.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/fa51aab0-052d-11f2-a44d-3324ac8eed87.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2027-01-01T14:05:26.381Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2027-01-01T14:20:52.639Z",
+    "pendingAttemptedAt": "2027-01-01T14:05:52.639Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 709/9927"
   }
 ]
