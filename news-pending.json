@@ -1487,9 +1487,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/382d7e50-051e-11f2-9b77-2550968cb071.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-31T13:44:16.133Z",
-    "pendingAttempts": 13,
-    "nextAttemptAt": "2027-01-02T13:20:48.555Z",
-    "pendingAttemptedAt": "2027-01-02T09:20:48.555Z",
+    "pendingAttempts": 14,
+    "nextAttemptAt": "2027-01-02T17:30:08.781Z",
+    "pendingAttemptedAt": "2027-01-02T13:30:08.781Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/31/sunderland-s-2026-by-the-numbers"
   },
   {
@@ -1543,9 +1543,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/be8b0c30-0521-11f2-9170-25e51d935ed1.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2027-01-01T09:18:40.551Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2027-01-02T13:20:47.539Z",
-    "pendingAttemptedAt": "2027-01-02T09:20:47.539Z",
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2027-01-02T17:30:08.182Z",
+    "pendingAttemptedAt": "2027-01-02T13:30:08.182Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2027/january/01/where-to-go-for-live-coverage-and-highlights-of-sunderland-vs-hull-city"
   },
   {
@@ -1557,9 +1557,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/bdc0e580-05bd-11f2-9363-39c99985d21a.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2027-01-01T11:28:43.712Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2027-01-02T13:20:46.667Z",
-    "pendingAttemptedAt": "2027-01-02T09:20:46.667Z",
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2027-01-02T17:30:07.609Z",
+    "pendingAttemptedAt": "2027-01-02T13:30:07.609Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2027/january/01/safc-supports-headscarf-revolutionaries-appeal"
   },
   {
@@ -1571,9 +1571,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/fa51aab0-052d-11f2-a44d-3324ac8eed87.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2027-01-01T14:05:26.381Z",
-    "pendingAttempts": 8,
-    "nextAttemptAt": "2027-01-02T13:20:45.756Z",
-    "pendingAttemptedAt": "2027-01-02T09:20:45.756Z",
+    "pendingAttempts": 9,
+    "nextAttemptAt": "2027-01-02T17:30:06.997Z",
+    "pendingAttemptedAt": "2027-01-02T13:30:06.997Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2027/january/01/le-bris-gives-injury-update-and-previews-hull-test"
   },
   {
@@ -1585,9 +1585,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/14a80be0-06a3-11f2-9d1e-91ba266b01ed.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2027-01-02T11:58:45.165Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2027-01-02T13:08:12.413Z",
-    "pendingAttemptedAt": "2027-01-02T12:38:12.413Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 588/9927"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2027-01-02T14:30:06.317Z",
+    "pendingAttemptedAt": "2027-01-02T13:30:06.317Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2027/january/02/red---white--remembering-bobby-kerr"
   }
 ]
