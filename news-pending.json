@@ -1249,10 +1249,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/7d02a720-02c7-11f2-8aac-f5c997a00737.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T15:16:53.186Z",
-    "pendingAttempts": 21,
-    "nextAttemptAt": "2027-01-02T15:58:47.493Z",
-    "pendingAttemptedAt": "2027-01-02T11:58:47.493Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/28/rob-mason-pays-tribute-to-sunderland-legend-bobby-kerr"
+    "pendingAttempts": 22,
+    "nextAttemptAt": "2027-01-02T20:19:41.955Z",
+    "pendingAttemptedAt": "2027-01-02T16:19:41.955Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -1263,10 +1263,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a7061300-02c6-11f2-bbfc-d54094ad4daa.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T15:16:53.186Z",
-    "pendingAttempts": 20,
-    "nextAttemptAt": "2027-01-02T15:58:48.425Z",
-    "pendingAttemptedAt": "2027-01-02T11:58:48.425Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/28/sunderland-mourns-the-passing-of-former-captain-bobby-kerr"
+    "pendingAttempts": 21,
+    "nextAttemptAt": "2027-01-02T20:20:09.785Z",
+    "pendingAttemptedAt": "2027-01-02T16:20:09.785Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 515/9927"
   },
   {
     "source": "SAFC Official",
@@ -1277,10 +1277,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/677ecab0-0154-11f2-b249-553c10eab2ba.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T10:34:11.627Z",
-    "pendingAttempts": 17,
-    "nextAttemptAt": "2027-01-02T15:29:14.865Z",
-    "pendingAttemptedAt": "2027-01-02T11:29:14.865Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3833/9927"
+    "pendingAttempts": 18,
+    "nextAttemptAt": "2027-01-02T20:19:12.516Z",
+    "pendingAttemptedAt": "2027-01-02T16:19:12.516Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4458/9927"
   },
   {
     "source": "SAFC Official",
@@ -1291,10 +1291,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9007e7b0-0379-11f2-8aab-a71d25b1ec59.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T11:23:07.712Z",
-    "pendingAttempts": 19,
-    "nextAttemptAt": "2027-01-02T15:28:48.376Z",
-    "pendingAttemptedAt": "2027-01-02T11:28:48.376Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 967/9927"
+    "pendingAttempts": 20,
+    "nextAttemptAt": "2027-01-02T20:18:41.295Z",
+    "pendingAttemptedAt": "2027-01-02T16:18:41.295Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4865/9927"
   },
   {
     "source": "SAFC Official",
@@ -1305,10 +1305,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f12c94a0-037e-11f2-8674-87b7553e8a41.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T12:11:45.102Z",
-    "pendingAttempts": 18,
-    "nextAttemptAt": "2027-01-02T15:28:25.922Z",
-    "pendingAttemptedAt": "2027-01-02T11:28:25.922Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 669/9927"
+    "pendingAttempts": 19,
+    "nextAttemptAt": "2027-01-02T20:17:57.837Z",
+    "pendingAttemptedAt": "2027-01-02T16:17:57.837Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1016/9927"
   },
   {
     "source": "SAFC Official",
