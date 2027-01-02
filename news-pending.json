@@ -1235,10 +1235,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f8ddca40-020a-11f2-9714-255ab8a8577b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T12:17:24.466Z",
-    "pendingAttempts": 19,
-    "nextAttemptAt": "2027-01-02T03:28:43.692Z",
-    "pendingAttemptedAt": "2027-01-01T23:28:43.692Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/28/tom-proctor-signs-first-professional-contract"
+    "pendingAttempts": 20,
+    "nextAttemptAt": "2027-01-02T09:28:08.635Z",
+    "pendingAttemptedAt": "2027-01-02T05:28:08.635Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 297/9927"
   },
   {
     "source": "SAFC Official",
@@ -1263,10 +1263,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a7061300-02c6-11f2-bbfc-d54094ad4daa.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T15:16:53.186Z",
-    "pendingAttempts": 18,
-    "nextAttemptAt": "2027-01-02T03:28:43.118Z",
-    "pendingAttemptedAt": "2027-01-01T23:28:43.118Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/28/sunderland-mourns-the-passing-of-former-captain-bobby-kerr"
+    "pendingAttempts": 19,
+    "nextAttemptAt": "2027-01-02T09:27:45.670Z",
+    "pendingAttemptedAt": "2027-01-02T05:27:45.670Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 563/9927"
   },
   {
     "source": "SAFC Official",
@@ -1501,10 +1501,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d7edcc90-038b-11f2-a9ee-bb29af2298cc.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-31T13:44:16.133Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2027-01-02T04:45:48.570Z",
-    "pendingAttemptedAt": "2027-01-02T00:45:48.570Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 6363/9927"
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2027-01-02T09:27:22.713Z",
+    "pendingAttemptedAt": "2027-01-02T05:27:22.713Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 6690/9927"
   },
   {
     "source": "SAFC Official",
@@ -1529,10 +1529,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/92492860-052a-11f2-ae80-8d3e3302b9b5.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-31T16:17:44.983Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2027-01-02T04:45:09.990Z",
-    "pendingAttemptedAt": "2027-01-02T00:45:09.990Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3425/9927"
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2027-01-02T09:26:48.219Z",
+    "pendingAttemptedAt": "2027-01-02T05:26:48.219Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3373/9927"
   },
   {
     "source": "SAFC Official",
@@ -1587,5 +1587,17 @@
     "nextAttemptAt": "2027-01-02T07:14:25.513Z",
     "pendingAttemptedAt": "2027-01-02T03:14:25.513Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2563/2849"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "The Sunderland and Hull City team and injury news with twelve ruled out and five doubts",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-hull-city-team-news-premier-league-9535461",
+    "publishedAt": "2027-01-02T05:00:25.000Z",
+    "summary": "Sunderland begin 2027 with a crucial Premier League fixture against Hull City at the Stadium of Light",
+    "firstSeenAt": "2027-01-02T05:26:20.211Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2027-01-02T05:41:21.319Z",
+    "pendingAttemptedAt": "2027-01-02T05:26:21.319Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-hull-city-team-news-premier-league-9535461"
   }
 ]
