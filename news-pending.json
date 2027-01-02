@@ -1277,10 +1277,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/677ecab0-0154-11f2-b249-553c10eab2ba.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T10:34:11.627Z",
-    "pendingAttempts": 16,
-    "nextAttemptAt": "2027-01-02T07:58:15.745Z",
-    "pendingAttemptedAt": "2027-01-02T03:58:15.745Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/29/danso--we-re-going-to-keep-pushing"
+    "pendingAttempts": 17,
+    "nextAttemptAt": "2027-01-02T15:29:14.865Z",
+    "pendingAttemptedAt": "2027-01-02T11:29:14.865Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3833/9927"
   },
   {
     "source": "SAFC Official",
@@ -1291,10 +1291,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9007e7b0-0379-11f2-8aab-a71d25b1ec59.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T11:23:07.712Z",
-    "pendingAttempts": 18,
-    "nextAttemptAt": "2027-01-02T07:58:14.846Z",
-    "pendingAttemptedAt": "2027-01-02T03:58:14.846Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/29/hume-the-one-to-go-for-in-fpl"
+    "pendingAttempts": 19,
+    "nextAttemptAt": "2027-01-02T15:28:48.376Z",
+    "pendingAttemptedAt": "2027-01-02T11:28:48.376Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 967/9927"
   },
   {
     "source": "SAFC Official",
@@ -1305,10 +1305,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f12c94a0-037e-11f2-8674-87b7553e8a41.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T12:11:45.102Z",
-    "pendingAttempts": 17,
-    "nextAttemptAt": "2027-01-02T07:58:13.867Z",
-    "pendingAttemptedAt": "2027-01-02T03:58:13.867Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/29/sunderland-to-wear-black-armbands-in-memory-of-bobby-kerr"
+    "pendingAttempts": 18,
+    "nextAttemptAt": "2027-01-02T15:28:25.922Z",
+    "pendingAttemptedAt": "2027-01-02T11:28:25.922Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 669/9927"
   },
   {
     "source": "SAFC Official",
@@ -1319,10 +1319,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/ea446ac0-0386-11f2-97b4-7b40463ed507.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T14:10:54.732Z",
-    "pendingAttempts": 17,
-    "nextAttemptAt": "2027-01-02T07:58:12.937Z",
-    "pendingAttemptedAt": "2027-01-02T03:58:12.937Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/29/le-bris-previews-sunderland-vs-man-united"
+    "pendingAttempts": 18,
+    "nextAttemptAt": "2027-01-02T15:28:03.886Z",
+    "pendingAttemptedAt": "2027-01-02T11:28:03.886Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2487/9927"
   },
   {
     "source": "SAFC Official",
