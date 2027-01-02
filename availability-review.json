@@ -1,35 +1,8 @@
 {
-  "updatedAt": "2027-01-02T08:38:55.565Z",
+  "updatedAt": "2027-01-02T16:30:40.410Z",
   "updatedLabel": "٢ يناير ٢٠٢٧",
   "note": "هذه مرشحات من مصادر صحفية وليست حالات معتمدة. راجع الرابط قبل إضافتها إلى مركز الغيابات.",
   "candidates": [
-    {
-      "name": "إنزو لو في",
-      "type": "injury",
-      "source": "Sunderland Echo",
-      "title": "Sunderland injury latest: Enzo Le Fée, Granit Xhaka and Brian Brobbey predicted return dates ahead of Manchester United",
-      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-latest-enzo-le-fee-brian-brobbey-9531709",
-      "sourceDate": "2026-12-30T10:00:48.000Z",
-      "excerpt": "Sunderland injury latest: Enzo Le Fée, Granit Xhaka and Brian Brobbey predicted return dates ahead of Manchester United آخر مستجدات إصابات سندرلاند: موعد عودة إنزو لي في، وجرانيت تشاكا، وبريان بروبي قبل مواجهة مانشستر يونايتد The latest Sunderland injury news and predicted return dates ahead of t"
-    },
-    {
-      "name": "غرانيت تشاكا",
-      "type": "injury",
-      "source": "Sunderland Echo",
-      "title": "Sunderland injury latest: Enzo Le Fée, Granit Xhaka and Brian Brobbey predicted return dates ahead of Manchester United",
-      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-latest-enzo-le-fee-brian-brobbey-9531709",
-      "sourceDate": "2026-12-30T10:00:48.000Z",
-      "excerpt": "Sunderland injury latest: Enzo Le Fée, Granit Xhaka and Brian Brobbey predicted return dates ahead of Manchester United آخر مستجدات إصابات سندرلاند: موعد عودة إنزو لي في، وجرانيت تشاكا، وبريان بروبي قبل مواجهة مانشستر يونايتد The latest Sunderland injury news and predicted return dates ahead of the Premier Lea"
-    },
-    {
-      "name": "برايان بروبي",
-      "type": "injury",
-      "source": "Sunderland Echo",
-      "title": "Sunderland injury latest: Enzo Le Fée, Granit Xhaka and Brian Brobbey predicted return dates ahead of Manchester United",
-      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-latest-enzo-le-fee-brian-brobbey-9531709",
-      "sourceDate": "2026-12-30T10:00:48.000Z",
-      "excerpt": "Sunderland injury latest: Enzo Le Fée, Granit Xhaka and Brian Brobbey predicted return dates ahead of Manchester United آخر مستجدات إصابات سندرلاند: موعد عودة إنزو لي في، وجرانيت تشاكا، وبريان بروبي قبل مواجهة مانشستر يونايتد The latest Sunderland injury news and predicted return dates ahead of the Premier League clash with Man"
-    },
     {
       "name": "حبيب ديارا",
       "type": "injury",
@@ -47,6 +20,24 @@
       "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/kevin-danso-sunderland-injury-crisis-message-9533537",
       "sourceDate": "2027-01-01T06:00:42.000Z",
       "excerpt": "‘Very challenging’ – Kevin Danso offers Sunderland injury crisis reasons and reveals message to younger teammates كيفن دانسو يعلق على أزمة الإصابات في سندرلاند ويكشف عن رسالته للاعبين الشباب Kevin Danso has addressed Sunderland's mounting injury problems as Régis Le Bris continues to contend"
+    },
+    {
+      "name": "غرانيت تشاكا",
+      "type": "injury",
+      "source": "Sunderland Echo",
+      "title": "Sunderland injury latest: Habib Diarra, Granit Xhaka and Brian Brobbey predicted return dates ahead of Hull City",
+      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-latest-predicted-return-xhaka-brobbey-9534895",
+      "sourceDate": "2027-01-01T07:00:41.000Z",
+      "excerpt": "Sunderland injury latest: Habib Diarra, Granit Xhaka and Brian Brobbey predicted return dates ahead of Hull City آخر تطورات إصابات سندرلاند: مواعيد العودة المتوقعة لحبيب ديارا وغرانيت تشاكا وبريان بروبي قبل مواجهة هال سيتي The latest Sunderland injury news and predicted return dates ahead of Saturday’s Premier"
+    },
+    {
+      "name": "برايان بروبي",
+      "type": "injury",
+      "source": "Sunderland Echo",
+      "title": "Sunderland injury latest: Habib Diarra, Granit Xhaka and Brian Brobbey predicted return dates ahead of Hull City",
+      "sourceUrl": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-latest-predicted-return-xhaka-brobbey-9534895",
+      "sourceDate": "2027-01-01T07:00:41.000Z",
+      "excerpt": "Sunderland injury latest: Habib Diarra, Granit Xhaka and Brian Brobbey predicted return dates ahead of Hull City آخر تطورات إصابات سندرلاند: مواعيد العودة المتوقعة لحبيب ديارا وغرانيت تشاكا وبريان بروبي قبل مواجهة هال سيتي The latest Sunderland injury news and predicted return dates ahead of Saturday’s Premier League clash with"
     }
   ]
 }
