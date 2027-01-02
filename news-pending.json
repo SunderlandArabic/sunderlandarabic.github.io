@@ -1613,22 +1613,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f38f6f80-06ce-11f2-87ee-41b555bdba13.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2027-01-02T17:27:16.747Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2027-01-02T17:43:04.181Z",
-    "pendingAttemptedAt": "2027-01-02T17:28:04.181Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 395/9927"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "I just watched Sunderland’s alarming defeat and this is what I made of their performance",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-hull-city-analysis-premier-league-9536086",
-    "publishedAt": "2027-01-02T16:57:43.000Z",
-    "summary": "Sunderland were back in Premier League action as they faced Hull City at the Stadium of Light",
-    "firstSeenAt": "2027-01-02T17:27:16.747Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2027-01-02T17:43:18.134Z",
-    "pendingAttemptedAt": "2027-01-02T17:28:18.134Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2027-01-02T18:30:12.105Z",
+    "pendingAttemptedAt": "2027-01-02T18:00:12.105Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 587/9927"
   },
   {
     "source": "SAFC Official",
@@ -1639,9 +1627,35 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/2eb6c920-06cd-11f2-b9e2-2dd403bd9c37.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2027-01-02T17:27:16.747Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2027-01-02T17:43:50.955Z",
-    "pendingAttemptedAt": "2027-01-02T17:28:50.955Z",
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2027-01-02T18:30:53.575Z",
+    "pendingAttemptedAt": "2027-01-02T18:00:53.575Z",
     "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  },
+  {
+    "source": "SAFC Official",
+    "title": "RLB explains reason Ahoka was replaced in Hull defeat",
+    "url": "https://safc.com/news/2027/january/02/rlb-explains-reason-jules-ahoka-was-replaced-in-hull-defeat",
+    "publishedAt": "2027-01-02T17:37:03.000Z",
+    "summary": "Régis Le Bris has explained the decision to substitute Jules Ahoka in the second half of Sunderland's defeat to Hull City at the Stadium of Light.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/d90319d0-06d0-11f2-861e-5d0842c3bddd.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2027-01-02T17:58:03.788Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2027-01-02T18:13:54.558Z",
+    "pendingAttemptedAt": "2027-01-02T17:58:54.558Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 478/9927"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Sunderland suffer early selection blow for Liverpool clash after Hull City defeat",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-liverpool-news-premier-league-9536260",
+    "publishedAt": "2027-01-02T17:28:05.000Z",
+    "summary": "Sunderland are looking to bounce back on Tuesday night but will be without a key player",
+    "firstSeenAt": "2027-01-02T17:58:03.788Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2027-01-02T18:14:33.226Z",
+    "pendingAttemptedAt": "2027-01-02T17:59:33.226Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1718/2591"
   }
 ]
