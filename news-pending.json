@@ -1165,10 +1165,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/796c4910-e5bf-11f1-9ff9-09810054b27b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T14:04:36.080Z",
-    "pendingAttempts": 23,
-    "nextAttemptAt": "2027-01-02T04:46:38.224Z",
-    "pendingAttemptedAt": "2027-01-02T00:46:38.224Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 671/9927"
+    "pendingAttempts": 24,
+    "nextAttemptAt": "2027-01-02T16:40:03.115Z",
+    "pendingAttemptedAt": "2027-01-02T12:40:03.115Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 383/9927"
   },
   {
     "source": "SAFC Official",
@@ -1179,10 +1179,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b16c3a00-0153-11f2-b249-553c10eab2ba.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T17:43:33.501Z",
-    "pendingAttempts": 27,
-    "nextAttemptAt": "2027-01-02T03:28:44.930Z",
-    "pendingAttemptedAt": "2027-01-01T23:28:44.930Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/26/le-bris--we-are-growing-together"
+    "pendingAttempts": 28,
+    "nextAttemptAt": "2027-01-02T16:38:49.590Z",
+    "pendingAttemptedAt": "2027-01-02T12:38:49.590Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 457/9927"
   },
   {
     "source": "SAFC Official",
@@ -1193,10 +1193,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a5452410-0150-11f2-bf05-2b457bfe21ec.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T17:43:33.501Z",
-    "pendingAttempts": 26,
-    "nextAttemptAt": "2027-01-02T04:02:18.496Z",
-    "pendingAttemptedAt": "2027-01-02T00:02:18.496Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3330/9927"
+    "pendingAttempts": 27,
+    "nextAttemptAt": "2027-01-02T16:39:11.860Z",
+    "pendingAttemptedAt": "2027-01-02T12:39:11.860Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 579/9927"
   },
   {
     "source": "SAFC Official",
@@ -1207,10 +1207,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/9f3dd360-014f-11f2-b291-3f652f24aea6.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T17:43:33.501Z",
-    "pendingAttempts": 23,
-    "nextAttemptAt": "2027-01-02T04:46:10.706Z",
-    "pendingAttemptedAt": "2027-01-02T00:46:10.706Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 415/9927"
+    "pendingAttempts": 24,
+    "nextAttemptAt": "2027-01-02T16:39:32.909Z",
+    "pendingAttemptedAt": "2027-01-02T12:39:32.909Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "SAFC Official",
@@ -1585,9 +1585,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/14a80be0-06a3-11f2-9d1e-91ba266b01ed.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2027-01-02T11:58:45.165Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2027-01-02T12:13:46.619Z",
-    "pendingAttemptedAt": "2027-01-02T11:58:46.619Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2027/january/02/red---white--remembering-bobby-kerr"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2027-01-02T13:08:12.413Z",
+    "pendingAttemptedAt": "2027-01-02T12:38:12.413Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 588/9927"
   }
 ]
