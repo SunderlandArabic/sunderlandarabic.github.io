@@ -1578,38 +1578,14 @@
   },
   {
     "source": "Sunderland Echo",
-    "title": "Kevin Danso sends heartfelt message to Sunderland fans after revealing truth about difficult start on Wearside",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/kevin-danso-sunderland-fans-truth-9533538",
-    "publishedAt": "2027-01-01T17:00:57.000Z",
-    "summary": "Kevin Danso has opened up on his difficult introduction to life at Sunderland and thanked supporters for their backing",
-    "firstSeenAt": "2027-01-01T17:11:48.650Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2027-01-02T07:14:25.513Z",
-    "pendingAttemptedAt": "2027-01-02T03:14:25.513Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2563/2849"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "The Sunderland and Hull City team and injury news with twelve ruled out and five doubts",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-hull-city-team-news-premier-league-9535461",
-    "publishedAt": "2027-01-02T05:00:25.000Z",
-    "summary": "Sunderland begin 2027 with a crucial Premier League fixture against Hull City at the Stadium of Light",
-    "firstSeenAt": "2027-01-02T05:26:20.211Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2027-01-02T06:38:36.571Z",
-    "pendingAttemptedAt": "2027-01-02T06:08:36.571Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-hull-city-team-news-premier-league-9535461"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Two changes: Régis Le Bris’s Sunderland XI and bench to face Hull City predicted",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-predicted-xi-hull-city-premier-league-9535481",
-    "publishedAt": "2027-01-02T07:30:57.000Z",
-    "summary": "Sunderland are back in Premier League action at the Stadium of Light on Saturday afternoon",
-    "firstSeenAt": "2027-01-02T08:01:33.179Z",
+    "title": "‘Already’: Florent Ghisolfi hints at behind-scenes changes as Sunderland battle injury issues",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-injury-news-florent-ghisolfi-premier-league-9535370",
+    "publishedAt": "2027-01-02T08:00:39.000Z",
+    "summary": "Sunderland have battled an extensive injury list over recent weeks",
+    "firstSeenAt": "2027-01-02T08:40:15.029Z",
     "pendingAttempts": 1,
-    "nextAttemptAt": "2027-01-02T08:17:05.699Z",
-    "pendingAttemptedAt": "2027-01-02T08:02:05.699Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1760/2148"
+    "nextAttemptAt": "2027-01-02T08:55:41.158Z",
+    "pendingAttemptedAt": "2027-01-02T08:40:41.158Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2570/3232"
   }
 ]
