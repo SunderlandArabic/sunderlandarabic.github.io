@@ -1179,10 +1179,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b16c3a00-0153-11f2-b249-553c10eab2ba.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-26T17:43:33.501Z",
-    "pendingAttempts": 28,
-    "nextAttemptAt": "2027-01-02T16:38:49.590Z",
-    "pendingAttemptedAt": "2027-01-02T12:38:49.590Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 457/9927"
+    "pendingAttempts": 29,
+    "nextAttemptAt": "2027-01-02T20:51:20.879Z",
+    "pendingAttemptedAt": "2027-01-02T16:51:20.879Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/26/le-bris--we-are-growing-together"
   },
   {
     "source": "SAFC Official",
@@ -1221,9 +1221,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a8b379e0-028f-11f2-a47a-1d42899bacb6.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T07:57:08.341Z",
-    "pendingAttempts": 21,
-    "nextAttemptAt": "2027-01-02T15:58:50.344Z",
-    "pendingAttemptedAt": "2027-01-02T11:58:50.344Z",
+    "pendingAttempts": 22,
+    "nextAttemptAt": "2027-01-02T20:51:19.939Z",
+    "pendingAttemptedAt": "2027-01-02T16:51:19.939Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/27/every-angle--noah-sadiki-s-stunning-strike-against-everton"
   },
   {
@@ -1235,9 +1235,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f8ddca40-020a-11f2-9714-255ab8a8577b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T12:17:24.466Z",
-    "pendingAttempts": 21,
-    "nextAttemptAt": "2027-01-02T15:58:49.419Z",
-    "pendingAttemptedAt": "2027-01-02T11:58:49.419Z",
+    "pendingAttempts": 22,
+    "nextAttemptAt": "2027-01-02T20:51:18.998Z",
+    "pendingAttemptedAt": "2027-01-02T16:51:18.998Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/28/tom-proctor-signs-first-professional-contract"
   },
   {
@@ -1585,10 +1585,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/14a80be0-06a3-11f2-9d1e-91ba266b01ed.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2027-01-02T11:58:45.165Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2027-01-02T16:48:20.814Z",
-    "pendingAttemptedAt": "2027-01-02T14:48:20.814Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 417/9927"
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2027-01-02T20:51:18.087Z",
+    "pendingAttemptedAt": "2027-01-02T16:51:18.087Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2027/january/02/red---white--remembering-bobby-kerr"
   },
   {
     "source": "SAFC Official",
@@ -1599,9 +1599,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/67f15bd0-c24c-11f1-9604-d7f220e82a86.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2027-01-02T14:07:10.380Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2027-01-02T16:47:50.536Z",
-    "pendingAttemptedAt": "2027-01-02T15:47:50.536Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 460/9927"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2027-01-02T18:51:17.173Z",
+    "pendingAttemptedAt": "2027-01-02T16:51:17.173Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2027/january/02/sunderland-makes-two-changes-for-hull-city-clash"
   }
 ]
