@@ -1613,10 +1613,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f38f6f80-06ce-11f2-87ee-41b555bdba13.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2027-01-02T17:27:16.747Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2027-01-02T18:30:12.105Z",
-    "pendingAttemptedAt": "2027-01-02T18:00:12.105Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 587/9927"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2027-01-02T20:50:53.558Z",
+    "pendingAttemptedAt": "2027-01-02T19:50:53.558Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 536/9927"
   },
   {
     "source": "SAFC Official",
@@ -1627,10 +1627,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/2eb6c920-06cd-11f2-b9e2-2dd403bd9c37.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2027-01-02T17:27:16.747Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2027-01-02T18:30:53.575Z",
-    "pendingAttemptedAt": "2027-01-02T18:00:53.575Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2027-01-02T20:51:19.834Z",
+    "pendingAttemptedAt": "2027-01-02T19:51:19.834Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 539/9927"
   },
   {
     "source": "SAFC Official",
@@ -1655,10 +1655,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/3f8b40e0-06d8-11f2-87b6-65445b5e0a20.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2027-01-02T18:34:42.150Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2027-01-02T19:46:31.924Z",
-    "pendingAttemptedAt": "2027-01-02T19:16:31.924Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 436/9927"
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2027-01-02T20:49:09.245Z",
+    "pendingAttemptedAt": "2027-01-02T19:49:09.245Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   {
     "source": "Sunderland Echo",
@@ -1667,21 +1667,9 @@
     "publishedAt": "2027-01-02T18:08:56.000Z",
     "summary": "Enzo Le Fée has revealed he is still experiencing pain following his recent knee injury and offered his reaction to the loss against Hull City",
     "firstSeenAt": "2027-01-02T18:34:42.150Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2027-01-02T19:46:47.624Z",
-    "pendingAttemptedAt": "2027-01-02T19:16:47.624Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2583/3114"
-  },
-  {
-    "source": "Sunderland Echo",
-    "title": "Régis Le Bris defends and explains Sunderland substitutions in verdict on Hull City loss",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-regis-le-bris-hull-city-9536293",
-    "publishedAt": "2027-01-02T18:02:45.000Z",
-    "summary": "Sunderland fell to a 1-0 defeat against Hull City in their first game of the year",
-    "firstSeenAt": "2027-01-02T18:34:42.150Z",
-    "pendingAttempts": 2,
-    "nextAttemptAt": "2027-01-02T19:47:17.422Z",
-    "pendingAttemptedAt": "2027-01-02T19:17:17.422Z",
-    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "pendingAttempts": 3,
+    "nextAttemptAt": "2027-01-02T20:49:34.788Z",
+    "pendingAttemptedAt": "2027-01-02T19:49:34.788Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2585/3081"
   }
 ]
