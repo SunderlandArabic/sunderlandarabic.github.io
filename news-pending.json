@@ -1221,9 +1221,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a8b379e0-028f-11f2-a47a-1d42899bacb6.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T07:57:08.341Z",
-    "pendingAttempts": 20,
-    "nextAttemptAt": "2027-01-02T03:28:44.277Z",
-    "pendingAttemptedAt": "2027-01-01T23:28:44.277Z",
+    "pendingAttempts": 21,
+    "nextAttemptAt": "2027-01-02T15:58:50.344Z",
+    "pendingAttemptedAt": "2027-01-02T11:58:50.344Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/27/every-angle--noah-sadiki-s-stunning-strike-against-everton"
   },
   {
@@ -1235,10 +1235,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f8ddca40-020a-11f2-9714-255ab8a8577b.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T12:17:24.466Z",
-    "pendingAttempts": 20,
-    "nextAttemptAt": "2027-01-02T09:28:08.635Z",
-    "pendingAttemptedAt": "2027-01-02T05:28:08.635Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 297/9927"
+    "pendingAttempts": 21,
+    "nextAttemptAt": "2027-01-02T15:58:49.419Z",
+    "pendingAttemptedAt": "2027-01-02T11:58:49.419Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/28/tom-proctor-signs-first-professional-contract"
   },
   {
     "source": "SAFC Official",
@@ -1249,9 +1249,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/7d02a720-02c7-11f2-8aac-f5c997a00737.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T15:16:53.186Z",
-    "pendingAttempts": 20,
-    "nextAttemptAt": "2027-01-02T08:41:49.326Z",
-    "pendingAttemptedAt": "2027-01-02T04:41:49.326Z",
+    "pendingAttempts": 21,
+    "nextAttemptAt": "2027-01-02T15:58:47.493Z",
+    "pendingAttemptedAt": "2027-01-02T11:58:47.493Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/28/rob-mason-pays-tribute-to-sunderland-legend-bobby-kerr"
   },
   {
@@ -1263,10 +1263,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/a7061300-02c6-11f2-bbfc-d54094ad4daa.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T15:16:53.186Z",
-    "pendingAttempts": 19,
-    "nextAttemptAt": "2027-01-02T09:27:45.670Z",
-    "pendingAttemptedAt": "2027-01-02T05:27:45.670Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 563/9927"
+    "pendingAttempts": 20,
+    "nextAttemptAt": "2027-01-02T15:58:48.425Z",
+    "pendingAttemptedAt": "2027-01-02T11:58:48.425Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/28/sunderland-mourns-the-passing-of-former-captain-bobby-kerr"
   },
   {
     "source": "SAFC Official",
@@ -1575,5 +1575,19 @@
     "nextAttemptAt": "2027-01-02T13:20:45.756Z",
     "pendingAttemptedAt": "2027-01-02T09:20:45.756Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2027/january/01/le-bris-gives-injury-update-and-previews-hull-test"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Red & White: Remembering Bobby Kerr",
+    "url": "https://safc.com/news/2027/january/02/red---white--remembering-bobby-kerr",
+    "publishedAt": "2027-01-02T11:40:08.000Z",
+    "summary": "A special edition of Red & White is on sale at the Stadium of Light and online ahead of today’s Premier League encounter against Hull City.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/14a80be0-06a3-11f2-9d1e-91ba266b01ed.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2027-01-02T11:58:45.165Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2027-01-02T12:13:46.619Z",
+    "pendingAttemptedAt": "2027-01-02T11:58:46.619Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2027/january/02/red---white--remembering-bobby-kerr"
   }
 ]
