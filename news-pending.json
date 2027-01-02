@@ -1487,10 +1487,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/382d7e50-051e-11f2-9b77-2550968cb071.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-31T13:44:16.133Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2027-01-02T17:30:08.781Z",
-    "pendingAttemptedAt": "2027-01-02T13:30:08.781Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/31/sunderland-s-2026-by-the-numbers"
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2027-01-03T00:47:46.237Z",
+    "pendingAttemptedAt": "2027-01-02T20:47:46.237Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2646/9927"
   },
   {
     "source": "SAFC Official",
@@ -1501,10 +1501,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d7edcc90-038b-11f2-a9ee-bb29af2298cc.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-31T13:44:16.133Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2027-01-02T18:09:02.627Z",
-    "pendingAttemptedAt": "2027-01-02T14:09:02.627Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3921/9927"
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2027-01-03T00:48:21.225Z",
+    "pendingAttemptedAt": "2027-01-02T20:48:21.225Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1662/9927"
   },
   {
     "source": "SAFC Official",
@@ -1515,10 +1515,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/0d455cf0-050d-11f2-a163-9135046ba5e9.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-31T13:44:16.133Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2027-01-02T18:48:57.240Z",
-    "pendingAttemptedAt": "2027-01-02T14:48:57.240Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 419/9927"
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2027-01-03T00:48:49.909Z",
+    "pendingAttemptedAt": "2027-01-02T20:48:49.909Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 779/9927"
   },
   {
     "source": "SAFC Official",
@@ -1641,10 +1641,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d90319d0-06d0-11f2-861e-5d0842c3bddd.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2027-01-02T17:58:03.788Z",
-    "pendingAttempts": 3,
-    "nextAttemptAt": "2027-01-02T20:18:01.578Z",
-    "pendingAttemptedAt": "2027-01-02T19:18:01.578Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 278/9927"
+    "pendingAttempts": 4,
+    "nextAttemptAt": "2027-01-02T22:47:01.475Z",
+    "pendingAttemptedAt": "2027-01-02T20:47:01.475Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 734/9927"
   },
   {
     "source": "SAFC Official",
