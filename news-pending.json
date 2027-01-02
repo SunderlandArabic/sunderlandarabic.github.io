@@ -1249,10 +1249,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/7d02a720-02c7-11f2-8aac-f5c997a00737.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-28T15:16:53.186Z",
-    "pendingAttempts": 19,
-    "nextAttemptAt": "2027-01-02T02:54:57.314Z",
-    "pendingAttemptedAt": "2027-01-01T22:54:57.314Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 539/9927"
+    "pendingAttempts": 20,
+    "nextAttemptAt": "2027-01-02T08:41:49.326Z",
+    "pendingAttemptedAt": "2027-01-02T04:41:49.326Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/28/rob-mason-pays-tribute-to-sunderland-legend-bobby-kerr"
   },
   {
     "source": "SAFC Official",
@@ -1347,10 +1347,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b5dfbd60-039b-11f2-8eab-291b771cc792.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-30T09:16:37.291Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2027-01-02T04:01:49.470Z",
-    "pendingAttemptedAt": "2027-01-02T00:01:49.470Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4200/9927"
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2027-01-02T08:41:48.678Z",
+    "pendingAttemptedAt": "2027-01-02T04:41:48.678Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/30/where-to-go-for-live-coverage-and-highlights-of-manchester-united-vs-sunderland"
   },
   {
     "source": "SAFC Official",
@@ -1361,10 +1361,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/ae2be6d0-5904-11f1-8252-2f1250e82c51.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-30T12:08:00.107Z",
-    "pendingAttempts": 13,
-    "nextAttemptAt": "2027-01-02T04:01:20.022Z",
-    "pendingAttemptedAt": "2027-01-02T00:01:20.022Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3602/9927"
+    "pendingAttempts": 14,
+    "nextAttemptAt": "2027-01-02T08:41:47.974Z",
+    "pendingAttemptedAt": "2027-01-02T04:41:47.974Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/30/levski-sofia--h---updated-ticket-dates"
   },
   {
     "source": "SAFC Official",
@@ -1543,10 +1543,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/be8b0c30-0521-11f2-9170-25e51d935ed1.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2027-01-01T09:18:40.551Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2027-01-02T04:00:50.909Z",
-    "pendingAttemptedAt": "2027-01-02T00:00:50.909Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2986/9927"
+    "pendingAttempts": 8,
+    "nextAttemptAt": "2027-01-02T08:41:47.248Z",
+    "pendingAttemptedAt": "2027-01-02T04:41:47.248Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2027/january/01/where-to-go-for-live-coverage-and-highlights-of-sunderland-vs-hull-city"
   },
   {
     "source": "SAFC Official",
@@ -1571,10 +1571,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/fa51aab0-052d-11f2-a44d-3324ac8eed87.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2027-01-01T14:05:26.381Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2027-01-02T04:00:20.318Z",
-    "pendingAttemptedAt": "2027-01-02T00:00:20.318Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 517/9927"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2027-01-02T08:41:46.686Z",
+    "pendingAttemptedAt": "2027-01-02T04:41:46.686Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2027/january/01/le-bris-gives-injury-update-and-previews-hull-test"
   },
   {
     "source": "Sunderland Echo",
