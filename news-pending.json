@@ -1333,10 +1333,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b0ae4530-0398-11f2-b774-1579c4bcef88.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T17:17:37.137Z",
-    "pendingAttempts": 15,
-    "nextAttemptAt": "2027-01-02T01:48:45.183Z",
-    "pendingAttemptedAt": "2027-01-01T21:48:45.183Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 317/9927"
+    "pendingAttempts": 16,
+    "nextAttemptAt": "2027-01-02T07:16:01.818Z",
+    "pendingAttemptedAt": "2027-01-02T03:16:01.818Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 548/9927"
   },
   {
     "source": "SAFC Official",
@@ -1389,10 +1389,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/6101b740-0494-11f2-b188-7983fd5d9691.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-30T21:34:29.388Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2027-01-02T02:20:56.371Z",
-    "pendingAttemptedAt": "2027-01-01T22:20:56.371Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2928/9927"
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2027-01-02T07:15:37.003Z",
+    "pendingAttemptedAt": "2027-01-02T03:15:37.002Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3326/9927"
   },
   {
     "source": "SAFC Official",
@@ -1403,10 +1403,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/0b27d270-fc6d-11f1-a54b-27dc7ddd60c0.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-30T22:15:09.787Z",
-    "pendingAttempts": 13,
-    "nextAttemptAt": "2027-01-02T02:20:32.061Z",
-    "pendingAttemptedAt": "2027-01-01T22:20:32.061Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3298/9927"
+    "pendingAttempts": 14,
+    "nextAttemptAt": "2027-01-02T07:15:13.347Z",
+    "pendingAttemptedAt": "2027-01-02T03:15:13.347Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 4193/9927"
   },
   {
     "source": "SAFC Official",
@@ -1417,10 +1417,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/8c052d00-049e-11f2-8e84-d127f1b8109c.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-30T22:51:34.233Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2027-01-02T02:20:07.295Z",
-    "pendingAttemptedAt": "2027-01-01T22:20:07.295Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 669/9927"
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2027-01-02T07:14:48.704Z",
+    "pendingAttemptedAt": "2027-01-02T03:14:48.704Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 372/9927"
   },
   {
     "source": "SAFC Official",
@@ -1583,9 +1583,9 @@
     "publishedAt": "2027-01-01T17:00:57.000Z",
     "summary": "Kevin Danso has opened up on his difficult introduction to life at Sunderland and thanked supporters for their backing",
     "firstSeenAt": "2027-01-01T17:11:48.650Z",
-    "pendingAttempts": 5,
-    "nextAttemptAt": "2027-01-02T02:53:07.411Z",
-    "pendingAttemptedAt": "2027-01-01T22:53:07.411Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2046/2821"
+    "pendingAttempts": 6,
+    "nextAttemptAt": "2027-01-02T07:14:25.513Z",
+    "pendingAttemptedAt": "2027-01-02T03:14:25.513Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 2563/2849"
   }
 ]
