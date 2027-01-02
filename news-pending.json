@@ -1603,5 +1603,45 @@
     "nextAttemptAt": "2027-01-02T18:51:17.173Z",
     "pendingAttemptedAt": "2027-01-02T16:51:17.173Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2027/january/02/sunderland-makes-two-changes-for-hull-city-clash"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Le Bris: We have to bounce back quickly",
+    "url": "https://safc.com/news/2027/january/02/Le-Bris--We-have-to-bounce-back-quickly",
+    "publishedAt": "2027-01-02T17:07:31.000Z",
+    "summary": "Régis Le Bris was left frustrated by Sunderland’s inability to turn possession into clear-cut opportunities following Saturday’s 1-0 defeat against Hull City at the Stadium of Light.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/f38f6f80-06ce-11f2-87ee-41b555bdba13.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2027-01-02T17:27:16.747Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2027-01-02T17:43:04.181Z",
+    "pendingAttemptedAt": "2027-01-02T17:28:04.181Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 395/9927"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "I just watched Sunderland’s alarming defeat and this is what I made of their performance",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-hull-city-analysis-premier-league-9536086",
+    "publishedAt": "2027-01-02T16:57:43.000Z",
+    "summary": "Sunderland were back in Premier League action as they faced Hull City at the Stadium of Light",
+    "firstSeenAt": "2027-01-02T17:27:16.747Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2027-01-02T17:43:18.134Z",
+    "pendingAttemptedAt": "2027-01-02T17:28:18.134Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  },
+  {
+    "source": "SAFC Official",
+    "title": "Sunderland beaten by Hull City",
+    "url": "https://safc.com/news/2027/january/02/sunderland-beaten-by-hull-city",
+    "publishedAt": "2027-01-02T16:55:54.000Z",
+    "summary": "Sunderland's 2027 started with defeat in the Premier League as Hull ran out 1-0 winners at the Stadium of Light.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/2eb6c920-06cd-11f2-b9e2-2dd403bd9c37.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2027-01-02T17:27:16.747Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2027-01-02T17:43:50.955Z",
+    "pendingAttemptedAt": "2027-01-02T17:28:50.955Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   }
 ]
