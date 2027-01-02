@@ -1529,10 +1529,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/92492860-052a-11f2-ae80-8d3e3302b9b5.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-31T16:17:44.983Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2027-01-02T18:08:23.125Z",
-    "pendingAttemptedAt": "2027-01-02T14:08:23.125Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1300/9927"
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2027-01-03T00:15:03.058Z",
+    "pendingAttemptedAt": "2027-01-02T20:15:03.058Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/31/florent-ghisolfi-s-new-year-s-interview"
   },
   {
     "source": "SAFC Official",
@@ -1543,9 +1543,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/be8b0c30-0521-11f2-9170-25e51d935ed1.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2027-01-01T09:18:40.551Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2027-01-02T17:30:08.182Z",
-    "pendingAttemptedAt": "2027-01-02T13:30:08.182Z",
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2027-01-03T00:15:02.121Z",
+    "pendingAttemptedAt": "2027-01-02T20:15:02.121Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2027/january/01/where-to-go-for-live-coverage-and-highlights-of-sunderland-vs-hull-city"
   },
   {
@@ -1557,9 +1557,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/bdc0e580-05bd-11f2-9363-39c99985d21a.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2027-01-01T11:28:43.712Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2027-01-02T17:30:07.609Z",
-    "pendingAttemptedAt": "2027-01-02T13:30:07.609Z",
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2027-01-03T00:15:01.172Z",
+    "pendingAttemptedAt": "2027-01-02T20:15:01.172Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2027/january/01/safc-supports-headscarf-revolutionaries-appeal"
   },
   {
@@ -1571,9 +1571,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/fa51aab0-052d-11f2-a44d-3324ac8eed87.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2027-01-01T14:05:26.381Z",
-    "pendingAttempts": 9,
-    "nextAttemptAt": "2027-01-02T17:30:06.997Z",
-    "pendingAttemptedAt": "2027-01-02T13:30:06.997Z",
+    "pendingAttempts": 10,
+    "nextAttemptAt": "2027-01-03T00:15:00.274Z",
+    "pendingAttemptedAt": "2027-01-02T20:15:00.274Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2027/january/01/le-bris-gives-injury-update-and-previews-hull-test"
   },
   {
@@ -1599,9 +1599,9 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/67f15bd0-c24c-11f1-9604-d7f220e82a86.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2027-01-02T14:07:10.380Z",
-    "pendingAttempts": 4,
-    "nextAttemptAt": "2027-01-02T18:51:17.173Z",
-    "pendingAttemptedAt": "2027-01-02T16:51:17.173Z",
+    "pendingAttempts": 5,
+    "nextAttemptAt": "2027-01-03T00:14:59.315Z",
+    "pendingAttemptedAt": "2027-01-02T20:14:59.315Z",
     "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2027/january/02/sunderland-makes-two-changes-for-hull-city-clash"
   },
   {
