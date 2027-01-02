@@ -218,6 +218,14 @@
       "awayScore": 0
     },
     {
+      "date": "2027-01-02T15:00:00Z",
+      "competition": "الدوري الإنجليزي الممتاز",
+      "home": "Sunderland",
+      "away": "Hull City",
+      "homeScore": 0,
+      "awayScore": 1
+    },
+    {
       "date": "2027-02-27T15:00:00Z",
       "competition": "الدوري الإنجليزي الممتاز",
       "home": "Crystal Palace",
@@ -296,5 +304,5 @@
       ]
     ]
   },
-  "updatedAt": "2027-01-02T16:27:46.925Z"
+  "updatedAt": "2027-01-02T17:02:03.940Z"
 }
