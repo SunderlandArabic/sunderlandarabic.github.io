@@ -1641,10 +1641,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/d90319d0-06d0-11f2-861e-5d0842c3bddd.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2027-01-02T17:58:03.788Z",
-    "pendingAttempts": 1,
-    "nextAttemptAt": "2027-01-02T18:13:54.558Z",
-    "pendingAttemptedAt": "2027-01-02T17:58:54.558Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 478/9927"
+    "pendingAttempts": 2,
+    "nextAttemptAt": "2027-01-02T19:05:59.743Z",
+    "pendingAttemptedAt": "2027-01-02T18:35:59.743Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 986/9927"
   },
   {
     "source": "Sunderland Echo",
@@ -1657,5 +1657,43 @@
     "nextAttemptAt": "2027-01-02T18:14:33.226Z",
     "pendingAttemptedAt": "2027-01-02T17:59:33.226Z",
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1718/2591"
+  },
+  {
+    "source": "SAFC Official",
+    "title": "O'Nien: We will get better",
+    "url": "https://safc.com/news/2027/january/02/o-nien--we-will-get-better",
+    "publishedAt": "2027-01-02T18:14:52.000Z",
+    "summary": "Luke O'Nien has vowed that Sunderland's performances will improve after they were beaten 1-0 by Hull City in the first Premier League game of 2027.",
+    "image": "https://images.gc.safcservices.com/fit-in/1200x675/3f8b40e0-06d8-11f2-87b6-65445b5e0a20.jpg",
+    "officialGamechanger": true,
+    "firstSeenAt": "2027-01-02T18:34:42.150Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2027-01-02T18:50:28.468Z",
+    "pendingAttemptedAt": "2027-01-02T18:35:28.468Z",
+    "lastExtractionError": "Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Enzo Le Fée details ongoing Sunderland injury issue, playing in pain and delivers honest reaction to Hull City loss",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/enzo-le-fee-sunderland-hull-city-pain-injury-9536301",
+    "publishedAt": "2027-01-02T18:08:56.000Z",
+    "summary": "Enzo Le Fée has revealed he is still experiencing pain following his recent knee injury and offered his reaction to the loss against Hull City",
+    "firstSeenAt": "2027-01-02T18:34:42.150Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2027-01-02T18:50:29.679Z",
+    "pendingAttemptedAt": "2027-01-02T18:35:29.679Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/enzo-le-fee-sunderland-hull-city-pain-injury-9536301"
+  },
+  {
+    "source": "Sunderland Echo",
+    "title": "Régis Le Bris defends and explains Sunderland substitutions in verdict on Hull City loss",
+    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-regis-le-bris-hull-city-9536293",
+    "publishedAt": "2027-01-02T18:02:45.000Z",
+    "summary": "Sunderland fell to a 1-0 defeat against Hull City in their first game of the year",
+    "firstSeenAt": "2027-01-02T18:34:42.150Z",
+    "pendingAttempts": 1,
+    "nextAttemptAt": "2027-01-02T18:50:30.135Z",
+    "pendingAttemptedAt": "2027-01-02T18:35:30.135Z",
+    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-regis-le-bris-hull-city-9536293"
   }
 ]
