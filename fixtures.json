@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T17:39:35.711Z",
+  "updatedAt": "2027-01-02T18:10:49.593Z",
   "team": "Sunderland",
   "nextMatch": {
     "id": "epl-20270105-liv-sun",
@@ -15,7 +15,7 @@
     "awayScore": null,
     "clock": null,
     "statusDetail": null,
-    "updatedAt": "2027-01-02T17:39:35.710Z"
+    "updatedAt": "2027-01-02T18:10:49.592Z"
   },
   "recentResults": [
     {
@@ -32,7 +32,7 @@
       "awayScore": 1,
       "clock": "90'+5'",
       "statusDetail": "FT",
-      "updatedAt": "2027-01-02T17:39:35.710Z"
+      "updatedAt": "2027-01-02T18:10:49.592Z"
     },
     {
       "id": "epl-20261230-sun-man",
@@ -48,7 +48,7 @@
       "awayScore": 0,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2027-01-02T17:39:35.710Z"
+      "updatedAt": "2027-01-02T18:10:49.592Z"
     },
     {
       "id": "epl-20261226-sun-eve",
@@ -64,7 +64,7 @@
       "awayScore": 2,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2027-01-02T17:39:35.710Z"
+      "updatedAt": "2027-01-02T18:10:49.592Z"
     },
     {
       "id": "epl-20261220-cry-sun",
@@ -80,7 +80,7 @@
       "awayScore": 2,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2027-01-02T17:39:35.710Z"
+      "updatedAt": "2027-01-02T18:10:49.592Z"
     },
     {
       "id": "epl-20261213-nfo-sun",
@@ -96,7 +96,7 @@
       "awayScore": 2,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2027-01-02T17:39:35.710Z"
+      "updatedAt": "2027-01-02T18:10:49.592Z"
     }
   ],
   "upcomingFixtures": [
@@ -114,7 +114,7 @@
       "awayScore": null,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2027-01-02T17:39:35.710Z"
+      "updatedAt": "2027-01-02T18:10:49.592Z"
     },
     {
       "id": "epl-20270116-sun-che",
@@ -130,7 +130,7 @@
       "awayScore": null,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2027-01-02T17:39:35.710Z"
+      "updatedAt": "2027-01-02T18:10:49.592Z"
     },
     {
       "id": "epl-20270123-cov-sun",
@@ -146,7 +146,7 @@
       "awayScore": null,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2027-01-02T17:39:35.710Z"
+      "updatedAt": "2027-01-02T18:10:49.592Z"
     },
     {
       "id": "epl-20270130-sun-tot",
@@ -162,7 +162,7 @@
       "awayScore": null,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2027-01-02T17:39:35.710Z"
+      "updatedAt": "2027-01-02T18:10:49.592Z"
     },
     {
       "id": "epl-20270206-avl-sun",
@@ -178,7 +178,7 @@
       "awayScore": null,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2027-01-02T17:39:35.710Z"
+      "updatedAt": "2027-01-02T18:10:49.592Z"
     },
     {
       "id": "epl-20270210-sun-hul",
@@ -194,7 +194,7 @@
       "awayScore": null,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2027-01-02T17:39:35.710Z"
+      "updatedAt": "2027-01-02T18:10:49.592Z"
     },
     {
       "id": "epl-20270220-eve-sun",
@@ -210,7 +210,7 @@
       "awayScore": null,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2027-01-02T17:39:35.710Z"
+      "updatedAt": "2027-01-02T18:10:49.592Z"
     },
     {
       "id": "epl-20270227-sun-cry",
@@ -226,7 +226,7 @@
       "awayScore": null,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2027-01-02T17:39:35.710Z"
+      "updatedAt": "2027-01-02T18:10:49.592Z"
     },
     {
       "id": "epl-20270303-man-sun",
@@ -242,7 +242,7 @@
       "awayScore": null,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2027-01-02T17:39:35.710Z"
+      "updatedAt": "2027-01-02T18:10:49.592Z"
     },
     {
       "id": "epl-20270313-bre-sun",
@@ -258,7 +258,7 @@
       "awayScore": null,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2027-01-02T17:39:35.710Z"
+      "updatedAt": "2027-01-02T18:10:49.592Z"
     },
     {
       "id": "epl-20270320-sun-ars",
@@ -274,7 +274,7 @@
       "awayScore": null,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2027-01-02T17:39:35.710Z"
+      "updatedAt": "2027-01-02T18:10:49.592Z"
     },
     {
       "id": "epl-20270410-ips-sun",
@@ -290,7 +290,7 @@
       "awayScore": null,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2027-01-02T17:39:35.710Z"
+      "updatedAt": "2027-01-02T18:10:49.592Z"
     },
     {
       "id": "epl-20270417-sun-ful",
@@ -306,7 +306,7 @@
       "awayScore": null,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2027-01-02T17:39:35.710Z"
+      "updatedAt": "2027-01-02T18:10:49.592Z"
     },
     {
       "id": "epl-20270424-sun-nfo",
@@ -322,7 +322,7 @@
       "awayScore": null,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2027-01-02T17:39:35.710Z"
+      "updatedAt": "2027-01-02T18:10:49.592Z"
     },
     {
       "id": "epl-20270501-new-sun",
@@ -338,7 +338,7 @@
       "awayScore": null,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2027-01-02T17:39:35.710Z"
+      "updatedAt": "2027-01-02T18:10:49.592Z"
     },
     {
       "id": "epl-20270508-sun-bha",
@@ -354,7 +354,7 @@
       "awayScore": null,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2027-01-02T17:39:35.710Z"
+      "updatedAt": "2027-01-02T18:10:49.592Z"
     },
     {
       "id": "epl-20270515-bou-sun",
@@ -370,7 +370,7 @@
       "awayScore": null,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2027-01-02T17:39:35.710Z"
+      "updatedAt": "2027-01-02T18:10:49.592Z"
     },
     {
       "id": "epl-20270523-sun-lee",
@@ -386,7 +386,7 @@
       "awayScore": null,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2027-01-02T17:39:35.710Z"
+      "updatedAt": "2027-01-02T18:10:49.592Z"
     },
     {
       "id": "epl-20270530-mnc-sun",
@@ -402,7 +402,7 @@
       "awayScore": null,
       "clock": null,
       "statusDetail": null,
-      "updatedAt": "2027-01-02T17:39:35.710Z"
+      "updatedAt": "2027-01-02T18:10:49.592Z"
     }
   ]
 }
