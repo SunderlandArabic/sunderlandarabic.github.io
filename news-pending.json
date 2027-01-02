@@ -1431,10 +1431,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/f74efe00-04a9-11f2-ad2d-d96463973fff.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-30T23:59:43.370Z",
-    "pendingAttempts": 12,
-    "nextAttemptAt": "2027-01-02T01:48:22.041Z",
-    "pendingAttemptedAt": "2027-01-01T21:48:22.041Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 643/9927"
+    "pendingAttempts": 13,
+    "nextAttemptAt": "2027-01-02T06:29:39.159Z",
+    "pendingAttemptedAt": "2027-01-02T02:29:39.159Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 1264/9927"
   },
   {
     "source": "SAFC Official",
@@ -1445,10 +1445,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/42df9bc0-0506-11f2-90e9-ddc7ee626aa0.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-31T11:13:56.679Z",
-    "pendingAttempts": 10,
-    "nextAttemptAt": "2027-01-02T01:47:49.864Z",
-    "pendingAttemptedAt": "2027-01-01T21:47:49.864Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 364/9927"
+    "pendingAttempts": 11,
+    "nextAttemptAt": "2027-01-02T06:29:17.400Z",
+    "pendingAttemptedAt": "2027-01-02T02:29:17.400Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 2/4، طول الترجمة 325/9927"
   },
   {
     "source": "SAFC Official",
@@ -1487,10 +1487,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/382d7e50-051e-11f2-9b77-2550968cb071.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-31T13:44:16.133Z",
-    "pendingAttempts": 11,
-    "nextAttemptAt": "2027-01-02T02:19:44.811Z",
-    "pendingAttemptedAt": "2027-01-01T22:19:44.811Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5377/9927"
+    "pendingAttempts": 12,
+    "nextAttemptAt": "2027-01-02T06:28:56.599Z",
+    "pendingAttemptedAt": "2027-01-02T02:28:56.599Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5051/9927"
   },
   {
     "source": "SAFC Official",
@@ -1535,18 +1535,6 @@
     "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3425/9927"
   },
   {
-    "source": "Sunderland Echo",
-    "title": "Florent Ghisolfi confirms and explains Sunderland’s January transfer stance as window opens",
-    "url": "https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-transfer-news-florent-ghisolfi-premier-league-9534981",
-    "publishedAt": "2027-01-01T08:11:36.000Z",
-    "summary": "Sunderland are looking to bolster their squad in the January transfer window",
-    "firstSeenAt": "2027-01-01T08:25:55.637Z",
-    "pendingAttempts": 7,
-    "nextAttemptAt": "2027-01-02T02:19:15.994Z",
-    "pendingAttemptedAt": "2027-01-01T22:19:15.994Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 403 https://r.jina.ai/https://sunderlandecho.com/sport/football/sunderland-afc/sunderland-transfer-news-florent-ghisolfi-premier-league-9534981"
-  },
-  {
     "source": "SAFC Official",
     "title": "Where to go for Live Coverage and Highlights of Sunderland vs Hull City",
     "url": "https://safc.com/news/2027/january/01/where-to-go-for-live-coverage-and-highlights-of-sunderland-vs-hull-city",
@@ -1569,10 +1557,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/bdc0e580-05bd-11f2-9363-39c99985d21a.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2027-01-01T11:28:43.712Z",
-    "pendingAttempts": 6,
-    "nextAttemptAt": "2027-01-02T01:47:28.941Z",
-    "pendingAttemptedAt": "2027-01-01T21:47:28.941Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 429/9927"
+    "pendingAttempts": 7,
+    "nextAttemptAt": "2027-01-02T06:28:13.037Z",
+    "pendingAttemptedAt": "2027-01-02T02:28:13.037Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: عدد الفقرات 3/4، طول الترجمة 528/9927"
   },
   {
     "source": "SAFC Official",
