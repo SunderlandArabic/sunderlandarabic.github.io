@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T18:53:52.524Z",
+  "updatedAt": "2027-01-02T01:02:32.827Z",
   "competition": "Premier League",
   "season": "2026-08-21",
   "table": [
@@ -47,6 +47,20 @@
     },
     {
       "pos": 4,
+      "team": "Leeds United FC",
+      "crest": "https://crests.football-data.org/341.png",
+      "played": 19,
+      "won": 9,
+      "draw": 6,
+      "lost": 4,
+      "goalsFor": 30,
+      "goalsAgainst": 15,
+      "gd": 15,
+      "pts": 33,
+      "sunderland": false
+    },
+    {
+      "pos": 5,
       "team": "Liverpool FC",
       "crest": "https://crests.football-data.org/64.png",
       "played": 18,
@@ -57,20 +71,6 @@
       "goalsAgainst": 19,
       "gd": 10,
       "pts": 33,
-      "sunderland": false
-    },
-    {
-      "pos": 5,
-      "team": "Leeds United FC",
-      "crest": "https://crests.football-data.org/341.png",
-      "played": 18,
-      "won": 8,
-      "draw": 6,
-      "lost": 4,
-      "goalsFor": 27,
-      "goalsAgainst": 14,
-      "gd": 13,
-      "pts": 30,
       "sunderland": false
     },
     {
@@ -189,13 +189,13 @@
       "pos": 14,
       "team": "Everton FC",
       "crest": "https://crests.football-data.org/62.png",
-      "played": 18,
+      "played": 19,
       "won": 4,
       "draw": 7,
-      "lost": 7,
-      "goalsFor": 18,
-      "goalsAgainst": 25,
-      "gd": -7,
+      "lost": 8,
+      "goalsFor": 19,
+      "goalsAgainst": 28,
+      "gd": -9,
       "pts": 19,
       "sunderland": false
     },
