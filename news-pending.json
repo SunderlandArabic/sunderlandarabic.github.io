@@ -1333,10 +1333,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b0ae4530-0398-11f2-b774-1579c4bcef88.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-29T17:17:37.137Z",
-    "pendingAttempts": 16,
-    "nextAttemptAt": "2027-01-02T07:16:01.818Z",
-    "pendingAttemptedAt": "2027-01-02T03:16:01.818Z",
-    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 548/9927"
+    "pendingAttempts": 17,
+    "nextAttemptAt": "2027-01-02T15:02:26.600Z",
+    "pendingAttemptedAt": "2027-01-02T11:02:26.600Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 611/9927"
   },
   {
     "source": "SAFC Official",
@@ -1347,10 +1347,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/b5dfbd60-039b-11f2-8eab-291b771cc792.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-30T09:16:37.291Z",
-    "pendingAttempts": 15,
-    "nextAttemptAt": "2027-01-02T08:41:48.678Z",
-    "pendingAttemptedAt": "2027-01-02T04:41:48.678Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/30/where-to-go-for-live-coverage-and-highlights-of-manchester-united-vs-sunderland"
+    "pendingAttempts": 16,
+    "nextAttemptAt": "2027-01-02T15:02:04.386Z",
+    "pendingAttemptedAt": "2027-01-02T11:02:04.386Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 5928/9927"
   },
   {
     "source": "SAFC Official",
@@ -1361,10 +1361,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/ae2be6d0-5904-11f1-8252-2f1250e82c51.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-30T12:08:00.107Z",
-    "pendingAttempts": 14,
-    "nextAttemptAt": "2027-01-02T08:41:47.974Z",
-    "pendingAttemptedAt": "2027-01-02T04:41:47.974Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/30/levski-sofia--h---updated-ticket-dates"
+    "pendingAttempts": 15,
+    "nextAttemptAt": "2027-01-02T15:01:35.109Z",
+    "pendingAttemptedAt": "2027-01-02T11:01:35.109Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 3461/9927"
   },
   {
     "source": "SAFC Official",
@@ -1375,10 +1375,10 @@
     "image": "https://images.gc.safcservices.com/fit-in/1200x675/1e02fb20-ee8c-11f1-9680-59ac1b861441.jpg",
     "officialGamechanger": true,
     "firstSeenAt": "2026-12-30T18:42:38.753Z",
-    "pendingAttempts": 13,
-    "nextAttemptAt": "2027-01-02T07:58:11.992Z",
-    "pendingAttemptedAt": "2027-01-02T03:58:11.992Z",
-    "lastExtractionError": "Reader fallback failed after browser retry: HTTP 401 https://r.jina.ai/https://safc.com/news/2026/december/30/le-bris-makes-two-changes-for-manchester-united-challenge"
+    "pendingAttempts": 14,
+    "nextAttemptAt": "2027-01-02T15:01:04.295Z",
+    "pendingAttemptedAt": "2027-01-02T11:01:04.295Z",
+    "lastExtractionError": "فشل فحص جودة الترجمة: طول الترجمة 766/9927"
   },
   {
     "source": "SAFC Official",
